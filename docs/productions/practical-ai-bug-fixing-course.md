@@ -1,6 +1,6 @@
 # Practical AI Bug Fixing — course workflow and accepted pilot
 
-**Current,29November2026:** Test Video quality passed; continuation of the existing course is selected. See the latest update below. The following dated sections preserve the pilot history.
+**Current,29November2026:** The owner accepted the complete course. Six lectures, English captions, teaching resources and a course-page promo are uploaded to the existing Udemy draft and technically checked. Quality submission and public publication remain pending. See the latest update below; dated sections preserve earlier states.
 
 18November2026. Owner restored this existing selected course as the first production priority,starting with its pilot. The earlier research pass retrieved the16November Radar brief and assessed owner-supplied Perplexity research. The owner then authorised the six-minute pilot script,screen actions and runnable exercise;those materials are now prepared and locally checked. The owner subsequently authorised the full pilot. One6:00English landscape lesson and its resources are now accepted by the owner19November;no platform draft/upload had been performed at that checkpoint. No course series,subscription,installation,release or new scheduler started.
 
@@ -87,3 +87,28 @@ next coherent teaching unit before expanding the batch. The private studio plan
 owns the day target and priority. Voice cloning and an avatar are not prerequisites.
 No new platform upload, submission, purchase or publication was performed here.
 The28November waiting report above remains a dated historical state.
+
+
+## Complete course review candidate —29November2026
+
+The owner authorised autonomous completion of the compact course using the accepted voice and Codex demonstration. Six numbered lectures now total **40:32**. The accepted six-minute Lesson3 is copied byte-for-byte;five new lectures cover setup,reproduction,bounded repair,review,and rollback/transfer. The same private project and original course identity are retained.
+
+A real bounded Codex attempt changed only the application file and kept the tests/fixtures intact. Its prompt,response and patch are retained. The expanded operator checks cover RED/GREEN,rollback/reapply,supported/rejected values,explicitly constructed bad shortcuts and a deliberate mutation. A separate zero-priority defect supplies transfer practice with separately named answers. The extracted final student archive passes25checks;this is operator reproduction,not an independent learner study.
+
+Local Kokoro af_heart narration,real editor/terminal capture,FFmpeg assembly and Whisper word anchors supply English videos,captions/transcripts and editable recipes. Screen sources are15fps,delivered at30fps;held recorded states support explanations. Individual and combined1080pmasters,student ZIP,caption/transcript ZIP,course image,description/outcomes and upload guide are prepared. YouTube53.741s/TikTok36.596s promos reuse the course material and owner-supplied music;the actual public course URL must be added after publication. No extra software subscription,model download or image/video-generation platform was required.
+
+All eight individual videos fully decode;formats,captions and quantitative audio levels pass. Sampled encoded pictures were reviewed. Corrections keep terminal summaries in frame and reload the editor after external Git state changes,so old buffers do not misrepresent the application. Macro promo crops were adjusted to preserve actual content. Full owner teaching/listening review remains pending. Earlier Test Video approval is not approval or publication of this complete course. No full-course upload,quality submission or public launch was performed.
+
+This production reuses existing methods;it is not six new catalogue films or a new general-tool benchmark. The separately requested making-of film of at most3minutes and blog post wait for actual Udemy publication. Current private masters,receipts and notes remain under the existing course project's full-course-20261129 revision.
+
+
+## Accepted course and platform placement —29November2026
+
+The owner accepted the complete package overall and authorised placement in the existing course draft. All six lectures are attached in three sections. Udemy reports40minutes; the retained source masters total40:32. English captions are present on6/6lectures. Captions downloaded from Udemy match all six supplied WebVTT files byte-for-byte. Both student ZIPs—the runnable course resources and English transcripts/captions—download correctly in student preview and match the retained sources byte-for-byte. The first two lectures provide12:02of free preview.
+
+All six student-preview videos start and seek without media errors. English captions were observed during playback on each lecture; an additional middle-of-lecture check covers Lesson2. This is a sampled operator playback check,not a second full-course listening review or an independent learner study. Udemy DRM blocked an attempted player screenshot; no capture workaround was attempted. The original local encoded-frame and audio checks remain separate evidence.
+
+The course image,description,outcomes,prerequisites and audience are saved. A49.1second course-page version of the accepted YouTube promo removes its external link-in-description ending and adds a brief fade; platform processing and playback pass. Accepted social masters remain unchanged. A platform submission prerequisite remains pending. The course remains a draft; neither quality-review submission nor public publication has been completed. The post-publication making-of and blog remain conditional on actual publication. Private placement receipts and exact platform records remain with the existing production,not in public source.
+
+
+The owner29November requested the course capability and this prepared-course case on the existing landing. The social promo pair is prepared with publication explicitly held until actual Udemy course approval and a verified public course/enrollment URL. The course is paid;public availability does not mean free access to all lessons. No social upload is inferred from the prepared promos.
