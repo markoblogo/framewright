@@ -1,6 +1,6 @@
 # Link intake — Krea Motion,Meshy world,process3D and Hy-MT3
 
-28November2026. Owner requested the usual research/intake pass. Maps to M1(source-led reviews),M3(scene/camera methods),M4(resource-aware tool choice) and existing agency production/credit records. No film,trial,model installation,new dependency,account grant,provider inference,paid request,partner message or paused weekly Radar production activated. Publicsource downloads here are documentation/code/PDF for static review,not installedskills or neuralweights. No browser page was automatically opened.
+28November2026. Owner requested the usual research/intake pass. Maps to M1(source-led reviews),M3(scene/camera methods),M4(resource-aware tool choice) and existing production evidence. No film,trial,model installation,new dependency,account grant,provider inference,paid request,partner message or paused weekly Radar production activated. Publicsource downloads here are documentation/code/PDF for static review,not installedskills or neuralweights. No browser page was automatically opened.
 
 Private dated evidence:`records/research/link-intake-2026-11-28-krea-meshy-kg-hymt3/`:sourceindex withURLs/hashes,readablepage snapshots,sourcecode excerpts,HFfilemetadata/configs,repo tree revisions,installedmodel metadata and two PDFpage images. Documentation/static inspection is not successful inference,rendering,WebGPUplayback or account access. No fresh film/trial entry belongs in public-evidence.json for this intake.
 
@@ -60,7 +60,7 @@ The suppliedEPAfile is25pages,7.30MB. Page1index andpage9(P-101headworksfacility
 
 **PID-TO-KG-01:**blockeduntil agentroute/dependencychoice;one digitalP&IDpage,5items+2relations+oneinstrumentmeasurement crosschecked against pageevidence,unreadableconfidence andsourcelocationretained. No25sheetbatch,automaticOCRinstall orclientdiagramupload. Renderedbeauty does not qualify extraction. Twofamilies because extractionfidelity anddownstreamvisualcontrol are differentquestions.
 
-Agency opportunity(inference):source-drawing→traceablegraph→shortexplanation+interactiveview could form a useful industrial/scientific training/clientdeliverable. Keep this inside existing project/brand/source/resource records;no parallelCRM orplantdatabase. Subjectexpert review would be needed before representing theexplanation as factualclientengineering material.
+Production application(inference):source-drawing→traceablegraph→shortexplanation+interactiveview could form a useful industrial/scientific training/clientdeliverable. Use the existing brief,source and rights records;no plant database is introduced. Subjectexpert review would be needed before representing theexplanation as factualclientengineering material.
 
 ## 4.Hy-MT3 — useful family,smaller local variants first
 

@@ -175,8 +175,183 @@
         "video"
       ],
       "rights_class": "conditional",
-      "licence_note_sha256": "1dd3e2f2637a3214cc1c8353b854e944fac6dea5cca9a228dc4bc713b2a60778",
-      "applications": []
+      "licence_note_sha256": "d4ccf42e999bd7589a98315a345fd8e57cd0ecd56713b773f8ae301adb12b122",
+      "applications": [
+        {
+          "id": "zopia--miniature-reference-shots-20261128",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "image-to-video",
+            "same-reference-comparison",
+            "manual-previs"
+          ],
+          "version": "Zopia English UI28November2026;five recorded native jobs",
+          "scope": "Five original jobs:Seedream5.5,GPT Image2 UI label,ViduQ3Turbo,Q4Preview,MiniMaxH3Turbo. Actual16.19general+21.33Vidu credits;quotes can differ from decimal usage. Native Vidu960x528/4.042s,MiniMax1344x768/5.175s. Recognizable references but contact/insertion/camera limitations. Manual3D primitive/camera/1280x720PNG and project reopening tested;full film/continuity/AI builder/MCP unqualified.",
+          "evidence": "tested",
+          "sources": [
+            "docs/research/zopia-practical-audit-2026-11-28.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Original robot/capsule/projector readable at native output; final cover separately checked at480x270.",
+              "source": "docs/research/zopia-practical-audit-2026-11-28.md"
+            },
+            "motion": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Three native video samples retain scene but do not fully resolve insertion/contact;MiniMax camera crops robot.",
+              "source": "docs/research/zopia-practical-audit-2026-11-28.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Recognizable original workshop across these short samples;not cross-shot identity qualification.",
+              "source": "docs/research/zopia-practical-audit-2026-11-28.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Capsule/contact logic remains ambiguous;nominal540p exports960x528. No model-wide artifact rate measured.",
+              "source": "docs/research/zopia-practical-audit-2026-11-28.md"
+            },
+            "controllability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Same prompt/reference/settings compared forVidu;MiniMax settings differ. Manual scene/camera export works;AI director/automatic complete film untested.",
+              "source": "docs/research/zopia-practical-audit-2026-11-28.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Five native files decoded;dimensions/durations/hashes retained;3DPNG and reopening tested. Not complete story pipeline."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Native outputs have no individual model-quality rating. Owner rejected205s v1 for repetition;liked144s v2 overall but required critical names above player controls. V3 adds upper headers and short static FW×Zopia ending;current creative/listening pending. These editorial decisions are not model-quality scores.",
+            "source": "docs/productions/zopia-model-cost-review.md"
+          },
+          "resources": {
+            "hardware": "Authenticated cloud web UI;local macOS arm64 FFmpeg/Pillow checks",
+            "formats": "2PNGs,3H264/AAC videos at24fps;manual3D1280x720PNG",
+            "timing": "Job submission and later observation timestamps retained;provider-only latency/queue time not isolated",
+            "cost": "16.19general +21.33Vidu credits;no purchases,unspent budgets not a target"
+          },
+          "limitations": [
+            "Single sample per configuration;no universal model ranking.",
+            "Rounded estimates can differ from usage;temporary promotions.",
+            "Independent native-audio listening,continuity,AI builder,MCP and full-film exports unqualified.",
+            "Rights remain account/model/input-specific."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Zopia",
+            "Vidu",
+            "MiniMax",
+            "reference",
+            "credits",
+            "3D Director Studio"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "zopia--jun-human-contact-20261128",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "image-to-video",
+            "character-continuity",
+            "object-contact"
+          ],
+          "version": "ZopiaUI28Nov2026;Q3Turbo/Q4Preview720p,MiniMaxH3Turbo768p,Seedream5.5",
+          "scope": "Owner-accepted150smanualFramewright×Zopiatrailer afterreference-firstpilots. Seedreamkeyframes,Q3/Q4/MiniMaxshorttakes,twodrawnanimeblocks,localedit/sound/title. Knownlip-syncandflatUIweaknesses;automatic script-to-film remains unverified.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/zopia-jun-pilot-2026-11-28.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Jun,intercom and fingertip readable;upperleft labels.",
+              "source": "docs/experiments/zopia-jun-pilot-2026-11-28.md"
+            },
+            "motion": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Approach/head reaction/contact visible,but feet cropped;heel-to-toe gait not verified. Newaction:fireball/debris and duck visible,but protective reaction delayed;window adds unrequested rising and slightcamera cant.",
+              "source": "docs/experiments/zopia-jun-pilot-2026-11-28.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Face,bob and clothing recognizable in two short human shots;subtle scar not locked.",
+              "source": "docs/experiments/zopia-jun-pilot-2026-11-28.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Finger press/release plausible in samples;small travel not proof of physics simulation or long-sequence consistency. Fullround generated unwanted lettering on4takes;monitorpanel replacement and edgecrops applied in selectededit;originals retained.",
+              "source": "docs/experiments/zopia-jun-pilot-2026-11-28.md"
+            },
+            "controllability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Two exactfilmJplates+approvedJun produce recognizable derivedkeyframes when bothuploadscomplete. Bulkfileupload cancellation caused one unconditionedwindowattempt;oneverifiedrepair. Q3window andQ4explosion preserve general setting,but actiontiming/camera need ownerreview.1080p membership-gated.",
+              "source": "docs/experiments/zopia-jun-pilot-2026-11-28.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "12s1280x720/24fps/H264AAC,full decode final/native package files and HTTP/hash checks;not creative approval."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner28Nov accepted pilot,Junlook,two scene samples andcomplete150strailer,then suppliedpublicationURL. Explicitlimits:lip-sync mismatchandflatdiegeticdiagrams. Thesearefutureimprovementrequirements,not permissiontoalteracceptedmaster.",
+            "source": "docs/experiments/zopia-jun-pilot-2026-11-28.md"
+          },
+          "resources": {
+            "hardware": "Authenticated ZopiaUI;localFFmpeg/Pillow",
+            "formats": "3native1280x720/24fpsH264AAC,3PNGs,12spilot",
+            "timing": "Billing timestamps retained;provider latency not isolated",
+            "cost": "Wholetrailer inclpilot/looks/repair:24Seedream71.04general;3MiniMax39.99general;21Q3takes404.00Vidu;8Q4takes202.64Vidu.Total111.03general/606.64Vidu,56uniquechargedjobs.FirstZopiaservice-review excluded.No purchases;cash/labour/computeunpriced."
+          },
+          "limitations": [
+            "Native generation720p/768p;1080p delivery is an upscale.",
+            "Physical choreography and lip-sync not generally qualified;some requestedcamera/action instructions drift.",
+            "No automatic script-to-film workflow proof.",
+            "Owner accepts fulltrailer with spoken/mouth-motion mismatch andtoo-flatdiegeticsignaldiagrams;futurelip-sync/spatialinterfacework remains unqualified."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Zopia",
+            "Jun",
+            "Vidu",
+            "human motion",
+            "identity",
+            "contact",
+            "reference-first",
+            "credits"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "reverse-video-kelano": {
       "tasks": [
@@ -6077,6 +6252,191 @@
             "sea driving"
           ],
           "granularity": "production_case"
+        },
+        {
+          "id": "ffmpeg--zero-census-makingof-and-portrait-20261128",
+          "tasks": [
+            "video",
+            "editing",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "image",
+            "audio",
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "manual-reframing",
+            "scene-specific-caption-placement",
+            "timed-audio-cues",
+            "reference-comparison",
+            "title-animation"
+          ],
+          "version": "FFmpeg8.0.1/Pillow/localKokoroONNX/AppleVideoToolbox,28Nov2026",
+          "evidence": "tested",
+          "scope": "373.708slandscapefactualmaking-ofand38.5sportraitrecutofacceptedZERO CENSUStrailer.Existingmedia,actual56-jobreport,no newZopiagenerations.Ownerreviewpending;not anautomaticeditororlip-syncqualification.",
+          "sources": [
+            "docs/productions/zero-census-making-of.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Uppermodel/tool labels;fourmodeltotals and717.67remainvisiblewithlower25%playerfootprint.Bothpoolsubtotalsalsoshowninthe separateproduction-stagecard.TikTokcaptionsclearofrepresentativebottom/rightUI.",
+              "source": "docs/productions/zero-census-making-of.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Nativeactionisretainedatnormalplayback,withshortsourcecutsandlocalspatialvisorparallax.Scientific/automaticmotionqualificationnotperformed.",
+              "source": "docs/productions/zero-census-making-of.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No newcharacterredrawtest.Sourcegenerationartifactsremain;this isfinishing/reframing,not identitymodelvalidation.",
+              "source": "docs/productions/zero-census-making-of.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "InitialportraitcropslostJunonridge/station;manuallycorrected.Wideradaptivefightviewsuseblurredsourcebackfillto retainbothcharacters.Some sourceacting/lipmotionlimitationsremaininacceptedparentfilm.",
+              "source": "docs/productions/zero-census-making-of.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact8969/924frameranges,nativeaspectgeometry,speaker/captioncues,portraittitle/YouTubeCTA andsame1.5sident.Ridge/station/animetrackingcorrectedfromactualsourceframes.No genericsmarttrackingclaim.",
+              "source": "docs/productions/zero-census-making-of.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full decode andformat/frame/hash checks forbothmasters;31landscape and22portraitencodedframes,safezones,HTTP/range/fileidentitychecks.Sharedplayerregressionreused."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Newmaking-ofandteaserawaitownercreative/listeningreview.Parenttraileracceptedwithlip-syncandflatUIlimitations,notinheritedbythispackage.",
+            "source": "docs/productions/zero-census-making-of.md"
+          },
+          "resources": {
+            "hardware": "OwnerMac,externalWorkstudio,existinglocalruntimes",
+            "formats": "1920x1080/24fps373.708s;1080x1920/24fps38.5s,H264/AAC,JPEGcovers,EnglishSRT/embeddedTikTokcaptions,CSV",
+            "timing": "Exactmedia durations retained;end-to-endactive labournotisolated",
+            "cost": "NewZopiagenerationcharges0.Localcompute/labourunpriced.Originaltrailer111.03general/606.64Viduincludingpreproduction,separatepools."
+          },
+          "limitations": [
+            "Ownercreative/listeningreviewpending.",
+            "Nativevideo720p/768p;deliveryupscales/cropsdonotaddnativedetail.",
+            "YouTubeSRTtimingisproportionaltoactualparagraphduration,notindependentwordalignment.",
+            "No audio-drivenlip-syncorautomaticZopiascript-to-filmverification.",
+            "Newvisorisclearlylabeledfuture-directionstudy,notpartofpublishedtrailer."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZERO CENSUS",
+            "making-of",
+            "Zopia",
+            "modelcosts",
+            "portraitteaser",
+            "manualreframe",
+            "visor",
+            "budget"
+          ],
+          "granularity": "specific_bounded_production"
+        },
+        {
+          "id": "ffmpeg--sock-puppet-stacked-short-20261129",
+          "tasks": [
+            "video",
+            "editing",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "image",
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "manual-reframing",
+            "scene-specific-caption-placement"
+          ],
+          "version": "FFmpeg8.0.1/Pillow/AppleVideoToolbox,29Nov2026",
+          "evidence": "tested",
+          "scope": "35.335smanualstackedrecompositionofunequalwindows:completegameabovecompleteplayer,proportionalfitwithblurbackfill.One9:16masterforShortsandTikTok.Notautotrackingornewgenerativemodeltest.",
+          "sources": [
+            "docs/productions/sock-puppet-vr-short.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Opening belowseam clearsoriginalgamename;source-framePEAKVRcoverreadat360px;nativewindowcontentretained.",
+              "source": "docs/productions/sock-puppet-vr-short.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native35.335ssourceorder/speed,1059frames;raisedhandendingretained;no generatedmotion/replay.",
+              "source": "docs/productions/sock-puppet-vr-short.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No characterredrawing/anatomyexperiment;authenticvideoandframecompositingonly.",
+              "source": "docs/productions/sock-puppet-vr-short.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Unequalwindowsuseownblurbackfill;initialtitleoverlapfixed;sourcegamecameraocclusionremains.",
+              "source": "docs/productions/sock-puppet-vr-short.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact836pxleft/1074pxrightbounds;righttop/leftbottommappingSSIM0.978797/0.982974at17s;onephysicalmasterandcover.",
+              "source": "docs/productions/sock-puppet-vr-short.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full decode/duration/aspect/1059frames/hash/audiolevels;encodedframes/360pxcoverreview;standardpackageHTTP/rangeidentitycheckswithsharedplayerproofreused."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Preparedforownerreview;creative/listening/cover/publicationnotinferredfromtechnicalQA.",
+            "source": "docs/productions/sock-puppet-vr-short.md"
+          },
+          "resources": {
+            "hardware": "OwnerMac,externalWorkstudio,existingFFmpeg/Pillow/VideoToolbox",
+            "formats": "1080x1920/30000:1001fps35.335s,H264AAC;oneJPEGcover",
+            "timing": "Finalrender21.76swalltime;activeend-to-endlabournotisolated",
+            "cost": "No paidprovider/newmodels/installs.Localcomputeunpriced."
+          },
+          "limitations": [
+            "Not anautomaticclipfinder/tracker.",
+            "Ownercreative/listeningreviewpending.",
+            "Originalclipcreator/redistribution/musicclearancenotindependentlyestablished.",
+            "Sourcegamecameraoccasionallyshowsbackofpuppet/puppetpartlyoutsideoriginalview."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Sock Puppet Superstar",
+            "split screen",
+            "stacked windows",
+            "game above player",
+            "Shorts",
+            "TikTok"
+          ],
+          "granularity": "specific_bounded_production"
         }
       ]
     },

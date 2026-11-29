@@ -24,47 +24,24 @@ have tested every tool or solved every kind of scene. Current capabilities and
 limits are linked to actual cases below.
 
 [Watch the work](https://markoblogo.github.io/framewright/#work) ·
-[Work with me](https://markoblogo.github.io/framewright/#contact) ·
 [Explore the methods](docs/start-here.md)
 
-## Three ways to work together
+## What this repository contains
 
-### Make a film
+- A researched arsenal of video tools and techniques, with access requirements
+  and known limits.
+- Small comparisons and experiments, including unsuccessful approaches and
+  human review.
+- Production cases showing how footage, generation, 3D, animation and sound
+  combine into finished work.
+- Agent skills, reusable recipes and checks for planning, continuing and
+  correcting a production.
 
-For brands, authors and organisations with a product to explain, a story to tell
-or a visual idea to explore. Discuss a film, explainer, product story or media-art
-piece, with creative direction, sound and a publication-ready package composed
-for the selected screens. Games and small interactive worlds are also part of the
-practice, with their own playable pilot, review and handover scope.
-
-[Discuss a creative project](https://markoblogo.github.io/framewright/#contact).
-
-### Test a tool in real production
-
-For AI platforms and creative-tool developers. Explore a partnership built around
-a concrete production question: use the product in a real project, retain the
-results and limitations, and develop a review or demonstration from that work.
-When a tool proves useful, it can also become part of a documented production
-recipe rather than disappearing after one review.
-
-Partner access is an opportunity to test, not a guarantee of a recommendation.
-Testing scope, editorial independence and any compensation or affiliate
-relationship should be agreed and disclosed. Audience results and sales are not
-promised.
-
-[Propose a tool partnership](https://markoblogo.github.io/framewright/#contact).
-
-### Build on the process
-
-For content teams and production studios: discuss a repeatable AI-assisted video
-workflow, including tool selection, review steps and reusable recipes, scoped
-to your production needs and available tools.
-
-For fellow creators and agent-assisted developers: explore the open repository,
-adapt the methods and contribute observations. Start with a
-[production plan](docs/start-here.md#start-a-film), a
+Start with a [production plan](docs/start-here.md#start-a-film), a
 [worked correction](docs/productions/pantheon-chatgpt-orb.md#worked-example-v2-to-v3)
 or the [task/style/tool search](skills/video-production-router/references/arsenal-search.md).
+The [public scope](docs/public-scope.md) separates these methods from private
+studio administration.
 
 ## See the work and what it taught us
 
@@ -74,7 +51,7 @@ or the [task/style/tool search](skills/video-production-router/references/arsena
 | [I See You as Art](https://youtu.be/hb9oYAK37w4) | Media art made from supplied calligraphy footage and photographs, with music and separate screen compositions. [Sources and method](docs/productions/i-see-you-as-art-pl1.md). |
 | [The Last Seed](https://youtu.be/ZQTORLBw9Zs) | An original Blender short refined through precise contact, mechanism, rain and sound corrections. [Worked case](docs/experiments/last-seed-recovery.md). |
 | [Night Shift: After the Final](https://youtu.be/Gxn_w0Bvdlk) | A five-case PlayMCP game and two walkthroughs, refined through character, anatomy, interface and sound corrections. [Game, production case and limits](docs/productions/night-shift-after-the-final.md). |
-| [Riemann Explorer](https://youtu.be/TBY5TcF4Vac) | A sourced walkthrough of a mathematical visualisation, built from owner-recorded material. [Fact checks and production case](docs/productions/riemann-explorer.md). |
+| [ZERO CENSUS](https://youtu.be/tdlC5eSYSdE) | A reference-led, multi-model sci-fi trailer combining generated shots, anime, local sound and animated titles. [Making-of, actual costs and limitations](docs/productions/zero-census-making-of.md). |
 
 Publication links are owner-reported; individual case records distinguish
 technical checks, creative decisions, rights and publication. Views, revenue and
@@ -98,26 +75,7 @@ assets, client material and confidential partner terms are not. External tools,
 models and media retain their own licences. [Purpose and development path](docs/vision.md) ·
 [Studio Notes](docs/editorial/README.md).
 
-## Production operations
-
-The studio is developing an agency workflow alongside production. The current
-local implementation reuses the existing project journal and cost ledger:
-
-- Prioritise client and partner work, distinguish committed deadlines from internal
-  targets, and keep at most five business tasks active.
-- Track separate credit pools, expiry and renewal conditions, allocations,
-  reservations, charges and unknown outcomes. Forecasts are not live balances.
-- Recover clients, partners, commitments and correspondence references with
-  evidence, outstanding replies and dated follow-up flags.
-
-Framewright tracks correspondence; the owner writes and sends elsewhere. There
-is no automatic mail sender, background account sync, purchasing or job dispatch.
-These are unreleased local additions after v0.12.0, not a claim that the full
-agency system is complete. [Operating direction](docs/agency-operating-model.md) ·
-[Plan and budgets](docs/studio-production-management.md) ·
-[Relationships and commitments](docs/studio-relationships.md).
-
-Recent source-led reviews include [Toy Town](https://youtu.be/VfdXpggan5A),
+Recent source-led reviews include [Riemann Explorer](https://youtu.be/TBY5TcF4Vac), [Toy Town](https://youtu.be/VfdXpggan5A),
 [Rooms](https://youtu.be/2Dir5coXoco), [Slow Roads](https://youtu.be/Da5dqHIFS6o),
 [Deft](https://youtu.be/uXHUnbMXCkU) and
 [Bruno Simon’s portfolio](https://youtu.be/_ziZIZ9nj0w). Their linked
@@ -137,7 +95,7 @@ renderer or an automatic publishing service. Start with the task you need:
 | **Continue a project** | [Recover the current state](docs/start-here.md#continue-a-project) | Exact selected version, accepted work, waits/blockers and the next permitted step |
 | **Correct a fragment** | [Bounded change and A/B review](docs/start-here.md#correct-a-fragment) | A precise request, preserved original and corrected version, comparison in context |
 
-[Purpose and development path](docs/vision.md) · [Current priorities](docs/next-cycle.md) · [Strategic roadmap and release gates](docs/roadmap.md)
+[Purpose and development path](docs/vision.md) · [Production and research direction](docs/next-cycle.md) · [Strategic roadmap and release gates](docs/roadmap.md)
 
 ## Try one production plan
 
@@ -181,7 +139,7 @@ entries include untested candidates.
 
 [Earlier releases](https://github.com/markoblogo/framewright/releases) ·
 [Production cases](https://github.com/markoblogo/framewright/tree/main/docs/productions) · [Experiments](docs/experiments.md) ·
-[Current priorities](docs/next-cycle.md) · [External-storage policy](docs/storage-policy.md).
+[Production and research direction](docs/next-cycle.md) · [External-storage policy](docs/storage-policy.md).
 
 
 ## Test a method before production
@@ -229,17 +187,3 @@ and behavior-first checks in [ABVX agent skills](https://github.com/markoblogo/a
 These are references, not runtime dependencies. [AGENTS.md Generator](https://github.com/markoblogo/AGENTS.md_generator)
 is an optional instruction-practice reference. [ID](https://github.com/markoblogo/ID)
 and [Pomerado](https://github.com/Pomerado/pomerado) remain conditional candidates.
-
-## Collaborations
-
-Selected collaborations and evaluations; status recorded on 28 November 2026:
-
-- [Tulvo](https://tulvo.io/) — business workflow reviews and case studies.
-- [Klap](https://klap.app/) — short-form repurposing trials and comparative review.
-- [PlayMCP](https://playmcp.io/) — interactive game and video-production experiments.
-- [Zopia](https://zopia.ai/) — active Creator Program partnership; practical video-workflow evaluation in progress.
-- [PLAUD](https://www.plaud.ai/) — confirmed creator partnership; awaiting the device for a practical review.
-
-Completed evaluations and active partnerships are distinguished above. Access,
-resource renewals and future deliverables depend on the current agreement; a logo
-or a past collaboration does not imply a new obligation.

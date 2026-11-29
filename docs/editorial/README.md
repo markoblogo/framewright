@@ -1,15 +1,19 @@
-# Framewright Studio Notes — weekly English blog drafts
+# Framewright Studio Notes — production essays and source records
 
-Next issue: [owner-prioritised game/video cases — j3lly b3ing and Night Shift](next-issue-notes.md). Include these in the next weekly draft.
+Latest published special edition: [08 — Zopia / ZERO CENSUS: models, actual costs
+and workflow lessons](2026-11-28-framewright-studio-notes-08.md).
+[Published article](https://abvx.xyz/writing/zopia-ai-trailer-production-costs-framewright),
+with three owner-reported YouTube examples. Publication does not establish exact
+uploaded-text/cover identity or audience results.
 
-Owner-authorised26October2026: prepare one English blog article weekly, with ABVX
-metadata, a generated cover image and1–3 relevant YouTube videos reported published by the owner. First draft:
-[Studio Notes01](2026-10-26-framewright-studio-notes-01.md).
+This folder contains the public essays,source receipts and edition index.
+Internal schedule observations,delivery receipts and owner day priorities belong
+to the existing private studio checkpoint,joined by the same issue IDs. The public
+index does not configure a scheduler or grant publication authority. The existing
+configured automation is unchanged.
 
-Default cadence: **Monday10:00 Europe/Paris**, starting2November2026 after the first
-manual26October edition. The Codex thread heartbeat owns scheduling; this folder is
-an editorial record, not a second cron service. If local access is unavailable,
-report that condition without creating replacement journals elsewhere.
+[Two game/video case studies](next-issue-notes.md) are reusable editorial examples,
+not a public promise of the next edition or its date.
 
 ## Every edition
 
@@ -55,8 +59,7 @@ post. No CMS writes, email/messages to third parties, video/audio generation, pa
 Git push or release. A blog URL is recorded only after supplied/observed publication.
 If there is no substantive update, a sourced retrospective lesson may be useful;
 if there is neither new material nor a useful lesson, do not manufacture an edition.
-Keep unchanged/non-actionable scheduler runs quiet; notify on a new draft, a meaningful
-book-readiness transition or an actionable failure.
+Internal notification and delivery-state handling belongs to private operations.
 
 ## Publication links and book-source intake
 
@@ -87,20 +90,13 @@ Do not re-search the full tool catalogue each week merely to fill an article.
 
 [Current project plan](../next-cycle.md) · [First edition evidence](2026-10-26-framewright-studio-notes-01-sources.json).
 
-## Explicit delivery,9November2026 correction
+## Delivery and publication are separate
 
-Preparing an article is not the handoff. Each issue retains a delivery record:
-prepared timestamp, selected text/cover hashes, publication-document path, links and
-state (`pending`, `ready_to_deliver`, `delivered_in_chat`). The final notification
-must include the readable publication document and direct Markdown/cover/receipt
-links. Interrupted delivery stays pending and is resumed on the same issue; do not
-create another issue or silently treat a saved file as delivered. A publication URL
-remains a separate owner-provided event. The existing Monday10:00 Europe/Paris
-heartbeat is preserved; its updated delivery rule still needs observation on the
-next scheduled run. No second schedule was created.
+A prepared text/cover package is not a completed handoff. Keep exact text/cover
+hashes and source provenance,record the actual delivery in private operations,and
+record a publication URL separately on the existing public issue. Interrupted work
+resumes on that same issue rather than creating a duplicate. Neither a saved file
+nor a public URL implies the other acceptance states.
 
-For issue03 only, the owner selected the accepted landscape FW GIF as cover and
-requested the identity/landing addition. This overrides the headline/series-label
-illustration requirement for that cover. Its original morning text, illustration
-and hashes remain in revision history. Future editions keep the original cover
-rule unless the owner changes it.
+Issue03 used the accepted landscape FW GIF by explicit owner selection;that cover
+exception is part of its production case,not a global replacement of cover review.

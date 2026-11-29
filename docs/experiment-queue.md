@@ -22,9 +22,19 @@ VIDEO-MD-01 [passed boundary-only OTIO/relocation/library reopening](experiments
 
 STATE-01's recent selected-delivery follow-up [passed on Radar18](experiments/radar18-selected-delivery-recovery-2026-11-26.md); no new film or render. Initial audit counts remain historical snapshots.
 
-Shortlist means selected next work,not five concurrent executions. Only one substantive job at a time. Button Sounds awaits optional listening in reserve; Bencho's bounded production use is already closed. Storage pressure blocks heavy jobs; no new model downloads. No Radar production through29November; Quixote frozen, Udemy expansion parked, PocketOS paused. Zopia was separately owner-activated on 27 November; its partner review is not paused Radar work. Existing accounts/free quotas are not presumed current. No automatic retries for withdrawn Radar topics.
+Shortlist means selected next work,not five concurrent executions. Only one substantive job at a time. Button Sounds awaits optional listening in reserve; Bencho's bounded production use is already closed. Storage pressure blocks heavy jobs; no new model downloads. Current production priorities and owner pauses remain in the existing private plan and each source project. A research row does not restart paused work. Account/free-quota access must be checked for the selected trial;withdrawn topics do not retry automatically.
 
 [Agreed warm-up format](studio-strengthening-plan-2026-11-26.md#agreed-working-format--small-warm-ups):small queue probes between productions,and as many distinct necessary preparatory probes as a selected review needs. Reserve candidates remain reserve until selected/access-checked;this rule adds no trial families or active tasks.
+
+## Production opportunity check
+
+Owner instruction28November2026:every production is a potential chance to test queued tools or approaches. At intake inspect actual scene needs and ready local candidates;choose one main useful question plus up to two inexpensive supporting checks,or record a concrete reason that no current candidate helps. No production must acquire irrelevant effects,new models or a paid dependency merely to create a test count.
+
+Use the existing family IDs,source/baseline and one bounded pass question;check access before allocation. A10–20minute preparation limit is a useful initial bound for a small local check,not a mandate to extend scope. Run sequentially with the substantive production. At closeout record one of:adopt scoped use,named remaining question,reserve,reject. A negative completed scope can close a question;an access gap is blocked,not a quality failure. Previously adopted reuse and unexecuted plans are not new closures.
+
+At an ordinary queue review compare newly admitted bounded families with completed bounded scopes over the same period;links and model variants are not comparable counts. Owner's ambition is to resolve questions faster than intake grows;this is a planning target,not a guaranteed rate or new background schedule. Consolidate duplicates before adding families. Existing production priorities and pauses remain intact.
+
+Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-01 to screen/foreground occlusion. Both are planned,not conducted;DIMENSIONAL-DRAWING-MOTION-01 is an optional access/20minute reserve. Queue states/counts remain unchanged until actual execution/selection is recorded.
 
 ## New source intake — 26 November2026
 
@@ -199,7 +209,7 @@ Shortlist means selected next work,not five concurrent executions. Only one subs
 | SAND3D-01 | reserve | not_recorded | Quixote-associated execution frozen; generic SAND3D stays reserve for a separately selected subject. No automatic Quixote retry. | [archive L176](history/experiment-queue-through-2026-11-26.md) |
 | YT-RADAR-01 | hold | not_recorded | Production programme reference retained; current20-topic slate closed16published/4withdrawn; paused through29November. | [archive L1279](history/experiment-queue-through-2026-11-26.md) |
 | YT-RADAR-EXCHANGE-01 | hold | not_recorded | Current batch report sent; prospective analytics loop remains separate. Radar production pause retained. | [archive L1295](history/experiment-queue-through-2026-11-26.md) |
-| ZOPIA-01 | active | not_recorded | [Owner activated27November;authenticated account and quote preflight](research/zopia-creator-partnership-2026-11-27.md). Small credit probes/review selected;no generation outcome yet. | [archive L18](history/experiment-queue-through-2026-11-26.md) |
+| ZOPIA-01 | active | partial | [Five-job model/cost/manual3D audit completed](research/zopia-practical-audit-2026-11-28.md). Owner28November selected a separate full script-to-film review using filmJ/Zero Census references;quote and bounded allocation pending,not executed. Current interface/model/cost video is separate. [Jun pilot executed](experiments/zopia-jun-pilot-2026-11-28.md):3native4s human shots;identity/contact partial,gait framing limited;7.26general/66.66Vidu. Owner accepted Jun pilot and agent costume;follow-up2x4s exactplate-based window/explosion scene looks await separate approval;134references re-inspected,14bindings. Fullfilm held;fast shortshots and combat/chase/explosions required. Native timeline/export and complete automatic script-to-film remain untested. | [prior filmJ](experiments/filmj-astra-local-animation-2026-11-17.md) |
 | Anime.js reverse timeline | closed | conducted | 12s forward output and reverse samples checked;9/16pixel-identical reverse hashes, bounded raster differences retained. | [case](experiments/animejs-github-desktop-accounts-2026-11-25.md) |
 | Bencho Sounds | closed | conducted | Executed free-source glint/dial/clack in accepted Radar18 mix; exact source pinned. Not all182commercial sounds. | [case](productions/copilot-secret-scanning.md) |
 | Blender repeatable stage | closed | conducted | Saved-scene fixture and admitted original-shot controls executed; production character acting not qualified. | [case](experiments/blender-shot-replay.md) |
@@ -258,7 +268,7 @@ Five bounded reserve proposals from the separate owner-selected review;not resum
 | Trial | Lifecycle | Result | Bounded scope / conditions | Source |
 |---|---|---|---|---|
 | DEFT-REFERENCE-CONTRACT-01 | reserve | not_recorded | One existing brief/reference→adapted constraints;15min,no render/newstate. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
-| DEFT-DOMAIN-MODEL-01 | reserve | not_recorded | Existing agency terms→proposed glossary/five edge cases;15min,no schema migration. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
+| DEFT-DOMAIN-MODEL-01 | reserve | not_recorded | Synthetic terminology→proposed glossary/five edge cases;15min,no schema migration. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
 | INKWORKS-MECHANISM-01 | reserve | not_recorded | One original3part6–8sengineering-drawing mechanism;verify bundledkit/browser route,20min,no newmodels/purchases. Not installed or activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
 | DIMENSIONAL-DRAWING-MOTION-01 | reserve | not_recorded | One original schematic→6–8sline/layer animation;verify headlessadapter/templates first,20min,no upgrades. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
 | STOPMOTION-BEAT-01 | reserve | not_recorded | One8scard/existingtrack steppedbeat comparison;verify installedRemotionAPI first,20min,no upgrades. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |

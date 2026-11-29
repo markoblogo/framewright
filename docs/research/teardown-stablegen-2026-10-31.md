@@ -50,8 +50,9 @@ new video service from still-active image generation.
 [Gemini API billing](https://ai.google.dev/gemini-api/docs/billing) and
 [pricing](https://ai.google.dev/gemini-api/docs/pricing) separate developer paid
 features from consumer subscription allowances. Veo API is not assumed free from
-Google AI Plus. Existing Flow account access/balance was observed separately in
-[provider trials](free-video-good-dog-2026-10-31.md):250credits, no generation yet.
+Google AI Plus. Separate [provider trials](free-video-good-dog-2026-10-31.md)
+confirmed editor access without running a generation;private account resources are
+not public route qualification.
 
 PlayMCP is a previously used route candidate for a controllable factory/dispenser
 plate or short reference-based clip. Current connector availability does not prove

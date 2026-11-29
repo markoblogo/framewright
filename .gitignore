@@ -38,3 +38,7 @@ node_modules/
 *.usdz
 *.dmg
 *.app/
+
+# Private studio administration is stored outside this checkout.
+# These guards only prevent accidental new additions; tracked history is separate.
+/records/studio-management/

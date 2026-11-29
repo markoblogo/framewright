@@ -53,8 +53,8 @@ masters and renderer baselines. Only a sanitized manifest summary and this origi
 input schema are in Git. The owner authorized direct transfer, the SSI chat began
 integration. The later [receiver report](../experiments/2026-10-26/evidence/ssi-integration-receiver-report.json)
 records production deployment at `fc8360e`, green CI, an installed Mac handler and
-private-group access, all supplied by the owner rather than independently verified
-here. The first run is planned for 1 November 2026, after 09:00 Kyiv and complete
-readiness. Actual six-item delivery receipts and fresh listening/editorial quality
+delivery readiness, all supplied by the owner rather than independently verified
+here. Internal schedule and destination records remain private. At that historical
+checkpoint actual six-item delivery receipts and fresh listening/editorial quality
 remain pending. No generation or send ran in that reported closeout.
 [SSI handoff evidence](../experiments/2026-10-25/evidence/ssi-weekly-handoff.json).

@@ -1,23 +1,24 @@
 # Framewright roadmap
 
-Updated 28 November 2026. Version **0.12.0**: [selected-delivery recovery scope](release-notes-0.12.0.md). [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.12.0) and exact assets determine public availability. Previous published baseline:[0.11.0](release-notes-0.11.0.md).
-[Current work and protected waits](next-cycle.md) govern execution; the
+Updated 29 November 2026. Version **0.12.0**: [selected-delivery recovery scope](release-notes-0.12.0.md). [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.12.0) and exact assets determine public availability. Previous published baseline:[0.11.0](release-notes-0.11.0.md).
+[Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
 [archived operational history](history/next-cycle-through-2026-11-14.md) preserves superseded status text.
 This is the priority and milestone map. A roadmap entry does not start production,
 a tool trial, spending, publication or a release. Keep the selected direction stable;
 changes of priority require an owner decision or an explicitly delegated choice.
 
-## Studio production operations —27November owner selection
+## Public methods and private administration
 
-[Production plan and resource budgets](studio-production-management.md),M4/R09:first local business-function slice over existing project/cost mechanisms. Client/partner obligations first;committed deadlines,internal targets,blocked waits and at most5active items. Separate expiring/conditional credit pools,planned allocations,reservations and actual charges;no guaranteed renewals or provider dispatcher. [Zopia partnership/review](research/zopia-creator-partnership-2026-11-27.md) was selected on 27 November; its elapsed internal target is not a committed deadline. Tulvo capability-card game is conditional next slot,without obligations;Plaud waits for its device. Two PlayMCP walking games and reusable partner learning games are queued. Flow entitlement/refresh must be verified. No Radar resumption or new automation. Owner-selected 28 November consolidation may merge these additions without a release.
+[Public scope](public-scope.md): tool and technique research, bounded experiments,
+production cases and reusable methods. Private studio administration has separate
+responsibilities connected to existing production checkpoints. Its live work list,
+account observations and correspondence do not belong in this public roadmap.
+Generic legacy helpers remain compatible; their presence is not an agency-platform
+claim. Previously published versions are not made private by changing navigation.
 
 ## Market reference —27November2026
 
 [AI editor/agent screen](research/ai-video-editors-market-2026-11-27.md),M3/M4,R05/R09:retain24 labels as dated reference;queue only two conditional reserve probes(Editroom,Daydream). Proposed differentiation strengthens the existing research-driven studio positioning;it does not adopt a rebrand or build another NLE. No production priority,account,installation or spending change.
-
-## Creative agency direction —27November2026
-
-[Owner-selected operating direction](agency-operating-model.md):extend the production studio with research/tool selection,resource economics,client/partner commitments and communication,and own media;games/worlds are first-class products. Build on the existing checkpoints/cost ledger,not a parallel CRM or publisher. Ordered proposed slices:relationships/commitments → actual resource reconciliation → one complete real project/follow-up. Maps toM1/M2/M3/M4,R05/R09,SOCIAL-01;independent transfer remainsM6/REL-D. [Slice1 relationship/correspondence tracking is now implemented](studio-relationships.md) on the existing checkpoint/cost-report foundation,with the owner-selected mail reconciliation. The remaining slices are proposed. Owner controls all writing/sending in another thread;Framewright observes and updates records. No new production,outreach,public rebrand or release is activated. Existing client/partner priorities and pauses remain.
 
 ## Current production order
 
@@ -26,9 +27,9 @@ changes of priority require an owner decision or an explicitly delegated choice.
 trustworthy storage/current state → selected-package recovery → bounded internal
 trials → two or three owner-selected game reviews → narrow release assessment.
 This orders existing M1–M4/RV/R05 work; it starts no deletion,new film,spend or release.
-Radar production is paused through29November inclusive. Quixote remains frozen;Zopia was separately owner-activated27November(see business operations below).
+This dated plan is superseded where later production decisions are recorded. Current owner pauses remain in the original private project checkpoints; no date silently reactivates production.
 Step1 is complete in read-only/documentation scope; see [audit](audits/step1-order-2026-11-26.md).
-Move2 recent selected-delivery recovery [passed on Radar18](experiments/radar18-selected-delivery-recovery-2026-11-26.md) using existing bindings; same-Mac isolated process,not independent-user or clean-machine proof. VIDEO-MD-01 [passed boundary-only OTIO/relocated library reopen](experiments/video-md-otio-reopen-2026-11-26.md); no current GUIeditor qualification. CAPSULE-RECIPE-01 [passed curated offline recipe portability](experiments/capsule-recipe-2026-11-26.md);no automatic semantic recovery or video-generation qualification. REVERSE-STYLE-01 completed its bounded known-edit comparison;MUSIC-CUE ordinary-track A/B was owner-accepted,both good with stronger music-picture linkage in B. Selected five scopes closed. Subsequent Toy Town, Rooms, Slow Roads and Bruno Simon reviews now provide real source-led reuse cases; each retains its own technical, creative and publication boundaries. v0.12.0 was published; broader agency work continues as unreleased development, without making every queue item a release blocker.
+Move2 recent selected-delivery recovery [passed on Radar18](experiments/radar18-selected-delivery-recovery-2026-11-26.md) using existing bindings; same-Mac isolated process,not independent-user or clean-machine proof. VIDEO-MD-01 [passed boundary-only OTIO/relocated library reopen](experiments/video-md-otio-reopen-2026-11-26.md); no current GUIeditor qualification. CAPSULE-RECIPE-01 [passed curated offline recipe portability](experiments/capsule-recipe-2026-11-26.md);no automatic semantic recovery or video-generation qualification. REVERSE-STYLE-01 completed its bounded known-edit comparison;MUSIC-CUE ordinary-track A/B was owner-accepted,both good with stronger music-picture linkage in B. Selected five scopes closed. Subsequent Toy Town, Rooms, Slow Roads and Bruno Simon reviews now provide real source-led reuse cases; each retains its own technical, creative and publication boundaries. v0.12.0 was published; later work does not make every queue item a release blocker.
 No requirement to exhaust the whole tool queue before a release.
 
 [26 November local readiness](release-readiness-0.12.0-2026-11-26.md) retains the original scope, failures and bounded repairs. The subsequent v0.12.0 prerelease is published. Its earlier pending integration/release language is historical; current work consolidates later additions without a version bump or new release.
@@ -483,7 +484,7 @@ produce decisions/checks with inputs and outputs, not require a permanent agent 
 | --- | --- |
 | This roadmap | Strategy, milestone exits, priority and intake/change rules |
 | [Next cycle](next-cycle.md) | Current production status, waits and dated progress; historical ordering yields to this roadmap and later owner decisions |
-| [Producer-agency detail](producer-agency-roadmap.md) | Profile/catalogue/route/quota/community design and acceptance examples |
+| [Profile-aware routing design](producer-agency-roadmap.md) | Profile/catalogue/route/quota/community design and acceptance examples |
 | [Experiment queue](experiment-queue.md), [tool research](tool-research.md) | Candidate details and historical scoped tests; queue position alone is not priority |
 | [Post-release validation](post-release-validation.md) | RV01–RV03 measurement protocols, reused rather than renamed |
 | [Book coverage](book/coverage.md), [BOOK-01](book-milestone.md), [editorial](editorial/README.md) | Portable cases, remaining examples and blog drafts; independent readiness/publication gates |
@@ -698,6 +699,6 @@ This supports R04/R09/SOCIAL-01,not a new release or tool-qualification claim.
 
 ###20November — Klap evaluation and case closeout
 
-Owner selected mixed-source Klap tests under KLAP-01/M4/R05–R06/R09 and screen recording,with scripts/copy discussed afterwards. Latest decision: one 2–3 minute partner demo focused on demonstrated benefits. The owner rejected the three reviewed portrait candidates and declined Klap adoption for Framewright production. Full evidence stays in the private dossier. Standalone clips and derivative reviews are out of scope. Udemy platform work is no longer current priority;accepted pilot retained. Private partner-section draft is authorised,public deployment is not. [First-pass evidence](experiments/klap-mixed-source-tests-2026-11-20.md). RUN remains paused,Quixote frozen;no replacement release timing rule or release publication is implied.
+Owner selected mixed-source Klap tests under KLAP-01/M4/R05–R06/R09 and screen recording,with scripts/copy discussed afterwards. Latest decision: one 2–3 minute partner demo focused on demonstrated benefits. The owner rejected the three reviewed portrait candidates and declined Klap adoption for Framewright production. Full evidence stays in the private dossier. Standalone clips and derivative reviews are out of scope. The earlier Udemy deprioritisation is superseded by the29November course-continuation decision after Test Video passed;see the [course record](productions/practical-ai-bug-fixing-course.md). [First-pass evidence](experiments/klap-mixed-source-tests-2026-11-20.md). RUN remains paused,Quixote frozen;no replacement release timing rule or release publication is implied.
 
 **Closeout, 20 November.** The owner closed KLAP-01 on 20 November 2026 and declined Klap and OpusClip for the Framewright production arsenal. Retain both tool trials as historical evidence. The owner supplied YouTube URLs for the [Klap review](https://youtu.be/f_qFpZGfFq8) and [Klap–OpusClip comparison](https://youtu.be/-lIITHpkr1w).

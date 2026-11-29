@@ -19,7 +19,7 @@ Private source of truth: studio `productions/run-signal/START-HERE.md`, project-
 
 ## Explicit one-off finale compromise
 
-Local puppet mouths/blinks on a photoreal still were rejected. PlayMCP generated an8s silent welcome trial using4800 existing credits; retained account balance167988 is a dated snapshot, not current entitlement. Natural turns/lip timing still looked artificial. PixVerse used30 actual daily credits for a separate5s trial: thermal patches misaligned, especially the rear woman, and the helmet faced the viewer incorrectly. Owner allowed only M01-specific use, not reuse qualification.
+Local puppet mouths/blinks on a photoreal still were rejected. PlayMCP generated an8s silent welcome trial using4800 existing credits. Natural turns/lip timing still looked artificial. PixVerse used30 actual daily credits for a separate5s trial: thermal patches misaligned, especially the rear woman, and the helmet faced the viewer incorrectly. Owner allowed only M01-specific use, not reuse qualification.
 
 The selected trial2 uses continuous moving PlayMCP footage, local coarse thermal recolouring, a rounded dark helmet-rim reveal and quiet muffled base voices. Owner accepted it for M01 with later refinement required. v06 extended the scene too long; owner requested trimming after~45s of the final excerpt. v07 removes32s: retains the first46s of the finale, then a short off-screen recovery cue over moving room details, fade and original logo. No new generation. Short-source reuse, approximate thermal registration and non-lip-synced acting remain limits. Do not promote this finale as a reusable natural-acting/helmet module.
 

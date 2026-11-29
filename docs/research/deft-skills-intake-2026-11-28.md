@@ -1,4 +1,4 @@
-# Deft intake — creative production and agency usefulness
+# Deft intake — creative production and supporting methods
 
 28 November 2026. Owner-selected production and read-only skill assessment,independent of paused weekly Radar. [Deft](https://usedeft.dev/) is primarily a design-engineering/UI skill directory,not an agency operating suite. Live direct snapshots contain725 distinct metadata records;this dated snapshot is not a stable marketing count. Six topic sections inspected:3D,Video,Motion,Architecture,Systems,Tooling.26 primary SKILL.md snapshots retained;priority contents/dependencies reviewed. This is selective analysis,not an exhaustive security/licence/quality audit of every catalogue entry.
 
@@ -11,7 +11,7 @@ All are reserve proposals,not production-qualified tools. Fit is an operator jud
 | Priority | Candidate | Useful next question | Bounded finish |
 |---|---|---|---|
 |1|Reference Design Contract|Can a compact reference contract prevent style drift without duplicating our brief?|One existing brief+approvedreference;compare an adapted constraint sheet with current brief;15min,no newrender required.|
-|2|Domain Modeling|Are our agency terms unambiguous at important edges?|One-page proposed glossary for relationship/commitment/work/creditexpiry;five counterexamples,15min,no schema migration.|
+|2|Domain Modeling|Can explicit terminology expose ambiguous edges in a production model?|One synthetic glossary and five counterexamples;15min,no schema migration or real business records.|
 |3|Inkworks|Does an engineering-drawing mechanism add a useful look beyond our Blender module?|One original3part mechanism,6–8s,geometry+timing/capture checks;verify bundle/browser route first;20min,no purchases/models.|
 |4|Dimensional Drawing Motion|Can an existing original sheet become a controllable short insert?|One simple schematic,6–8s,pinned clock,line/layer/return checks;verify template/headless adapter beforerender;20min.|
 |5|Stopmotion Video|Does bar-aware stepped motion add a distinct intentional style?|One original card+existingtrack,8s,one-pose-per-eighth-note vs currentmusiccue approach;verify installed RemotionAPI,no upgrade;20min.|
@@ -26,7 +26,7 @@ No test automatically starts after this production. Previous exploded-view accep
 | [enesozturk/dimensional-drawing-motion](https://github.com/enesozturk/dimensional-drawing/blob/main/skills/dimensional-drawing-motion/SKILL.md) | reserve_test | Animated technical drawing,line reveal and exploded layers for product explainers. Requires an authored drawing sheet plus upstream template and headless adapter. Existing capture route may fit,but no bundle import/export verified;not real3D CAD. |
 | [kosta4a/stopmotion-video](https://github.com/kosta4a/stopmotion-video/blob/main/skills/stopmotion-video/SKILL.md) | reserve_test | Beat-grid pose changes and bar-aware timing:useful for a short stylised product/mood sequence. Upstream pins Remotion4.0.532;our runtime compatibility unverified. Do not apply low-fps character to live screencast by default or replace owner-approved MUSIC-CUE. No new project/install selected. |
 | [nexu-io/reference-design-contract](https://github.com/nexu-io/openmotion/blob/main/library/design/skills/reference-design-contract/SKILL.md) | reserve_test | Translate one selected reference into constraints inside our existing brief/brand profile;could reduce style drift. Adapt useful checks;no parallel DESIGN.md system over existing source of truth. Reference provenance and owner-approved exceptions stay explicit. |
-| [mattpocock/domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) | reserve_test | Clarify relationship,commitment,work item,credit grant/spend/expiry in existing studio-management model. A small glossary/ADR proposal only;no migration,new CRM,private-mail upload or invented contractual states. Existing terminology prevails until reviewed. |
+| [mattpocock/domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) | reserve_test | Compare a small synthetic glossary and five edge cases with the existing production vocabulary. A glossary/ADR proposal only;no migration or new task system. The original internal example is retained privately under the same trial identity;no test has run. |
 | [37degree-studio/linejig](https://github.com/37degree-studio/linejig/blob/main/skills/linejig/SKILL.md) | reference_promising | Consistent line-art3D object illustrations and controlled single-part interaction. Remote sharedkernel/bundledintegration needs pinned offline copy and licence review. No renderer/model tested;not equivalent to arbitrary Blender assets. |
 | [mengto/3d-virtual-tour](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-virtual-tour/SKILL.md) | reference_promising | Authored camera path/stops through our existing navigable sets;relevant to Rooms/Watabou-style video planning. Requires actual navigable geometry;panorama is not spatial depth. Does not add export/control to a third-party game or clear creator assets. |
 | [mengto/3d-underwater-god-rays](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-underwater-god-rays/SKILL.md) | reference_promising | A stylised underwater lighting experiment for a future original sea scene. Shader recipe requires frame-time/flicker/half-resolution artifact test;not a solution for relighting owner game screencast. |
@@ -49,11 +49,14 @@ No test automatically starts after this production. Previous exploded-view accep
 | [markoblogo/browser-verification](https://github.com/markoblogo/abvx-agent-skills/blob/main/skills/browser-verification/SKILL.md) | owner_authored_existing | Two owner-authored skills listed under markoblogo;sourcecard and GitHubidentity confirmed. Not a newly discovered tool orindependent qualityendorsement. This review does not install,modify orrerun them. |
 | [markoblogo/anti-slop-review](https://github.com/markoblogo/abvx-agent-skills/blob/main/skills/anti-slop-review/SKILL.md) | owner_authored_existing | Two owner-authored skills listed under markoblogo;sourcecard and GitHubidentity confirmed. Not a newly discovered tool orindependent qualityendorsement. This review does not install,modify orrerun them. |
 
-## Business and architecture: what this does and does not add
+## Supporting methods and limits
 
-The catalogue's Architecture section mainly covers software structure. Systems mainly covers design systems/components. Agency-looking templates and pricing-page layouts do not provide credit accounting,client commitments,invoicing or contract management. A keyword pass across the full metadata found no identified dedicated budget/CRM/invoice skill in this snapshot;this is not proof none could exist under another name.
-
-Keep the current [studio production/resource model](../studio-production-management.md) and [relationship/commitment records](../studio-relationships.md). Useful additions are narrower:clear terms,better reference-to-brief handoff,measured brand profiles and optional campaign ideation. Do not build another CRM,budget database,task board or communication channel. Partner/client deadlines still need their own evidence;correspondence is monitored,not composed/sent from Framewright. Future tool credit allocation must use the existing ledger;REA Growth's suggested default spend is not authority.
+The Architecture section primarily covers software structure; Systems primarily
+covers design systems and components. Directory labels are not evidence of a
+production-ready workflow. Useful research questions include terminology,
+reference-to-brief constraints and measured scene/component behaviour. Adapt a
+small useful method within the existing production record; avoid adopting a
+parallel planning system merely because a template exists.
 
 ## Access,provenance and adoption
 

@@ -15,7 +15,7 @@ Editor exposes transcript cuts, layouts, captions and templates. Speaker and Blu
 
 Private canonical records: productions/klap-evaluation-2026-11/project.json, program.json, KLAP-REPORT.md, evidence/, recordings/, exports/. Source email terms and link provenance are private. One source/trial case spans all four inputs; these are not four new authored films. Preserve the [16 November trial](../research/klap-2026-11-16.md) as historical evidence.
 
-Owner email review confirms a gifted30-day Pro trial, no card/no renewal per Louise; exact account expiry remains unverified. Personal affiliate URL is retained privately and will accompany every authorised Klap-use publication with gifted-access and commission disclosure. No audience discount was confirmed in reviewed emails or kit home. PlayMCP offered a one-use creator-credit invitation, not a public referral link; keep that invitation private. No partner report has been sent.
+The trial used gifted Klap Pro access. Published review copy discloses the provided access and affiliate relationship. Mail excerpts,individual renewal terms,personal invitations and partner follow-up status are retained privately.
 
 Private partner-section draft is outside the site's deployable output at sites/partner-programmes-draft/. No navigation link, upload or deployment. Udemy registration/placement is no longer current owner work; accepted course assets remain intact. Quixote remains frozen and RUN paused. This priority change does not itself select a replacement release trigger.
 

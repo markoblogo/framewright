@@ -1,6 +1,8 @@
-# Practical AI Bug Fixing —selected Udemy pilot
+# Practical AI Bug Fixing — course workflow and accepted pilot
 
-18November2026. Owner restored this existing selected course as the first production priority,starting with its pilot. Klap follows at least the pilot;owner allocates roughly2–3weeks for that service work. The earlier research pass retrieved the16November Radar brief and assessed owner-supplied Perplexity research. The owner then authorised the six-minute pilot script,screen actions and runnable exercise;those materials are now prepared and locally checked. The owner subsequently authorised the full pilot. One6:00English landscape lesson and its resources are now accepted by the owner19November;no platform draft/upload had been performed at that checkpoint. No course series,subscription,installation,release or new scheduler started.
+**Current,29November2026:** Test Video quality passed; continuation of the existing course is selected. See the latest update below. The following dated sections preserve the pilot history.
+
+18November2026. Owner restored this existing selected course as the first production priority,starting with its pilot. The earlier research pass retrieved the16November Radar brief and assessed owner-supplied Perplexity research. The owner then authorised the six-minute pilot script,screen actions and runnable exercise;those materials are now prepared and locally checked. The owner subsequently authorised the full pilot. One6:00English landscape lesson and its resources are now accepted by the owner19November;no platform draft/upload had been performed at that checkpoint. No course series,subscription,installation,release or new scheduler started.
 
 ## Original selection and current state
 
@@ -12,7 +14,7 @@ Selected full-course outline:1result/setup3m;2reproduction6m;3failing behavior t
 
 ## Udemy test video — 24 November 2026
 
-A separate 140.6-second English cut from the retained lesson shows terminal output, code and teaching graphics with synthesized narration. The cut has no avatar and the accepted 6:00 lesson stays intact. The owner reported uploading the cut through Udemy’s test-video flow on 24 November. Platform feedback is pending. Full-course expansion remains a separate decision.
+A separate 140.6-second English cut from the retained lesson shows terminal output, code and teaching graphics with synthesized narration. The cut has no avatar and the accepted 6:00 lesson stays intact. The owner reported uploading the cut through Udemy’s test-video flow on 24 November. Feedback was pending at that checkpoint; see the 29 November update below.
 
 ## Prepared lecture3 script and runnable materials
 
@@ -56,7 +58,7 @@ The original brief permits inspecting existing instructor access and a later unp
 
 Keep separate:runnable lab and red/green/rollback evidence;owner picture/listening decision;actual learner reproduction;private Udemy upload/playback;platform review;public launch;paid purchases. A prepared PDF,SCORM package,exported MP4 or enrollment counter does not close all those states. Record active work,waiting,corrections and cost;UNKNOWN is not zero.
 
-Next step:owner plans platform registration/placement20November;check the private draft/upload workflow before selecting full-course expansion. Pilot acceptance is complete;public publication and further lecture production are separate decisions. Quixote is indefinitely frozen;Klap can follow a separately selected brief after the accepted pilot.
+Historical next step on19November was the platform check. The29November update below supersedes the Test Video wait and expansion decision; full-course draft playback and public publication remain separate checks.
 
 
 19November release timing clarification:course **creation plus publication**,rather than this accepted pilot or a private upload,is one of two alternative future release triggers;the other is completed running test. See [current roadmap](../roadmap.md#owner-release-timing-19november2026). This PR integrates the present work without releasing software or starting the remaining lectures.
@@ -64,3 +66,24 @@ Next step:owner plans platform registration/placement20November;check the privat
 ## Related-film pool —19November2026
 
 Owner authorised marking suitable social films for later teaching reuse. [Screening and missing learning evidence](../research/course-reuse-screening-2026-11-19.md)maps curl(owner-reported YouTube publication19November),Copilot review sources,Dependabot/APM,Prisma,Junie and GitHub Agentic Workflows to bounded contextual roles. These are candidate excerpts,not additional produced lectures or learner-tested exercises. The accepted six-minute lab remains the teaching baseline;no platform upload,full-course expansion or new lesson was executed by this documentation pass. Private source/hash/availability receipt:studio records/course-reuse-2026-11-19/screening-receipt.json.
+
+## Owner status update —28November2026
+
+At the27November check the Test Video was still awaiting feedback. This historical wait is superseded by the29November quality approval below. The separate full-course production and publication states remain explicit.
+
+
+## Test Video passed; course continuation selected —29 November 2026
+
+Udemy's feedback email, received28November and read29November, confirms that
+learners can hear and see the Test Video correctly. This closes the pending
+Test Video review. It does not approve a complete course, independently establish
+learning outcomes or prove a full-course draft/upload playback check.
+
+The owner selected continuation of **Practical AI Bug Fixing: Reproduce, Test,
+Review and Roll Back** as the next main production. Reuse the accepted six-minute
+Lesson3, existing six-lecture outline, runnable exercise and teaching style.
+Recover those sources, confirm the remaining lesson boundaries and produce the
+next coherent teaching unit before expanding the batch. The private studio plan
+owns the day target and priority. Voice cloning and an avatar are not prerequisites.
+No new platform upload, submission, purchase or publication was performed here.
+The28November waiting report above remains a dated historical state.

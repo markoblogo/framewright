@@ -44,6 +44,8 @@ A fixture or third-party note saying “QA passed” is not evidence of decoded 
 | Extracted encoded frame | Extract from the final encoded video | State frame/timecode and inspect extracted image; do not claim native snapshot success |
 | Unspecified thumbnail | Resolve existing/native/extracted intent from context, or ask if it affects the tool choice | Preserve uncertainty rather than promising a particular provenance |
 
+For important added text,carry the applicable [VT-FRAME player-occlusion check](../../../docs/video-taste.md#vt-frame--keep-the-subject-and-action-visible-in-each-format) into the video handoff,including single-format landscape work. An unobstructed source still does not establish readability under player controls.
+
 For a new native PNG request, its inspection is a definite delivery check, not
 “if a still is requested”. For an existing thumbnail request, reusing and inspecting
 that image is sufficient; a renderer's native-still feature is not automatically needed.

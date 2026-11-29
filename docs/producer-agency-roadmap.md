@@ -1,29 +1,28 @@
-# Framewright as an agent-led production agency
+# Profile-aware production routing design
 
-Design detail beneath the [global roadmap](roadmap.md), which owns current priorities,
+Method design beneath the [global roadmap](roadmap.md), which owns technical milestones,
 milestone exits and intake/change rules. Keep this document for the profile, catalogue,
 quota and contribution design; historical first-slice descriptions below are not
 a second execution backlog.
 
-Owner direction, 27 October 2026. This is a staged product plan, not a claim that the
+Dated design study, 27 October 2026. This is a staged product plan, not a claim that the
 full service or external integrations already exist. It does not start a production,
 generation, spending, network probe, account connection, publishing or community sync.
 
 ## Experience
 
-A client describes a result, such as a book promo. Framewright combines an explicit
+An author describes a result, such as a book promo. Framewright combines an explicit
 local environment/profile with the existing project journal and tool catalogue; asks
 only the missing decisions that affect feasibility; offers free-local, free-quota and
-paid approaches when the client permits; and explains concrete tools, tradeoffs,
-confidence, estimated money and elapsed time. The client selects a plan. Execution,
+paid approaches when the author permits; and explains concrete tools, tradeoffs,
+confidence, estimated money and elapsed time. The author selects a plan. Execution,
 local QA, human review, handoff and eventual publication remain separate actions.
 
 A first-time profile defaults to showing free and paid possibilities without buying
 anything. An explicit free-only preference persists and hides paid and unknown-price
 routes; free-quota candidates still require verified entitlement and current terms.
-Existing owner preference remains free/open-source/macOS first, with paid only for a
-specific approved production or an existing entitlement. Profiles are personal, not
-one global policy for all users. Paid visibility never authorizes a paid call.
+Profiles hold the selected production constraints rather than imposing one global
+policy. Paid visibility never authorizes a paid call.
 
 ## Existing foundation and staged work
 
@@ -44,7 +43,7 @@ one global policy for all users. Paid visibility never authorizes a paid call.
    reversible. First slice: `intake.py` creates a local profile, remembers option
    visibility and performs a bounded host snapshot; subscriptions remain manual
    profile data and do not prove access.
-3. **Client intake and proposals.** Capture idea, duration, format, audience,
+3. **Brief intake and proposals.** Capture idea, duration, format, audience,
    language, source/rights, delivery, deadline and budget as needed; ask only
    missing facts affecting this task. Build routes from the indexed catalogue and
    profile, not canned statements: explain exclusions and source evidence; split

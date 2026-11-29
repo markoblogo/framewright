@@ -1,14 +1,12 @@
 # Start / continue / correct
 
-Choose the task below. [Current priorities](next-cycle.md) track ongoing project work;
+Choose the task below. [Production and research direction](next-cycle.md) tracks the public methods programme;
 [roadmap](roadmap.md) governs priorities and release gates. Production records belong
 in a private project folder; example files are demonstrations, not your live project.
 
-## Plan studio work and resources
-
-For the broader client/partner,communication,own-media and game/world direction,use the [agency operating model](agency-operating-model.md). It separates the current production foundation from proposed business-function slices.
-
-Use the [production plan and resource budgets](studio-production-management.md) for partner/client priorities,deadlines,service terms,expiring credit pools and project allocations. It joins a pinned input to the existing project/cost ledger;it does not start jobs or create a second production database. [Client/partner tracking](studio-relationships.md) extends that same profile;the ordinary project brief recovers it. Framewright observes correspondence;the owner writes/sends in another thread.
+[Public methods and private records](public-scope.md) define the boundary of this
+repository. Internal administration is not a prerequisite for trying a production
+plan or adapting a recipe.
 
 ## Start a film
 
@@ -27,6 +25,8 @@ sees a strong TikTok angle.
 
 > Make a40-second English guide from my photos and footage. YouTube16:9 first,
 > free tools on my Mac, no publication. Show the proposed source clips before assembly.
+
+Before every production,apply the [production opportunity check](experiment-queue.md#production-opportunity-check) to the existing queue and retain the chosen bounded question or reason for omission. For full film/concept trailers,use [trailer development](methods/film-trailer-development.md).
 
 1. Review existing sources and permissions; distinguish find/adapt/create. Search the [existing arsenal and retained applications](../skills/video-production-router/references/arsenal-search.md) by task/style/technique before choosing tools;read scope,quality observations and owner decisions separately.
 2. For reusable or stateful motion, use the [readable motion specification](../skills/video-production-router/references/motion-spec.md) alongside the existing brief and recipe; keep current status in the journal. Apply relevant [video-taste rules](video-taste.md) in the same brief, then agree a short concept and feasible production route with gaps, tradeoffs,

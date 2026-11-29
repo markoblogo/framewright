@@ -1,12 +1,13 @@
 # Working here
 
-- Read README.md; use docs/start-here.md for start / continue / correct and docs/next-cycle.md for current work. Then load only the selected recipe/evidence, not all experiments or docs/history/.
-- For priorities or new ideas/tools/orders, consult docs/roadmap.md; link to an existing milestone/task and preserve active scope and owner pauses.
+- Read README.md; use docs/start-here.md for start / continue / correct and docs/next-cycle.md for the public production/research direction. For owner day priorities and internal operations, read the existing private studio-management checkpoint and its operator README under the canonical external studio; do not publish that data. Then load only the selected recipe/evidence, not all experiments or docs/history/.
+- For technical milestones or new tools, consult docs/roadmap.md. For owner day priorities, use the existing private studio plan; do not infer them from dated public roadmap history. Link to an existing task and preserve active scope and owner pauses.
 - On resuming an existing production, run `project.py brief PROJECT.json`; preserve explicit waits and distinguish its proposed next step from execution authority.
 - This is a methods/skills library, not a renderer or automatic publishing service.
 - Before proposing or reviewing video, read only applicable rules in docs/video-taste.md; apply them in the existing brief/handoff and capture reusable owner corrections using skills/video-production-router/references/video-taste.md.
 - Honour explicit tool choices. Prefer tested scope over tool novelty.
 - Use the owner-adopted [small warm-up format](docs/studio-strengthening-plan-2026-11-26.md#agreed-working-format--small-warm-ups): one useful short probe between productions; several necessary probes may prepare a selected review. Reuse existing queue/material/stack, avoid heavy setup and paid calls, record outcomes, and do not repeat already-answered tests.
+- Every production,including games/worlds,is a potential queue-test opportunity:perform the [queue opportunity check](docs/experiment-queue.md#production-opportunity-check),select useful bounded questions,record actual outcomes and reuse;never count discovery or an unused effect as a completed test.
 - Start new videos and pilots in landscape YouTube format by default. Follow the owner’s explicit final-format instruction and wait for owner selection before adding an optional TikTok adaptation. See docs/start-here.md.
 - Keep failures, human preference, technical QA and publication separate.
 - Do not label structural checks as model evaluation or successful rendering as audience validation.
@@ -28,3 +29,5 @@
 - For publication copy, follow [the YouTube and TikTok standard](docs/publication-copy.md), using native and free research by default.
 
 - Delivery text uses per-field copy buttons with visible confirmation:YouTube titles/description/tags;TikTok caption/first comment. Never add publication-text downloads or TikTok subtitle/title fields. The TikTok player container itself must be portrait.
+
+- Apply docs/public-scope.md before changing public documentation or exporting records. Production/R&D and business operations are separate responsibilities linked by existing project IDs; current contacts, mail, obligations, budgets and day plans stay in private records. Published, owner-selected case disclosures are not blanket permission to expose operational details.
