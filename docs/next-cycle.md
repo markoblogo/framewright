@@ -20,7 +20,7 @@ commitments and account resources are maintained outside this public programme.
 
 Continue owner-selected production interleaved with [small useful probes](studio-strengthening-plan-2026-11-26.md#agreed-working-format--small-warm-ups), ordinarily 5–15 seconds and 15–30 minutes with existing material and stack. Selection and access checks precede execution. Do not repeat answered questions merely to reduce queue counts.
 
-[Queue](experiment-queue.md): **216 rows; 159 open families = 1 active shortlist + 90 reserve + 59 blocked + 9 hold; 47 closed scopes**. One alias and nine programme/reference rows are excluded. These are scheduling categories, not 159 available products or execution permissions. Deft and latest Krea/Meshy/process-3D/Hy-MT3 proposals belong to that same queue; none activates a separate programme.
+[Queue](experiment-queue.md): **216 rows; 159 open families = 0 active shortlist + 91 reserve + 59 blocked + 9 hold; 47 closed scopes**. One alias and nine programme/reference rows are excluded. These are scheduling categories, not 159 available products or execution permissions. Deft and latest Krea/Meshy/process-3D/Hy-MT3 proposals belong to that same queue; none activates a separate programme.
 
 Recent outcomes: Paper Crumple adopted; Emerging Images adopted with its retained colour adapter; Yumina retained with the local save-list repair caveat. Line-boil lighthouse B was rejected for unnatural vibration. Exploded-view compact and spatial treatments both accepted; compact preferred only for that module. See [experiments](experiments.md) and the queue for exact evidence and untested extensions.
 
