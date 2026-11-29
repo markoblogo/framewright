@@ -43,3 +43,7 @@ accepted motion at entry, muted for browser autoplay, with sound on deliberate r
 Reduced-motion visitors see the settled mark. A failure to load the intro cannot
 block the page. The landing is a presentation of the studio, not a hosted renderer.
 See [site operation and evidence](../site.md).
+
+## Zopia partner ending —28November2026
+
+Explicit owner-selected exception for Zopia productions:static accepted silver FW artwork,white × and official Zopia wordmark on black,original FW thin-metal sound. No unfolding. Short1.5s hold including0.45s fade to black,following owner rejection of a3s duration. Reusable private source/recipe:productions/framewright-brand/zopia-static-v1. Use for subsequent Zopia projects;does not mandate an outro on unrelated films. First v3 application awaits owner viewing/listening.

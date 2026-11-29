@@ -23,7 +23,7 @@ The first smooth/bright look j_Yn2pgyxv and j_CRfpN1JQ was rejected for divergin
 
 ## Cost and retained artifacts
 
-Prior generation subtotal21,060: rejected look/peel830; revised style/frame230; two original8s Pro clips9,600; accepted-scene peel400; two close-up paint frames400; two new8s Pro close-ups9,600. Completion/hosting/native reviews added698 credits (account194574→193876), bringing the reconciled total to21,758 of26,000, remaining4,242. Local music/speech/browser checks cost no PlayMCP credits.
+Prior generation subtotal21,060: rejected look/peel830; revised style/frame230; two original8s Pro clips9,600; accepted-scene peel400; two close-up paint frames400; two new8s Pro close-ups9,600. Completion/hosting/native reviews added698credits,bringing the reconciled project cost to21,758credits. Local music/speech/browser checks cost no PlayMCP credits.
 
 Private root: /Users/antonbiletskiy-volokh/Documents/Codex/2026-10-11/referenced-chatgpt-conversation-this-is-an/jekyll-playmcp-design. DESIGN.md, production-state.json, source-notes.json, evidence.json and qa/browser-check.json retain state and hashes; game/ contains authored local code and ignored/private media. No media or source manuscript copied into this repository.
 
@@ -138,7 +138,7 @@ not a mid-duel test. Private automatic-flow-v14 retains the red failures and fin
 build/source receipts; its directory name refers to the initial candidate, final
 source is v15. Current owner creative acceptance remains unrecorded.
 
-Owner follow-ups extended the intro to3.5s, shortened Doctor feedback to1.95s (roughly the voice cue plus one second), and expanded whole-card pointer tolerance by14 CSS pixels. Rev12/v16 passes both actual-page outcomes; rev13/v17 removes only the in-play title label and passes a targeted intro/response/edge-click regression at550 CSS-pixel viewport width, including clicks8px beyond visible paper edges. Native check j_5D3dwT5B, watch j_xql0kqWu and judge j_WAdDYTfz pass both chapters of rev13. Same public game URL; no fresh owner acceptance is implied. Correction/native review added848 account credits, total22,606/26,000 (remaining3,394); account balance193,028.
+Owner follow-ups extended the intro to3.5s, shortened Doctor feedback to1.95s (roughly the voice cue plus one second), and expanded whole-card pointer tolerance by14 CSS pixels. Rev12/v16 passes both actual-page outcomes; rev13/v17 removes only the in-play title label and passes a targeted intro/response/edge-click regression at550 CSS-pixel viewport width, including clicks8px beyond visible paper edges. Native check j_5D3dwT5B, watch j_xql0kqWu and judge j_WAdDYTfz pass both chapters of rev13. Same public game URL; no fresh owner acceptance is implied. Correction/native review cost848credits;observed project cost22,606credits at that checkpoint.
 
 ## Rotating vocabulary and complete finales — 2026-10-19
 
@@ -174,4 +174,4 @@ Collect and assess new tool findings first. Then make the overall PlayMCP review
 
 ## Billing follow-up —2026-10-19
 
-Read-only service-review preparation reconciled revision14:four actual ledger debits (host2,watch20,check10,judge200) add232 to the prior22606,total22838/26000. This closes the earlier billing gap,not a new production charge or new game review. See [service review preparation](playmcp-service-review.md).
+Read-only service-review preparation reconciled revision14:four actual ledger debits (host2,watch20,check10,judge200) add232 to the prior22606,observed project total22,838credits. This closes the earlier billing gap,not a new production charge or new game review. See [service review preparation](playmcp-service-review.md).

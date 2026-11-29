@@ -121,7 +121,7 @@ An [accepted-film template](../../skills/video-production-router/references/temp
 
 A [brand profile](../../skills/video-production-router/references/branding.md) pins a selected logo, font, palette and layout/motion rules, then exports the same assets and CSS variables for another production. Source changes are detected; new films retain their own content, rights and approval checks. [SSI three-part profile trial](../../docs/experiments/ssi-brand-profiles.md).
 
-For production owned by another project, use the [external-project handoff](../../docs/external-project-handoff.md): accepted sources, typed inputs, measured voice timing, checks and receiving-project scheduling. SSI reports integration deployed at `fc8360e` and [three owner-approved weekly videos delivered in order to its private Telegram group on 1 November](../../docs/experiments/ssi-brand-profiles.md). The latest owner report confirms the v2.1 template is accepted and three updated films are prepared; those new files have not been sent/published. A recurring private-group run is configured for 8 November, subject to Mac/Work/network/Keychain availability; its autonomous outcome and new-file partner approval remain unproven.
+For production owned by another project, use the [external-project handoff](../../docs/external-project-handoff.md): accepted sources, typed inputs, measured voice timing, checks and receiving-project scheduling. SSI reports integration deployed at `fc8360e` and [ordered delivery of three owner-approved weekly videos](../../docs/experiments/ssi-brand-profiles.md). The latest owner report confirms the v2.1 template is accepted and three updated films are prepared; those new files have not been sent/published. A recurring private-group run is configured for 8 November, subject to Mac/Work/network/Keychain availability; its autonomous outcome and new-file partner approval remain unproven.
 
 [Source-editing example](../../examples/editing/source-plan.json) · [Template design](../../examples/templates/design.json) · [Template values](../../examples/templates/values.json) · [Curated prompt experiments](../../docs/research/prompt-library/README.md).
 
@@ -223,7 +223,7 @@ copy is identical to accepted v4; native draft-quality limits remain documented.
 Fresh-session recovery and the manual Eevee/executor boundary remain open.
 Release gates follow completed capability milestones and require an owner decision.
 
-The [producer-agency design](../../docs/producer-agency-roadmap.md) describes profile-aware
+The [profile-aware production routing design](../../docs/producer-agency-roadmap.md) describes profile-aware
 planning, free/quota/paid alternatives and optional community evidence. An
 [offline intake prototype](../../examples/intake/README.md) records local option preferences
 and filters supplied examples. An optional small dated provider-terms catalogue can

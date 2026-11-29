@@ -39,3 +39,15 @@ After a production,record which track and interval worked,what did not,and the c
 **Advertising and art:**if suitable music is missing,ask the owner with purpose,mood/reference,duration,tempo range,vocal/instrumental preference,edit points and timing. Do not autonomously substitute or generate a score. Owner-provided files are the confirmed replenishment route. Historical Suno web generation/import is recorded separately from unavailable MCP and restricted native downloads;current quota is unverified. Bencho is SFX,not a qualified music generator. Flow/Zopia/PlayMCP video/game access does not establish music-generation access. Any later generation budget uses existing studio-management/resource records.
 
 No blanket commercial clearance is inferred from local possession or historical publication. Preserve specific owner/provider grants when available.
+
+## Canonical owner library —28November2026
+
+MyMusic is the canonical private library for production music,including running
+films and Zero Census. The owner reports these are his own tracks created during
+Suno Premium use;this is owner provenance,not blanket independent clearance.
+The latest owner-selected import batch is complete. Additions occur only on a new
+owner request or initiative;do not assume the library continues changing.
+Retain each selected file hash and interval in the production recipe. Reuse verified
+existing sources rather than creating per-film music libraries or retiring older
+dependencies without a matching source. Account/library inventory and maintenance
+plans remain private.

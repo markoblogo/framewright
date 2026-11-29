@@ -96,8 +96,7 @@ This proves read-only functional connectivity,not generation or export.
 Observed credit schedule:analysis600 (+300 stems),paint50 fast/200 pro,
 make_clip200 fast/600 pro per second,sprite_cycle120,host_bundle2,watch20,
 check10,judge400/chapter100. Snapshot only;recheck before paid operations.
-No generation or credit expenditure in this connection check. Owner approved up to10000 existing credits for the first slice;no purchases or
-autopopulation,public hosting remains separately gated.
+No generation or credit expenditure in this connection check. No purchase or autopopulation occurred;public hosting was separately gated.
 
 Proposed fixture:original instrumental disco-funk,desktop landscape. Track is
 not created or selected yet. Site contract requires its SDK and site-managed
@@ -133,8 +132,7 @@ Owner delegated the simple funny game implementation;virality is the intended
 objective,not an observed result. Three deliveries remain distinct:game,game
 trailer,and English service review incorporating a game/trailer segment.
 
-Owner extended the TOTAL credit cap to20000. Reconciled spend15230,remaining4770;
-no purchases or auto-reload. The account balance is private and is not reproduced
+Reconciled project cost15230credits;no purchases or auto-reload. The account balance is private and is not reproduced
 here. No new release. Public hosting was subsequently explicitly authorised;see the public-test checkpoint below.
 
 Observed successful functions:authenticated MCP read calls;original track upload;
@@ -183,7 +181,7 @@ authorised. Prefer a small review-intro probe before a full narration session.
 ## Public-test checkpoint
 
 Owner authorised “Да, разместить и проверить”:open test hosting and native
-watch/check/judge,within the20000credit cap;no feed/contest.
+watch/check/judge;no feed/contest entry.
 [Public prototype](https://playmcp.io/s/s_KxfJ4NLO/),site s_KxfJ4NLO.
 Four text files and generated assets only;source references excluded.
 
@@ -210,7 +208,7 @@ conflicts with the visible chapter2 zoom;preserve both evidence and assessment.
 No new source animation generated for these refinements. Human playtest and
 listening were pending at that delivery. The owner subsequently found the art
 acceptable but the music/mechanics too simple and unconvincing for viral appeal.
-At rev5,case spend16190/20000,remaining3810.
+At rev5,observed project cost16190credits.
 No feed publication,contest entry or new release. Game trailer and English
 service review remain separate unfinished deliverables.
 
@@ -262,15 +260,14 @@ wording conflicts with the actual1.2x chapter2 crop;retain both evidence and
 assessment. Full-watch blind-ready status remains0/3;builder review is not
 independent human acceptance. At that checkpoint,creative novelty,fun and music preference awaited
 the owner. The owner then accepted the music but rejected interaction clarity;
-that human feedback supersedes the automated CLEAN as a usability claim. Additional2996credits,total19186/20000,remaining814,reconciled.
+that human feedback supersedes the automated CLEAN as a usability claim. Additional2996credits,observed project total19186credits,reconciled.
 No feed/contest publication or new release. Trailer/review stay separate.
 
 ## Clarity revision — rev9,2026-10-17
 
 Owner found rev8 confusing:duplicate/detached mugs,Jay changing size,unclear
 shooting-versus-holding consequences and an inconclusive ending. Music was
-accepted and stays unchanged. Additional reserve up to5000credits authorised;
-case ceiling25000,no purchase or auto-reload.
+accepted and stays unchanged. No new purchase or auto-reload was used for this revision.
 
 Rev9 replaces the two temporary drawn-mitten reservoirs with coherent poses:
 Bob has one raised green mug,one human hand through its handle and his other
@@ -311,8 +308,7 @@ Floating-cup/collage staging limitations are retained. Its snapshot says no
 self-review;the later builder review remains separately recorded,not retroactively
 part of that judgement. Rev9 human fun/clarity acceptance is pending.
 
-Reconciled spend19848/20000,additional662 for this clarity pass,base remaining152.
-Approved5000reserve remains unused,total authorised remaining5152.
+Reconciled project cost19848credits,including662for this clarity pass.
 Same [public test](https://playmcp.io/s/s_KxfJ4NLO/),revision9.
 Game trailer and English service review remain separate unfinished deliverables.
 No feed/contest publication or new release.
@@ -348,9 +344,7 @@ these model opinions establish human acceptance.
 Native screenshots j_rcHMYCOy verified the pixel startcard and removal after
 Space;no screenshot errors. Rev10 owner playtest remains pending. Same
 [public test](https://playmcp.io/s/s_KxfJ4NLO/),revision10.
-Reconciled spend20190,total additional1004 for the clarity pass.190 of the
-authorised5000reserve used,4810 remains;account balance229810 is not the case
-budget. No feed/contest publication,new release,game trailer or service review
+Reconciled project cost20190credits,including1004for the clarity pass. No feed/contest publication,new release,game trailer or service review
 was produced in this revision.
 
 
@@ -393,7 +387,7 @@ Proof job j_oxx7ZV3c:start,raised aiming and real-tap firing frames inspected,
 no screenshot errors. New start/arm usability acceptance remains pending.
 Same [public test](https://playmcp.io/s/s_KxfJ4NLO/),revision11.
 No new model generation;this revision cost342credits for host/watch/check/judge/
-proof. Total20532,532 of the5000reserve used,4468authorised credits remain.
+proof. Observed project total20532credits.
 No release,feed/contest publication,game trailer or service review produced.
 
 ## Owner-directed closeout and video sequence
@@ -440,8 +434,7 @@ published attribution. No challenge entry. Rev12-specific owner playtest remains
 unrecorded;earlier owner playtests and publication authorisation are separate.
 
 Finalisation cost762credits,including a full400-credit judge and automatic
-publication screenshot/preview jobs. Total21294 of25000authorised;1294reserve
-used,3706remaining. No purchase,auto-top-up or software release.
+publication screenshot/preview jobs. Observed project total21294credits. No purchase,auto-top-up or software release.
 
 The [88-second game film](../../experiments/2026-10-17/disco-coffee-game-overview.md)
 is now delivered locally with both actual recorded endings,English Supertonic
@@ -457,7 +450,7 @@ re-edited owner music,opening-frame covers,SRT and YouTube copy. The boys payoff
 needed a crop correction to retain the losing worm fragments;final QA passed.
 [Trial,evidence and limits](../../experiments/2026-10-17/disco-coffee-shorts.md) ·
 [Reusable Shorts workflow](../workflows/shorts.md). No new PlayMCP credits;case
-budget stays21294/25000. Owner-supplied URLs now recorded:
+observed cost stays21294credits. Owner-supplied URLs now recorded:
 [worm victory](https://youtube.com/shorts/RsUVTrr3Dmc) and [boys victory](https://youtube.com/shorts/lky20OJaAqo).
 Both use user_provided_url provenance;independent playback is unverified.
 Owner acceptance and audience results remain pending. The separate service review still uses owner-recorded voice.

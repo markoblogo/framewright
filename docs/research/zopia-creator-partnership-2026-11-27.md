@@ -1,10 +1,10 @@
-# Zopia Creator Partnership — activation and live preflight
+# Zopia — dated interface and model preflight
 
-27November2026. Owner activated the Creator Program direction and authorized the logo,service audit,a practical English review and minimal small credit probes. Today's later instruction supersedes the earlier28–29November/week target:review targeted for27November afternoon,without an agreed partner deadline. Partner correspondence asking for desired content/renewal criteria was already sent by owner;no new message or volume promise authorized. Radar remains separately paused.
+27November2026. Dated interface,model-configuration and workflow preflight for the later practical review. These observations are historical,not current availability or a live account resource report.
 
 ## Verified account and quoted prices
 
-Authenticated account inspection confirmed separate general and model-specific promotional pools, with creation/expiry observations retained in the private dossier; display timezone was not stated. Model eligibility, opening balances and expiry are account observations, not guaranteed ongoing entitlements. No generation or debit occurred in this preflight. An empty English canvas was created for the review; its URL stays private. No customer material was uploaded.
+The authenticated editor exposed separate general and model-specific credit units. An empty canvas was created to inspect controls; no generation ran in this preflight. Account grants,balances,expiry and allocations are private.
 
 | Selected live configuration | Displayed credits | Evidence boundary |
 | --- | ---: | --- |
@@ -14,7 +14,7 @@ Authenticated account inspection confirmed separate general and model-specific p
 | Vidu Q4 Preview,540p,4s,audio on | 12(normal24) | Estimate,not actual debit |
 | Seedance2.0Mini,720p,5s | 51 | Initial estimate;audio state not independently retained |
 
-This is a bounded useful matrix,not a complete price sheet. Resolution/duration changes alter price. Actual pool selection,failed-job charging/refunds,current image prices and other model combinations still need controlled checks. Opening balances and privately recorded operator-selected review ceilings are separate. Remaining pool resources are not automatically assigned to the review. No purchases or subscription changes.
+This is a bounded useful matrix,not a complete price sheet. Resolution/duration changes alter price. Actual pool selection,failed-job charging/refunds,current image prices and other model combinations still need controlled checks. These quotes do not establish an available production allocation or a current account balance.
 
 ## Platform: observed versus documented
 
@@ -28,12 +28,12 @@ The earlier [15-page guide reading](zopia-preflight-2026-11-25.md) remains the s
 
 [Zopia×Vidu second challenge](https://zopia.ai/creator-challenge):public submission window17November–7December2026,18:00UTC+8;original30–60s videos,core generation with Vidu on Zopia;external post-production allowed. It advertises a separate500-credit registration reward(200general/300Vidu),five awards and public-post/submission requirements. This campaign's expiry and grants do **not** replace the account’s separately observed resource pools. No registration,credit claim,public post,entry or award forecast made. Contest participation is an optional later choice.
 
-Creator Program activation, initial resource observations and prospective recurring support are owner-supplied partnership facts. Monthly/exceptional-work topups remain conditional until criteria,amounts,expiry,publication requirements and submission process are confirmed in the correspondence. No guaranteed refill or fixed content quota. Keep partnership disclosure in review description;do not promise endorsement or results.
+The published review discloses creator-provided access. Individual agreement terms,correspondence,resource allocations and renewal planning are private records.
 
-## Practical review selected for today
+## Proposed bounded comparison
 
-English landscape review:real interface and workflow,not a feature-list slideshow. Concept→one original still/reference→two small Vidu shots→one purposeful local correction only if needed→Framewright assembly and final output. Reuse the original miniature in later Framewright work,including an illustrative Plaud insert where truthful. Proposed original motif:small studio robot carries an amber idea capsule to a storyboard,which becomes a lit film frame. No product-function simulation or client data needed.
+English landscape review:real interface and workflow,not a feature-list slideshow. Concept→one original still/reference→two small Vidu shots→one purposeful local correction only if needed→Framewright assembly and final output. Proposed original motif:small studio robot carries an amber idea capsule to a storyboard,which becomes a lit film frame. No product-function simulation or client data needed.
 
 Inspect quotes first;start with one inexpensive image and one Vidu clip. Record both balances before/after and the generation's request,settings,outcome,actual charge and time. Expand only if each test answers an unresolved review question,within the selected per-pool ceilings. Character consistency,storyboard/timeline and export can be inspected without paying for every advertised route. Explain measured,observed and vendor-described functions separately;retain any failure. Do not restart the closed Radar slate.
 
-Private dossier:records/zopia-partnership-2026-11-27/. Review checkpoint:productions/zopia-service-review-2026-11-27/project.json. Shared budgets/priority plan:[production management](../studio-production-management.md). This preflight is not a completed film,executed generation benchmark or public-review acceptance. No new public-evidence film/trial count.
+The subsequent [practical audit](zopia-practical-audit-2026-11-28.md) records actual jobs,costs and limits. This earlier preflight alone is not a completed generation test or creative acceptance.

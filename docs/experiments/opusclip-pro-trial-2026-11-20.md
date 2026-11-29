@@ -8,12 +8,12 @@ A separate Framewright tool evaluation. The no-cost Pro Trial was observed in th
 - French dubbing: first 24 seconds of AllWeb3. Export contains French speech confirmed via local audio transcription. Tone and sync were not qualified.
 - XML: BuyMore ZIP contains two readable xmeml files, each with 47 clipitems, plus source media and captions. Editing-app import was not tested.
 
-Budget: trial credit balance 90→65 across four jobs; labour not measured. Actual downloads were owner-assisted after browser automation blocked the export CDN. Private sources, recordings, receipts and results are under productions/klap-evaluation-2026-11/opusclip-followup/. Public plan documentation: [OpusClip pricing](https://www.opus.pro/pricing).
+Observed trial usage:25credits across four jobs; labour not measured. Actual downloads were owner-assisted after browser automation blocked the export CDN. Private sources, recordings, receipts and results are under productions/klap-evaluation-2026-11/opusclip-followup/. Public plan documentation: [OpusClip pricing](https://www.opus.pro/pricing).
 
 
 ## Follow-up
 
-- Three downloaded AllWeb3 variants, including the processed first clip, fully decoded at 1080×1920. Speech enhancement and AI cleanup together shortened the first from 47.958 s to 43.625 s. The editor and saved export verify execution. The result does not quantify speech quality or isolate each cleanup switch. Trial credits moved 65→59.
+- Three downloaded AllWeb3 variants, including the processed first clip, fully decoded at 1080×1920. Speech enhancement and AI cleanup together shortened the first from 47.958 s to 43.625 s. The editor and saved export verify execution. The result does not quantify speech quality or isolate each cleanup switch. This follow-up consumed6trial credits.
 - The Upscale & download control opened a plan upgrade. No upscaled or watermark-free trial export was obtained.
 - Both XML variants contain 23 distinct relative media references, all present in the archive. Editing-app import remains unverified.
 - A second synchronized export pair uses the [BuyMore checkout](https://youtu.be/AInINeF12I4). Klap 00:03.621 and OpusClip 00:44.000 match for six seconds. Show the Klap crop as manual and the OpusClip layout as automatic Fit. Keep the silent BuyMore prompt test separate. These add evidence to the existing trial.

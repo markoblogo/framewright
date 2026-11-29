@@ -9,7 +9,7 @@ Built-in imagegen produced one1254×1254 starting reference, preserving the acce
 Both requests used the same Peter image and action: approach right → whole-body braking → surprised recoil → alert hover,8seconds requested, fixed camera, complete silhouette, no additional character or ornamental clock. Two aspect exports use a shared square performance fitted proportionally, with flat approximate-colour padding (subsequently rejected by the owner); they are not independently generated native-aspect scenes or a crop-efficiency result.
 
 - **A / ChatGPT native GIF:** actual authenticated browser upload and request. Chrome file upload initially failed; owner enabled extension file-URL access, then the image uploaded. Response refused generation for possible similarity to third-party content. No GIF or animated media was delivered. No disguised panning still, video-to-GIF conversion, paid API fallback or repeated refusal-bypass attempt. This does not establish that GIF generation is globally unavailable. Exact response/conversation retained in private `records/gif-attempt.json`.
-- **B / PlayMCP Fast I2V:** one8s reference-conditioned square job,192frames,720×720/24fps, silent. Submitted21:18:58UTC; provider started21:19:01 and completed21:19:57, wall generation56s (clip metadata separately reports49s). Actual account balance147188 →145588,1600existing credits. No purchase or paid repeat. Request/idempotency/job/settings retained. Reference upload is part of this owner-selected comparison.
+- **B / PlayMCP Fast I2V:** one8s reference-conditioned square job,192frames,720×720/24fps, silent. Submitted21:18:58UTC; provider started21:19:01 and completed21:19:57, wall generation56s (clip metadata separately reports49s). Observed cost:1600credits. No purchase or paid repeat. Request/idempotency/job/settings retained. Reference upload is part of this owner-selected comparison.
 
 ## Outputs and checks
 
@@ -31,7 +31,7 @@ This fails VT-FRAME and VT-MOTION despite proportional export and successful dec
 
 ## Short reaction follow-up / v2
 
-Owner selected2–4s braking/startle with stable head angle. A new built-in image keyframe attempt was output-moderation-blocked;no image. The existing retained source was used for one already-selected PlayMCP Fast native-wide request,which also refused third-party content before producing video. Terminal job and1600-credit refund retained;account145588before/after,net0. No generation retry or provider/model switch.
+Owner selected2–4s braking/startle with stable head angle. A new built-in image keyframe attempt was output-moderation-blocked;no image. The existing retained source was used for one already-selected PlayMCP Fast native-wide request,which also refused third-party content before producing video. Terminal job and1600-credit refund retained;net charge0. No generation retry or provider/model switch.
 
 A distinctly labelled local fallback now provides3.2s/96frames30fps in1280×720 and720×1280: source-derived head/torso/hands/boots,locally authored articulated limb segments,controlled trunk/shoulder/elbow/wrist/knee/ankle movement,and one simple mouth change. Head viewing angle remains fixed;no full turn. Initial part inspection found a retained source-arm fragment and boot speck;both were removed before delivery. Full sky spans the shared1280square world;landscape and a tighter proportional portrait camera replace flat padding. No source character is anisotropically stretched.
 

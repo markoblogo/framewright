@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -22,6 +22,12 @@
     ]
   },
   "films": [
+    {
+      "id": "sock-puppet-vr-short",
+      "source": "docs/productions/sock-puppet-vr-short.md",
+      "basis": "registered_finished_export",
+      "index_note": "One35.335s1080x1920sourcefootageentertainmentrecut,sharedbyYouTubeShortsandTikTok. Ownerreported29Nov2026: https://youtube.com/shorts/GyH13m6En2M?feature=share and https://vt.tiktok.com/ZSsUwXmKh/ . Visibility,uploadedbytes,metricsandseparatecreative/listeningappraisalnotindependentlychecked. Onefilmcase;notnewtrial."
+    },
     {
       "id": "github-desktop-accounts",
       "source": "docs/productions/github-desktop-accounts.md",
@@ -992,6 +998,24 @@
       "source": "docs/productions/bruno-simon-portfolio-review.md",
       "basis": "registered_finished_export",
       "index_note": "One 98-second landscape source-led tour. Owner supplied YouTube https://youtu.be/_ziZIZ9nj0w on 28 November 2026; independent visibility, uploaded identity, metrics and separate creative/listening verdict unverified. Site excluded from tool assessment; not a new trial."
+    },
+    {
+      "id": "zopia-model-cost-review",
+      "source": "docs/productions/zopia-model-cost-review.md",
+      "basis": "registered_finished_export",
+      "index_note": "Owner supplied YouTube https://youtu.be/JWr9MsPSLVQ on28November2026 after v3 correction. One145.5s landscape review;top model labels and1.5s static partner ending. Publication owner_report;live visibility,exact uploaded master,metrics and separate creative/listening acceptance unverified. Same one-film case."
+    },
+    {
+      "id": "zero-census-trailer",
+      "source": "docs/productions/zero-census-trailer.md",
+      "basis": "registered_finished_export",
+      "index_note": "One150sconcepttrailer accepted byowner28Nov;owner-reportedYouTube https://youtu.be/tdlC5eSYSdE . Knownvisible-dialogue/lip-sync mismatch retained for future improvement. Publicationvisibility/metrics/uploadedfileunverified;the separately exportedmaking-of has its own filmcase."
+    },
+    {
+      "id": "zero-census-making-of",
+      "source": "docs/productions/zero-census-making-of.md",
+      "basis": "registered_finished_export",
+      "index_note": "One373.708sEnglishlandscapemaking-of,56-jobtrailerbudget111.03general/606.64Vidu,knownlip-sync/flatdiagramlimitations,andlabelednewvisorstudy. OwnerreportedYouTube https://youtu.be/bL1nmnVPh4A on28Nov2026;visibility/metrics/uploadedbytesnotindependentlychecked. Existingassets,newZopiacharges0. TikTok https://vt.tiktok.com/ZSsUtfDXJ/ isaderivativeofexistingtrailer,notanotherstorycount. Separatecreative/listeningacceptancenotrecorded."
     }
   ],
   "trials": [
@@ -1674,6 +1698,18 @@
       "source": "docs/experiments/exploded-view-module-2026-11-28.md",
       "basis": "executed_bounded_trial",
       "index_note": "One8s silent landscape native Blender A/B;technical checks pass. Owner accepts both treatments,A preferred for this module only;no universal ranking.15min preparation cap missed. Original threepart geometry,not LiquidPhotos or a publishedfilm."
+    },
+    {
+      "id": "zopia-reference-shots",
+      "source": "docs/research/zopia-practical-audit-2026-11-28.md",
+      "basis": "executed_trial",
+      "index_note": "One bounded five-job image/reference-video suite with32UI quotes,exact credit settlements,native downloads/decode/reopen and manual3DPNG export. Owner preference pending;not full-film automation or general model evaluation."
+    },
+    {
+      "id": "zopia-jun-human-pilot",
+      "source": "docs/experiments/zopia-jun-pilot-2026-11-28.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One continuing human/reference suite:12spilot,Junagentsuit and two4sscene looks accepted. Fullassembly subsequently authorized;18newkeyframes+27nativevideo takes downloaded,45exactactualcostsettlements.2Danime/action/contact sourcefilmstrips inspected;fullmaster review remains separate. Manualmulti-model process,not automaticfilm proof."
     }
   ]
 }

@@ -120,21 +120,14 @@ The owner supplied SSI’s closeout for `fc8360e`: commit, push and production d
 completed; [CI](https://github.com/markoblogo/index/actions/runs/40241753803) green
 with 505 tests, four video-scene checks, typecheck and build. Receipt comparison,
 units/bases/dates checks and hang risks were addressed. The Mac handler is installed;
-SSI reports production access to the private group without a browser session.
+Delivery configuration belongs to the receiving project and is not published here.
 These are **receiver-reported facts**, not an independent Framewright deployment
 or test run. [Retained report](../../experiments/2026-10-26/evidence/ssi-integration-receiver-report.json).
 
-First planned operation: **1 November 2026**, preparation after the Mac is available,
-delivery after **09:00 Europe/Kyiv** only when all outputs are ready. One frozen
-Ukrainian report supplies three English films using fresh Supertonic-3 M1 speech.
-Three ordered text/video pairs go to the private group with server receipts and
-duplicate protection. Preserve two seconds after both speech and data settling.
-The public Telegram channel is not automatically changed.
-
-The reported closeout generated no new reports, speech or videos and sent no
-messages. The first actual scheduled run, fresh listening/editorial review and
-six confirmed delivery receipts remain pending. Do not treat the deployment
-report as successful weekly production or add a Framewright scheduler.
+The receiving project owns scheduling and delivery configuration. The production
+method uses one frozen report,three language-paired outputs,readiness checks and
+per-item duplicate protection. A deployment report does not establish a later
+unattended production or perceptual quality; those require actual evidence.
 
 
 ## 1 November 2026 — first receiving-project render (supplied report)
@@ -171,9 +164,7 @@ with their own tests, not imported code or generally qualified implementations.
 The owner supplied an updated handoff with a delivery closeout dated1November.
 SSI now reports owner approval of the reviewed editorial revision and private
 Telegram delivery of all three pairs in order: Ukrainian text, corresponding
-English video. Video message IDs reported: **1754 /1756 /1758**. All six messages
-are reported confirmed/persisted in its server ledger with no blind resend. The
-ledger and referenced `telegram-delivery-receipt.json` were not inspected here.
+English video. All six items are reported confirmed in its delivery ledger,without a blind resend. Private destination and message identifiers are omitted. The referenced delivery ledger was not independently inspected here.
 
 Reported SHA-256 for the exact reviewed MP4s:
 - Logistics: `555d456e72aac992955f2933f742857cd4357d540915092acd4bd3932fbc1ab0`.
@@ -249,10 +240,7 @@ No independent rerender/runtime verification here. Source file was read, but its
 Desktop path was no longer present at retention time; private read notes preserve
 this limitation rather than claiming a byte-identical retained original.
 
-Owner requested SSI make all three films from today's report and will manually
-send them to partners. Await separate production report, partner comments/approval,
-and Telegram/Instagram publication links. Test acceptance is not those outcomes.
-Framewright sends nothing and does not duplicate SSI production.
+Three films from the same frozen report form the receiving-project handoff. Production checks,creative acceptance and delivery remain separate evidence;no second production or sender is introduced in Framewright.
 
 
 ### Three-film closeout — superseding owner report, 1 November
@@ -266,11 +254,4 @@ at least2s settled-chart reading hold; mandatory3.5s real-interface/site/CTA end
 with explicit archival illustration label. Reported14 renderer/3 report tests plus
 MP4 decode/layout/timing/audio/hash/size checks. No independent rerender here.
 
-New files have not been sent or published; earlier accepted files/receipts remain.
-Partner approval/publication of this new set are pending. Reported next automatic
-run is8November: macOS login, mounted Work, internet and Keychain access;5min
-checks, all parts ready before sending, not before09:00 Kyiv; three Ukrainian text
-→ corresponding English video pairs to private founders group, duplicate protection
-retained. This is reported configuration, not observed autonomous execution.
-Receiving-project production handoff has concrete repeat-output evidence; M6's
-first fully autonomous outcome and partner acceptance remain separate.
+The updated set had not yet been delivered at that historical checkpoint. A configured future run is not an observed unattended outcome. Internal destinations,operation dates and communication follow-up are retained privately;the public method preserves version-bound receipts and duplicate protection.

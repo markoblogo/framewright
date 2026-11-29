@@ -38,7 +38,7 @@ stay available as named candidates/reference. Stage tests sequentially on the Ma
 The intake prototype can attach three dated snapshots (PixVerse, Runway and Meshy)
 to explicitly supplied routes using the optional `provider-terms-pilot.json`. It does
 not auto-select services, verify current conditions, query balances,
-or compute quota schedules. The future producer-agency catalogue slice must represent
+or compute quota schedules. A resource-aware production catalogue should represent
 published facts, provenance/date, private entitlement, free vs one-off vs paid class,
 reset/timezone, model operation cost and rights independently. Refresh changing terms
 at use time; unknown is unknown. Do not silently publish, rank or run these candidates.

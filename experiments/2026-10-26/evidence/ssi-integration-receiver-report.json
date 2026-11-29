@@ -18,7 +18,7 @@
     "units/bases/dates validation",
     "hang-risk fixes",
     "Mac handler installed",
-    "production access to private Telegram group confirmed without browser session"
+    "receiving-project delivery readiness reported"
   ],
   "workflow": {
     "source": "one frozen weekly report",
@@ -41,16 +41,8 @@
       "UK report III",
       "EN video III"
     ],
-    "destination": "private Telegram group",
     "public_channel_automatic_changes": false,
     "receipts": "server-side per-item receipts and duplicate protection, per receiver report"
-  },
-  "schedule": {
-    "planned_first_date": "2026-11-01",
-    "timezone": "Europe/Kyiv",
-    "prepare": "after Mac becomes available",
-    "send_not_before_local": "09:00",
-    "send_condition": "all required outputs pass readiness checks"
   },
   "not_executed_in_reported_closeout": [
     "new report generation",
@@ -68,5 +60,14 @@
     "Framewright records the handoff outcome; SSI owns recurring operations",
     "no additional Framewright scheduler or generation started",
     "deployment/CI report does not establish scheduled delivery or perceptual quality"
-  ]
+  ],
+  "public_projection": {
+    "sanitised_on": "2026-11-29",
+    "omitted": [
+      "private destination",
+      "operation schedule"
+    ],
+    "original_retained_privately": true,
+    "scope": "Historical supplied report;not independent execution evidence"
+  }
 }

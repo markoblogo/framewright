@@ -1,6 +1,6 @@
 # Video taste — this studio's reusable owner preferences
 
-Updated 23 November 2026. These rules preserve explicit owner corrections and
+Updated 28 November 2026. These rules preserve explicit owner corrections and
 standing preferences from the supplied production conversation and linked cases.
 They are scoped working instructions, not universal design laws or model qualification.
 The current brief and a later explicit owner decision take precedence. Each new
@@ -17,8 +17,9 @@ copying settings into a competing policy. New inferred generalisations remain pr
 | VT-MOTION | Sustained character/illustration scenes | A moving pilot followed by a whole film of blinking or pose swaps |
 | VT-SCENES | Narrative Radar explainers and business video pitches | A film that remains a static slide deck or only diagrams |
 | VT-READ | Text, diagrams and animated drawing over picture | Lines/titles that disappear on bright scenery or a small screen |
-| VT-FRAME | Both requested aspect variants / centre crop | Overlays or reframing hide the subject or meaningful action |
+| VT-FRAME | Every requested output and its player,including one landscape film | Overlays or reframing hide the subject or meaningful action |
 | VT-VOICE | New narrated films | Mechanical reserve speech or a short voice probe treated as long-take approval |
+| VT-LIPSYNC | Visible character dialogue | Spoken lines without matching lips,and unexplained silent mouthmovement |
 | VT-CAPTIONS | YouTube and TikTok versions | Burned-in captions competing with a platform subtitle track |
 | VT-COVER | Publication packaging | Cover treatment detached from the accepted film |
 | VT-MIX | Voice-led exploratory tours | Background music competes with speech or needs needless fragment-by-fragment gaps |
@@ -62,6 +63,8 @@ Owner correction19November2026:[curl](productions/curl-maintenance-workshop.md)w
 
 Owner correction 21 November 2026: When the source footage carries the evidence and the viewer needs to inspect a small subject or precise action, give it the whole frame. Crop proportionally for each aspect ratio and keep overlaid captions brief and clear of the action. For [Liquid Robot](productions/liquid-robot.md#v2--full-frame-lab-footage), the two trial samples are shown as successive full-frame shots. The owner also noticed undersized footage in the Klarna edits. Check the reveal and outcome in each encoded format.
 
+Owner correction28November2026:[Zopia overview](productions/zopia-model-cost-review.md#owner-correction-28november2026)was rejected because three similar short samples were reused through the intro,demonstrations,backgrounds and ending. Distinct source files,labels or changed crops did not make this an informative platform review. Show each result in a clearly separated,conspicuously named model block;repeat only to prove a named detail. Use actual functions/settings/results for the rest and shorten when evidence is exhausted. Check source-range reuse across the whole timeline,not only per-scene motion.
+
 ## VT-READ — inspect the delivered small-screen result
 
 **Rule:** make text and important construction lines readable over their actual
@@ -100,6 +103,16 @@ Owner correction20November2026:[BuyMore](productions/buymore-problems-delivered.
 **Player check:** compare the actual encoded dimensions with the HTML video box in both aspects. A portrait MP4 inside a width-forced,height-capped landscape box can show misleading side fields. Remove unintended player/section framing before judging the export. Owner evidence17November:[Agent402](productions/agent402-tabletop.md).
 
 Owner correction19November2026:[curl](productions/curl-maintenance-workshop.md)had low/off-centre3D stages,heading/source-panel collisions and important geometry hidden by native player controls. Evaluate the complete text/illustration/source hierarchy in both aspects,including open player controls;geometry fitting without the final player's occlusion is insufficient. Preserve explicit safe regions for the current delivery,inspect the encoded shot boundaries and revise contradictory placements. Numerical overlap checks remain supporting evidence,not visual acceptance.
+
+Owner standing instruction28November2026:[Zopia v2 correction](productions/zopia-model-cost-review.md#top-safe-labels-and-static-partner-ending)repeats the earlier player-occlusion failure:«не стоит размещать важные тексты снизу в слабочитаемой зоне. там можно только вторичные тексты типа креды и подобное». Keep model names,key claims and required explanatory labels above the lower player/platform overlay area;reserve that area for secondary credits or attribution. Select a safe region for the actual output/player rather than treating one pixel margin as universal. Inspect final encoded text at reduced size with controls/overlay occlusion represented;an unobstructed paused frame is insufficient. Preserve faces and meaningful action when moving labels.
+
+## VT-DIEGETIC — interfaces should inhabit the story world
+
+**Scope:** sci-fi narrative maps,signaltraces and similar in-world interfaces. Owner28November2026 accepted ZERO CENSUS but found its diagrams weak/too flat,and preferred the RUN//SIGNAL visor direction. Use meaningful environment/perspective/depth,layered navigation and event-responsive cues;keep requiredlabels above playercontrols and preserve faces/action. Check the moving interface in context,not only an isolatedgraphic. Straight readable editorial tables remain valid;this does not impose3D on everychart. The acceptedtrailer is not reopened.
+
+## VT-LIPSYNC — visible dialogue must match its sound
+
+**Scope:** on-screen speaking characters in narrative films/trailers. Owner28November2026 accepted [ZERO CENSUS](productions/zero-census-trailer.md) but flagged spoken lines without movinglips and movinglips without speech. For the next such production,prepare the actual line before a dialogue shot and test the chosen audio-driven lip-sync route. Check the paired final picture/audio for speech onset,words/visemes,ending and unrelated silent mouthmovement. A face/head-motion shot does not qualify lip-sync. Deliberate narration,off-screen speech and reaction shots remain valid when clearly staged. Do not revise the acceptedtrailer or claim a lip-sync method tested from this feedback alone.
 
 ## VT-VOICE — natural performance, scoped voice choices
 

@@ -7,6 +7,8 @@ existing router selects tools and the existing project records assets and checks
 Skip it for a factual walkthrough, a supplied approved shot plan, a simple recut
 or a request for publication copy alone.
 
+For an owner-selected full film/concept trailer,also use the source-grounded [film-trailer development method](../../../docs/methods/film-trailer-development.md);short-promo timing is not a substitute for the requested2–3minute scope.
+
 ## Choose the story promise
 
 Use the actual brief: subject, viewers, language, duration/canvas, authorised

@@ -55,10 +55,10 @@ these stills do not qualify identity in motion, sail articulation or contact.
 The15beat/207s plan remains indicative; these are6anchors, not a full rendered
 storyboard. The owner subsequently accepted these12scene candidates and requested the short
 motion pilot. The initial automatic upload rejection was resolved by explicit
-owner consent for4images and at most3200existing PlayMCP credits. Both jobs
+consent for the four reference images. Both jobs
 were submitted: landscape completed with duplicate-horse/sail defects, portrait
 was terminally refused with a provider-reported refund. No identical retry.
-Original result/quotes/source pins are retained; post-balance/cash cost unknown.
+Original result/quotes/source pins are retained; cash cost unknown.
 
 ## E01motion pilot · local controlled candidate
 

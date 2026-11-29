@@ -118,9 +118,8 @@ Owner-selected completed collaborations: Tulvo, Klap, PlayMCP. The compact
 continuous logo strip links to their official sites and uses locally retained
 brand assets from their official websites. PlayMCP uses the published app icon
 with a text label. Hover and keyboard focus pause motion; reduced-motion
-preferences show a static list. README lists the same three projects. Add new
-brands only after the owner confirms completed collaboration. Pending
-relationships are not listed.
+preferences show a static list. The public credit strip is independently owner-selected; it is not a live
+relationship register. Do not infer obligations or endorsement from a logo.
 
 ## Basic SEO and AI-search maintenance — 26 November 2026
 
@@ -135,6 +134,20 @@ public deployment and measured search visibility are separate states.
 
 ## Zopia creator partnership —27November2026
 
-Owner activated Zopia and requested its logo in the existing collaboration loop. Official vector retained locally;four brands in both loop groups. Copy now covers evaluations and creator partnerships,without claiming a completed Zopia review. Desktop1280/mobile390 and reduced-motion wrap/pause checks passed;logo images decoded,no horizontal overflow. GitHub Pages commitd1b7f1a1f461172757b114af28014539ec986a66,build45990636291succeeded and anonymous HTML contains both Zopia instances. Existing Sites mirror version8 deployed successfully from source9942c62545e087e5aa8d62a161f1eb480b671ade. Private evidence:records/zopia-partnership-2026-11-27/. No software release or public budget details.
+The owner-selected public credit strip gained the official Zopia logo. Official vector retained locally;four brands in both loop groups. Copy now covers evaluations and creator partnerships,without claiming a completed Zopia review. Desktop1280/mobile390 and reduced-motion wrap/pause checks passed;logo images decoded,no horizontal overflow. GitHub Pages commitd1b7f1a1f461172757b114af28014539ec986a66,build45990636291succeeded and anonymous HTML contains both Zopia instances. Existing Sites mirror version8 deployed successfully from source9942c62545e087e5aa8d62a161f1eb480b671ade. Private evidence:records/zopia-partnership-2026-11-27/. No software release or public budget details.
 
-**PLAUD follow-up,27November:** owner confirmed the existing partnership and authorized the logo while awaiting the review device. Official transparent header PNG added as fifth brand;mobile marquee widened,static/reduced-motion layouts wrap without overflow. Main Pages commit1d228e92da3512c6c8735c41efc83ee79d0b88d6,build45994727861succeeded. Existing Sites mirror version9deployed successfully from sourceeda5ff2f5b47a7d8272828d967a3c35514382710. No completed device review claimed.
+**PLAUD credit,27November:** the owner authorised the official logo in the public credit strip. Official transparent header PNG added as fifth brand;mobile marquee widened,static/reduced-motion layouts wrap without overflow. Main Pages commit1d228e92da3512c6c8735c41efc83ee79d0b88d6,build45994727861succeeded. Existing Sites mirror version9deployed successfully from sourceeda5ff2f5b47a7d8272828d967a3c35514382710. No completed device review claimed.
+
+## Zopia special edition — 28 November 2026
+
+Owner supplied https://abvx.xyz/writing/zopia-ai-trailer-production-costs-framewright and explicitly requested its landing card. Published title and OG cover were checked anonymously. Zopia is first in Studio Notes; the former third featured card moves into the existing archive: three featured and four earlier cards, all previous destinations retained. Existing layout/CSS/JS remain unchanged. Desktop1280/mobile390 browser checks passed with decoded cover and no horizontal overflow. GitHub Pages commit `3b8148a56afaa13626af4a041b767014b2dd3749`, run46198000910 succeeded; public HTML equals checked local index and includes the new destination. Existing public Sites mirror version10 deployed successfully from `e4c4a235ef0632d420acf1388ccaea8ea6e69ba7`; audience unchanged. Receipts/screenshots: private `records/zopia-blog-landing-2026-11-28/`. No software release.
+
+
+## Repository scope clarification —29 November 2026
+
+The README and public method entry now focus on tool research, experiments and
+creative productions. Earlier three-audience positioning above is a dated site
+decision, not the current GitHub navigation. Internal contacts, obligations,
+account observations and day plans belong in private studio records; see
+[public scope](public-scope.md). Existing authorised site credits, collaboration
+logos and published disclosures are unchanged. No site deployment in this pass.

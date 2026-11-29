@@ -11,8 +11,7 @@ corrected to a feminine hand and an off-centre tilted phone. Owner accepted the 
 and 11-second scroll/photo-expansion pilot. Original centered plate is superseded.
 
 Supertonic M1/F1 probes rejected as announcer-like. ElevenLabs Siren / Eleven v4
-short emotional probe accepted; remaining narration generated using the existing free
-balance (122 + 612 credits; no payment/subscription change). Owner accepted full-film listening and
+short emotional probe accepted; remaining narration generated using existing access. Owner accepted full-film listening and
 creative result, then requested the publication package and Substack note. Publication entitlement has not been revalidated.
 
 ## Method and evidence
