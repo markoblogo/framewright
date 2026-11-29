@@ -38,3 +38,16 @@ window.onYouTubeIframeAPIReady=()=>{apiReady=true;player=new YT.Player('player',
 new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){const script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';script.onerror=()=>{$('#playlist-status').textContent='Selected examples · open the playlist for the latest additions.';};document.head.append(script);o.disconnect();}},{rootMargin:'200px'}).observe($('#work'));
 $('#play').onclick=()=>{userSelected=true;if(player?.playVideoAt&&playlistLive){$('#play').style.display='none';player.playVideoAt(nativeIndexes[index]);}else{const f=document.createElement('iframe');f.title=titles[ids[index]]||'Framewright film';f.src='https://www.youtube-nocookie.com/embed/'+ids[index]+'?autoplay=1&list=PLXX_Mo7C9ZvA&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;$('#player').replaceWith(f);$('#play').style.display='none';}};
 $('#contact-form').onsubmit=e=>{e.preventDefault();const n=$('#name').value.trim(),email=$('#email').value.trim(),m=$('#message').value.trim();if(!n||!email||!m)return;const body=m+'\n\nFrom: '+n+' <'+email+'>';location.href='mailto:a.biletskiy@gmail.com?subject='+encodeURIComponent('Framewright enquiry from '+n)+'&body='+encodeURIComponent(body);$('#form-status').textContent='Your email app should open with a draft. Review it there and send when ready. You can also email the address shown on this page.';};
+
+// The podcast is independent of the work carousel; no iframe is created until a click.
+const podcastPlay=document.getElementById('podcast-play');
+if(podcastPlay)podcastPlay.addEventListener('click',event=>{
+ if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+ event.preventDefault();
+ const frame=document.createElement('iframe');
+ frame.title='Beyond the Render Episode I — AI Filmmaking: Two Trailers, Two Workflows';
+ frame.src='https://www.youtube-nocookie.com/embed/20s-xWA4tag?autoplay=1&rel=0&playsinline=1';
+ frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
+ frame.referrerPolicy='strict-origin-when-cross-origin';
+ document.getElementById('podcast-player').replaceChildren(frame);frame.focus();
+});

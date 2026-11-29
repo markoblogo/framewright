@@ -88,3 +88,23 @@ footer .social-links{margin-left:auto}
 
 /* Five confirmed brands: preserve mobile marquee logo sizes. */
 @media(max-width:600px) and (prefers-reduced-motion:no-preference){.collab-track{width:350%}.collab-window:focus-within .collab-track{width:100%}}
+
+/* Beyond the Render: one latest episode, with playback requested by the visitor. */
+.podcast{padding-block:clamp(56px,7vw,100px);border-bottom:1px solid var(--line)}
+.podcast-heading{margin-bottom:32px}.podcast-heading .eyebrow{margin-bottom:18px;font-size:12px}
+.podcast-byline{font-size:16px;color:#bbc0c0;margin:12px 0 0}.podcast-intro{font-size:18px;line-height:1.6;color:#aeb4b4;max-width:660px;margin:18px 0 0}
+.podcast-episode{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,56px);align-items:center}
+.podcast-screen{aspect-ratio:16/9;width:100%;background:#000;border:1px solid #353a3a;position:relative;overflow:hidden}
+.podcast-play{display:block;position:absolute;inset:0}.podcast-play img{width:100%;height:100%;object-fit:contain;display:block}
+.podcast-play:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.podcast-play-icon{position:absolute;inset:0;margin:auto;width:64px;height:64px;display:grid;place-items:center;border:1px solid #c5cccc;border-radius:50%;background:#080a0bd9;color:#fff;font-size:23px;padding-left:4px;transition:background .15s}
+.podcast-play:hover .podcast-play-icon{background:#323838}.podcast-play-label{position:absolute;left:20px;bottom:16px;font-size:14px;background:#080a0be8;padding:8px 12px;color:#fff}
+.podcast-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.podcast-copy{min-width:0}.podcast-meta{font-size:12px;line-height:1.7;letter-spacing:1px;color:#b3baba;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.podcast-copy h3{font:500 clamp(25px,2.5vw,34px)/1.2 Manrope,Arial,sans-serif;letter-spacing:-1px;margin:0 0 18px}
+.podcast-copy>p:not(.podcast-meta):not(.podcast-access){color:#b3baba;font-size:16px;line-height:1.7;margin:0 0 24px}
+.podcast-links{display:flex;flex-wrap:wrap;gap:12px}.podcast-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 15px;border:1px solid #4d5555;color:#e3e7e7;font-size:14px;line-height:1.4;text-align:center}.podcast-primary{background:#e4e8e7;color:#0a0c0c;border-color:#e4e8e7}.podcast-link:hover{background:#252b2b;color:#fff}
+.podcast-access{font-size:13px;line-height:1.6;color:#9da7a7;margin:14px 0 0}
+@media(max-width:900px){.podcast-episode{grid-template-columns:1fr;gap:28px}.podcast-copy{max-width:680px}.podcast-copy h3{font-size:30px}}
+@media(max-width:600px){.podcast-heading{margin-bottom:24px}.podcast-intro{font-size:16px}.podcast-copy h3{font-size:26px}.podcast-meta{font-size:11px;letter-spacing:.6px;gap:6px}.podcast-play-icon{width:52px;height:52px;font-size:19px}.podcast-play-label{left:12px;bottom:12px;padding:6px 9px;font-size:12px}.podcast-links{flex-direction:column;align-items:stretch}.podcast-access{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.podcast-play-icon{transition:none}}
