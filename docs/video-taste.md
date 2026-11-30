@@ -106,6 +106,8 @@ Owner correction19November2026:[curl](productions/curl-maintenance-workshop.md)h
 
 Owner standing instruction28November2026:[Zopia v2 correction](productions/zopia-model-cost-review.md#top-safe-labels-and-static-partner-ending)repeats the earlier player-occlusion failure:«не стоит размещать важные тексты снизу в слабочитаемой зоне. там можно только вторичные тексты типа креды и подобное». Keep model names,key claims and required explanatory labels above the lower player/platform overlay area;reserve that area for secondary credits or attribution. Select a safe region for the actual output/player rather than treating one pixel margin as universal. Inspect final encoded text at reduced size with controls/overlay occlusion represented;an unobstructed paused frame is insufficient. Preserve faces and meaningful action when moving labels.
 
+Owner29November2026,ZeroCensuslocalstudy:review GIF activity in the exact selected time window;file extension and changed pixels do not establish useful action. Rain can work on one illustrated city shot and fail on a quiet still or inside a spacecraft. The ASCII city effect was liked,but its woman remained static,so this film uses2–3seconds. Use event sound to cause readable action (steps → switch → window light),not merely accompany a static picture. See [revision case](experiments/zero-census-local-first-2026-11-29.md#trailer-ii-revision--owner-corrections-and-production-probe).
+
 ## VT-DIEGETIC — interfaces should inhabit the story world
 
 **Scope:** sci-fi narrative maps,signaltraces and similar in-world interfaces. Owner28November2026 accepted ZERO CENSUS but found its diagrams weak/too flat,and preferred the RUN//SIGNAL visor direction. Use meaningful environment/perspective/depth,layered navigation and event-responsive cues;keep requiredlabels above playercontrols and preserve faces/action. Check the moving interface in context,not only an isolatedgraphic. Straight readable editorial tables remain valid;this does not impose3D on everychart. The acceptedtrailer is not reopened.
@@ -218,3 +220,12 @@ most-used eligible library copy first, breaking ties by oldest last use,
 and replace it with the new clip. Repeat if needed to stay within both limits.
 Keep project copies required by existing recipes, plus source and usage history
 for retired stock. Project masters and source records are outside the library cap.
+
+
+Owner correction29November2026:[course promo](productions/practical-ai-bug-fixing-course.md#owner-directed-promotional-revision-29november2026)needs a spoken learner problem first,a concrete outcome and reason to take the course,purposeful3D/real-video action and an audible fitting score. A sequence of instructional screenshots is not automatically an engaging sales promo. Keep genuine demonstrations connected to the same problem,avoid unrelated stock and unverifiable promises,and evaluate the promo independently of acceptance of the teaching videos. Check both actual aspect edits and important text above player controls.
+
+
+Owner correction29November2026:[course promo3Dlabels](productions/practical-ai-bug-fixing-course.md)looked attractive in perspective but were unreadable on tilted surfaces. For similar explanatory3Dgraphics,retain the angled geometry while making essential labels large and screen-facing,anchored to the objects. Keep diagram bounds away from edges and player controls;inspect every label-bearing block in both aspect edits,including labels crossing during motion. A correctly spelled tiny label or a large screenshot crop does not establish normal-playback readability.
+
+
+Owner correction 29 November 2026 — Beyond the Render: for this weekly studio podcast, open with the animated show ident and jingle, leave a brief quiet pause, then greet listeners and introduce host, show and episode context. End the spoken conversation with thanks, a next-episode invitation and goodbye before the final brand ident. An accepted cover/animation asset does not approve its placement; a late ident and an abrupt slogan-only ending did not meet this structure.

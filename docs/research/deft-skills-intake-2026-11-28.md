@@ -68,3 +68,9 @@ The separate92s landscape review uses only supplied real screencast footage,exis
 
 
 Owner confirmed28November2026:the five proposals belong to the existing general test/probe/experiment queue. No separate Deft test programme,immediate activation or priority override. The overview publication is recorded in [its owning production](../productions/deft-skills-review.md).
+
+## Bounded follow-up —29November2026
+
+[STOPMOTION-BEAT-01](../experiments/stopmotion-beat-2026-11-29.md):existingRemotion4.0.535 rendered an original8ssmooth/posegrid A/B. Decode/audio/held-frame checks pass after layoutcorrection;ownercreative/listeningpending. This adapts the poseclock only,not the upstream4.0.532helperpackage or wholebar framework. No download,upgrade or paidcall. Other intake candidates remain unselected.
+
+Owner follow-up,29November:both corrected cassette treatments are usable;B feels more natural in this scene. [STOPMOTION-BEAT-01](../experiments/stopmotion-beat-2026-11-29.md) is closed in this bounded scope;other intake candidates remain unselected.

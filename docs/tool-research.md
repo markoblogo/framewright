@@ -1,6 +1,8 @@
 # Tool review and test inventory
 
-Latest dated intake: [Yumina/OpenRouter/Video Explainer](research/yumina-openrouter-video-explainer-2026-11-26.md), [Watabou video locations](research/watabou-video-locations-2026-11-27.md), [Deft skills](research/deft-skills-intake-2026-11-28.md) and [Krea/Meshy/process-3D/Hy-MT3](research/krea-meshy-process-3d-hymt3-2026-11-28.md). Refer to the [single experiment queue](experiment-queue.md) for lifecycle and access blockers; reference analysis is not a completed trial.
+Latest dated intake: [OpenGame/Remotion skills/Motion Canvas/dooom](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md), [Yumina/OpenRouter/Video Explainer](research/yumina-openrouter-video-explainer-2026-11-26.md), [Watabou video locations](research/watabou-video-locations-2026-11-27.md), [Deft skills](research/deft-skills-intake-2026-11-28.md) and [Krea/Meshy/process-3D/Hy-MT3](research/krea-meshy-process-3d-hymt3-2026-11-28.md). Refer to the [single experiment queue](experiment-queue.md) for lifecycle and access blockers; reference analysis is not a completed trial.
+
+[29November game/motion intake](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md):OpenGame adds one bounded reserve family;official Remotion skills and a Motion Canvas depth/readability probe extend existing rows. dooom stays reference-only:3dsMax/Photoshop host and Windows gates. No installation or trial executed.
 
 [AI video editor market intake —27November2026](research/ai-video-editors-market-2026-11-27.md):24 screenshot labels screened;launch chronology and several identities unresolved. Propose Editroom and Daydream as two bounded reserve probes against existing FilmCraft/FFmpeg;Scarlet/Kino and others retained as conditional references. Agent memory/recipes are already competitive features. Framewright positioning proposal stays within the existing studio identity;no rebrand,installation,paid request or tool qualification.
 

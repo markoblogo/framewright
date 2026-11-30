@@ -1,0 +1,79 @@
+{
+  "schema": "framewright-editorial-sources-v1",
+  "issue": "studio-notes-09",
+  "date": "2026-11-30",
+  "edition": "special",
+  "article": "docs/editorial/2026-11-30-framewright-studio-notes-09.md",
+  "article_sha256": "2f18b33aa95dd6ddf259af83570cc719737977cb2a598b9a2d0e1478d54d35d7",
+  "source_sha256": {
+    "docs/productions/beyond-the-render-episode-01.md": "8d629cb167ff91488a67b2e9eaa3cac095889ec00eff3505564e4ac0a822af69",
+    "docs/productions/run-signal-m01.md": "08d520968c96da1b938c576ae33f860539a08e8e281b650924a562fe6cb2010c",
+    "docs/productions/run-signal-m03.md": "2f6f07034e48f902bf1f27026f6b3ce49a4d9a0d04295ecc67198c482dc5d79b",
+    "docs/site.md": "f81aadbb4054b81747459fc44a20cb123e8950d2a172b28d540756bbc8a2fcba"
+  },
+  "publication": {
+    "state": "draft_owner_publishes",
+    "blog_url": null,
+    "landing_blog_card": "waiting_for_owner_blog_url",
+    "weekly_schedule": "unchanged"
+  },
+  "covered_capabilities": [
+    "audio-first-production",
+    "synthetic-voice-role-disclosure",
+    "sound-led-storytelling",
+    "cross-format-reuse",
+    "podcast-distribution"
+  ],
+  "cover": {
+    "file": "productions/studio-notes-09/two-podcasts-one-studio-cover.jpg",
+    "sha256": "e4f4b48e0a846a32cd285674fda55d8ee36587d84804ffa7b9a8ae3e2e03cc7a",
+    "bytes": 526328,
+    "width": 1920,
+    "height": 1080,
+    "format": "JPEG",
+    "headline": "TWO PODCASTS. ONE STUDIO.",
+    "series_issue_label": "FRAMEWRIGHT STUDIO NOTES09 · SPECIAL EDITION",
+    "alt": "A silver ribbon from Beyond the Render becomes a glowing green path into the ruined forest world of RUN//SIGNAL, beneath the headline Two Podcasts. One Studio.",
+    "tool": "built-in image_gen;local JPEG format/size export",
+    "text_accuracy_review": "pass",
+    "full_size_visual_review": "pass",
+    "owner_approval": "pending",
+    "resource_accounting": "Built-in generation;no paid API endpoint or new model download;entitlement usage/cash cost not measured."
+  },
+  "claims": {
+    "beyond_the_render": "Owner-accepted first episode;public YouTube video previously checked.Playlist show name/public1video confirmed in owner Studio screenshot30Nov.",
+    "run_signal": "Owner Studio screenshot confirms separate public podcast4videos and universe-only cover;no new episodes created in this blog task.",
+    "spotify": "Substack Connected status and show URL owner-provided;public HTTP404 checked30Nov;review/processing cause unconfirmed;not advertised as playable.",
+    "substack": "Published episode URL owner-provided;latest confirmed paid-only setting retained;no new availability-setting claim.",
+    "youtube_music": "Podcast eligibility from official docs;actual show availability/playback not independently checked.",
+    "voice": "Own-voice clone plus synthetic second voice;scripted edited conversation,not live interview.",
+    "course": "Awaiting full course approval;no enrolment link;Test Video approval not equated with course approval.",
+    "metrics": "No audience,fitness,monetisation or productivity outcome claimed."
+  },
+  "external_sources": [
+    {
+      "url": "https://support.google.com/youtube/answer/12751636",
+      "checked_date": "2026-11-30",
+      "scope": "Podcast playlist/full episodes,eligibility forYouTubeMusic;not verification of our listings"
+    },
+    {
+      "url": "https://support.substack.com/hc/en-us/articles/24766453298324-How-can-I-distribute-my-paid-Substack-podcast-on-Spotify",
+      "checked_date": "2026-11-30",
+      "scope": "Connection and audio distribution;does not establish our show availability"
+    }
+  ],
+  "book_source": {
+    "status": "candidate_material",
+    "intended_reuse": [
+      "audio-first-production",
+      "publishing-existing-video-as-podcast",
+      "source-reuse",
+      "distribution-state-checks"
+    ],
+    "chapter_approval": "not_given",
+    "new_reader_reproductions": 0,
+    "gap_status_changes": [],
+    "readiness_change": "No readiness gate closed;existing editorial index covers this issue."
+  },
+  "source_sha256_basis": "Current drafting references30November2026;historical retained source hashes,not a promise of future unchanged files."
+}

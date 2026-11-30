@@ -1,6 +1,6 @@
 # Framewright roadmap
 
-Updated 29 November 2026. Version **0.12.0**: [selected-delivery recovery scope](release-notes-0.12.0.md). [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.12.0) and exact assets determine public availability. Previous published baseline:[0.11.0](release-notes-0.11.0.md).
+Updated 30 November 2026. Version **0.12.0**: [selected-delivery recovery scope](release-notes-0.12.0.md). [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.12.0) and exact assets determine public availability. Previous published baseline:[0.11.0](release-notes-0.11.0.md).
 [Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
 [archived operational history](history/next-cycle-through-2026-11-14.md) preserves superseded status text.
 This is the priority and milestone map. A roadmap entry does not start production,
@@ -65,6 +65,10 @@ an editorial explainer with a retained recipe both fit.
 These checks fit M3/M4 and the existing handoff work. Reuse current records
 and delivery. Apply them when the next suitable production is selected.
 
+## Closeout —30 November2026
+
+v0.12.0 remains the latest published experimental prerelease. The current consolidation adds source-linked production,course/podcast delivery,small accepted probes,artwork/publication methods and updated statuses;it does not establish a new selected software-release scope. The v0.13.0 row below remains a working hypothesis:matched repeat-use evidence with active review time/revision measurements is not recorded as complete. Independent operator/clean-machine proof remains unqualified and is required only for a release claiming it. Udemy marketplace approval is a separate publication gate,not a universal software-release prerequisite. No version bump,tag or new release follows from this closeout.
+
 ## Next release goal
 
 ### Audit — 24 November 2026
@@ -100,7 +104,7 @@ separate owner decisions.
 
 | Milestone | Proposed release and exit evidence |
 | --- | --- |
-| **Recover the selected delivery (M1/M2, RV01/RV02)** | **v0.12.0 experimental candidate.** Starting from the existing brief in a fresh session, recover the selected revision, its review page or restart action, the master, subtitles and copy or lesson materials, the outstanding wait and the next permitted action. Exercise M04’s review/field split and one complete package, e.g. M03 or Transit Speed. Run one short rights-cleared example from the extracted release package. |
+| **Recover the selected delivery (M1/M2, RV01/RV02)** | **Published26November2026:v0.12.0 bounded recovery scope.** The retained checks recover a selected revision,review/restart route,master,subtitles or lesson materials,current wait and next permitted action. M04 and another complete package,plus a rights-cleared extracted-package smoke,provide same-Mac evidence;independent-machine proof is excluded. |
 | **Carry a correction into the next comparable production (M3/M4, RV01)** | **v0.13.0 working hypothesis.** On M05 if selected, or another comparable owner-selected production, reuse the promo sequence and check caption/title clearance before full export. Keep the route still specific to the episode. Retain one bounded correction and measure active review time, revision rounds, reuse and recurring issues. Propose a release when a reusable workflow improvement is verified. |
 | **Transfer to another operator (M6 / REL-D)** | Later candidate, version open. An independent operator completes a bounded handoff or recovery in their own environment. Record setup, help required and outcome. This work runs in parallel. BOOK-01 retains its reader reproduction and editorial gates. |
 

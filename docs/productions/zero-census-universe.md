@@ -86,7 +86,7 @@
 
 ## 4. Референсы и подготовка следующего эпизода
 
-Владелец значительно расширил `/Users/antonbiletskiy-volokh/Downloads/filmJ`: новые героини, существа и другие направления. Организация начинается с индекса и визуальных контактных листов. Исходники и их имена сохраняются, чтобы не сломать существующие привязки принятого трейлера. Индекс хранится в том же производственном пакете, не в отдельной базе.
+Владелец значительно расширил приватную папку референсов `filmJ`: новые героини, существа и другие направления. Организация начинается с индекса и визуальных контактных листов. Исходники и их имена сохраняются, чтобы не сломать существующие привязки принятого трейлера. Индекс хранится в том же производственном пакете, не в отдельной базе.
 
 У изображения может быть несколько меток: сюжетная возможность, героиня/существо, среда, визуальная техника, действие/реквизит. Группы — кандидаты для подсюжетов, не уже утверждённые истории. Близкое имя файла/автор/похожая палитра помогает искать, но само по себе не устанавливает общее лицо, мир или лицензию на использование.
 
@@ -181,3 +181,15 @@ RUN//SIGNAL расположен на некогда развитой терри
 5. Выбирать полнометражный или серийный формат по фактически сложившейся истории и материалу. Для новой итоговой сюжетной работы повторно считать рисованное/анимационное экранное время по норме≥25%,проверять идентичность/форму,звук/липсинк и сохранять источники/расходы в действующем проектном учёте.
 
 Первый принятый трейлер остаётся началом мира. Вторая трейлерная работа может раскрыть отряд и новое жанровое направление,но её сюжет и производство ещё не выбраны. Повторное использование RUN//SIGNAL остаётся доступным направлением из раздела6;конкретная новая сборка не считается проверенной или экономящей определённый бюджет до исполнения. Текущая идея не обещает партнёрам объёма,не запускает генерации и не объявляет публично фильм/сезон.
+
+
+## Series playlist
+
+[ZERO CENSUS — Sci-Fi Trailers & Behind the Scenes](https://www.youtube.com/playlist?list=PLBlxlZBzL5Vg)
+
+Owner supplied29November2026;anonymous page title matches. Playlist membership/order is not independently checked.
+
+
+## YouTube Show presentation —30 November2026
+
+The owner selected a permanent ZERO CENSUS show presentation:matched16:9poster with title and text-free backdrop,plus English series copy. Reference-led built-in image generation preserves Jun’s accepted agent look,cyan/amber world palette and drawn-memory imagery.3840×2160JPEGdelivery exports are local upscales,not native4Kgeneration claims. No season/trailer number or partner logo is baked into the series art. The owner supplied the [show URL](https://www.youtube.com/show/VLPLC62MEgvyzvs?sbp=QAE%3D);this is owner-reported publication,not independent playback or upload-byte verification. No new blog post or narrative film was created for this packaging.
