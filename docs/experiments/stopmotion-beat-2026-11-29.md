@@ -1,5 +1,7 @@
 # Stopmotion Beat — bounded local A/B,29November2026
 
+<!-- framewright-accounting: {"kind":"executed_trial","tool_ids":["remotion"],"case_id":"stopmotion-beat-01"} -->
+
 Queue family:STOPMOTION-BEAT-01. One8second original vector scene in landscape:an illustrated cassette follows an arc and loads a player. A evaluates the same authored path every frame;B holds one pose per estimated eighth-note interval. Fixed camera,no random outline vibration,global scene clock. Same soundtrack excerpt in both arms. This is an internal style comparison,not a new production or release.
 
 ## Route and retained sources

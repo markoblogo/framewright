@@ -59,6 +59,70 @@ class ArtifactValidationTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Arsenal facets differ'):
             validator.validate(self.root, None)
 
+    def accounting_fixture(self, *, kind='research', tool_ids=None, case_id=None):
+        source = 'docs/research/intake-2026-11-30.md'
+        document = self.root / source
+        document.parent.mkdir(parents=True, exist_ok=True)
+        marker = {'kind': kind, 'tool_ids': ['candidate'] if tool_ids is None else tool_ids}
+        if case_id is not None:
+            marker['case_id'] = case_id
+        document.write_text('# Intake\n<!-- framewright-accounting: ' + json.dumps(marker) + ' -->\n')
+        refs = self.root / 'skills/video-production-router/references'
+        ledger = {'policy': {'source_accounting': {'required_from': '2026-11-30'}},
+                  'tools': [{'id': 'candidate', 'evidence': [source]}]}
+        (refs / 'review-ledger.json').write_text(json.dumps(ledger))
+        evidence = {'schema': 'framewright-public-evidence-v1', 'deduplication': {'excluded': []}, 'films': [], 'trials': []}
+        if case_id is not None:
+            evidence['trials'].append({'id': case_id, 'source': source})
+        (self.root / 'docs/public-evidence.json').write_text(json.dumps(evidence))
+        return source, ledger, evidence
+
+    def test_intake_missing_tool_card_is_rejected(self):
+        self.accounting_fixture(tool_ids=['missing'])
+        with self.assertRaisesRegex(validator.ValidationError, 'Unregistered reviewed tool'):
+            validator.validate_accounting(self.root)
+
+    def test_full_validator_runs_accounting_guard(self):
+        self.accounting_fixture(tool_ids=['missing'])
+        with self.assertRaisesRegex(validator.ValidationError, 'Unregistered reviewed tool'):
+            self.check(local=False)
+
+    def test_intake_requires_backlink_from_tool_card(self):
+        _, ledger, _ = self.accounting_fixture()
+        ledger['tools'][0]['evidence'] = []
+        (self.root / 'skills/video-production-router/references/review-ledger.json').write_text(json.dumps(ledger))
+        with self.assertRaisesRegex(validator.ValidationError, 'Missing tool review evidence'):
+            validator.validate_accounting(self.root)
+
+    def test_new_dated_source_cannot_omit_accounting(self):
+        source, _, _ = self.accounting_fixture()
+        (self.root / source).write_text('# New intake without registration')
+        with self.assertRaisesRegex(validator.ValidationError, 'Missing accounting declaration'):
+            validator.validate_accounting(self.root)
+
+    def test_executed_trial_requires_counted_case(self):
+        _, _, evidence = self.accounting_fixture(kind='executed_trial', case_id='probe')
+        evidence['trials'] = []
+        (self.root / 'docs/public-evidence.json').write_text(json.dumps(evidence))
+        with self.assertRaisesRegex(validator.ValidationError, 'Executed trial must map to exactly one counted case'):
+            validator.validate_accounting(self.root)
+
+    def test_research_cannot_inflate_executed_trial_count(self):
+        self.accounting_fixture(kind='research', case_id='not-executed')
+        with self.assertRaisesRegex(validator.ValidationError, 'Research cannot count as an executed trial'):
+            validator.validate_accounting(self.root)
+
+    def test_trial_variants_share_one_case_and_existing_tool(self):
+        source, ledger, evidence = self.accounting_fixture(kind='executed_trial', case_id='probe')
+        (self.root / source).write_text((self.root / source).read_text() + 'A/B, revised master and portrait are variants of this one probe.\n')
+        validator.validate_accounting(self.root)
+        self.assertEqual(len(ledger['tools']), 1)
+        self.assertEqual(len(evidence['trials']), 1)
+        evidence['trials'].append({'id': 'portrait-duplicate', 'source': source})
+        (self.root / 'docs/public-evidence.json').write_text(json.dumps(evidence))
+        with self.assertRaisesRegex(validator.ValidationError, 'Executed trial must map to exactly one counted case'):
+            validator.validate_accounting(self.root)
+
     def test_public_case_cannot_hide_in_exclusion_reasons(self):
         docs = self.root / 'docs'
         docs.mkdir()

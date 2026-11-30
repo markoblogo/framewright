@@ -1,12 +1,16 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
     "separate": "Documentation review, runtime attempt, technical pass, owner preference, rights and public publication are distinct. Unknown is not failure.",
     "authority": "A queued item is not install, model download, purchase, account, upload or autonomous execution authority.",
-    "stack_retention": "Retain useful tools across operating systems, CPU/GPU vendors and memory classes even when unavailable on the current machine. Current-host admission and future-stack readiness are separate. Store sourced requirements/unknowns and a changed-stack recheck trigger; catalogue presence is not installation, qualification, rights clearance or purchase advice."
+    "stack_retention": "Retain useful tools across operating systems, CPU/GPU vendors and memory classes even when unavailable on the current machine. Current-host admission and future-stack readiness are separate. Store sourced requirements/unknowns and a changed-stack recheck trigger; catalogue presence is not installation, qualification, rights clearance or purchase advice.",
+    "source_accounting": {
+      "required_from": "2026-11-30",
+      "rule": "New dated research/experiment sources require a framewright-accounting declaration. Canonical tool IDs link back from the review ledger; executed trials map once to public-evidence.json. Variants/retries do not create tools or extra trial cases; method-only sources explain empty tool IDs. Earlier sources may opt in without rewriting historical outcomes."
+    }
   },
   "tools": [
     {
@@ -610,7 +614,7 @@
       "id": "remotion",
       "name": "Remotion",
       "url": "https://www.remotion.dev/docs/",
-      "reviewed": "2026-10-15",
+      "reviewed": "2026-11-29",
       "review_basis": "backfilled retained router profile; no fresh upstream/runtime audit",
       "upstream_revision": null,
       "disposition": "retained_profile",
@@ -620,7 +624,16 @@
       "evidence": [
         "skills/video-production-router/references/tools.json",
         "docs/research/remotion-conditional-licence-2026-10-28.md",
-        "docs/experiments/stopmotion-beat-2026-11-29.md"
+        "docs/experiments/stopmotion-beat-2026-11-29.md",
+        "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-11-29",
+          "kind": "source_review_only",
+          "evidence": "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md",
+          "outcome": "Official Remotion skill guidance reviewed at a3f4098a2afd0e13f6a6f8c8760e275f75457ea9 against retained runtime4.0.535; a targeted guidance/revision follow-up is reserved. No new skill or provider execution."
+        }
       ]
     },
     {
@@ -1248,7 +1261,7 @@
       "id": "motion-canvas",
       "name": "Motion Canvas",
       "url": "https://github.com/motion-canvas/motion-canvas",
-      "reviewed": "2026-10-26",
+      "reviewed": "2026-11-29",
       "review_basis": "Primary-source documentation and licence review only; no installation, model download, voice upload, generation or paid call",
       "upstream_revision": "7b91435c301d530351dcf5ebb91dd139c002e405",
       "disposition": "tested_scoped",
@@ -1257,7 +1270,8 @@
       "next_trial_or_retest_condition": "Reuse one saved original composition; verify replay, dependency/API changes and full final owner review.",
       "evidence": [
         "docs/research-review-2026-10-21.md",
-        "docs/experiments/mn7r-promo.md"
+        "docs/experiments/mn7r-promo.md",
+        "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md"
       ],
       "followup_reviews": [
         {
@@ -1265,6 +1279,12 @@
           "kind": "mn7r_production_trial",
           "evidence": "docs/experiments/mn7r-promo.md",
           "outcome": "3.17.2 native Renderer/ImageExporter main114s1080p30, separate36s portrait and text cover. Range-only QA rerenders preserved outside-range source hashes; FFmpeg masters decoded. Full owner review pending; no broad renderer/efficiency qualification."
+        },
+        {
+          "date": "2026-11-29",
+          "kind": "source_review_only",
+          "evidence": "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md",
+          "outcome": "Existing native3.17.2 evidence retained; proposed depth/readability diagram follow-up extends the current family. No reinstall, new native render or broad qualification."
         }
       ]
     },
@@ -4380,6 +4400,37 @@
       "evidence": [
         "docs/research/krea-meshy-process-3d-hymt3-2026-11-28.md",
         "docs/experiment-queue.md"
+      ]
+    },
+    {
+      "id": "opengame",
+      "name": "OpenGame",
+      "url": "https://github.com/nexu-io/opengame",
+      "reviewed": "2026-11-29",
+      "review_basis": "Pinned primary-source and local-stack preflight review; no installation, gameplay trial or provider execution.",
+      "upstream_revision": "f670bf90c581b55339ee5c49859f8ddc3d1d9724",
+      "disposition": "reserve",
+      "scope_and_findings": "Browser-game templates and local agent/MCP route are candidates for original small worlds and gameplay video. Existing Node26 satisfies the declared minimum; default Node22.14 does not. Offline template path is documented, not executed. Separate product from the retained OpenMotion route.",
+      "licence_note": "Apache-2.0 code; template/media licences and optional provider charges require separate review. No hosted-game or asset-distribution clearance inferred.",
+      "next_trial_or_retest_condition": "OPENGAME-LOCAL-01: bounded local no-key template preflight and one visible revision/reopen/capture. Stop at required spend, excessive downloads or global installer changes.",
+      "evidence": [
+        "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md",
+        "docs/experiment-queue.md"
+      ]
+    },
+    {
+      "id": "dooom",
+      "name": "dooom — Max Manager / Imagena",
+      "url": "https://dooom.pro/",
+      "reviewed": "2026-11-29",
+      "review_basis": "Primary product pages and current Mac host-availability check; no installation or executed trial.",
+      "upstream_revision": null,
+      "disposition": "reference_only",
+      "scope_and_findings": "Host-specific scene/asset management for 3dsMax2025–2027 and Photoshop25+UXP image tooling. Imagena is labelled Windows; no eligible 3dsMax/Photoshop host or supported current Mac route verified. Retain organisation methods as references, not current production candidates.",
+      "licence_note": "Product, host and asset terms require separate review. A free account/plugin does not grant a host licence or free provider generation; AI requests may use separately billed owner keys.",
+      "next_trial_or_retest_condition": "Reconsider only with an already available eligible host/platform and a concrete production gap. No Windows/Adobe installation or paid request selected.",
+      "evidence": [
+        "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md"
       ]
     }
   ]

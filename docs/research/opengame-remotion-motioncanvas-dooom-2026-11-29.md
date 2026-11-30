@@ -1,5 +1,7 @@
 # OpenGame, Remotion skills, Motion Canvas and dooom —29 November 2026
 
+<!-- framewright-accounting: {"kind":"research","tool_ids":["opengame","remotion","motion-canvas","dooom"]} -->
+
 Owner-selected research intake for browser games/worlds,video graphics and production methods. This is source inspection and queue maintenance,not an installed integration or an executed trial. No paid request,new model,global agent configuration,publication or paused Radar production was activated. The existing queue remains the scheduling source.
 
 Private source receipts and stack observations: `records/research/link-intake-2026-11-29-opengame-remotion-motioncanvas-dooom/` under the canonical studio. Source files there are untrusted reference material,not active skills. Repository revisions: OpenGame `f670bf90c581b55339ee5c49859f8ddc3d1d9724`; Remotion skills `a3f4098a2afd0e13f6a6f8c8760e275f75457ea9`; Motion Canvas `7b91435c301d530351dcf5ebb91dd139c002e405`. Public pages/prices can change.

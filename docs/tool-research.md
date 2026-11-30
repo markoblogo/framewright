@@ -26,6 +26,42 @@ Latest dated intake: [OpenGame/Remotion skills/Motion Canvas/dooom](research/ope
 
 [Seven-tool intake, 24 November 2026](research/tool-intake-2026-11-24.md). Try diagram-design first, retain ArcBrush for noncommercial work, and queue a Comfy Desktop compatibility check. Treg is a marketing research reference. Topaz and Blend Online stay in reserve.
 
+## Accounting and counts
+
+The landing counts distinct canonical records in the existing review ledger, not
+review events, URLs, skill files or every retest. New tools need one card and
+matching discovery facets; another test of an existing tool adds scoped evidence
+or a follow-up to its card. A component such as Inkworks remains linked to its
+retained Three.js route; it is not silently counted again as another engine.
+
+At research/trial closeout, declare accounting on one line below the source title:
+
+```text
+<!-- framewright-accounting: {"kind":"research","tool_ids":["opengame","dooom"]} -->
+<!-- framewright-accounting: {"kind":"executed_trial","tool_ids":["remotion"],"case_id":"stopmotion-beat-01"} -->
+```
+
+These are alternatives: use exactly one declaration in a source, with its actual
+IDs. Every declared tool card must link back to that source in `evidence` or a
+`followup_reviews` entry. An executed source must map to exactly one matching
+trial in `docs/public-evidence.json`; failed/partial attempts remain eligible with
+their actual outcome. Research-only sources do not increment executed trials.
+A/B arms, revisions, format variants and retries stay in the same case. A source
+with no tool contribution uses an empty `tool_ids` list and a `no_tools_reason`.
+
+`python3 scripts/validate.py` enforces declarations for research/experiment
+filenames dated 30 November 2026 or later; older sources can opt in. New undated
+sources must also carry a declaration as part of closeout. The check validates
+registration and links, not whether a reported execution really happened or
+whether an owner accepted it. Retained QA and review evidence are still required.
+No independent registry, counter service or scheduled polling is added.
+
+30 November reconciliation: OpenGame and dooom add two missing research cards:
+222 → 224. Remotion and Motion Canvas are existing tools with updated follow-ups.
+Inkworks and Stopmotion Beat were already counted among 136 executed trial cases;
+adding their declarations does not create extra cases. The landing reads those
+registries on opening, with its existing dated-cache fallback.
+
 ## Tool intake — 23 November 2026
 
 [Four-link assessment](research/tool-intake-2026-11-23.md). Inworld Voice Isolator
