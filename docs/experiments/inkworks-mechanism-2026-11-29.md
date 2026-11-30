@@ -1,5 +1,7 @@
 # Inkworks mechanism — bounded native Chrome probe
 
+<!-- framewright-accounting: {"kind":"executed_trial","tool_ids":["three-js"],"case_id":"inkworks-mechanism-20261129"} -->
+
 29November2026. Existing queue family **INKWORKS-MECHANISM-01**. One original three-moving-part pin-and-slot/Scotch-yoke teaching mechanism:drive disk,sliding pin,and yoke/output assembly. Ideal geometry only;no friction,force or load simulation. Pinned upstream **8769b7d4191088a94448294d7bd28ae84d34906c**,MIT source and vendored Three.js. [Source](https://github.com/Moh4696/inkworks-skill/tree/8769b7d4191088a94448294d7bd28ae84d34906c).
 
 The retained Motion Canvas3.17.2follow-up was checked first,as the closest intended short native route. Its old checkout lacks installed dependencies and module resolution returns MODULE_NOT_FOUND. No reinstall or substitute Motion Canvas render is claimed. Within the same owner-authorised20–25minute window,the next fitting Inkworks family was selected. This is one executed Inkworks probe,not two completed trials.

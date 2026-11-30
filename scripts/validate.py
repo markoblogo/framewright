@@ -77,6 +77,56 @@ def markdown_files(root):
             if name.endswith('.md'):
                 yield (Path(directory) / name)
 
+def validate_accounting(root):
+    """Cross-check source declarations against the existing review/case registries."""
+    ledger_path = root / 'skills/video-production-router/references/review-ledger.json'
+    if not ledger_path.is_file():
+        return
+    ledger = json.loads(ledger_path.read_text())
+    tools = ledger['tools']
+    require(len({tool['id'] for tool in tools}) == len(tools), 'Duplicate reviewed tool ID')
+    by_id = {tool['id']: tool for tool in tools}
+    cutoff = ledger.get('policy', {}).get('source_accounting', {}).get('required_from')
+    require(cutoff is None or re.fullmatch(r'20\d{2}-\d{2}-\d{2}', cutoff), 'Invalid source accounting cutoff')
+    evidence_path = root / 'docs/public-evidence.json'
+    trials = json.loads(evidence_path.read_text())['trials'] if evidence_path.is_file() else []
+    token = '<!-- framewright-accounting:'
+    pattern = r'<!-- framewright-accounting: (\{[^\n]*\}) -->'
+    for folder in ('research', 'experiments'):
+        for doc in sorted((root / 'docs' / folder).rglob('*.md')):
+            text = doc.read_text()
+            relative = doc.relative_to(root).as_posix()
+            dates = re.findall(r'20\d{2}-\d{2}-\d{2}', doc.stem)
+            required = cutoff is not None and any(date >= cutoff for date in dates)
+            if not required and token not in text:
+                continue
+            markers = re.findall(pattern, text)
+            require(len(markers) == text.count(token) == 1, f'Missing accounting declaration or malformed/duplicate marker: {relative}')
+            declaration = json.loads(markers[0])
+            kind = declaration.get('kind')
+            require(kind in ('research', 'executed_trial'), f'Unknown accounting kind: {relative}')
+            identities = declaration.get('tool_ids')
+            require(isinstance(identities, list) and all(isinstance(x, str) and x for x in identities)
+                    and len(set(identities)) == len(identities), f'Invalid accounting tool IDs: {relative}')
+            require(identities or isinstance(declaration.get('no_tools_reason'), str)
+                    and declaration['no_tools_reason'].strip(), f'Explain a method-only source without tool IDs: {relative}')
+            for identity in identities:
+                require(identity in by_id, f'Unregistered reviewed tool: {identity} in {relative}')
+                tool = by_id[identity]
+                sources = list(tool.get('evidence', []))
+                sources.extend(review.get('evidence') for review in tool.get('followup_reviews', []))
+                require(relative in sources, f'Missing tool review evidence: {identity} -> {relative}')
+            matching = [entry for entry in trials if entry['source'] == relative]
+            if kind == 'research':
+                require('case_id' not in declaration and not matching,
+                        f'Research cannot count as an executed trial: {relative}')
+            else:
+                case_id = declaration.get('case_id')
+                require(isinstance(case_id, str) and case_id and len(matching) == 1
+                        and matching[0]['id'] == case_id,
+                        f'Executed trial must map to exactly one counted case: {relative}')
+
+
 def validate(root, local_root=None):
     refs = root / 'skills/video-production-router/references'
     catalog = json.loads((refs / 'catalog.json').read_text())
@@ -186,6 +236,7 @@ def validate(root, local_root=None):
             for entry in entries:
                 source = (root / entry['source']).resolve()
                 require(source.is_relative_to(root.resolve()) and source.is_file(), f'Invalid public case source: {entry["id"]}')
+    validate_accounting(root)
     print(f"PASS: {len(methods)} methods, {len(records)} outputs, {len(scenarios['cases'])} scenario specifications; local links intact.")
     print('Catalogue qualification: structural_only; this integrity check runs no model or renderer.')
     if local_root:

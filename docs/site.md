@@ -29,6 +29,18 @@ attempts. This is a conservative documented set, not an asserted lifetime total.
 they must never be described as139 qualified tools or independent experiments.
 No lifetime-film total is claimed from the older42-export registry.
 
+## Tool and trial accounting
+
+Tool totals count review-ledger cards; trial totals count distinct executed cases
+in public-evidence.json. They are different units. Follow the source-linked
+[accounting contract](tool-research.md#accounting-and-counts) at each intake/probe
+closeout. The shared validator now rejects declared tools missing from the ledger,
+missing source backlinks, uncounted or duplicate trial-source registrations and
+research counted as an executed trial. No hardcoded landing total changes.
+
+30 November reconciliation: 224 review cards, 136 executed trial cases and 181
+film cases. This is a dated observation, not a replacement for live registry reads.
+
 ## Playlist and contact
 
 Playlist: https://www.youtube.com/playlist?list=PLXX_Mo7C9ZvA .
