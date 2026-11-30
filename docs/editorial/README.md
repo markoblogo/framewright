@@ -1,10 +1,11 @@
 # Framewright Studio Notes — production essays and source records
 
-Latest published special edition: [08 — Zopia / ZERO CENSUS: models, actual costs
-and workflow lessons](2026-11-28-framewright-studio-notes-08.md).
-[Published article](https://abvx.xyz/writing/zopia-ai-trailer-production-costs-framewright),
-with three owner-reported YouTube examples. Publication does not establish exact
-uploaded-text/cover identity or audience results.
+Latest published special edition: [09 — Two Podcasts, One Studio](2026-11-30-framewright-studio-notes-09.md).
+[Published article](https://abvx.xyz/writing/framewright-two-podcasts-beyond-the-render-run-signal)
+introduces Beyond the Render and the separate RUN//SIGNAL podcast. The
+[previous Zopia case](2026-11-28-framewright-studio-notes-08.md) remains in the same
+series. Publication does not establish exact uploaded-text/cover identity,
+YouTube Music availability or audience results.
 
 This folder contains the public essays,source receipts and edition index.
 Internal schedule observations,delivery receipts and owner day priorities belong
