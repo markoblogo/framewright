@@ -1,6 +1,6 @@
 # Beyond the Render — first full episode
 
-**Current status,30 November2026:** the owner accepted revised Episode I(767.458s). The [YouTube video](https://youtu.be/20s-xWA4tag) is public;the owner Studio screenshot confirms the correctly named [Beyond the Render podcast](https://www.youtube.com/playlist?list=PLMc5wRzHK1OU) with one video. The [Substack episode](https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows) is paid-subscribers-only per owner. Spotify is connected through Substack per screenshot,but its supplied show URL returned404;availability/review status is unconfirmed. YouTube Music playback is not yet checked. Earlier candidate/review waits below are historical.
+**Current status,30 November2026:** the owner accepted revised Episode I(767.458s). The [YouTube video](https://youtu.be/20s-xWA4tag) is public;the owner Studio screenshot confirms the correctly named [Beyond the Render podcast](https://www.youtube.com/playlist?list=PLMc5wRzHK1OU) with one video. The [Substack episode](https://abvx.substack.com/p/ai-filmmaking-two-trailers-two-workflows) is paid-subscribers-only per owner. Spotify is connected through Substack per screenshot. Its [show page](https://open.spotify.com/show/4rgwtIzrT4L4SaMp1mxAYJ), previously HTTP404, returned HTTP200 with the correct show name during the 30 November closeout. Episode availability and playback remain unverified. YouTube Music playback is not yet checked. Earlier candidate/review waits below are historical.
 
 ## Historical v1 construction
 
