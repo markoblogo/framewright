@@ -1,5 +1,8 @@
 # Practical AI Bug Fixing — course workflow and accepted pilot
 
+**Current status,30 November2026:** the complete six-lecture40:32course and revised social promos are owner-accepted. The existing Udemy draft contains the course,captions and student materials;the owner reports that full-course approval is still pending. Earlier prerequisites/review waits below are dated historical stages. Public enrolment and social promo publication remain held until actual course approval and a verified course URL. Independent learner reproduction is untested.
+
+
 **Current,29November2026:** The owner accepted the complete course. Six lectures, English captions, teaching resources and a course-page promo are uploaded to the existing Udemy draft and technically checked. Quality submission and public publication remain pending. See the latest update below; dated sections preserve earlier states.
 
 18November2026. Owner restored this existing selected course as the first production priority,starting with its pilot. The earlier research pass retrieved the16November Radar brief and assessed owner-supplied Perplexity research. The owner then authorised the six-minute pilot script,screen actions and runnable exercise;those materials are now prepared and locally checked. The owner subsequently authorised the full pilot. One6:00English landscape lesson and its resources are now accepted by the owner19November;no platform draft/upload had been performed at that checkpoint. No course series,subscription,installation,release or new scheduler started.
@@ -112,3 +115,20 @@ The course image,description,outcomes,prerequisites and audience are saved. A49.
 
 
 The owner29November requested the course capability and this prepared-course case on the existing landing. The social promo pair is prepared with publication explicitly held until actual Udemy course approval and a verified public course/enrollment URL. The course is paid;public availability does not mean free access to all lessons. No social upload is inferred from the prepared promos.
+
+
+## Owner-directed promotional revision —29November2026
+
+The owner returned the initial social promos as insufficiently engaging;acceptance of the complete course did not approve their sales treatment. New55.63sYouTube/33.40sTikTok candidates start with the risk of trusting an AI fix,then show the course’s repeatable review process. One procedural3D evidence story links missing task,verification gates and reusable toolkit;genuine retained Codex/editor/terminal clips carry the demonstrated repair. Existing Three.js0.187.0,Chrome/Playwright,FFmpeg and the accepted local Kokoro voice were reused with owner-library Electric Pulse and original action-linked tones. No new model or paid generation was used.
+
+The pair fully decodes,encoded audio measures−16.27/−16.39LUFS and−1.47/−1.48dBTP,and source/encoded small-screen samples and separate covers were inspected. YouTube captions are separate;TikTok carries full spoken-beat English text. The standard delivery proof was reused with current package checks. Earlier video-seek/crop and portrait-placement failures were corrected before full export. These are production checks,not a general renderer benchmark or sales/learner validation. New owner picture/listening review is pending. The initial promo masters are retained unchanged with their rejection;the accepted six-lesson course is unchanged. Social publication still waits for actual Udemy approval and verified public enrollment.
+
+
+### 3D label readability correction —29November2026
+
+The owner found the new depth/angle attractive but returned the YouTube promo because3Dsurface text remained too small/oblique and diagrams were too close to frame edges. The owner had not yet watched the portrait cut;its comparable defects were operator-checked rather than attributed to owner review. V3keeps perspective on geometry,uses larger screen-facing labels anchored to those objects,and recenters the diagrams independently for each aspect. Important labels remain above player controls. A15fpswhole-timeline layout audit samples835landscape/501portrait frames with no label-bound or overlap issues;representative encoded and reduced views were inspected separately. This layout audit does not judge artistic quality.
+
+V2AACelementary streams are copied exactly with matching hashes;original course-footage intervals and subtitles remain unchanged. A corrupted intermediate horizontal picture was rejected by strictdecode and rebuilt to a unique output;earlier samples/package structural success did not establish that intermediate’s integrity. V3owner picture review and the existing platform/public-enrollment gate remain pending. The accepted course itself is unchanged.
+
+
+The owner accepted the corrected v3YouTube/TikTok promotional package29November2026. The accepted masters,matching covers,captions,copy and recipe are retained. Publication remains explicitly held until actual Udemy approval and a verified public course/enrollment URL;that link must replace the pending placeholders before posting. No social upload or marketplace approval is claimed.

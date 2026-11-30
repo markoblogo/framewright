@@ -1,6 +1,6 @@
 # Production and research direction
 
-Updated 29 November 2026. [Start / continue / correct](start-here.md) ·
+Updated 30 November 2026. [Start / continue / correct](start-here.md) ·
 [Public scope](public-scope.md) · [Roadmap](roadmap.md).
 
 ## Current baseline
@@ -12,17 +12,19 @@ commitments and account resources are maintained outside this public programme.
 
 ## Selected production learning
 
-- **Teaching workflow:** continue the existing [Practical AI Bug Fixing course](productions/practical-ai-bug-fixing-course.md) from its accepted pilot. Udemy's Test Video feedback confirms picture/sound suitability; it is not full-course approval or publication.
-- **Coherent fiction:** retain the [Zero Census trailer and making-of](productions/zero-census-making-of.md), reference-led development, lip-sync limitations and spatial-interface lessons. The [universe direction](productions/zero-census-universe.md) is a creative development option, not an activated sequel or budget.
+- **Teaching workflow:** retain the completed, owner-accepted [Practical AI Bug Fixing course](productions/practical-ai-bug-fixing-course.md) and accepted promotional revision. Udemy full-course approval and public enrolment remain pending; the earlier Test Video pass does not satisfy that gate.
+- **Coherent fiction:** build on the accepted [local/hybrid Trailer II](experiments/zero-census-local-first-2026-11-29.md) and retain the [Zero Census trailer and making-of](productions/zero-census-making-of.md), reference-led development, lip-sync limitations and spatial-interface lessons. The [universe direction](productions/zero-census-universe.md) is a creative development option, not an activated sequel or budget.
 - **Reliable reuse:** build on the five closed strengthening probes: [selected package](experiments/radar18-selected-delivery-recovery-2026-11-26.md), [VIDEO.md → OTIO](experiments/video-md-otio-reopen-2026-11-26.md), [Capsule](experiments/capsule-recipe-2026-11-26.md), [known edit](experiments/reverse-style-known-edit-2026-11-26.md) and [music cues](experiments/music-cue-ordinary-track-2026-11-26.md). Keep untested transfers explicit.
+
+- **Audio-first production:** retain the accepted, published [Beyond the Render Episode I](productions/beyond-the-render-episode-01.md), the separate RUN//SIGNAL podcast and source-linked launch lessons. The [two-podcast special edition](editorial/2026-11-30-framewright-studio-notes-09.md) records actual distribution boundaries; future episodes remain separately selected production.
 
 ## Warm-ups and queue
 
 Continue owner-selected production interleaved with [small useful probes](studio-strengthening-plan-2026-11-26.md#agreed-working-format--small-warm-ups), ordinarily 5–15 seconds and 15–30 minutes with existing material and stack. Selection and access checks precede execution. Do not repeat answered questions merely to reduce queue counts.
 
-[Queue](experiment-queue.md): **216 rows; 159 open families = 0 active shortlist + 91 reserve + 59 blocked + 9 hold; 47 closed scopes**. One alias and nine programme/reference rows are excluded. These are scheduling categories, not 159 available products or execution permissions. Deft and latest Krea/Meshy/process-3D/Hy-MT3 proposals belong to that same queue; none activates a separate programme.
+[Queue](experiment-queue.md): **218 rows; 159 open families = 0 active shortlist + 91 reserve + 59 blocked + 9 hold; 49 closed scopes**. One alias and nine programme/reference rows are excluded. These are scheduling categories, not 159 available products or execution permissions. Deft,Krea/Meshy/process-3D/Hy-MT3 and the latest OpenGame/game-motion intake belong to that same queue; none activates a separate programme.
 
-Recent outcomes: Paper Crumple adopted; Emerging Images adopted with its retained colour adapter; Yumina retained with the local save-list repair caveat. Line-boil lighthouse B was rejected for unnatural vibration. Exploded-view compact and spatial treatments both accepted; compact preferred only for that module. See [experiments](experiments.md) and the queue for exact evidence and untested extensions.
+Recent outcomes: Paper Crumple adopted; Emerging Images adopted with its retained colour adapter; Yumina retained with the local save-list repair caveat. Stopmotion-beat A/B were both accepted, with B preferred only for the cassette scene; Inkworks was adopted with its pixel-repeat caveat. Line-boil lighthouse B was rejected for unnatural vibration. Exploded-view compact and spatial treatments both accepted; compact preferred only for that module. See [experiments](experiments.md) and the queue for exact evidence and untested extensions.
 
 ## Latest productions
 

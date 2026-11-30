@@ -151,3 +151,20 @@ decision, not the current GitHub navigation. Internal contacts, obligations,
 account observations and day plans belong in private studio records; see
 [public scope](public-scope.md). Existing authorised site credits, collaboration
 logos and published disclosures are unchanged. No site deployment in this pass.
+
+
+## ZERO CENSUS workflow comparison —29November2026
+
+Owner supplied https://abvx.xyz/writing/zero-census-two-trailers-two-production-workflows and requested its landing card. Published title, description and OG cover were checked anonymously. The comparison is first in Studio Notes: three featured cards and five earlier cards, preserving all previous destinations and existing CSS/JS. Desktop1280/mobile390 checks passed with a decoded cover and no horizontal overflow. GitHub Pages commit `25146867bbe55a0c248bc115f61390801264acdf`, run46265828030 succeeded; public HTML equals the checked local source and includes the article. Existing public Sites mirror version11 deployed successfully from `e8decb000ff3743c37b0bc3c0deac807283c7e4e`; audience unchanged. Private receipts: records/zero-census-blog-landing-2026-11-29/. No software release.
+
+
+## Beyond the Render — 30 November 2026
+
+The owner approved a compact podcast section before Studio Notes. It presents the latest episode, its accepted locally hosted cover, date/duration and a short summary in the existing black/silver visual style. The cover is a normal YouTube link without JavaScript; with JavaScript a visitor click replaces it with a privacy-enhanced YouTube iframe. No podcast iframe or autoplay is added on page load. Header/footer anchors, the YouTube series playlist and the Substack article complete the navigation. Spotify is omitted until its show URL works; Apple is not added. The Substack link is labelled as requiring a paid subscription, following the latest confirmed owner setting.
+
+Desktop 1280 and mobile 390/320 checks covered cover decoding, section order, link targets, overflow, touch-target sizes and the click-created YouTube player. The existing personal website already aggregates the YouTube/Substack posts and was not changed. Future issues replace this latest-episode card and its cover/metadata; the series playlist remains the archive. No new CMS, polling, hosting service, production case or executed-trial count was added. Deployment proof is retained privately with the scoped site update.
+
+
+## Two podcasts blog card —30 November2026
+
+The owner supplied https://abvx.xyz/writing/framewright-two-podcasts-beyond-the-render-run-signal and requested its Studio Notes card. The public article,canonical URL,title and1920×1080cover were checked anonymously. The new card leads the existing three-card featured grid;the former third card moves to Earlier notes. All previous destinations and the separate Beyond the Render section are preserved. Existing CSS/JS and the personal website remain unchanged. Publication and deployment receipts are retained privately with this scoped card update;no software release or scheduler change.

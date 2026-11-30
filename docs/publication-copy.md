@@ -29,7 +29,7 @@ For account audits and publishing tools, see the [publishing and audit research]
 
 ## YouTube
 
-- **Titles** (`publication.titles`). For each new YouTube package, provide exactly two titles in this order.
+- **Horizontal video titles** (`publication.titles`). For each new landscape YouTube package, provide exactly two titles in this order.
   **Title A (SEO-focused)** names the topic, tool or task in natural search language.
   **Title B (CTR-focused)** leads with the result, tension or question the video delivers.
   Both titles must match the cover, opening and evidence in the finished film.
@@ -52,6 +52,10 @@ For account audits and publishing tools, see the [publishing and audit research]
   content itself and engagement. [YouTube tag guidance](https://support.google.com/youtube/answer/146402)
   · [YouTube Search](https://support.google.com/youtube/answer/16090438)
   · [Recommendations](https://support.google.com/youtube/answer/16559650)
+
+### YouTube Shorts — owner rule,29November2026
+
+Use `format: "shorts"` and exactly **one** title in `publication.titles`;do not supply an A/B alternative. Append **3–4specific topical hashtags directly after the title wording**,within YouTube’s total100character title limit. Then supply a separate useful description and separate Studio Tags field. Keep those fields distinct from TikTok caption/first comment. The horizontal two-title rule above remains unchanged;do not rewrite previously accepted packages automatically.
 
 ### Standard description footer
 

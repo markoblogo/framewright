@@ -1,6 +1,8 @@
 # Grow the lab without growing unsupported claims
 
-## Recent bounded trials — 26–28 November 2026
+## Recent bounded trials — 26–29 November 2026
+
+- **Engineering-drawing motion:** [Inkworks native mechanism](experiments/inkworks-mechanism-2026-11-29.md):8s local Chrome export with an original3moving-part drive;selected controls/geometry pass;owner adopted the look with the retained whole-page pixel-repeat caveat.
 
 - **Editing and interactive state:** [Video Explainer native 3D](experiments/video-explainer-12s-2026-11-26.md), [Yumina save/restore UI](experiments/yumina-ui-state-2026-11-26.md) and [OpenMotion reference edit](experiments/openmotion-reference-edit-2026-11-27.md). Retained additional routes, with the recorded repair/fidelity caveats.
 - **Image and motion treatments:** [Emerging Images](experiments/emerging-images-8s-2026-11-26.md), [Paper Crumple](experiments/paper-crumple-8s-2026-11-27.md), [PixelFX palettes](experiments/pixelfx-lighthouse-palettes-2026-11-27.md), [line-boil lighthouse](experiments/line-boil-lighthouse-2026-11-27.md) and [exploded-view module](experiments/exploded-view-module-2026-11-28.md). Owner adoption, rejection and pending decisions remain distinct; compact exploded view is a case-specific preference.

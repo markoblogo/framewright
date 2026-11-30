@@ -1,4 +1,4 @@
-# Experiment queue — reconciled 26 November; intake updated 28 November 2026
+# Experiment queue — reconciled 26 November; intake updated 29 November 2026
 
 This is the current lifecycle view of the existing queue, not permission to execute trials. [Strengthening plan](studio-strengthening-plan-2026-11-26.md) · [Current work](next-cycle.md) · [Audit](audits/step1-order-2026-11-26.md).
 
@@ -8,7 +8,7 @@ One named bounded trial/follow-up family per row. Numeric IDs retain existing id
 
 The historical file contained158 explicit experiment-like IDs. The ledger also captures41 previously unnamed bounded families (including Bencho's executed trial); broad tool lists,galleries,phase aspirations and programme/checklist references are reference material,not extra commitments. REA-VIDEO-01 aliases REVERSE-VIDEO-01 and counts once. GD-NEXT shorthand /02,/05,/07 remains a source checklist,not three newly invented tool tests. Future discoveries need a named bounded question before entering this count.
 
-**Inventory: 216 rows; 1 alias and 9 programme/reference rows excluded from trial counts. Remaining: 159 open trial/follow-up families = 0 active shortlist + 91 reserve + 59 blocked + 9 hold. Closed bounded scopes: 47.** This is not a count of ready-to-run tests or untested products. No UNKNOWN is converted into passed/failed.
+**Inventory: 218 rows; 1 alias and 9 programme/reference rows excluded from trial counts. Remaining: 159 open trial/follow-up families = 0 active shortlist + 91 reserve + 59 blocked + 9 hold. Closed bounded scopes: 49.** This is not a count of ready-to-run tests or untested products. No UNKNOWN is converted into passed/failed.
 
 ## Selected five — closed at recorded scope
 
@@ -101,7 +101,7 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | MAGO-AUTHOR-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L196](history/experiment-queue-through-2026-11-26.md) |
 | MANGA-PANEL-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1259](history/experiment-queue-through-2026-11-26.md) |
 | MEGASCANS-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L190](history/experiment-queue-through-2026-11-26.md) |
-| MOTION-COMPONENT-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L82](history/experiment-queue-through-2026-11-26.md) |
+| MOTION-COMPONENT-01 | reserve | partial | Existing component/Page Flip evidence remains partial. Proposed native Motion Canvas follow-up:8–10s original flat vs layered visor/path diagram,readability/safe labels/seek/alpha checks,20min;retained3.17.2checkout now lacks dependencies(MODULE_NOT_FOUND29Nov),so no native render/reinstall ran. Follow-up remains reserve,not a new completed test. | [new intake](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md);[original](history/experiment-queue-through-2026-11-26.md) |
 | Media-control human validation | reserve | partial | Eight authored controls prepared; independent per-label human validation missing. | [case](../skills/video-production-router/references/media-perception-pilot.md) |
 | OCIO colour handoff | reserve | not_recorded | Known plate+linearCG+patches, explicit transforms and SDR check. | [case](research/arsenal-gaps-2026-10-26.md) |
 | OM-BOARD-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L290](history/experiment-queue-through-2026-11-26.md) |
@@ -143,7 +143,7 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | UCUPAINT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L190](history/experiment-queue-through-2026-11-26.md) |
 | UIUX-PACK-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L176](history/experiment-queue-through-2026-11-26.md) |
 | ULTRA-WATER-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1211](history/experiment-queue-through-2026-11-26.md) |
-| VIDEO-SKILL-DISCOVERY-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L333](history/experiment-queue-through-2026-11-26.md) |
+| VIDEO-SKILL-DISCOVERY-01 | reserve | not_recorded | Targeted official Remotion4.0.547 skill review on retained4.0.53510s scene + one title revision;20min,no wholesale import/upgrade. Static first;render gated by version/use eligibility. Earlier onetake/ClaudeAnimationBase remain alternatives. | [new intake](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md);[original](history/experiment-queue-through-2026-11-26.md) |
 | VOICE-EXPORT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L97](history/experiment-queue-through-2026-11-26.md) |
 | VORK-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L176](history/experiment-queue-through-2026-11-26.md) |
 | AUTODESK-ASSIST-01 | blocked | not_recorded | Required host/version and entitlement not confirmed; no scene-edit trial. | [archive L39](history/experiment-queue-through-2026-11-26.md) |
@@ -269,9 +269,9 @@ Five bounded reserve proposals from the separate owner-selected review;not resum
 |---|---|---|---|---|
 | DEFT-REFERENCE-CONTRACT-01 | reserve | not_recorded | One existing brief/reference→adapted constraints;15min,no render/newstate. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
 | DEFT-DOMAIN-MODEL-01 | reserve | not_recorded | Synthetic terminology→proposed glossary/five edge cases;15min,no schema migration. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
-| INKWORKS-MECHANISM-01 | reserve | not_recorded | One original3part6–8sengineering-drawing mechanism;verify bundledkit/browser route,20min,no newmodels/purchases. Not installed or activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
+| INKWORKS-MECHANISM-01 | closed | accepted_scoped | Owner adopted engineering-drawing video route with caveat:mesh transforms repeat,but full-page pixel identity did not pass. Native Chrome8s/selected controls tested;WebKit/alpha/fullsmoke unqualified. Optional retests not activated. | [trial](experiments/inkworks-mechanism-2026-11-29.md) |
 | DIMENSIONAL-DRAWING-MOTION-01 | reserve | not_recorded | One original schematic→6–8sline/layer animation;verify headlessadapter/templates first,20min,no upgrades. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
-| STOPMOTION-BEAT-01 | reserve | not_recorded | One8scard/existingtrack steppedbeat comparison;verify installedRemotionAPI first,20min,no upgrades. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
+| STOPMOTION-BEAT-01 | closed | accepted_scoped | Both corrected8s variants accepted;B perceived as more natural in this cassette scene. Retain smooth/posegrid as scoped options,not universalranking. Nativehelpers/wholebars and formaladmission/music-sync/per-armtiming gaps unchanged;no rerenderqueued. | [case](experiments/stopmotion-beat-2026-11-29.md) |
 
 ## Owner-selected link intake —28November2026
 
@@ -284,3 +284,17 @@ Existing generalqueue;five boundedfamilies,tworeserve/threeblocked. No immediate
 | KREA-MOTION-01 | blocked | not_recorded | Confirm actualaccount/freeallowance/exactoperation/export/rights first;then conditionalone6–8soriginalgraphic+oneboundedrevision,20min,no purchase. Not MotionTransfer. | [intake](research/krea-meshy-process-3d-hymt3-2026-11-28.md) |
 | PID-TO-KG-01 | blocked | not_recorded | Selectagentroute anddependencies;one digitalPDFsheet,5items/2relations/oneinstrumentcross-check. NativeClaudeaccess/requirements absent orunchecked;noautoinstall/OCRweights. | [intake](research/krea-meshy-process-3d-hymt3-2026-11-28.md) |
 | HY-MT3-LOCAL-01 | blocked | not_recorded | Hy-MT3weights absent;choose1.8B andauthoriseddownload/runtimefirst,then4shorttranslation/formatfixtures vsinstalledbaselines.7Bconditional;30Breferenceonly,noautodownload. | [intake](research/krea-meshy-process-3d-hymt3-2026-11-28.md) |
+
+## Owner-selected local-film follow-up —29November2026
+
+| Trial | Lifecycle | Outcome | Bounded scope / next condition | Evidence |
+| --- | --- | --- | --- | --- |
+| ZERO-CENSUS-LOCAL-01 | reserve | partial | Original128sstudy returned for narrative/sound revision;working scanner/panels/drone/door retained. New131.5sTrailerII candidate:shortASCII(ownerpositive,3slimit),42GIF activityaudit,sharedvisor,event-driven sound,one included-credit Flow shot. Owneracceptedrevisedfullfilm;50sportrait/packageprepared. EarlierAB/8samplelimitsremain;no publicationclaim. | [case](experiments/zero-census-local-first-2026-11-29.md) |
+
+## Owner-selected game/motion intake —29November2026
+
+One new reserve family;Remotion skills and Motion Canvas extend the existing VIDEO-SKILL-DISCOVERY-01 and MOTION-COMPONENT-01 rows. dooom is reference-only because its required hosts/platform are absent. No immediate execution,paid request,new model or global skill/MCP install.
+
+| Trial | Lifecycle | Result | Bounded scope / conditions | Source |
+|---|---|---|---|---|
+| OPENGAME-LOCAL-01 | reserve | not_recorded | Pinned offline-template/Studio preflight15min,then one play/remix/reopen/capture check15min. Existing external Node26.11.1+GitLFS;no provider keys/new models. Check asset size/licence and native route;no global MCP/agent registration. Stop at paid/download/setup blocker. | [intake](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md) |

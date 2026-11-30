@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -229,7 +229,7 @@
       "review_basis": "Retained AssBench production/trial evidence plus previous scoped evidence;no fresh upstream audit.",
       "upstream_revision": null,
       "disposition": "supported_scoped",
-      "scope_and_findings": "Assembly, encoded audio mixing/QA and frame extraction used; permissions and build licences differ from media rights. Ordinary-track MUSIC-CUE A/B executed:identical audio,controlled cut frames;owner accepted both,with stronger music-picture connection in B. No change to editable-montage rank. Pink-wig robot shared vertical edit/colour/replay/mix/package conducted;owner review pending. Existing editable-montage ranking unchanged. AssBench dual-voice review and12s reaction timing A/B executed;owner listening/creative/timing preference pending. Existing decision-profile ranks retained at their accepted scopes. Registered three-contour lighthouse A/B executed with Pillow/FFmpeg;contact repair,full decode and source reopen retained. Owner rejected the lighthouse line-boil treatment for unnatural rigid-body vibration and preferred clean A;technical checks remain separate. Editorial-graphics provider ranks unchanged. Unitree23s shared vertical comedy:owner supplied Shorts/TikTok publication links28November2026;separate quality appraisal not reported. Manual-portrait ranking unchanged.",
+      "scope_and_findings": "Assembly, encoded audio mixing/QA and frame extraction used; permissions and build licences differ from media rights. Ordinary-track MUSIC-CUE A/B executed:identical audio,controlled cut frames;owner accepted both,with stronger music-picture connection in B. No change to editable-montage rank. Pink-wig robot shared vertical edit/colour/replay/mix/package conducted;owner review pending. Existing editable-montage ranking unchanged. AssBench dual-voice review and12s reaction timing A/B executed;owner listening/creative/timing preference pending. Existing decision-profile ranks retained at their accepted scopes. Registered three-contour lighthouse A/B executed with Pillow/FFmpeg;contact repair,full decode and source reopen retained. Owner rejected the lighthouse line-boil treatment for unnatural rigid-body vibration and preferred clean A;technical checks remain separate. Editorial-graphics provider ranks unchanged. Unitree23s shared vertical comedy:owner supplied Shorts/TikTok publication links28November2026;separate quality appraisal not reported. Manual-portrait ranking unchanged. 29Nov:local-first128sZeroCensusstudy/12sAB withnativeGIF,authored3D andlegacycontinuity;maskfailureexcluded,8vs64samplecheck retained. Technicalpassed;ownercreative/listeningpending;no actingqualification orglobalranking.",
       "licence_note": "build-dependent LGPL/GPL",
       "next_trial_or_retest_condition": "Test only a new codec/filter/handoff requirement.",
       "evidence": [
@@ -239,7 +239,8 @@
         "docs/productions/assbench-review.md",
         "docs/experiments/assbench-reaction-cues-2026-11-27.md",
         "docs/experiments/line-boil-lighthouse-2026-11-27.md",
-        "docs/productions/unitree-avatar-bear-short.md"
+        "docs/productions/unitree-avatar-bear-short.md",
+        "docs/experiments/zero-census-local-first-2026-11-29.md"
       ],
       "followup_reviews": [
         {
@@ -271,6 +272,12 @@
           "kind": "bruno_simon_source_led_review",
           "evidence": "docs/productions/bruno-simon-portfolio-review.md",
           "outcome": "98-second landscape review prepared with existing local stack. Real 1× driving, English comments and quiet stock music. Technical checks passed; owner creative/listening/cover decision pending. No site/tool assessment. Existing ranks reviewed and unchanged."
+        },
+        {
+          "date": "2026-11-29",
+          "kind": "owner_correction_and_trailer_II_revision",
+          "evidence": "docs/experiments/zero-census-local-first-2026-11-29.md",
+          "outcome": "Baselinefullfilmreturned;scanner/panels/gun/drone/doorliked.Genericrain andweakGIFholdsfailed. ASCIIpositivebutstaticwoman,3sfilmuse.Revised131.5slandscapefilmwithsharedvisor,eventfoley andoneincluded-creditFlowshotpassedtechnicalchecksandwasacceptedbyowner29Nov.Portraitownerreviewnotreported.No globalrankingchange."
         }
       ]
     },
@@ -430,6 +437,16 @@
           "kind": "bounded_character_action_trial",
           "evidence": "docs/research/gamedev-agent-skills.md",
           "outcome": "Actual CC0 skinned dog glTF/12clips; authored local blend/head/contact cue and10s deterministic capture. Owner requested faster pacing;8s scene-retimed revision passes192frame/full-decode/audio/seek checks. New revision owner review and multi-shot continuity pending; not video-guided reconstruction or final export."
+        },
+        {
+          "date": "2026-11-29",
+          "kind": "owner_adopted_scoped_native_kit",
+          "component": "Inkworks",
+          "upstream_revision": "8769b7d4191088a94448294d7bd28ae84d34906c",
+          "evidence": "docs/experiments/inkworks-mechanism-2026-11-29.md",
+          "outcome": "Additional engineering-drawing mechanism/product-explainer video route. Actual geometry repeats at angle;full-page pixel identity failed and remains unqualified. Owner liked8svideo and accepted that caveat.",
+          "licence_note": "MITupstream/vendored runtime;original testgeometry;system font fallback;no global install or paid calls.",
+          "next_trial_or_retest_condition": "Reuse tested native Chrome30fpsscope. Pixel-exact UIreplay,WebKit60fps,alpha/fullsmoke or new physical claims need separately selected tests;no automatic retries."
         }
       ]
     },
@@ -597,12 +614,13 @@
       "review_basis": "backfilled retained router profile; no fresh upstream/runtime audit",
       "upstream_revision": null,
       "disposition": "retained_profile",
-      "scope_and_findings": "Explicit Chromium and 120s load allowance used for full film; cold default browser failed twice, later still passed. 3D/captions/extra transition packages are documented, not locally tested. Dev audit repair retained separately.",
+      "scope_and_findings": "Explicit Chromium and 120s load allowance used for full film; cold default browser failed twice, later still passed. 3D/captions/extra transition packages are documented, not locally tested. Dev audit repair retained separately. 29Nov:bounded8soriginalcassette continuous/posegrid nativeA/B in existing4.0.535. Decode/audio/held-frame checks pass after headingcollisionfix. No fullupstreamskill or provider promotion. Owner subsequently accepts both corrected variants,B feels more natural in this scene only. Musicalsync not separately rated;no general ranking or promotion.",
       "licence_note": "Remotion Free/Company licence; individual/small-team eligibility and paid features need separate checking",
       "next_trial_or_retest_condition": "Inspect the existing profile and evidence first; test only the specific changed or missing requirement.",
       "evidence": [
         "skills/video-production-router/references/tools.json",
-        "docs/research/remotion-conditional-licence-2026-10-28.md"
+        "docs/research/remotion-conditional-licence-2026-10-28.md",
+        "docs/experiments/stopmotion-beat-2026-11-29.md"
       ]
     },
     {
@@ -1147,13 +1165,14 @@
       "review_basis": "Primary-source documentation and licence review only; no installation, model download, voice upload, generation or paid call",
       "upstream_revision": "2858241a2b1fa67e173d4af6b3ff4f7fbd5a9ec2",
       "disposition": "partial",
-      "scope_and_findings": "Internal original480x27012fps Cycles CPU saved-scene fixture passed repeat/range/light/camera/PCM checks on one build/Mac. Draft versioned passports prepared, no real hero/set approved. Owner review and real-production continuity pending; reference custom application remains untested.",
+      "scope_and_findings": "Internal original480x27012fps Cycles CPU saved-scene fixture passed repeat/range/light/camera/PCM checks on one build/Mac. Draft versioned passports prepared, no real hero/set approved. Owner review and real-production continuity pending; reference custom application remains untested. 29Nov:local-first128sZeroCensusstudy/12sAB withnativeGIF,authored3D andlegacycontinuity;maskfailureexcluded,8vs64samplecheck retained. Technicalpassed;ownercreative/listeningpending;no actingqualification orglobalranking.",
       "licence_note": "GPLv3 application with file-specific notices; models, fonts and media separately cleared.",
       "next_trial_or_retest_condition": "Review retained A/B evidence, then test one owner-approved recurring asset and bounded production correction with adjacent context. No arbitrary rig/physics/face/GPU/cross-build qualification; no automatic unchanged rerun.",
       "evidence": [
         "docs/research-review-2026-10-21.md",
         "docs/experiments/blender-shot-replay.md",
-        "docs/research/tool-intake-2026-11-11.md"
+        "docs/research/tool-intake-2026-11-11.md",
+        "docs/experiments/zero-census-local-first-2026-11-29.md"
       ],
       "followup_reviews": [
         {
@@ -1193,6 +1212,12 @@
           "kind": "owner_creative_review",
           "evidence": "docs/experiments/exploded-view-module-2026-11-28.md",
           "outcome": "Both compact/spatial exploded-view treatments accepted;compact A preferred for this module only. No universal ranking or rejection of spatial B;reason not recorded. Existing technical,preview quality and cap limitations unchanged. Editorial graphics ranking reviewed and unchanged;no new render or genericprovider qualification."
+        },
+        {
+          "date": "2026-11-29",
+          "kind": "owner_correction_and_trailer_II_revision",
+          "evidence": "docs/experiments/zero-census-local-first-2026-11-29.md",
+          "outcome": "Baselinefullfilmreturned;scanner/panels/gun/drone/doorliked.Genericrain andweakGIFholdsfailed. ASCIIpositivebutstaticwoman,3sfilmuse.Revised131.5slandscapefilmwithsharedvisor,eventfoley andoneincluded-creditFlowshotpassedtechnicalchecksandwasacceptedbyowner29Nov.Portraitownerreviewnotreported.No globalrankingchange."
         }
       ]
     },

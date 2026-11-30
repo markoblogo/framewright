@@ -2021,6 +2021,95 @@
           "search_terms": [],
           "granularity": "retained_scope_summary",
           "scope_note": "Not evidence for any specific feature/experiment. Consult original feature experiment IDs and case sources;no per-experiment application assessment was extracted."
+        },
+        {
+          "id": "remotion--stopmotion-beat-cassette",
+          "tasks": [
+            "video",
+            "graphics"
+          ],
+          "inputs": [
+            "composition",
+            "audio"
+          ],
+          "styles": [
+            "stepped-motion"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "eighth-note-pose-grid",
+            "global-frame-clock"
+          ],
+          "version": "4.0.535;original local pose-clock adaptation;upstreamskillpin4.0.532 notinstalled",
+          "scope": "Onecorrected8ssame-sceneA/B;notfullupstreamskill,bars,characteracting or gameplay treatment.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/stopmotion-beat-2026-11-29.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Correctedpath stays belowheading in inspected samples. Owner accepts both full treatments;no separate readability score.",
+              "source": "docs/experiments/stopmotion-beat-2026-11-29.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "retained_report",
+              "note": "Encoded240framecheck verifies deliberateholds. Owner accepts both variants and perceives B as more natural for this scene;musicalsync not separately rated.",
+              "source": "docs/experiments/stopmotion-beat-2026-11-29.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "OriginalfixedSVG geometry;nogenerativeidentity/anatomy or randomvibration claim.",
+              "source": "docs/experiments/stopmotion-beat-2026-11-29.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Firstheadingcollision fixed;sampleinspection does not proveabsence of all perceptualdefects.",
+              "source": "docs/experiments/stopmotion-beat-2026-11-29.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sharedpath andsameaudio;globalclock canbesampled on fitted eighth-notegrid;30fps boundaryquantisation retained.",
+              "source": "docs/experiments/stopmotion-beat-2026-11-29.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Nativeexport/full decode/240frames/aspect/identicaldecodedA-Baudio;candidateoff-gridhold delta below0.15grey threshold."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Both corrected variants accepted;B perceived as more natural in this cassette scene. No universal preference or separate musical-sync judgement.",
+            "source": "docs/experiments/stopmotion-beat-2026-11-29.md"
+          },
+          "resources": {
+            "hardware": "ExistingMac/Node22/Chromium/localFFmpeg;externalstudio",
+            "formats": "A/B1280x72030fps8seach;16ssequential/8ssidebyside",
+            "timing": "Recordedpreparationwindow652s;earlierpreflight/per-armrenderunmeasured;20mincomplianceunknown",
+            "cost": "No paidcalls/downloads;labour/electricityunpriced"
+          },
+          "limitations": [
+            "Methodadaptationonly;upstreamhelpersnotinstalled/copied",
+            "Estimatedacousticpulse,notverifiedmusicaldownbeats",
+            "Musicalsync not separately rated;owner preference for B is scene-specific",
+            "Firstbrowser/layoutfailuresretained;no clean-machineproof"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "stop motion",
+            "pose grid",
+            "cassette",
+            "beat",
+            "STOPMOTION-BEAT-01"
+          ],
+          "granularity": "bounded_trial",
+          "scope_note": "One original matched8s scene;not the full upstream helper package or automatic admission."
         }
       ]
     },
@@ -2197,6 +2286,12 @@
           "examples": [
             {
               "path": "docs/productions/agent402-tabletop.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            },
+            {
+              "path": "docs/productions/nexwise-flying-robot-dog-short.md",
               "provenance": "operator_observation",
               "independent_visibility": "not_applicable",
               "metrics": "unknown"
@@ -2815,6 +2910,232 @@
             "sea driving"
           ],
           "granularity": "production_case"
+        },
+        {
+          "id": "kokoro--six-lecture-af-heart-batch",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [],
+          "styles": [
+            "real-code-teaching"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "section-based-course-production",
+            "source-pinned-captions",
+            "protected-lesson-reuse"
+          ],
+          "version": "retained local versions;see case receipts",
+          "evidence": "tested",
+          "scope": "Owner-accepted six-lecture40:32course; accepted Lesson3 unchanged; retained social promos plus49.1s course-page adaptation. Existing Udemy draft placement verified.",
+          "sources": [
+            "docs/productions/practical-ai-bug-fixing-course.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Local media/caption/lab checks plus sampled Udemy playback/seek on six lessons;6/6English captions and both student ZIPs match downloaded bytes. No full-course quality approval or public publication."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner29Nov accepted the complete course overall and authorised existing-draft placement. This is scoped creative acceptance,not an independent learner outcome or platform quality approval.",
+            "source": "docs/productions/practical-ai-bug-fixing-course.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64;external studio",
+            "formats": "1080plandscape/1080x1920portrait;H264/AAC;EnglishVTT/SRT",
+            "timing": "Per-section receipts retained;no general time-saving claim",
+            "cost": "No new subscription/model download;local compute and labour unpriced"
+          },
+          "limitations": [
+            "Operator reproduction,not independent learner testing.",
+            "No general ranking promotion or full-course Udemy approval."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Udemy",
+            "course",
+            "Python",
+            "Codex",
+            "teaching"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "kokoro--podcast-af-heart-questions",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [],
+          "version": "retainedONNXv1.0 /af_heart",
+          "scope": "Two brief English af_heart questions in the accepted 66s opening. Existing voice reused; owner accepted this opening with two voices and music on 29 November. This application does not qualify other episodes.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Actual retained files,decode/loudness/ASR and encoded-frame inspection at this bounded scope;see case."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the66sopening with two voices,music and ribbon motion29Nov;not full-episode or universal long-form approval.",
+            "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+          },
+          "resources": {
+            "hardware": "localMac;fresh device memory not measured",
+            "formats": "1280x720/24fps;48kHzstereoWAV;see case for raw source voices",
+            "timing": "Per-take and render observations retained;not a matchedbenchmark",
+            "cost": "Image usage/local compute/labour unpriced;no cloudvoice/video provider or new model download"
+          },
+          "limitations": [
+            "No full-episode voice/listening validation;no lip-sync;no publication or audience inference."
+          ],
+          "alternatives": [],
+          "search_terms": [],
+          "granularity": "application",
+          "scope_note": "Owner-accepted bounded opening; not a default-route promotion or approval of other productions."
+        },
+        {
+          "id": "kokoro--podcast-episode-questions",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [],
+          "version": "retainedONNXv1.0 /af_heart",
+          "scope": "Eight new af_heart questions plus two accepted opening questions in the full two-role episode. Owner accepted the complete revised Episode I with voices and music; this exact episode only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/beyond-the-render-episode-01.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Full media/decode/audio/caption/text checks at this exact episode version;see retained case."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner explicitly accepted the complete revised Episode I,two voices,music and bookends.This exact English episode only;no public audience result or universal long-form/default qualification.",
+            "source": "docs/productions/beyond-the-render-episode-01.md"
+          },
+          "resources": {
+            "hardware": "Existing16GBMac;nativebatch2;no new model",
+            "formats": "1280x720/24fps;48kHzstereo24-bitWAV,MP3,AAC,SRT",
+            "timing": "Per-batch observations,not a matched speed comparison",
+            "cost": "No new cloud generation/provider spend;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Owner acceptance covers this exact episode;public audience validation remains absent.",
+            "No avatar or lip-sync route was qualified."
+          ],
+          "alternatives": [],
+          "search_terms": [],
+          "granularity": "application",
+          "scope_note": "Owner-accepted full Episode I,including five new local own-voice bookend takes;native batch2and retained female questions.No new model or default promotion."
         }
       ]
     },
@@ -6437,6 +6758,282 @@
             "TikTok"
           ],
           "granularity": "specific_bounded_production"
+        },
+        {
+          "id": "ffmpeg--zero-census-local-first",
+          "tasks": [
+            "video",
+            "editing",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "image",
+            "audio",
+            "composition"
+          ],
+          "styles": [
+            "science-fiction",
+            "motion-comic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "multiplane-compositing",
+            "native-gif-source-timing",
+            "offscreen-radio-staging"
+          ],
+          "version": "FFmpeg8.0.1/Python3.14.5/Pillow12.0.0/NumPy2.4.1/VideoToolbox;authoredrecipes",
+          "scope": "Matched12sAB andoriginal128sstudy,then131.5sTrailerIIrevision usingnativeGIF,shortstableASCII,canonicalvisortransition,newradio/foley andoneincluded-creditFlowbridge;notnewlocalacting.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/zero-census-local-first-2026-11-29.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded37shotmidpoints/selectedfullsizelooks;central/topcriticaltext;operator samples,nopublic/audienceclaim.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Owner distinguishes meaningful native action from quiet GIF/rain overlays. ASCII fixed-glyph environment positive at 3s, not character acting. Revised 131.5s landscape film with adapted helmet lift and selected physical actions accepted; portrait owner review not reported.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Finalrecipe hasnofacial/handmeshwarp;automaticcharacter-maskfailedandexcluded. Sourceidentity/anatomyunknown.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Badmaskandflatflashfixed/excluded;sampledcrops/sourceflaws andlow-samplelimits remain.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Explicit 24fps ranges, authored local actions, sound-event map and byte-verified external used sources. Source-end failures stopped without freeze-padding; corrected ranges checked. Owner accepted the revised 131.5s landscape film; portrait owner review not reported.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Original128sand12sABchecks retained;new131.5s3156frame720pupscaledmasterfull-decode,exactsourcebounds,dialoguetiming andstandarddeliverypassed. Portrait1202frames1080x1920,captionbounds,ending andtwoformatcover/deliverycheckspassed."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owneracceptedrevised131.5slandscapefilm29Nov,afterreturningbaseline.ASCIIpositivebutstaticwoman,use3sinfullfilm. Portrait50.083seditorchecked;no separateownerreview. Earliermask/rain/GIFfailuresremainretained.",
+            "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+          },
+          "resources": {
+            "hardware": "OwnerMac,existingexternalstudio andinstalledtools;localhardwareencoder",
+            "formats": "Native960x54024fps;1280x720upscale;131.5sTrailerII/8sASCIIprobe/12sAB/12s3D;portraitnative720x1280→1080x1920/50.083s",
+            "timing": "Revisedpictureassembly49.88s;original3D712.59s;preparation/providerwait/active labournotfullymeasured",
+            "cost": "Baselineproviderusage0;revisiononeVeo3.1Litejob10includedcredits;no purchase/newmodels;localcomputeunpriced"
+          },
+          "limitations": [
+            "Internalreferenceart,publicationrights unresolved",
+            "Owneracceptedrevisedfullfilm;portraitownerreviewnotreported;baselinefullcutreturned",
+            "Notcontinuousphotorealisticacting/lipsync proof",
+            "ASCIIenvironmentmoves;womanstatic,limit3sinthisfilm",
+            "Oneincluded-creditFlowshotisnotgeneralproviderqualification"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZeroCensus",
+            "stillimage",
+            "motioncomic",
+            "localtrailer",
+            "GIF",
+            "parallax"
+          ],
+          "granularity": "bounded_trial",
+          "scope_note": "Components are measured for retainedcaseonly;no globalranking."
+        },
+        {
+          "id": "ffmpeg--six-lecture-course-batch",
+          "tasks": [
+            "editing",
+            "video",
+            "audio",
+            "screen-capture"
+          ],
+          "inputs": [
+            "video",
+            "audio"
+          ],
+          "styles": [
+            "real-code-teaching"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "section-based-course-production",
+            "source-pinned-captions",
+            "protected-lesson-reuse"
+          ],
+          "version": "retained local versions;see case receipts",
+          "evidence": "tested",
+          "scope": "Owner-accepted six-lecture40:32course; accepted Lesson3 unchanged; retained social promos plus49.1s course-page adaptation. Existing Udemy draft placement verified.",
+          "sources": [
+            "docs/productions/practical-ai-bug-fixing-course.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled encoded code/terminal and top headers checked.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Real15fps capture with recorded explanation holds;30fps delivery.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No generative drawing assessment.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Decode and sampled frames pass;terminal framing and stale buffer corrected.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Pinned per-section audio/capture/timeline and targeted corrections.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Local media/caption/lab checks plus sampled Udemy playback/seek on six lessons;6/6English captions and both student ZIPs match downloaded bytes. No full-course quality approval or public publication."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner29Nov accepted the complete course overall and authorised existing-draft placement. This is scoped creative acceptance,not an independent learner outcome or platform quality approval.",
+            "source": "docs/productions/practical-ai-bug-fixing-course.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64;external studio",
+            "formats": "1080plandscape/1080x1920portrait;H264/AAC;EnglishVTT/SRT",
+            "timing": "Per-section receipts retained;no general time-saving claim",
+            "cost": "No new subscription/model download;local compute and labour unpriced"
+          },
+          "limitations": [
+            "Operator reproduction,not independent learner testing.",
+            "No general ranking promotion or full-course Udemy approval."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Udemy",
+            "course",
+            "Python",
+            "Codex",
+            "teaching"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "ffmpeg--nexwise-flying-dog-short",
+          "tasks": [
+            "video",
+            "editing",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "audio"
+          ],
+          "styles": [
+            "real-footage-tech-comedy"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "manual-reframing",
+            "wide-context-insert",
+            "editorial-foley",
+            "shared-vertical-master"
+          ],
+          "version": "FFmpeg8.0.1/Pillow;existing numpy/soundfile audio adapter",
+          "evidence": "tested",
+          "scope": "One24s shared portrait NEXWISE robot-dog/drone source recut;wide panels preserve rotor span,sky details enlarge real footage. Owner supplied two publication URLs29November2026;separate appraisal unrecorded.",
+          "sources": [
+            "docs/productions/nexwise-flying-robot-dog-short.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Upper/central story labels and270x480cover inspected.",
+              "source": "docs/productions/nexwise-flying-robot-dog-short.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Real source movement;manual context/detail cuts. No generated robot animation.",
+              "source": "docs/productions/nexwise-flying-robot-dog-short.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Not assessed:source footage,not drawing generation.",
+              "source": "docs/productions/nexwise-flying-robot-dog-short.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Full decode and sampled framing pass;original audio excluded.",
+              "source": "docs/productions/nexwise-flying-robot-dog-short.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Pinned source intervals,crops,shot frame counts,voice/mix scripts and source-frame cover.",
+              "source": "docs/productions/nexwise-flying-robot-dog-short.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "720frames1080x1920/30;full decode,10encoded layout samples,phone cover,6s local commentary,normalised new mix and shared delivery proof."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied YouTube Shorts/TikTok publication links;no separate creative/listening appraisal or audience validation recorded.",
+            "source": "docs/productions/nexwise-flying-robot-dog-short.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64,existing local stack",
+            "formats": "1080x1920 H26430fps/AAC48k stereo",
+            "timing": "Not measured as a controlled benchmark",
+            "cost": "No paid calls,new models or installs;local compute/effort unpriced"
+          },
+          "limitations": [
+            "Separate owner creative/listening appraisal not recorded;publication is owner-reported.",
+            "Source rights not independently cleared;editorial package prepared from owner input.",
+            "No automatic object tracking or broad voice-quality benchmark."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "NEXWISE",
+            "flying robot dog",
+            "drone",
+            "robot comedy",
+            "Shorts",
+            "portrait"
+          ],
+          "granularity": "production_case"
         }
       ]
     },
@@ -6746,6 +7343,200 @@
             "сопровождение кода"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "id": "three-scene--practical-ai-bug-fixing-promo-v2",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "video",
+            "audio"
+          ],
+          "styles": [
+            "procedural-3d",
+            "course-promo"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "evidence-object-story",
+            "genuine-course-inserts",
+            "independent-aspect-layout",
+            "action-linked-audio"
+          ],
+          "version": "Three.js0.187.0MIT;installed Chrome/Playwright;FFmpeg8.0.1",
+          "scope": "Same55.63slandscape/33.40sportrait course-promo case,revisedv3with screen-facing readable object labels and recentered3Dgeometry;exact v2AAC/footage timing preserved. Owner accepted corrected v3pair/package29November2026;publication held.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/practical-ai-bug-fixing-course.md"
+          ],
+          "examples": [
+            {
+              "path": "docs/productions/practical-ai-bug-fixing-course.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Owner returned v2tiny/oblique surface labels despite prior operator samples. V3uses large front-facing object-anchored text and centered diagrams;15fpswhole-timeline audit found no bounds/overlap issues;encoded reduced samples inspected.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Rotating patch,missing-task exit,packet through gates,toolkit assembly;real native course clips. Encoded phase samples inspected;not a full human motion/listening review.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Deterministic authored geometry;no generated anatomy or identity.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Full decode and scene JavaScript checks pass. Initial range/seek and portrait placement failures corrected before full capture.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Separate aspect stage framing and object-anchored label projection;AACidentity hashes and original footage intervals preserved;v2baseline retained.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Both H264/AAC30fps outputs decode;−16.27/−16.39LUFS;−1.47/−1.48dBTP;standard delivery baseline reused."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted corrected v3pair/package29November2026,after returning v2surface-label readability. Acceptance is scoped to this course promo;no conversion or general-renderer ranking claim.",
+            "source": "docs/productions/practical-ai-bug-fixing-course.md"
+          },
+          "resources": {
+            "hardware": "existing macOS local stack",
+            "formats": "1920x1080 and1080x1920 H26430fps/AAC48k stereo",
+            "timing": "Not a controlled render-speed benchmark",
+            "cost": "No paid requests,new models or subscriptions;local compute/effort unpriced"
+          },
+          "limitations": [
+            "Owner acceptance covers this v3package;promotional performance and generalisation unmeasured.",
+            "Promotional effect/conversion unmeasured.",
+            "Course approval/public enrollment pending;no social upload."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Udemy",
+            "course promo",
+            "Codex",
+            "3D",
+            "evidence",
+            "music"
+          ],
+          "granularity": "production_case"
+        },
+        {
+          "id": "three-scene--inkworks-native-yoke",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "engineering-drawing",
+            "ink-outline"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-kit-mechanism",
+            "single-driver-kinematics",
+            "hidden-line-guide",
+            "virtual-clock-capture"
+          ],
+          "version": "Inkworks8769b7d4MIT;vendoredThree.js;existingChrome/Playwright;FFmpeg8.0.1",
+          "scope": "Original3moving-part8s1280x720native Inkworks mechanism/Chrome probe. Selected controls/mesh checks pass;full-page pixel replay differs;owner adopted scoped video use with caveat29November2026.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/inkworks-mechanism-2026-11-29.md"
+          ],
+          "examples": [
+            {
+              "path": "docs/experiments/inkworks-mechanism-2026-11-29.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native figure callouts enlarged for landscape video;encoded640x360samples and native3layouts inspected.",
+              "source": "docs/experiments/inkworks-mechanism-2026-11-29.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Single crank angle drives three moving assemblies;no global vibration or random camera;quarter-cycle samples inspected.",
+              "source": "docs/experiments/inkworks-mechanism-2026-11-29.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native deterministic geometry;mesh transforms repeat at returned angle,but full-page pixel hashes differ.",
+              "source": "docs/experiments/inkworks-mechanism-2026-11-29.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Strict decode passed;selected controls pass,no pageerrors in3layouts;not entire upstream smoke.",
+              "source": "docs/experiments/inkworks-mechanism-2026-11-29.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Original module,exact source pin and frame clock retained;pixel-identical fullUIreplay explicitly failed.",
+              "source": "docs/experiments/inkworks-mechanism-2026-11-29.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "8s240frameH264noaudio;selected native Chrome controls/actual mesh geometry;UIpixel replay separately failed."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner liked video and explicitly adopted Inkworks29November2026for engineering-drawing video inserts,with full-page pixel-repeat caveat. No primary-route replacement or broad feature approval.",
+            "source": "docs/experiments/inkworks-mechanism-2026-11-29.md"
+          },
+          "resources": {
+            "hardware": "existing macOSChrome/local stack",
+            "formats": "1280x720/30H264silent",
+            "timing": "Whole task bounded25minutes;not render benchmark",
+            "cost": "0provider calls,no models;small pinned source archive only;local effort/compute unpriced"
+          },
+          "limitations": [
+            "Full-page pixel-identical replay did not pass.",
+            "WebKit60fps/fullsmoke/alpha export not tested.",
+            "Ideal teaching geometry,not force/friction simulation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Inkworks",
+            "engineering drawing",
+            "Scotch yoke",
+            "mechanism",
+            "ink outline"
+          ],
+          "granularity": "executed_case"
         }
       ]
     },
@@ -8146,7 +8937,94 @@
         "transcription"
       ],
       "rights_class": "conditional",
-      "licence_note_sha256": "1d02547887531ccd983b9a016462d81ba027023c7c764080149868bdf07772bd"
+      "licence_note_sha256": "1d02547887531ccd983b9a016462d81ba027023c7c764080149868bdf07772bd",
+      "applications": [
+        {
+          "id": "whisper--six-lecture-caption-batch",
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [
+            "real-code-teaching"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "section-based-course-production",
+            "source-pinned-captions",
+            "protected-lesson-reuse"
+          ],
+          "version": "retained local versions;see case receipts",
+          "evidence": "tested",
+          "scope": "Owner-accepted six-lecture40:32course; accepted Lesson3 unchanged; retained social promos plus49.1s course-page adaptation. Existing Udemy draft placement verified.",
+          "sources": [
+            "docs/productions/practical-ai-bug-fixing-course.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Local synthesis/word-anchor timing and source pins checked;not a visual or human listening rating.",
+              "source": "docs/productions/practical-ai-bug-fixing-course.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Local media/caption/lab checks plus sampled Udemy playback/seek on six lessons;6/6English captions and both student ZIPs match downloaded bytes. No full-course quality approval or public publication."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner29Nov accepted the complete course overall and authorised existing-draft placement. This is scoped creative acceptance,not an independent learner outcome or platform quality approval.",
+            "source": "docs/productions/practical-ai-bug-fixing-course.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64;external studio",
+            "formats": "1080plandscape/1080x1920portrait;H264/AAC;EnglishVTT/SRT",
+            "timing": "Per-section receipts retained;no general time-saving claim",
+            "cost": "No new subscription/model download;local compute and labour unpriced"
+          },
+          "limitations": [
+            "Operator reproduction,not independent learner testing.",
+            "No general ranking promotion or full-course Udemy approval."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Udemy",
+            "course",
+            "Python",
+            "Codex",
+            "teaching"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
     },
     "diffusers-sdxl": {
       "tasks": [
@@ -8690,6 +9568,173 @@
             "устройство прибора"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--zero-census-archive-corridor",
+          "tasks": [
+            "3d",
+            "video",
+            "graphics"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "science-fiction",
+            "motion-comic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "procedural-3d",
+            "camera-follow",
+            "sample-count-preview-comparison"
+          ],
+          "version": "4.5.15LTS5afeabba6097;EeveeNext64samples;8samplepreviewbranch",
+          "scope": "Original12sEevee corridor/drone/door plusbounded24frame8vs64samplescheck;notcharacteranimation.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/zero-census-local-first-2026-11-29.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "ThreeDcorridor/drone/door silhouette andselectednativeframes inspected;noinformationalchart orcaption inthiscomponent.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Authoredcontinuouscamera/droneflight,slidingdoor andfieldfragments over288nativeframes;notactingorphysicsgeneralisation.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Originalsimplemesh/topology/parenting retained. Nohumanface/anatomy orAIidentity test.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Initialengineenum corrected for4.5;8samplepair hasmoregrain. Simplifiedgeometry/lighting remainsvisible;notphotorealismqualification.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Savedscene andscript,keyframedtransforms andlighting;matched24frame8vs64sample settings. No newdownload.",
+              "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "288native960x54024fpsEeveeNextframes encodedas12sclip;matched24frame8vs64samplescomparison. Full128sassemblyandABbelongtotheFFmpegapplication."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Ownerlikeddroneflight andclosingdoor/sparks inreturnedcut;reuseofthiscomponentauthorised. Doesnotapprovethewholefilm,newmodelversion orarbitrary3Dacting.",
+            "source": "docs/experiments/zero-census-local-first-2026-11-29.md"
+          },
+          "resources": {
+            "hardware": "OwnerMac,existingexternalstudio andinstalledtools;localhardwareencoder",
+            "formats": "Native960x54024fps;delivery1280x720upscale;128sfilm/12sAB/12s3D",
+            "timing": "Pictureassembly47.58s;3Dsource712.59s;manualpreparation/researchnotfullymeasured",
+            "cost": "Newproviderfees0/newmodels0;localcompute/labourunpriced"
+          },
+          "limitations": [
+            "Internalreferenceart,publicationrights unresolved",
+            "Owner accepted drone flight and closing door/sparks as components; no general creative/listening qualification.",
+            "Notcontinuousphotorealisticacting/lipsync proof",
+            "Automaticcharacter-maskrejected;noimplicitfallbackadoption"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZeroCensus",
+            "stillimage",
+            "motioncomic",
+            "localtrailer",
+            "GIF",
+            "parallax"
+          ],
+          "granularity": "bounded_trial",
+          "scope_note": "Components are measured for retainedcaseonly;no globalranking."
+        },
+        {
+          "id": "blender--podcast-silver-unfold",
+          "tasks": [
+            "3d",
+            "video",
+            "graphics"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [],
+          "version": "Blender4.5.15Eevee /1280x720 /24fps",
+          "evidence": "tested",
+          "scope": "3.583s rolling-tip silver ribbon with baked shape keys over a fixed title plate. Actual mesh motion; owner accepted its motion in the 66s opening on 29 November. No general animation qualification.",
+          "sources": [
+            "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Actual retained files,decode/loudness/ASR and encoded-frame inspection at this bounded scope;see case."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the66sopening with two voices,music and ribbon motion29Nov;not full-episode or universal long-form approval.",
+            "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+          },
+          "resources": {
+            "hardware": "localMac;fresh device memory not measured",
+            "formats": "1280x720/24fps;48kHzstereoWAV;see case for raw source voices",
+            "timing": "Per-take and render observations retained;not a matchedbenchmark",
+            "cost": "Image usage/local compute/labour unpriced;no cloudvoice/video provider or new model download"
+          },
+          "limitations": [
+            "No full-episode voice/listening validation;no lip-sync;no publication or audience inference."
+          ],
+          "alternatives": [],
+          "search_terms": [],
+          "granularity": "application",
+          "scope_note": "Owner-accepted bounded opening; not a default-route promotion or approval of other productions."
         }
       ]
     },
@@ -9166,6 +10211,155 @@
           "search_terms": [],
           "granularity": "retained_scope_summary",
           "scope_note": "Not evidence for any specific feature/experiment. Consult original feature experiment IDs and case sources;no per-experiment application assessment was extracted."
+        },
+        {
+          "id": "qwen3-tts--own-voice-podcast-opening",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text",
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [],
+          "version": "MLXBase0.6Bbf16 snapshot1eccf1cb2519b5a4e8a95b5f0544f3303568164f",
+          "scope": "Six private-reference English narrator takes in a 66s opening with generated question voice and music. Offline ASR 1.0; owner accepted this opening on 29 November; this application is not long-form approval.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five distinct operator observations in the case;no extracted global quality rating.",
+              "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Actual retained files,decode/loudness/ASR and encoded-frame inspection at this bounded scope;see case."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the66sopening with two voices,music and ribbon motion29Nov;not full-episode or universal long-form approval.",
+            "source": "docs/experiments/beyond-the-render-opening-2026-11-29.md"
+          },
+          "resources": {
+            "hardware": "localMac;fresh device memory not measured",
+            "formats": "1280x720/24fps;48kHzstereoWAV;see case for raw source voices",
+            "timing": "Per-take and render observations retained;not a matchedbenchmark",
+            "cost": "Image usage/local compute/labour unpriced;no cloudvoice/video provider or new model download"
+          },
+          "limitations": [
+            "No full-episode voice/listening validation;no lip-sync;no publication or audience inference."
+          ],
+          "alternatives": [],
+          "search_terms": [],
+          "granularity": "application",
+          "scope_note": "Owner-accepted bounded opening; not a default-route promotion or approval of other productions."
+        },
+        {
+          "id": "qwen3-tts--own-voice-podcast-episode",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text",
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [],
+          "version": "MLXBase0.6Bbf16 snapshot1eccf1cb2519b5a4e8a95b5f0544f3303568164f",
+          "scope": "32 body takes plus one short closing retake extend the accepted opening. Owner accepted the complete revised Episode I; continuous speech check and isolated closing-word check retained. This exact episode only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/beyond-the-render-episode-01.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "source": "docs/productions/beyond-the-render-episode-01.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Full media/decode/audio/caption/text checks at this exact episode version;see retained case."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner explicitly accepted the complete revised Episode I,two voices,music and bookends.This exact English episode only;no public audience result or universal long-form/default qualification.",
+            "source": "docs/productions/beyond-the-render-episode-01.md"
+          },
+          "resources": {
+            "hardware": "Existing16GBMac;nativebatch2;no new model",
+            "formats": "1280x720/24fps;48kHzstereo24-bitWAV,MP3,AAC,SRT",
+            "timing": "Per-batch observations,not a matched speed comparison",
+            "cost": "No new cloud generation/provider spend;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Owner acceptance covers this exact episode;public audience validation remains absent.",
+            "No avatar or lip-sync route was qualified."
+          ],
+          "alternatives": [],
+          "search_terms": [],
+          "granularity": "application",
+          "scope_note": "Owner-accepted full Episode I,including five new local own-voice bookend takes;native batch2and retained female questions.No new model or default promotion."
         }
       ]
     },

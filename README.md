@@ -8,7 +8,7 @@
 **Research-driven filmmaking. Every production adds to the method.**
 
 Framewright is an independent creative studio and production lab by
-[Anton Biletskiy-Volokh](https://abvx.xyz). I create films, explainers, compact educational courses and visual
+[Anton Biletskiy-Volokh](https://abvx.xyz). I create films, explainers, audio-first shows, compact educational courses and visual
 experiments while investigating how **AI tools, visual styles and production
 techniques work together**.
 
@@ -34,6 +34,7 @@ limits are linked to actual cases below.
   human review.
 - Production cases showing how footage, generation, 3D, animation and sound
   combine into finished work.
+- Audio-first shows: scripted voices, sound design, moving-picture companions and clear distribution status.
 - Compact educational-course production: real demonstrations, narration,
   captions, runnable exercises and publication packages.
 - Agent skills, reusable recipes and checks for planning, continuing and
@@ -54,6 +55,7 @@ studio administration.
 | [The Last Seed](https://youtu.be/ZQTORLBw9Zs) | An original Blender short refined through precise contact, mechanism, rain and sound corrections. [Worked case](docs/experiments/last-seed-recovery.md). |
 | [Night Shift: After the Final](https://youtu.be/Gxn_w0Bvdlk) | A five-case PlayMCP game and two walkthroughs, refined through character, anatomy, interface and sound corrections. [Game, production case and limits](docs/productions/night-shift-after-the-final.md). |
 | [ZERO CENSUS](https://youtu.be/tdlC5eSYSdE) | A reference-led, multi-model sci-fi trailer combining generated shots, anime, local sound and animated titles. [Making-of, actual costs and limitations](docs/productions/zero-census-making-of.md). |
+| [Beyond the Render](https://youtu.be/20s-xWA4tag) | A weekly studio journal with two disclosed synthetic voices, own music and reused work excerpts. [Episode I case](docs/productions/beyond-the-render-episode-01.md); [podcast](https://www.youtube.com/playlist?list=PLMc5wRzHK1OU). |
 | [Practical AI Bug Fixing](docs/productions/practical-ai-bug-fixing-course.md) | A complete six-lesson, 40:32 course with a real Codex demonstration, English captions, runnable Python exercises and a separate transfer task. The package is prepared and draft playback checked;Udemy approval/public availability remain pending. |
 
 Publication links are owner-reported; individual case records distinguish

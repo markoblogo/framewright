@@ -913,6 +913,82 @@
         "sites_version": 10
       },
       "source_sha256_basis": "Historical drafting references recorded28November2026;not hashes of the current checkout. Later public sanitisation/maintenance does not revise the article or those historical source claims."
+    },
+    {
+      "id": "studio-notes-09",
+      "date": "2026-11-30",
+      "edition": "special",
+      "post": "docs/editorial/2026-11-30-framewright-studio-notes-09.md",
+      "sources": "docs/editorial/2026-11-30-framewright-studio-notes-09-sources.json",
+      "sha256": "2f18b33aa95dd6ddf259af83570cc719737977cb2a598b9a2d0e1478d54d35d7",
+      "source_receipt_sha256": "9c2cbb9ac97b5f5d24c597ccb1c8278a5500adb991ec69fc23c9b63587536bbc",
+      "state": "published_owner_report",
+      "blog_url": "https://abvx.xyz/writing/framewright-two-podcasts-beyond-the-render-run-signal",
+      "youtube_urls": [
+        "https://youtu.be/20s-xWA4tag",
+        "https://youtu.be/XYRVeefj6aM"
+      ],
+      "youtube_podcast_urls": [
+        "https://www.youtube.com/playlist?list=PLMc5wRzHK1OU",
+        "https://www.youtube.com/playlist?list=PLK_0t2yK8Db8"
+      ],
+      "covered_capabilities": [
+        "audio-first-production",
+        "synthetic-voice-role-disclosure",
+        "sound-led-storytelling",
+        "cross-format-reuse",
+        "podcast-distribution"
+      ],
+      "source_sha256": {
+        "docs/productions/beyond-the-render-episode-01.md": "8d629cb167ff91488a67b2e9eaa3cac095889ec00eff3505564e4ac0a822af69",
+        "docs/productions/run-signal-m01.md": "08d520968c96da1b938c576ae33f860539a08e8e281b650924a562fe6cb2010c",
+        "docs/productions/run-signal-m03.md": "2f6f07034e48f902bf1f27026f6b3ce49a4d9a0d04295ecc67198c482dc5d79b",
+        "docs/site.md": "f81aadbb4054b81747459fc44a20cb123e8950d2a172b28d540756bbc8a2fcba"
+      },
+      "cover": {
+        "file": "productions/studio-notes-09/two-podcasts-one-studio-cover.jpg",
+        "sha256": "e4f4b48e0a846a32cd285674fda55d8ee36587d84804ffa7b9a8ae3e2e03cc7a",
+        "bytes": 526328,
+        "width": 1920,
+        "height": 1080,
+        "format": "JPEG",
+        "headline": "TWO PODCASTS. ONE STUDIO.",
+        "series_issue_label": "FRAMEWRIGHT STUDIO NOTES09 · SPECIAL EDITION",
+        "alt": "A silver ribbon from Beyond the Render becomes a glowing green path into the ruined forest world of RUN//SIGNAL, beneath the headline Two Podcasts. One Studio.",
+        "tool": "built-in image_gen;local JPEG format/size export",
+        "text_accuracy_review": "pass",
+        "full_size_visual_review": "pass",
+        "owner_approval": "pending",
+        "resource_accounting": "Built-in generation;no paid API endpoint or new model download;entitlement usage/cash cost not measured."
+      },
+      "book_source": {
+        "status": "candidate_material",
+        "intended_reuse": [
+          "audio-first-production",
+          "publishing-existing-video-as-podcast",
+          "source-reuse",
+          "distribution-state-checks"
+        ],
+        "chapter_approval": "not_given",
+        "new_reader_reproductions": 0,
+        "gap_status_changes": [],
+        "readiness_change": "No readiness gate closed;existing editorial index covers this issue."
+      },
+      "source_sha256_basis": "Current drafting references30November2026;historical retained source hashes,not a promise of future unchanged files.",
+      "publication_observations": [
+        {
+          "at": "2026-11-30T00:15:53.750263+00:00",
+          "url": "https://abvx.xyz/writing/framewright-two-podcasts-beyond-the-render-run-signal",
+          "provenance": "owner_provided_url",
+          "public_http": 200,
+          "canonical_url": "https://abvx.xyz/writing/framewright-two-podcasts-beyond-the-render-run-signal",
+          "published_title": "Two Framewright Podcasts: Beyond the Render and RUN//SIGNAL",
+          "published_cover": "https://abvx.xyz/media/writing/runtime/b7be1f8854a66209093ebc89e7cc7eee0e9caf7e00b455cd7407257197deeb63.webp",
+          "published_html_sha256": "10c2ac18d8a0051e465253f8f8aab790d688c7c3cb30f8327df51d1f2c1834f7",
+          "prepared_text_equality": "NOT_VERIFIED",
+          "audience_results": "NOT_MEASURED"
+        }
+      ]
     }
   ],
   "automation": {
