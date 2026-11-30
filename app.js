@@ -41,13 +41,17 @@ $('#contact-form').onsubmit=e=>{e.preventDefault();const n=$('#name').value.trim
 
 // The podcast is independent of the work carousel; no iframe is created until a click.
 const podcastPlay=document.getElementById('podcast-play');
-if(podcastPlay)podcastPlay.addEventListener('click',event=>{
- if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
- event.preventDefault();
- const frame=document.createElement('iframe');
- frame.title='Beyond the Render Episode I — AI Filmmaking: Two Trailers, Two Workflows';
- frame.src='https://www.youtube-nocookie.com/embed/20s-xWA4tag?autoplay=1&rel=0&playsinline=1';
- frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
- frame.referrerPolicy='strict-origin-when-cross-origin';
- document.getElementById('podcast-player').replaceChildren(frame);frame.focus();
-});
+const podcastDialog=document.getElementById('podcast-dialog');
+if(podcastPlay&&podcastDialog){
+ podcastPlay.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();if(player?.pauseVideo)player.pauseVideo();
+  const frame=document.createElement('iframe');frame.title='Beyond the Render Episode I — AI Filmmaking: Two Trailers, Two Workflows';
+  frame.src='https://www.youtube-nocookie.com/embed/20s-xWA4tag?autoplay=1&rel=0&playsinline=1';
+  frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
+  document.getElementById('podcast-player').replaceChildren(frame);podcastDialog.showModal();document.getElementById('podcast-close').focus();
+ });
+ document.getElementById('podcast-close').addEventListener('click',()=>podcastDialog.close());
+ podcastDialog.addEventListener('click',event=>{const r=podcastDialog.getBoundingClientRect();if(event.target===podcastDialog&&(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom))podcastDialog.close();});
+ podcastDialog.addEventListener('close',()=>{document.getElementById('podcast-player').replaceChildren();podcastPlay.focus({preventScroll:true});});
+}
