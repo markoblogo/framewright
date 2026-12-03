@@ -16,6 +16,7 @@ BASE=Path(__file__).resolve().parent
 def apply_message(data,row):
     p=row['payload']
     if row['producer']!='radar':raise ValueError('Expected Radar')
+    if row['kind']=='studio_delta':return W.apply_delta(data,row)
     if row['kind']=='idea_menu':
         W.menu_payload(p);menus=data.setdefault('menus',{});old=menus.get(p['packet_sha256'])
         if old is not None and old!=p:raise ValueError('Research version conflict')
@@ -128,10 +129,18 @@ def main():
     q=sub.add_parser('export-status');q.add_argument('project',type=Path)
     q=sub.add_parser('configure');q.add_argument('--channel-id',required=True)
     q=sub.add_parser('enable-auto');q.add_argument('project',type=Path)
+    for action in ['export-studio','enable-studio']:
+        q=sub.add_parser(action);q.add_argument('project',type=Path);q.add_argument('--project-id',required=True);q.add_argument('--projection',choices=['project','management'],default='project')
+    q=sub.add_parser('archive-outbox');q.add_argument('--label',required=True)
     sub.add_parser('status')
     args=p.parse_args()
     if args.action=='status':print(json.dumps(W.state(args.exchange,'framewright'),ensure_ascii=False));return
+    if args.action=='archive-outbox':print(json.dumps(W.archive_delivered(args.exchange,'framewright',args.label,args.apply)));return
     if not args.apply:print(json.dumps({'status':'PREVIEW_NO_WRITES','action':args.action}));return
+    if args.action in {'export-studio','enable-studio'}:
+        import radar_studio
+        result=radar_studio.export_project(args.project,args.exchange,args.project_id,args.projection) if args.action=='export-studio' else radar_studio.enable(args.project,args.exchange,args.project_id,args.projection)
+        print(json.dumps(result));return
     if args.action=='enable-auto':
         from radar_auto import enable
         enable(args.project,args.exchange);print(json.dumps({'result':'auto_checkpoint_enabled'}));return

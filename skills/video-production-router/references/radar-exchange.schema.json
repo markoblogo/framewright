@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:framewright:radar-exchange:v1",
+  "$id": "urn:framewright:radar-exchange:v2",
   "title": "Radar/Framewright structural envelope",
   "description": "Structural envelope only. Semantic payload validation, source/ID/metric checks and canonical hashes are enforced by the vendored v1 wire validators.",
   "type": "object",
@@ -18,7 +18,10 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "radar-framewright/v1"
+      "enum": [
+        "radar-framewright/v1",
+        "radar-framewright/v2"
+      ]
     },
     "kind": {
       "enum": [
@@ -26,7 +29,8 @@
         "association",
         "production_status",
         "analytics_snapshot",
-        "receipt"
+        "receipt",
+        "studio_delta"
       ]
     },
     "producer": {
@@ -72,5 +76,32 @@
       "type": "string",
       "pattern": "^[0-9a-f]{64}$"
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "radar-framewright/v2"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "kind": {
+            "const": "studio_delta"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "kind": {
+            "not": {
+              "const": "studio_delta"
+            }
+          }
+        }
+      }
+    }
+  ]
 }

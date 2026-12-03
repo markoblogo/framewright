@@ -1,4 +1,4 @@
-# Experiment queue — reconciled 26 November; intake updated 29 November 2026
+# Experiment queue — reconciled 26 November; intake updated 3 December 2026
 
 This is the current lifecycle view of the existing queue, not permission to execute trials. [Strengthening plan](studio-strengthening-plan-2026-11-26.md) · [Current work](next-cycle.md) · [Audit](audits/step1-order-2026-11-26.md).
 
@@ -8,7 +8,7 @@ One named bounded trial/follow-up family per row. Numeric IDs retain existing id
 
 The historical file contained158 explicit experiment-like IDs. The ledger also captures41 previously unnamed bounded families (including Bencho's executed trial); broad tool lists,galleries,phase aspirations and programme/checklist references are reference material,not extra commitments. REA-VIDEO-01 aliases REVERSE-VIDEO-01 and counts once. GD-NEXT shorthand /02,/05,/07 remains a source checklist,not three newly invented tool tests. Future discoveries need a named bounded question before entering this count.
 
-**Inventory: 218 rows; 1 alias and 9 programme/reference rows excluded from trial counts. Remaining: 159 open trial/follow-up families = 0 active shortlist + 91 reserve + 59 blocked + 9 hold. Closed bounded scopes: 49.** This is not a count of ready-to-run tests or untested products. No UNKNOWN is converted into passed/failed.
+**Inventory: 218 rows; 1 alias and 9 programme/reference rows excluded from trial counts. Remaining: 155 open trial/follow-up families = 0 active shortlist + 87 reserve + 59 blocked + 9 hold. Closed bounded scopes: 53.** This is not a count of ready-to-run tests or untested products. No UNKNOWN is converted into passed/failed.
 
 ## Selected five — closed at recorded scope
 
@@ -34,7 +34,7 @@ Use the existing family IDs,source/baseline and one bounded pass question;check 
 
 At an ordinary queue review compare newly admitted bounded families with completed bounded scopes over the same period;links and model variants are not comparable counts. Owner's ambition is to resolve questions faster than intake grows;this is a planning target,not a guaranteed rate or new background schedule. Consolidate duplicates before adding families. Existing production priorities and pauses remain intact.
 
-Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-01 to screen/foreground occlusion. Both are planned,not conducted;DIMENSIONAL-DRAWING-MOTION-01 is an optional access/20minute reserve. Queue states/counts remain unchanged until actual execution/selection is recorded.
+Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-01 to screen/foreground occlusion. At that preparation checkpoint both were planned,not conducted;see the later Episode I result below for the executed R06/MANGA suite. DIMENSIONAL-DRAWING-MOTION-01 is an optional access/20minute reserve. Queue states/counts remain unchanged until actual execution/selection is recorded.
 
 ## New source intake — 26 November2026
 
@@ -43,6 +43,15 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 ## AI editor market intake —27November2026
 
 [24-product screen and positioning proposal](research/ai-video-editors-market-2026-11-27.md):only EDITROOM-01 and DAYDREAM-01 enter reserve. FilmCraft remains the existing closed baseline;the other products are reference/conditional alternatives,not twenty-two more trials. No installation,model download,paid request or execution selected. Existing partner priorities and Radar pause remain.
+
+
+## 2 December source intake — research only
+
+[39-link /15-family review](research/tool-intake-2026-12-02.md) retains five optional future probes,not new active/queued families. Clipstral is a read-only variant of the existing media-index/SOURCE-01 question;Reall3dViewer/gsbox extend RECON-01 at viewer/export scope;Paint a plate is an unselected NVIDIA/terms-gated R06-MASK-01 branch. Existing Button Sounds/Inworld outcomes,course holds and paused productions stay unchanged. ImageSR,SVG and Papermorph remain documented candidates pending owner selection/resources;no trial count or lifecycle change.
+
+## 2–3 December extended intake — unselected alternatives
+
+[47-link assessment](research/tool-intake-2026-12-02-d.md):Lemo code styles extend STYLE-ROTATION-01;Kvyverse/Simulon are optional PREVIS branches;Fabric H3 remains an access/terms/budget-gated AVATAR6-LIPSYNC-01 alternative. MLX/ZeroGPU extend the existing SVG candidate;Paper Animation compares against the accepted native paper scope without reopening it. Web design references/components stay within DESIGN-SKILLS-01. Reshoot4D/Lumine/H3 and WindowsMax/Houdini routes remain resource/platform/terms-gated reserves. Research only:zero executions,new families or active allocations;course/film pauses and all lifecycle rows unchanged.
 
 ## Lifecycle ledger
 
@@ -64,7 +73,7 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | AUTOPILOT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L192](history/experiment-queue-through-2026-11-26.md) |
 | AUTOPROD-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L90](history/experiment-queue-through-2026-11-26.md) |
 | Awwwards MCP/index | reserve | partial | Public-page capture used; full MCP/search/index comparison unqualified. | [case](research-review-2026-10-19.md) |
-| BLENDER53-COMPAT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L127](history/experiment-queue-through-2026-11-26.md) |
+| BLENDER53-COMPAT-01 | closed | conducted | One official PLY imported/saved/offline-reopened in isolated5.3;8sCPUrender passes. Preview grain/crop,preparation cap miss and script/axis corrections retained. No actualMarbleexport/SPZ/globalupgrade qualification. | [trial](experiments/blender53-open-splat-2026-12-02.md) |
 | BUTTON-SOUNDS-01 | reserve | partial | 10s matched-picture A/B executed; optional owner listening decision remains. No new render required to preserve technical result. | [archive L35](history/experiment-queue-through-2026-11-26.md) |
 | Blender tracking/Cycles contact | reserve | not_recorded | Cleared plate→camera/floor→object/contact-shadow; selected plate required. | [case](research/arsenal-gaps-2026-10-26.md) |
 | CAPSULE-01 | reserve | partial | Tone.js/stock-prop probes executed; listening judgement not inferred. Not Capsule Cinema recipe trial. | [archive L352](history/experiment-queue-through-2026-11-26.md) |
@@ -75,23 +84,23 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | DESIGN-SKILLS-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L65](history/experiment-queue-through-2026-11-26.md) |
 | EVAL-01 | reserve | partial | Six offline decision contracts implemented; production-level repeated benefit not yet established. | [archive L407](history/experiment-queue-through-2026-11-26.md) |
 | EXPLODED-VIEW-01 | closed | accepted_scoped | Native original three-part Blender A/B8s completed;geometry/frame/return/decode checks pass.15min preparation cap missed(18m01s to checked media);owner accepts both treatments,A preferred for this module only;no universal ranking. Not Liquid Photos/photo-to-3D or portrait qualification. | [trial](experiments/exploded-view-module-2026-11-28.md) |
-| EmbeddingGemma media-index follow-up | reserve | partial | Tool-card retrieval executed; original media-index question remains distinct. | [case](experiments/embeddinggemma-tool-retrieval-2026-11-24.md) |
+| EmbeddingGemma media-index follow-up | reserve | partial | Tool cards and real149-row text metadata executed;actor retrieval misses top5,support context helps. Vision remains untested. | [new case](experiments/episode-stock-text-retrieval-2026-12-02.md) |
 | Emerging Images shader | closed | conducted | Matched8s silent A/B rendered with native type0 GLSL and documented colour/time adapter;source/seek/fresh-page/decode checks passed. Owner adopts as additional tool with colour-output adaptation;other types unqualified. | [trial](experiments/emerging-images-8s-2026-11-26.md) |
 | Event-driven narration | reserve | partial_manual_cues | AssBench12sclose-up/reaction A/B executed;owner timing preference pending. Automatic event mapping/generalization remains unqualified. | [trial](experiments/assbench-reaction-cues-2026-11-27.md) |
-| EvilCharts data motion | reserve | not_recorded | Synthetic chart/data/labels/hold; no production selected. | [case](research/fglibs.md) |
+| EvilCharts data motion | closed | conducted | Native grid-block8sfixture vs GiveMotion;synthetic3/8,layout correction,repeat/mobile/encoded-seek checks. Scope limits and owner pending. | [trial](experiments/evilcharts-electron-valve-2026-12-02.md) |
 | FGLibs search comparison | reserve | not_recorded | One generic effect query and primary-source comparison; MCP endpoint not tested. | [case](research/fglibs.md) |
 | FIGMA-PACK-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L192](history/experiment-queue-through-2026-11-26.md) |
 | FLUIDVOICE-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L37](history/experiment-queue-through-2026-11-26.md) |
 | FW-BRAND-01 | reserve | partial | Identity/sting accepted; optional ending/watermark placement comparison remains unselected. | [archive L1373](history/experiment-queue-through-2026-11-26.md) |
-| GLB-NAMED-01 | reserve | partial | Named-part choreography accepted in two formats; modified GLB export/recolour/meshopt and exact fresh pixels remain untested. | [archive L166](history/experiment-queue-through-2026-11-26.md) |
+| GLB-NAMED-01 | reserve | partial | Car recolour/export retained;Arduview rigid clear-layerGLB independently opened in Babylon8.38.0 on2Dec. Meshopt,skins/animation and cross-machine remain. | [independent import](experiments/glb-arduview-independent-2026-12-02.md);[car trial](experiments/glb-named-export-recolour-2026-12-02.md) |
 | GROK-BOT-REF-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L301](history/experiment-queue-through-2026-11-26.md) |
 | Gemini video perception controls | reserve | partial | One freeze detected; clean-control response retained; audio-only hallucination failed. Remaining visual controls separate from rejected audio route. | [case](experiments/gemini-media-review.md) |
 | Genjutsu cast replay | reserve | not_recorded | One5–8s reproducible card, no broad paint/bunshin adoption. | [case](research-review-2026-10-19.md) |
 | I2V-FREE-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1195](history/experiment-queue-through-2026-11-26.md) |
 | IMAGE-SCULPT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L156](history/experiment-queue-through-2026-11-26.md) |
-| INSIGHT-ILLUSTRATION-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L362](history/experiment-queue-through-2026-11-26.md) |
+| INSIGHT-ILLUSTRATION-01 | reserve | partial | Fly reflex8sabstract/insect arms executed2Dec;technical export/reset/cue windows pass. Owner comprehension and wider explanatory use remain. | [fly illustration](experiments/fly-reflex-illustration-2026-12-02.md) |
 | INWORLD-ISOLATE-01 | reserve | partial | Controlled offline comparison accepted; real owned noise follow-up remains before a default-production claim. | [archive L53](history/experiment-queue-through-2026-11-26.md) |
-| Independent environment reproduction | reserve | not_recorded | Different operator/environment required; same-Mac rerender is not portability. | [case](post-release-validation.md) |
+| Independent environment reproduction | reserve | partial | CrossOSmacOSarm64→Linuxx86_64 on SAMEphysicalMac executed:same scene/camera,8srender and minimalrelocatedpackage pass. Different physicalmachine/operator still untested;this is not that broader qualification. | [trial](experiments/marble-package-linux-2026-12-02.md) |
 | IngeTrazo filming set | reserve | not_recorded | One room/edit/reopen/GLB/camera trial after local bridge and asset preflight; app logs do not establish execution. | [case](research/ingetrazo.md) |
 | KINO-EDIT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L184](history/experiment-queue-through-2026-11-26.md) |
 | LEMO-ANIMI-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L31](history/experiment-queue-through-2026-11-26.md) |
@@ -99,45 +108,45 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | LOCAL-VIDEO-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1195](history/experiment-queue-through-2026-11-26.md) |
 | MACWHISPER-SRT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L104](history/experiment-queue-through-2026-11-26.md) |
 | MAGO-AUTHOR-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L196](history/experiment-queue-through-2026-11-26.md) |
-| MANGA-PANEL-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1259](history/experiment-queue-through-2026-11-26.md) |
+| MANGA-PANEL-01 | reserve | partial | EpisodeI8sA/B executed;operator rejected pasted-window/flat-cupB. HybridC uses additional generated source phases,not a matched-input superiority result. Owner review pending. | [executed suite](experiments/zero-census-episode-01-storytelling-2026-11-30.md);[archive L1259](history/experiment-queue-through-2026-11-26.md) |
 | MEGASCANS-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L190](history/experiment-queue-through-2026-11-26.md) |
 | MOTION-COMPONENT-01 | reserve | partial | Existing component/Page Flip evidence remains partial. Proposed native Motion Canvas follow-up:8–10s original flat vs layered visor/path diagram,readability/safe labels/seek/alpha checks,20min;retained3.17.2checkout now lacks dependencies(MODULE_NOT_FOUND29Nov),so no native render/reinstall ran. Follow-up remains reserve,not a new completed test. | [new intake](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md);[original](history/experiment-queue-through-2026-11-26.md) |
 | Media-control human validation | reserve | partial | Eight authored controls prepared; independent per-label human validation missing. | [case](../skills/video-production-router/references/media-perception-pilot.md) |
-| OCIO colour handoff | reserve | not_recorded | Known plate+linearCG+patches, explicit transforms and SDR check. | [case](research/arsenal-gaps-2026-10-26.md) |
+| OCIO colour handoff | reserve | partial | Analytic NumPy/FFmpeg SDR/alpha branch executed2Dec;final encode tags and patch checks pass after metadata repair. Native OCIO/config/Blender and second-player display comparison remain untested;no install. | [new branch](experiments/linear-sdr-handoff-2026-12-02.md);[original](research/arsenal-gaps-2026-10-26.md) |
 | OM-BOARD-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L290](history/experiment-queue-through-2026-11-26.md) |
 | OM-CORPUS-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L332](history/experiment-queue-through-2026-11-26.md) |
 | OPENCINEMA-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L230](history/experiment-queue-through-2026-11-26.md) |
 | OPENFILM-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L230](history/experiment-queue-through-2026-11-26.md) |
 | OPENMOTION-REFERENCE-01 | closed | partial | Manual/source-assisted10s reference reconstruction,independent source reopen and native A/B label/colour revision exports completed;native font differs,owner review pending. | [trial](experiments/openmotion-reference-edit-2026-11-27.md) |
 | P5-RADIAL-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L344](history/experiment-queue-through-2026-11-26.md) |
-| PANORAMA-PLATES-01 | reserve | not_recorded | Owned panorama:10s same-position camera/seam/pole/export check. HY-World2.1 is an optional paid input branch,blocked until provider/budget/terms confirmed;no playable3D/parallax claim. | [archive L126](history/experiment-queue-through-2026-11-26.md);[new provider](research/yumina-openrouter-video-explainer-2026-11-26.md) |
-| PARAM-SHOT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L254](history/experiment-queue-through-2026-11-26.md) |
+| PANORAMA-PLATES-01 | reserve | partial | Synthetic owned10swide/portrait360turn,cap/seam/decode executed;mirrored lettering fixed and failure retained. Real photographic plate/stitching/HDR remains;no parallax or paid HY-World call. | [trial](experiments/panorama-synthetic-plates-2026-12-02.md);[archive](history/experiment-queue-through-2026-11-26.md) |
+| PARAM-SHOT-01 | reserve | partial | NativeBlenderROAMpause and InfraShieldcamera-height cases executed2Dec:actor invariance/seek/export;new height case head visibility3.708→1.542s and full bounds. Owner comprehension,physics and generalisation remain. | [pause](experiments/roam-native-pause-2026-12-02.md);[height](experiments/infrashield-camera-height-2026-12-02.md) |
 | PIXELFX-01 | closed | conducted | Native collect-burst8s two palettes passed bounded raster/composition/decode checks;owner preference pending;full library/CLI unqualified. | [trial](experiments/pixelfx-lighthouse-palettes-2026-11-27.md) |
-| PREVIS-01 | reserve | not_recorded | Three camera/composition boards and rough animatic not selected. Existing still production does not qualify this full comparison. | [archive L289](history/experiment-queue-through-2026-11-26.md) |
+| PREVIS-01 | reserve | partial | Actual Blueprint primitives,threeboards and8s moving-set preview in Blender;owner judgement/full upstream setup pending. | [case](experiments/blueprint-clinic-previs-2026-12-02.md) |
 | PROD-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L90](history/experiment-queue-through-2026-11-26.md) |
 | Paper Crumple VAT | closed | conducted | Native8s silent unfold versus simple card appearance passed with authored time/pose/art wrapper;seek/fresh-page/bounds/decode checked. Owner adopts into arsenal;new simulation/interactive physics unqualified. | [trial](experiments/paper-crumple-8s-2026-11-27.md) |
-| PlayCanvas controlled scene | reserve | not_recorded | Original local engine scene/capture comparison first; hosted MCP and Lens packaging separate. | [case](research/playcanvas.md) |
+| PlayCanvas controlled scene | reserve | partial | Standalone2.24.3/Three matched gait and new opaque-van visibility cases executed2Dec:actual poses,camera matrices,first-visible frames,reset and complete panes pass. Native sound,physics,Editor MCP and Snap remain separate. | [gait](experiments/playcanvas-fly-contact-2026-12-02.md);[occlusion](experiments/infrashield-occlusion-engines-2026-12-02.md) |
 | Prompt Motion customizer | reserve | partial | Filter/shortlist/prompt adaptation used in actual promo; customizer/gallery ports untested. | [case](prompt-motion-trial.md) |
-| R06-MASK-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1250](history/experiment-queue-through-2026-11-26.md) |
+| R06-MASK-01 | reserve | partial | EpisodeI8s matched-input foregroundmaskA/B conducted;143/143unmaskedrawframes match. Source switch concealed at operator scope;not a facewarp or newcamera qualification. Owner selection pending. | [executed suite](experiments/zero-census-episode-01-storytelling-2026-11-30.md);[archive L1250](history/experiment-queue-through-2026-11-26.md) |
 | R06-VOICE-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1250](history/experiment-queue-through-2026-11-26.md) |
-| REANIMATE-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1179](history/experiment-queue-through-2026-11-26.md) |
+| REANIMATE-01 | closed | conducted | Native4sinspection/reconstruction:81cleanframes exact;deliberate100msdelay detected. Adapted existing browser/FFmpeg;no universal capture qualification. | [trial](experiments/reanimate-electron-valve-2026-12-02.md) |
 | REELMIMIC-LOOK-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L157](history/experiment-queue-through-2026-11-26.md) |
 | RELIEF-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L190](history/experiment-queue-through-2026-11-26.md) |
 | RESOURCE-01 | reserve | partial | Local sampled-process controls executed; partial child/swap coverage preserved. Not full memory peak measurement. | [archive L390](history/experiment-queue-through-2026-11-26.md) |
 | RETIRE-01 | reserve | not_recorded | Proposed retirement-aware brief regression; do not erase historical failed/stale observations or infer acceptance. | [archive L1384](history/experiment-queue-through-2026-11-26.md) |
 | REVERSE-VIDEO-01 | reserve | partial | REA baseline plus [Slow Roads74s follow-up](experiments/slow-roads-road-background-2026-11-27.md):8/9editorial cuts exact;UI/season/fade detections and wrong provenance retained. Audio/general harder transitions remain reserve. | [archive L22](history/experiment-queue-through-2026-11-26.md) |
 | REVERSE-VIDEO-02 | reserve | partial | FrameLens pilot executed: cuts/static-pan correct, zoom missed. Clean dependency/harder-transition follow-up reserve. | [archive L24](history/experiment-queue-through-2026-11-26.md) |
-| Recorded-source edit controls | reserve | partial | Synthetic maps/join packs exist; real-source phrase-edge/meaning check remains. | [case](research/ai-editing-guide.md) |
+| Recorded-source edit controls | reserve | partial | Real6s moving-screen crop/English-guide and144frame lossless label revision executed;owner pending. Spoken phrase-edge/meaning check remains. | [new scope](experiments/real-source-label-controls-2026-12-01.md);[case](research/ai-editing-guide.md) |
 | Revision/template rendered controls | reserve | partial | CLI contracts pass; actual renderer controls and real correction use are separate. | [case](../skills/video-production-router/references/templates.md) |
-| Rhubarb Lip Sync | reserve | not_recorded | Original stylised speaker with editable cues; photoreal expression not implied. | [case](research/arsenal-gaps-2026-10-26.md) |
+| Rhubarb Lip Sync | reserve | partial | Actual1.14localEnglish30cue/8soriginalmouthA/B completed;closure/tail/export checks pass. Perceptual sync/naturalness and owner mapping preference remain;no photorealism claim. | [trial](experiments/rhubarb-stylised-mouth-2026-12-02.md);[original](research/arsenal-gaps-2026-10-26.md) |
 | SCREENPLAY-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L176](history/experiment-queue-through-2026-11-26.md) |
 | SOLIDCRAFT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L176](history/experiment-queue-through-2026-11-26.md) |
-| SOURCE-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L78](history/experiment-queue-through-2026-11-26.md) |
-| STYLE-ROTATION-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L17](history/experiment-queue-through-2026-11-26.md) |
+| SOURCE-01 | reserve | partial | Real stock metadata subset executed;no visual identity/action qualification or full original source pipeline closure. | [case](experiments/episode-stock-text-retrieval-2026-12-02.md) |
+| STYLE-ROTATION-01 | reserve | partial | ROAM5sflat/lowpoly/technical nativeBlender comparison executed2Dec on one action/camera. Owner acceptedpilot/Bmain+Ctechnical;full91sfilm reuses it,pendingfullreview. Currentboundedcomparison answered;newscope needed for anothertrial. Onecase,not three. | [new trial](experiments/roam-style-rotation-2026-12-02.md);[archive](history/experiment-queue-through-2026-11-26.md) |
 | SULPHUR-REF-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L196](history/experiment-queue-through-2026-11-26.md) |
 | SVD-REF-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L229](history/experiment-queue-through-2026-11-26.md) |
 | TEARDOWN-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1199](history/experiment-queue-through-2026-11-26.md) |
-| THREERT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L82](history/experiment-queue-through-2026-11-26.md) |
+| THREERT-01 | reserve | partial | Native0.5.3/AppleM4 executed2Dec;overlapping glass dark/noisy at observed live bounces2;excluded from film. Effective depth/temporal quality remain. | [Arduview native trial](experiments/threert-arduview-transparency-2026-12-02.md) |
 | TOKEN-ECON-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L304](history/experiment-queue-through-2026-11-26.md) |
 | TRIPO-ORBIT-01 | reserve | partial | Two small GLBs inspected; owner tentatively preferred Orbit. Heavy-case speed not tested; no repeat without fitting asset. | [archive L54](history/experiment-queue-through-2026-11-26.md) |
 | UCUPAINT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L190](history/experiment-queue-through-2026-11-26.md) |
@@ -270,7 +279,7 @@ Five bounded reserve proposals from the separate owner-selected review;not resum
 | DEFT-REFERENCE-CONTRACT-01 | reserve | not_recorded | One existing brief/reference→adapted constraints;15min,no render/newstate. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
 | DEFT-DOMAIN-MODEL-01 | reserve | not_recorded | Synthetic terminology→proposed glossary/five edge cases;15min,no schema migration. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
 | INKWORKS-MECHANISM-01 | closed | accepted_scoped | Owner adopted engineering-drawing video route with caveat:mesh transforms repeat,but full-page pixel identity did not pass. Native Chrome8s/selected controls tested;WebKit/alpha/fullsmoke unqualified. Optional retests not activated. | [trial](experiments/inkworks-mechanism-2026-11-29.md) |
-| DIMENSIONAL-DRAWING-MOTION-01 | reserve | not_recorded | One original schematic→6–8sline/layer animation;verify headlessadapter/templates first,20min,no upgrades. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
+| DIMENSIONAL-DRAWING-MOTION-01 | closed | conducted | Own8scarrier sheet executed with pinned template/headless kit;3clock-repeat pairs,layer return and isolated label edit pass. Own capture adapter;official CLI/Claude host and owner creative judgement remain unqualified. | [case](experiments/dimensional-carrier-sheet-2026-12-02.md) |
 | STOPMOTION-BEAT-01 | closed | accepted_scoped | Both corrected8s variants accepted;B perceived as more natural in this cassette scene. Retain smooth/posegrid as scoped options,not universalranking. Nativehelpers/wholebars and formaladmission/music-sync/per-armtiming gaps unchanged;no rerenderqueued. | [case](experiments/stopmotion-beat-2026-11-29.md) |
 
 ## Owner-selected link intake —28November2026
@@ -289,6 +298,9 @@ Existing generalqueue;five boundedfamilies,tworeserve/threeblocked. No immediate
 
 | Trial | Lifecycle | Outcome | Bounded scope / next condition | Evidence |
 | --- | --- | --- | --- | --- |
+| ZERO-SOURCE-METHODS-01 | closed | partial | V1 owner mixed:portrait angle/cadence returned,pose flow requested,paper accepted. V2 owner accepts both portrait branches,rapid double contours,faster phase and offscreen treatments;pose morph occasional. Scanner occlusion correction owner-accepted. Voice okay;test sound effects distracting and not accepted as a reusable mix. Same suite;full episode remains paused. | [suite](experiments/zero-census-source-methods-2026-12-01.md) |
+| ZERO-GAP-BRIDGES-01 | closed | partial | Owner review:01Afunctional/graphics revision;01Bpositive,replace01Adocument inserts with symbols;02Apreferred over02B,graphics pending;03Aconditional;03Brejected. Concrete series identity subsequently accepted;three source-bound follow-up approaches accepted. Whole-story rough/runtime await owner viewing. One counted suite. | [review](experiments/zero-census-gap-bridges-2026-12-01.md#owner-review--1-december2026) |
+| ZERO-VISOR-RECON-01 | reserve | partial | Prior manualhand/card branch retained. New6sfull-frame automatic own3D→ASCII executed;denseA/contourB one case. Owner pending;foreign motion/identity/3D reconstruction remain untested. | [new case](experiments/zero-automatic-fullframe-ascii-2026-12-02.md);[prior](experiments/zero-census-gap-bridges-2026-12-01.md#owner-review--1-december2026) |
 | ZERO-CENSUS-LOCAL-01 | reserve | partial | Original128sstudy returned for narrative/sound revision;working scanner/panels/drone/door retained. New131.5sTrailerII candidate:shortASCII(ownerpositive,3slimit),42GIF activityaudit,sharedvisor,event-driven sound,one included-credit Flow shot. Owneracceptedrevisedfullfilm;50sportrait/packageprepared. EarlierAB/8samplelimitsremain;no publicationclaim. | [case](experiments/zero-census-local-first-2026-11-29.md) |
 
 ## Owner-selected game/motion intake —29November2026
@@ -298,3 +310,39 @@ One new reserve family;Remotion skills and Motion Canvas extend the existing VID
 | Trial | Lifecycle | Result | Bounded scope / conditions | Source |
 |---|---|---|---|---|
 | OPENGAME-LOCAL-01 | reserve | not_recorded | Pinned offline-template/Studio preflight15min,then one play/remix/reopen/capture check15min. Existing external Node26.11.1+GitLFS;no provider keys/new models. Check asset size/licence and native route;no global MCP/agent registration. Stop at paid/download/setup blocker. | [intake](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md) |
+
+2December owner correction:non-commercial research remains a valid testing purpose. One [DepthPro2-H hosted probe](experiments/depthpro2-public-depth-probe-2026-12-02.md) completed outside any new future-task commitment;Nemotron access preflight hit a GPU-duration limit before execution. Existing queue-family lifecycle rows and holds unchanged;the public executed-case registry adds the actual DepthPro2 case only.
+
+## Internal warm-ups —2December2026
+
+Two owner-authorised bounded cases completed: [named GLB export/recolour](experiments/glb-named-export-recolour-2026-12-02.md) and [linear SDR/alpha handoff](experiments/linear-sdr-handoff-2026-12-02.md). These resolve limited questions inside existing reserve families;remaining scopes keep both rows in reserve. Two trial cases include all retries;no new films,queued families,provider rankings,paid calls,installation or paused-production resumption.
+
+## Additional internal queue probes —2December2026
+
+Three owner-selected scopes executed: [rhubarb-stylised-mouth-20261202](experiments/rhubarb-stylised-mouth-2026-12-02.md), [panorama-synthetic-plates-20261202](experiments/panorama-synthetic-plates-2026-12-02.md), [parameter-shot-delay-20261202](experiments/parameter-shot-delay-2026-12-02.md). Existing family identities/counts retained;A/B,aspects and panorama correction count once each. Remaining human/real-input/engine questions keep the rows in reserve;no invented closures,production restart,paid calls or publication.
+
+## Second2December3D/MCP intake —research only
+
+[18URL/11-family review](research/tool-intake-2026-12-02-b.md):TripoStudioMCPupdates existingHD/rigrecords;communityBlenderMCP,TRELLIS.2andNerfstudio receive missing canonical cards from earlier references. BlendRelay/Blueprint/ShaderDSLare conditional existingPARAM/PREVIS/material branches;model/reconstruction/streaming alternatives keep access/compute/terms gates. Ten new review records total,not executions or activated families. Existing queue counts,146trial cases,pauses and rankings unchanged. Retained externalBlender4.5.15version preflight corrected;no setup or render performed.
+
+## Episode preparation probes —2December2026
+
+Owner-selected three bounded cases: [stock metadata](experiments/episode-stock-text-retrieval-2026-12-02.md), [Blueprint primitives](experiments/blueprint-clinic-previs-2026-12-02.md) and [ShaderAgent pure DSL](experiments/shaderagent-cold-carrier-2026-12-02.md). SOURCE/EmbeddingGemma and PREVIS remain reserve/partial;ShaderDSL is the existing material/PARAM branch,no extra family commitment. No lifecycle-count change. One missing canonical EmbeddingGemma card backfilled for an already retained model. Three executions counted once each;no new rendering provider,ranking promotion,paid call or full-film resumption. Actor reaction/voluntary choice remain source-review questions.
+
+## Additional episode probes —2December2026
+
+[Dimensional sheet](experiments/dimensional-carrier-sheet-2026-12-02.md), [native viewer negative case](experiments/reall3d-own-splat-negative-2026-12-02.md) and [automatic full-frame ASCII](experiments/zero-automatic-fullframe-ascii-2026-12-02.md):three executed cases,including retries/A/B once each. DIMENSIONAL-DRAWING-MOTION-01 closes its bounded component scope;inventory158open/50closed,rows218unchanged. RECON-01remains blocked for reconstruction;viewer-only attempt is a real blank-output failure,not inference or reconstruction success. ZERO-VISOR remains reserve/partial. One missing Dimensional component card backfilled;no new family,provider/ranking,paid call or full-film resumption.
+
+## PixelRAG/CuaDriver intake —2December2026
+
+[Two-family review](research/tool-intake-2026-12-02-c.md). PixelRAG is an unselected SOURCE-01 visual-document/capture alternative;CuaDriver an unselected existing UI/capture-route comparison. Two canonical cards,not runtime trials. Three-page capture and ownSVGlabel/export probes are optional conditions,not new active/queued families. All lifecycle counts,course/film waits and current integrations unchanged;no installer,modeldownload,OSgrant or APIquery.
+
+
+## ZERO warm-up follow-up —3December2026
+
+STYLE-ROTATION-01 gained a distinct [nativeCRT/internal-glyph probe](experiments/zero-lemo-crt-2026-12-03.md). [Paper Animation Free](experiments/zero-paperanimation-2026-12-03.md) completed its intake comparison against routine accepted VAT reuse;the accepted native-paper scope is not reopened. [SVG](research/zero-unlimited-svg-access-2026-12-03.md) is access-only before inference. Two executed public cases;no new lifecycle rows or active allocations. All pauses preserved. Editorial-graphics/editable-montage profiles reviewed;orders unchanged because these are specialised/limited routes,not general production replacements.
+
+
+## ZERO reference-guided probes —3December2026
+
+Two distinct authorised PREVIS/graphics questions executed:[full vectorvisor](experiments/zero-reference-visor-svg-2026-12-03.md) and [3Dcamera revision](experiments/zero-reference-3d-camera-2026-12-03.md). NativeThree with existingconcept;[exactSVG3Dplugin](research/svg-3d-design-guide-2026-12-03.md) untested. No new lifecycle rows or active allocations;PREVIS remains reserve/partial,SVGmodel access question unchanged. Two cases,not camera/style variants. Profiles reviewed with no ranking promotion;full episode pause preserved.

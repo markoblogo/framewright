@@ -33,3 +33,7 @@ For the current Good Dog pilot it could later evaluate camera/foreground timing,
 but is not an image-to-video generator, quadruped rig, motion capture solver or
 proof that a static illustration can become convincing walking animation.
 No setup or benchmark launched during this assessment.
+
+## Executed follow-up —2 December2026
+
+[REANIMATE-01 native fixture](../experiments/reanimate-electron-valve-2026-12-02.md) closes the selected scope with explicit browser/FFmpeg adapters. Clean reconstruction exact;100msnegative control detected. Historical documentation-only statement above remains dated;no universal Codex/WebGL qualification.

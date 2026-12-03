@@ -49,6 +49,12 @@ After the decision keep the selected result; retain extra evidence only for a
 specific unresolved issue. Paused productions and reusable provider originals
 need an explicit retention decision, not an automatic age-based purge.
 
+## Owner-selected consumable source stocks
+
+When the owner explicitly chooses a replenishable stock,keep one external source home and the existing catalogue. A separate incoming folder can be emptied only after a source-bound plan,per-file byte/hash verification of kept imports,and an exact receipt for discarded/duplicate/consumed files. Do not copy entire libraries into every episode;use primary files with source IDs and lightweight scene/style views. Canon/reference anchors have an explicit retention role rather than being silently mixed with consumables.
+
+After acceptance,retire actually consumed stock according to that owner's instruction,keeping the master,recipe,provenance and compact use/retirement map. Record lost input availability honestly;do not promise full historical rebuildability after removing required inputs. A rejected edit or unused planned shot does not establish consumption. Check current file/hash/dependencies before each cleanup;new unlisted incoming files remain untouched. This is a production/intake closeout step,not a blind scheduled deletion job.
+
 ## Internal disk is temporary
 
 Prefer external storage for all media, downloads, test environments and model

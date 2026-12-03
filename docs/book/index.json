@@ -1,6 +1,6 @@
 {
   "schema": "framewright-book-materials-v1",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "language_of_working_docs": "ru",
   "book_language": "not_decided",
   "scope": "Video-production methods with Framewright and without it; parallel routes, same outcome criteria",
@@ -204,7 +204,10 @@
         "docs/productions/pantheon-chatgpt-orb.md",
         "docs/productions/ai-interview-reaction.md",
         "docs/productions/before-we-built-it.md",
-        "docs/video-taste.md"
+        "docs/video-taste.md",
+        "docs/productions/practical-ai-bug-fixing-course.md",
+        "docs/experiments/zero-census-local-first-2026-11-29.md",
+        "docs/productions/beyond-the-render-episode-01.md"
       ],
       "supporting_workflow": "skills/video-production-router/references/video-taste.md",
       "documentation_status": "worked_case_draft",
@@ -317,7 +320,7 @@
   "publication_is_book_approval": false,
   "no_readiness_percentage": true,
   "documentation_checks": {
-    "date": "2026-11-16",
+    "date": "2026-11-30",
     "state": "pass",
     "case_count": 5,
     "chapter_count": 10,
@@ -327,7 +330,7 @@
     "new_source_hashes": "pass",
     "historical_hashes": "retained_prepared_snapshots_not_requalified",
     "chapter_case_gap_references": "pass",
-    "current_closeout_source_hashes": "pass; original weekly prepared snapshots retained"
+    "current_closeout_source_hashes": "pass; historical prepared snapshots retained"
   },
   "weekly_updates": [
     {
@@ -511,6 +514,64 @@
         "docs/book/coverage.md": "a564f03d96d9366e26952d17db393d6eb8e7aadfc23421412bb4dedc2a21a8a3",
         "docs/book/cases/corrections-to-checks.md": "b998462714d1509e479e0db58876b389b7c129e0bc387b2cb60a5f3c80aba299",
         "docs/book-milestone.md": "bf1d770d2ddb7504b3513fca3d12f38445809d4771e61148af9cfcd59ad71b7a"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "file": "docs/book/updates-2026-11-30.md",
+      "editorial_issue": "studio-notes-10",
+      "chapters": [
+        "C02",
+        "C05",
+        "C07",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "cases": [
+        "P05"
+      ],
+      "gaps": [
+        "G01",
+        "G03",
+        "G07",
+        "G08",
+        "G09",
+        "G10"
+      ],
+      "source_sha256": {
+        "docs/productions/practical-ai-bug-fixing-course.md": "109c3ce09fd569ecd1de23880ce5be1ae0d04623a3c058ca6a08f1b99be1c224",
+        "docs/experiments/zero-census-local-first-2026-11-29.md": "1fc51aa6f590445f240b8b0fd698a45d918335c3392a938ea065954cbab97f1c",
+        "docs/productions/zero-census-universe.md": "2af640ee213c4bf4496ca7037b2c4714aeaca7e42d24503aa602d9d51a399165",
+        "docs/productions/toy-town-review.md": "06b8a336dd0887d6e443bd8e07f0fd8b002879dcd7b45e88fd0ad3ada2a6fb5b",
+        "docs/productions/rooms-review.md": "6f2cc4fe2dc2f7e08706b162ae3087d56b0af5f6b6a5dec69cd5b51ac2aef2c4",
+        "docs/productions/slow-roads-review.md": "61997bbd02af465f8eef73f0815599f85a2b1e3bc9f718b5541ff961e1f47682",
+        "docs/productions/bruno-simon-portfolio-review.md": "2cb91afde27a8eb975203fd06eb4207027abab73d37682b27c536a0be5345b0a",
+        "docs/productions/beyond-the-render-episode-01.md": "ae87926168648648e404d7f8169f0166d43448fc3cb05ebb860449e2284a6bcd",
+        "docs/experiments/inkworks-mechanism-2026-11-29.md": "f393f249871269c92284c805d486c529a9849149d52c202f32743134f803a14f",
+        "docs/experiments/stopmotion-beat-2026-11-29.md": "d159b6f81a781488d193bfac0736dac81a512b66f8ae1f579dd11abd86be74f4",
+        "docs/tool-research.md": "6f7f53e784398c56de40aa0de99c2fbda5e817136ea013713bf7f653a3b90ef3",
+        "docs/public-evidence.json": "eb31968abcda24137b6691b7386f8e9f47ce66a6c01bac2f2af01446a0cc6808",
+        "skills/video-production-router/references/review-ledger.json": "b14ecde653bc1a06d9252bd261c4d286e8bf68682083512b3f22a753e8a5af5a",
+        "docs/book-milestone.md": "384e07793cf715b71f4c9f15f9b9268ca8de254d1c51083876eaef076c8891ae"
+      },
+      "book_source_article": "docs/editorial/2026-11-30-framewright-studio-notes-10.md",
+      "new_reader_reproductions": 0,
+      "gap_status_changes": [],
+      "chapter_status": "working_notes_only",
+      "rights": "specific_book_illustrations_not_cleared",
+      "book_readiness_threshold_changed": false,
+      "working_material_sha256": {
+        "docs/book/updates-2026-11-30.md": "859ca681fd142560b201cc90bcd2a6aab45fcabf3b978f604c778a482ea1fa2e",
+        "docs/book/cases/corrections-to-checks.md": "079b590a1a15dcbd2ccdbee2ae4dbc5c89ef07de32b0d003d6c020af29908e52",
+        "docs/book/coverage.md": "3818c406c6a2ad6968d9c3e85108139c2e7bd866313d8dfc1ef4bff71576306e"
+      },
+      "blog_publication": {
+        "url": "https://abvx.xyz/writing/framewright-studio-that-keeps-learning-weekly-10",
+        "received_date": "2026-11-30",
+        "provenance": "owner_provided_url",
+        "state": "published_owner_report",
+        "chapter_approval": "not_given"
       }
     }
   ],

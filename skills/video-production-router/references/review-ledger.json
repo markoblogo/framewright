@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -164,7 +164,7 @@
       "id": "button-sounds",
       "name": "Button Sounds",
       "url": "https://github.com/joshwcomeau/button-sounds",
-      "reviewed": "2026-11-25",
+      "reviewed": "2026-12-02",
       "review_basis": "Official raw-audio documentation and MIT license; two raw WAV sample slices and matched 10s production A/B; technical checks.",
       "upstream_revision": "Main branch raw WAV and LICENSE retrieved 25 November 2026; sample hash retained",
       "disposition": "tested_scoped",
@@ -172,7 +172,16 @@
       "licence_note": "MIT raw audio files explicitly permitted by upstream raw-audio-files documentation; retain copyright/license notice with source; no unrelated asset clearance.",
       "next_trial_or_retest_condition": "Owner listens to A/B and narrated mix; assess repetition fatigue in longer interface sequences only if needed. No npm installation needed.",
       "evidence": [
-        "docs/experiments/button-sounds-2026-11-25.md"
+        "docs/experiments/button-sounds-2026-11-25.md",
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "documentation_followup",
+          "evidence": "docs/research/tool-intake-2026-12-02.md",
+          "outcome": "Current raw-audio MIT policy and sprite layout reconfirmed;prior click A/B and pending listening preserved.No new trial."
+        }
       ]
     },
     {
@@ -229,11 +238,11 @@
       "id": "ffmpeg",
       "name": "FFmpeg",
       "url": "https://github.com/FFmpeg/FFmpeg",
-      "reviewed": "2026-11-27",
+      "reviewed": "2026-12-02",
       "review_basis": "Retained AssBench production/trial evidence plus previous scoped evidence;no fresh upstream audit.",
       "upstream_revision": null,
       "disposition": "supported_scoped",
-      "scope_and_findings": "Assembly, encoded audio mixing/QA and frame extraction used; permissions and build licences differ from media rights. Ordinary-track MUSIC-CUE A/B executed:identical audio,controlled cut frames;owner accepted both,with stronger music-picture connection in B. No change to editable-montage rank. Pink-wig robot shared vertical edit/colour/replay/mix/package conducted;owner review pending. Existing editable-montage ranking unchanged. AssBench dual-voice review and12s reaction timing A/B executed;owner listening/creative/timing preference pending. Existing decision-profile ranks retained at their accepted scopes. Registered three-contour lighthouse A/B executed with Pillow/FFmpeg;contact repair,full decode and source reopen retained. Owner rejected the lighthouse line-boil treatment for unnatural rigid-body vibration and preferred clean A;technical checks remain separate. Editorial-graphics provider ranks unchanged. Unitree23s shared vertical comedy:owner supplied Shorts/TikTok publication links28November2026;separate quality appraisal not reported. Manual-portrait ranking unchanged. 29Nov:local-first128sZeroCensusstudy/12sAB withnativeGIF,authored3D andlegacycontinuity;maskfailureexcluded,8vs64samplecheck retained. Technicalpassed;ownercreative/listeningpending;no actingqualification orglobalranking.",
+      "scope_and_findings": "Assembly, encoded audio mixing/QA and frame extraction used; permissions and build licences differ from media rights. Ordinary-track MUSIC-CUE A/B executed:identical audio,controlled cut frames;owner accepted both,with stronger music-picture connection in B. No change to editable-montage rank. Pink-wig robot shared vertical edit/colour/replay/mix/package conducted;owner review pending. Existing editable-montage ranking unchanged. AssBench dual-voice review and12s reaction timing A/B executed;owner listening/creative/timing preference pending. Existing decision-profile ranks retained at their accepted scopes. Registered three-contour lighthouse A/B executed with Pillow/FFmpeg;contact repair,full decode and source reopen retained. Owner rejected the lighthouse line-boil treatment for unnatural rigid-body vibration and preferred clean A;technical checks remain separate. Editorial-graphics provider ranks unchanged. Unitree23s shared vertical comedy:owner supplied Shorts/TikTok publication links28November2026;separate quality appraisal not reported. Manual-portrait ranking unchanged. 29Nov:local-first128sZeroCensusstudy/12sAB withnativeGIF,authored3D andlegacycontinuity;maskfailureexcluded,8vs64samplecheck retained. Technicalpassed;ownercreative/listeningpending;no actingqualification orglobalranking. 1Dec source-bound ZERO follow-up:three12/12/14sbridge approaches and concrete graphic identity owner-accepted;284.75swhole-story rough awaits viewing/runtime choice. Scene-scoped correction reused six of seven pictures. Earlier six-arm mixed results/03Brejection remain. No new counted trial,paid call or generic acting/lip-sync qualification.",
       "licence_note": "build-dependent LGPL/GPL",
       "next_trial_or_retest_condition": "Test only a new codec/filter/handoff requirement.",
       "evidence": [
@@ -244,7 +253,19 @@
         "docs/experiments/assbench-reaction-cues-2026-11-27.md",
         "docs/experiments/line-boil-lighthouse-2026-11-27.md",
         "docs/productions/unitree-avatar-bear-short.md",
-        "docs/experiments/zero-census-local-first-2026-11-29.md"
+        "docs/experiments/zero-census-local-first-2026-11-29.md",
+        "docs/experiments/zero-census-episode-01-storytelling-2026-11-30.md",
+        "docs/experiments/real-source-label-controls-2026-12-01.md",
+        "docs/productions/the-protector.md",
+        "docs/productions/cursed-ai-slop.md",
+        "docs/experiments/linear-sdr-handoff-2026-12-02.md",
+        "docs/experiments/rhubarb-stylised-mouth-2026-12-02.md",
+        "docs/experiments/panorama-synthetic-plates-2026-12-02.md",
+        "docs/experiments/parameter-shot-delay-2026-12-02.md",
+        "docs/experiments/zero-automatic-fullframe-ascii-2026-12-02.md",
+        "docs/productions/warehouse-robot-safety-review.md",
+        "docs/productions/cyborg-fly.md",
+        "docs/productions/infrashield.md"
       ],
       "followup_reviews": [
         {
@@ -282,6 +303,114 @@
           "kind": "owner_correction_and_trailer_II_revision",
           "evidence": "docs/experiments/zero-census-local-first-2026-11-29.md",
           "outcome": "Baselinefullfilmreturned;scanner/panels/gun/drone/doorliked.Genericrain andweakGIFholdsfailed. ASCIIpositivebutstaticwoman,3sfilmuse.Revised131.5slandscapefilmwithsharedvisor,eventfoley andoneincluded-creditFlowshotpassedtechnicalchecksandwasacceptedbyowner29Nov.Portraitownerreviewnotreported.No globalrankingchange."
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "episode_storytelling_suite",
+          "evidence": "docs/experiments/zero-census-episode-01-storytelling-2026-11-30.md",
+          "outcome": "601.5s hybrid episode technically checked;MANGA B operator-rejected,C uses added source phases,R06mask matched-input comparison. Owner review pending. Rankings unchanged;no nativeMotionCanvas qualification."
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "owner_episode01_returned_cut",
+          "evidence": "docs/productions/zero-census-episode-01.md",
+          "outcome": "Ownerstoppedaround2:10/rejectedwatchability:longstills/repeats,perspectivemismatch,inconsistentgraphics. Sourceallocationaudit55.4/600s,notmotionqualitymetric. Resampledstockandproposedaction-ledrewrite;no newrender/trial/providercall or rankpromotion."
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "source_method_comparison_suite",
+          "evidence": "docs/experiments/zero-census-source-methods-2026-12-01.md",
+          "outcome": "Eight8–12s methods plus two baselines technically checked. Similar-pose still sequence not literal-action qualified;coherent phases separate. Owner/listening/continuous-motion acceptance pending;full film paused. One trial suite;rankings unchanged;no new tools/models/paid calls."
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "owner_source_method_review",
+          "evidence": "docs/experiments/zero-census-source-methods-2026-12-01.md",
+          "outcome": "Owner returns portrait selection/cadence and requests pose flow,allows rapid double contours;03 faster,04/05/06 conditional,07 artwork revision,08 paper accepted. Corrected short branches prepared separately;full episode paused. No new counted trial."
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "owner_source_method_revision2_review",
+          "evidence": "docs/experiments/zero-census-source-methods-2026-12-01.md",
+          "outcome": "Seven reel-order clips reviewed:01A/01B/02A/03/06 accepted;02B occasional;07 improved with tick-behind-finger correction. Existing04/05 conditional and08 paper accepted. Same suite;full episode paused;rankings reviewed unchanged."
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "owner_scanner_acceptance_sound_effects_correction",
+          "evidence": "docs/experiments/zero-census-source-methods-2026-12-01.md",
+          "outcome": "Revision03 scanner visual accepted. Owner clarifies voice okay;test sound effects distracted rather than helped. No specific effect diagnosis supplied,no new render requested. Same suite;full episode paused;rankings unchanged."
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "zero_gap_bridge_suite",
+          "evidence": "docs/experiments/zero-census-gap-bridges-2026-12-01.md",
+          "outcome": "Six8–10s variants/52s reel executed anddecoded;silent visual comprehension pass. Reaction/action edits,symbolic panels and ownASCIIvisor from manual local reference. Owner review pending;no new models/providers or automatic retargeting. Rankings unchanged."
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "owner_gap_bridges_review",
+          "evidence": "docs/experiments/zero-census-gap-bridges-2026-12-01.md",
+          "outcome": "01Aworks with graphics revision;01Bvery positive,replace01Adocument inserts with symbols.02Apreferred/02Bpossible reserve,graphics revision.03Aconditional;03Bcurrent implementation rejected,reason not supplied. Stable series graphic identity required,not approved. No new trial/rank promotion/full-film resumption."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_followup",
+          "evidence": "docs/experiments/linear-sdr-handoff-2026-12-02.md",
+          "outcome": "Analytic linear-alpha/BT709 SDR finishing branch executed:8s192frames;flat-patch error2/255;initial missing primaries/transfer flags retained and explicit bitstream metadata repair checked;no native OpenColorIO qualification or production-ranking change."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_queue_trial",
+          "evidence": "docs/experiments/rhubarb-stylised-mouth-2026-12-02.md",
+          "outcome": "Rhubarb8s stylised render/16kHzsame-audio encoded comparison;no new voice qualification. Owner appraisal pending;production rankings unchanged."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_queue_trial",
+          "evidence": "docs/experiments/panorama-synthetic-plates-2026-12-02.md",
+          "outcome": "Synthetic panorama10s dual-layout turn,cap/seam/decode passed after mirrored-text correction;not real stitching/parallax. Owner appraisal pending;production rankings unchanged."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_queue_trial",
+          "evidence": "docs/experiments/parameter-shot-delay-2026-12-02.md",
+          "outcome": "Saved single-field delay edit shifts scene state and cue1s;native8sAB,source/audio/video-copy checks pass;not native Blender or physics. Owner appraisal pending;production rankings unchanged."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_episode_preparation",
+          "evidence": "docs/experiments/zero-automatic-fullframe-ascii-2026-12-02.md",
+          "outcome": "Automatic full-frame ASCII from own moving 3D source: passed. Technical outcome separate from owner judgement and whole-pipeline eligibility."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "source_led_warehouse_experiment_review",
+          "evidence": "docs/productions/warehouse-robot-safety-review.md",
+          "outcome": "251.58sEnglishreviewwith7sourceGIFsonceandanimatedcharts;localaf_heart/quietstockmusic.Decode,levels,sampledvisualsandstandarddeliverychecks;ownercreative/listeningpending.No newcountedtrial orprovider/rankingpromotion."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "owner_reported_publication",
+          "evidence": "docs/productions/warehouse-robot-safety-review.md",
+          "outcome": "Owner supplied https://youtu.be/-knvinIeVoM;YouTubeoEmbedHTTP200matches preparedtitle/channel.Visibility,continuousplayback,uploadedbyteidentityandseparatecreative/listeningacceptancenotinferred.No new trial,film or rankpromotion."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "production_reuse",
+          "evidence": "docs/productions/somnia-robot-humour-short.md",
+          "outcome": "18.7ssharedShorts/TikTokhumourrecut,sourcewindow/full-detaillayout;twoaf_heartcommenttakes andownmusic replacement. Technicalchecks passed;ownerpicture/listeningpending. Routine reuse,notnewtrial/provider qualification."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "owner_requested_revision",
+          "evidence": "docs/productions/somnia-robot-humour-short.md",
+          "outcome": "SomniaV2returnskeyopeningexteriorfootage17.1–18.7s;samecroppedsource,captionC,decoded-audiosame. Boundedcorrectionchecked,notnewtrial orowneracceptance."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "owner_reported_publication",
+          "evidence": "docs/productions/somnia-robot-humour-short.md",
+          "outcome": "SomniaShorts/TikToklinksreported;YouTubeoEmbedmatchesABVtitle/channel,TikTokredirectresolved. Onefilm,notnewtrial orblanketcreativeacceptance."
         }
       ]
     },
@@ -419,7 +548,7 @@
       "id": "three-js",
       "name": "Three.js",
       "url": "https://github.com/mrdoob/three.js",
-      "reviewed": "2026-10-15",
+      "reviewed": "2026-12-03",
       "review_basis": "current upstream README/metadata plus retained local evidence; not a fresh runtime test",
       "upstream_revision": null,
       "disposition": "supported_scoped",
@@ -427,7 +556,14 @@
       "licence_note": "MIT",
       "next_trial_or_retest_condition": "Reuse tested adapter; ASCII treatment, new geometry/import or formats are new scoped experiments.",
       "evidence": [
-        "experiments/2026-10-15/spot-market-3d-miniature.md"
+        "experiments/2026-10-15/spot-market-3d-miniature.md",
+        "docs/experiments/glb-named-export-recolour-2026-12-02.md",
+        "docs/experiments/panorama-synthetic-plates-2026-12-02.md",
+        "docs/experiments/parameter-shot-delay-2026-12-02.md",
+        "docs/experiments/glb-arduview-independent-2026-12-02.md",
+        "docs/experiments/fly-reflex-illustration-2026-12-02.md",
+        "docs/experiments/playcanvas-fly-contact-2026-12-02.md",
+        "docs/experiments/infrashield-occlusion-engines-2026-12-02.md"
       ],
       "followup_reviews": [
         {
@@ -451,6 +587,42 @@
           "outcome": "Additional engineering-drawing mechanism/product-explainer video route. Actual geometry repeats at angle;full-page pixel identity failed and remains unqualified. Owner liked8svideo and accepted that caveat.",
           "licence_note": "MITupstream/vendored runtime;original testgeometry;system font fallback;no global install or paid calls.",
           "next_trial_or_retest_condition": "Reuse tested native Chrome30fpsscope. Pixel-exact UIreplay,WebKit60fps,alpha/fullsmoke or new physical claims need separately selected tests;no automatic retries."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_followup",
+          "evidence": "docs/experiments/glb-named-export-recolour-2026-12-02.md",
+          "outcome": "Named exterior material clone/recolour and binary GLB round trip executed with retained Three0.187.0;109 mesh attributes/indices and named transform equivalence retained;no non-target material changes;same-page3/3 exact seek;fresh-context strict pixels fail6–13pixels. Silent8s192frames fully decoded. Owner pending;meshopt/independent-machine/general animation export remain unqualified."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_queue_trial",
+          "evidence": "docs/experiments/panorama-synthetic-plates-2026-12-02.md",
+          "outcome": "Synthetic panorama10s dual-layout turn,cap/seam/decode passed after mirrored-text correction;not real stitching/parallax. Owner appraisal pending;production rankings unchanged."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_queue_trial",
+          "evidence": "docs/experiments/parameter-shot-delay-2026-12-02.md",
+          "outcome": "Saved single-field delay edit shifts scene state and cue1s;native8sAB,source/audio/video-copy checks pass;not native Blender or physics. Owner appraisal pending;production rankings unchanged."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "executed_scoped_reference_svg",
+          "evidence": "docs/experiments/zero-reference-visor-svg-2026-12-03.md",
+          "outcome": "Own vector environment with nativeSVGRenderer,door/carrier/action and text control;Xray contours after filled-face painter artifacts. Technicalpass;ownerreview unrecorded."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "executed_scoped_reference_camera",
+          "evidence": "docs/experiments/zero-reference-3d-camera-2026-12-03.md",
+          "outcome": "Authored3D mechanical transition;fixed/dolly/arc variants with sameobjectaction,deterministicreset and independentcamera. Stylised,notphotoreal;ownerreview unrecorded."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "owner_method_review",
+          "evidence": "docs/experiments/zero-reference-visor-svg-2026-12-03.md",
+          "outcome": "Owner positive on both reference-guided probes,especially visor. Prefer fullvector sensor insert for future ZEROselection;3D remains stylised staging. No generalplugin qualification or episode resumption."
         }
       ]
     },
@@ -640,7 +812,7 @@
       "id": "kokoro",
       "name": "Kokoro ONNX",
       "url": "https://github.com/thewh1teagle/kokoro-onnx/blob/3596b26764286a7de9d90c363e988d50578918e5/README.md",
-      "reviewed": "2026-11-27",
+      "reviewed": "2026-12-02",
       "review_basis": "Retained AssBench production/trial evidence plus previous scoped evidence;no fresh upstream audit.",
       "upstream_revision": null,
       "disposition": "retained_profile",
@@ -650,7 +822,10 @@
       "evidence": [
         "skills/video-production-router/references/tools.json",
         "docs/productions/assbench-review.md",
-        "docs/experiments/assbench-reaction-cues-2026-11-27.md"
+        "docs/experiments/assbench-reaction-cues-2026-11-27.md",
+        "docs/productions/the-protector.md",
+        "docs/productions/cursed-ai-slop.md",
+        "docs/productions/warehouse-robot-safety-review.md"
       ],
       "followup_reviews": [
         {
@@ -664,6 +839,24 @@
           "kind": "bruno_simon_source_led_review",
           "evidence": "docs/productions/bruno-simon-portfolio-review.md",
           "outcome": "98-second landscape review prepared with existing local stack. Real 1× driving, English comments and quiet stock music. Technical checks passed; owner creative/listening/cover decision pending. No site/tool assessment. Existing ranks reviewed and unchanged."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "source_led_warehouse_experiment_review",
+          "evidence": "docs/productions/warehouse-robot-safety-review.md",
+          "outcome": "251.58sEnglishreviewwith7sourceGIFsonceandanimatedcharts;localaf_heart/quietstockmusic.Decode,levels,sampledvisualsandstandarddeliverychecks;ownercreative/listeningpending.No newcountedtrial orprovider/rankingpromotion."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "owner_reported_publication",
+          "evidence": "docs/productions/warehouse-robot-safety-review.md",
+          "outcome": "Owner supplied https://youtu.be/-knvinIeVoM;YouTubeoEmbedHTTP200matches preparedtitle/channel.Visibility,continuousplayback,uploadedbyteidentityandseparatecreative/listeningacceptancenotinferred.No new trial,film or rankpromotion."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "production_reuse",
+          "evidence": "docs/productions/somnia-robot-humour-short.md",
+          "outcome": "18.7ssharedShorts/TikTokhumourrecut,sourcewindow/full-detaillayout;twoaf_heartcommenttakes andownmusic replacement. Technicalchecks passed;ownerpicture/listeningpending. Routine reuse,notnewtrial/provider qualification."
         }
       ]
     },
@@ -1174,7 +1367,7 @@
       "id": "blender",
       "name": "Blender",
       "url": "https://github.com/blender/blender",
-      "reviewed": "2026-10-21",
+      "reviewed": "2026-12-02",
       "review_basis": "Primary-source documentation and licence review only; no installation, model download, voice upload, generation or paid call",
       "upstream_revision": "2858241a2b1fa67e173d4af6b3ff4f7fbd5a9ec2",
       "disposition": "partial",
@@ -1185,7 +1378,17 @@
         "docs/research-review-2026-10-21.md",
         "docs/experiments/blender-shot-replay.md",
         "docs/research/tool-intake-2026-11-11.md",
-        "docs/experiments/zero-census-local-first-2026-11-29.md"
+        "docs/experiments/zero-census-local-first-2026-11-29.md",
+        "docs/research/tool-intake-2026-12-02-b.md",
+        "docs/experiments/blueprint-clinic-previs-2026-12-02.md",
+        "docs/experiments/shaderagent-cold-carrier-2026-12-02.md",
+        "docs/experiments/roam-style-rotation-2026-12-02.md",
+        "docs/experiments/roam-native-pause-2026-12-02.md",
+        "docs/productions/roam-alpine-explainer.md",
+        "docs/experiments/blender53-open-splat-2026-12-02.md",
+        "docs/experiments/marble-package-linux-2026-12-02.md",
+        "docs/productions/marble-portability.md",
+        "docs/experiments/infrashield-camera-height-2026-12-02.md"
       ],
       "followup_reviews": [
         {
@@ -1231,6 +1434,57 @@
           "kind": "owner_correction_and_trailer_II_revision",
           "evidence": "docs/experiments/zero-census-local-first-2026-11-29.md",
           "outcome": "Baselinefullfilmreturned;scanner/panels/gun/drone/doorliked.Genericrain andweakGIFholdsfailed. ASCIIpositivebutstaticwoman,3sfilmuse.Revised131.5slandscapefilmwithsharedvisor,eventfoley andoneincluded-creditFlowshotpassedtechnicalchecksandwasacceptedbyowner29Nov.Portraitownerreviewnotreported.No globalrankingchange."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "runtime_location_preflight_correction",
+          "evidence": "docs/research/tool-intake-2026-12-02-b.md",
+          "outcome": "External retainedBlender4.5.15LTS(build5afeabba6097)--version succeeds. EarlierPATH/Applications-only absence claim inPARAM-SHOTtrial corrected. No new render/model trial,installation,bridge setup or provider qualification."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_episode_preparation_trial",
+          "evidence": "docs/experiments/blueprint-clinic-previs-2026-12-02.md",
+          "outcome": "Blueprint primitives: cold clinic spatial animatic. See counted case for exact scope,corrections,technical checks and pending owner appraisal;no full production approval."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_episode_preparation_trial",
+          "evidence": "docs/experiments/shaderagent-cold-carrier-2026-12-02.md",
+          "outcome": "ShaderAgent pure DSL: editable cold carrier material. See counted case for exact scope,corrections,technical checks and pending owner appraisal;no full production approval."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_native_roam_trial",
+          "version": "Blender4.5.15LTS Workbench",
+          "evidence": "docs/experiments/roam-style-rotation-2026-12-02.md",
+          "outcome": "ROAM: one detour in three native visual treatments. Actual native execution and retained decode/state checks;owner creative/listening pending. See source for face-order/gait/resource limits."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_native_roam_trial",
+          "version": "Blender4.5.15LTS Workbench",
+          "evidence": "docs/experiments/roam-native-pause-2026-12-02.md",
+          "outcome": "ROAM: a pause-only change in saved native Blender scenes. Actual native execution and retained decode/state checks;owner creative/listening pending. See source for face-order/gait/resource limits."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "owner_pilot_selection_and_full_production_reuse",
+          "evidence": "docs/experiments/roam-style-rotation-2026-12-02.md",
+          "outcome": "Owner acceptedROAMpilot andBmain/Ctechnical treatment;full91sexplainer uses original scene animation plus source-attributed research footage. Full-filmcreative/listeningpending;no blanketqualification or new trial."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_native_splat_cross_os_portability",
+          "version": "5.3.0 build02f0899d78e3",
+          "evidence": "docs/experiments/blender53-open-splat-2026-12-02.md",
+          "outcome": "Twoexecutedcases:nativePLY/save/offlinereopen8s andsamepackageLinuxx86_64crossOSsubset.Passscoped;SAMEphysicalMac,notindependenthardware/operator. Previewgrain,crop,orientation/scriptcorrections,initialslowpartialrun,20mincapmiss retained. NoMarbleexportfromFree. Rawscanlicencespecificgrantunconfirmed. Existingrankings/providersunchanged."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "owner_picture_revision",
+          "evidence": "docs/productions/marble-portability.md",
+          "outcome": "Ownerreturnedv1clippedfigureandpresentation;v2complete-bounds camera,bothOSrerenders,288nativecolour-silhouettechecks pass. Owneracceptancepending;not a newtrialorblanketqualification."
         }
       ]
     },
@@ -1292,7 +1546,7 @@
       "id": "inworld-voice-isolator",
       "name": "Inworld Voice Isolator",
       "url": "https://github.com/inworld-ai/voice-isolator",
-      "reviewed": "2026-11-23",
+      "reviewed": "2026-12-02",
       "review_basis": "Executed local offline Metal comparison and owner blind listening.",
       "upstream_revision": "Package 1.0.0; weights 9b0285b3fe8403aa8e2f1dbb2165a80a4294c970",
       "disposition": "tested_scoped",
@@ -1300,7 +1554,16 @@
       "licence_note": "Upstream documents Apache-2.0 for this project; asset and voice permissions remain separate.",
       "next_trial_or_retest_condition": "Retest on one owned real noisy recording before considering default use.",
       "evidence": [
-        "docs/experiments/inworld-voice-isolation-2026-11-23.md"
+        "docs/experiments/inworld-voice-isolation-2026-11-23.md",
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "documentation_followup",
+          "evidence": "docs/research/tool-intake-2026-12-02.md",
+          "outcome": "HF metadata revision identical to existing tested9b0285b3fe8403aa8e2f1dbb2165a80a4294c970;no new weights/test;controlled owner preference remains scoped."
+        }
       ]
     },
     {
@@ -1667,6 +1930,20 @@
         "docs/experiments/paper-crumple-8s-2026-11-27.md",
         "docs/research/fglibs.md",
         "docs/experiment-queue.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-01",
+          "kind": "new_document_context_reuse",
+          "evidence": "docs/experiments/zero-census-source-methods-2026-12-01.md",
+          "outcome": "Retained nativeVAT reused for10s consent-log unfold/read/refold at1080p24. Text/lines share native texture;deterministic seek/full decode checked. New context owner review pending;no new physics qualification or separate counted trial."
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "owner_source_method_review",
+          "evidence": "docs/experiments/zero-census-source-methods-2026-12-01.md",
+          "outcome": "Owner accepts1December10s consent-log paper fragment,including unfold/read/refold at retained nativeVAT scope. No new physics/full-film acceptance."
+        }
       ]
     },
     {
@@ -1683,6 +1960,14 @@
       "evidence": [
         "docs/research/fglibs.md",
         "docs/experiment-queue.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "executed_trial",
+          "evidence": "docs/experiments/evilcharts-electron-valve-2026-12-02.md",
+          "outcome": "Executed native grid component against GiveMotion fixture;scoped adaptations,layout correction,repeat/export/mobile checks;owner pending."
+        }
       ]
     },
     {
@@ -1817,16 +2102,18 @@
       "id": "playcanvas",
       "name": "PlayCanvas Engine",
       "url": "https://developer.playcanvas.com/user-manual/engine/",
-      "reviewed": "2026-10-26",
-      "upstream_revision": null,
-      "disposition": "candidate",
-      "review_basis": "Read-only official announcement, Engine/MCP/Snap documentation and skills repository; owner-selected staged queue, no execution",
-      "scope_and_findings": "Active bounded local scene candidate: character/action/camera/sound and15–20s repeatable capture. MIT browser engine documents WebGPU/WebGL2, glTF, animation/physics/sound and splats. No local runtime/capture qualification; world integration separately untested.",
+      "reviewed": "2026-12-02",
+      "upstream_revision": "npm playcanvas2.24.3,archive SHA512 verified",
+      "disposition": "tested_scoped",
+      "review_basis": "Existing gait plus new matched opaque-van occlusion case;actual meshes/camera matrices,first-visible frames,reset and encoded pane checks.",
+      "scope_and_findings": "Standalone2.24.3bounded kinematic scenes;native ray/AABB visibility and deterministic offline capture pass. Not generic mesh picking,physics,sensors,Editor MCP or native audio.",
       "licence_note": "MIT engine; exact pinned dependency licences and each character/model/texture/sound right remain separate. Local Engine does not require hosted Editor. No upstream assets/code vendored; no paid account or install authority from queue retention.",
-      "next_trial_or_retest_condition": "First owner-selected bounded local scene: pin versions/assets, reset/seed/time controls, repeatable and out-of-order capture, encoded decode/motion/audio/sync and owner review. Compare matched output with existing Three.js; no automatic wider migration.",
+      "next_trial_or_retest_condition": "Retest a concrete new asset/collision/audio requirement;do not recount matched gait or occlusion. Owner appraisal remains.",
       "evidence": [
         "docs/research/playcanvas.md",
-        "docs/experiment-queue.md"
+        "docs/experiment-queue.md",
+        "docs/experiments/playcanvas-fly-contact-2026-12-02.md",
+        "docs/experiments/infrashield-occlusion-engines-2026-12-02.md"
       ]
     },
     {
@@ -1921,7 +2208,7 @@
       "id": "tripo-rigging-animation",
       "name": "Tripo Rigging & Animation",
       "url": "https://www.tripo3d.ai/blog/rigging-animation",
-      "reviewed": "2026-11-06",
+      "reviewed": "2026-12-02",
       "upstream_revision": null,
       "disposition": "candidate",
       "review_basis": "Read-only official rigging/animation article, feature/pricing and developer pages; owner-selected bounded queue, no generation or export execution",
@@ -1931,7 +2218,24 @@
       "evidence": [
         "docs/research/tripo-rigging-animation.md",
         "docs/experiment-queue.md",
-        "docs/research/tool-intake-2026-11-06.md"
+        "docs/research/tool-intake-2026-11-06.md",
+        "docs/research/tool-intake-2026-12-02.md",
+        "docs/research/tool-intake-2026-12-02-b.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "documentation_followup",
+          "evidence": "docs/research/tool-intake-2026-12-02.md",
+          "outcome": "HD generation is a separate Studio scope;current public pricing/rights wording differs from prior plan observations.Actual account/billing/terms and rig entitlement unconfirmed.No generation."
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "studio_mcp_access_credit_review",
+          "evidence": "docs/research/tool-intake-2026-12-02-b.md",
+          "upstream_revision": "1268d32bad8c3153f62ccb6ad373d571f42f910c",
+          "outcome": "OfficialOAuthremoteStudioMCP:personal accounts,sameStudioaccount/pool,noStudiofree trials/retries viaMCP. HDv3.5base30vsolderHD15documented;actual task/options/plan/exportquote unknown. No connector/skill installed,account accessed or operation submitted."
+        }
       ]
     },
     {
@@ -2011,16 +2315,25 @@
       "id": "rhubarb-lip-sync",
       "name": "Rhubarb Lip Sync",
       "url": "https://github.com/DanielSWolf/rhubarb-lip-sync",
-      "reviewed": "2026-10-26",
-      "upstream_revision": null,
-      "disposition": "candidate",
-      "review_basis": "Read-only official repository/docs/licence and current Framewright evidence/queue review; owner-authorised research retention, no runtime trial",
-      "scope_and_findings": "CLI produces editable timed mouth-shape cues from existing WAV/Ogg, with script hints and JSON export; macOS documented, exact Apple Silicon binary/runtime unverified. Stylised mouth timing only; no natural photoreal face, eye/head animation or full expression qualification.",
+      "reviewed": "2026-12-02",
+      "upstream_revision": "release v1.14.0; exact executable/archive SHA256 retained in bounded trial",
+      "disposition": "tested_scoped",
+      "review_basis": "Owner-authorised actual local PocketSphinx run and8soriginal stylised A/B;not only source review.",
+      "scope_and_findings": "CLI produces editable timed mouth-shape cues from existing WAV/Ogg, with script hints and JSON export; macOS documented, exact Apple Silicon binary/runtime unverified. Stylised mouth timing only; no natural photoreal face, eye/head animation or full expression qualification. Actual2Dec local run:30valid8s cues,raw/interpolated original mouth rendering,closure/rest checks and encoded audio/content QA. Perceptual timing/naturalness and owner preference remain unrecorded;no photorealism qualification.",
       "licence_note": "MIT tool with separately listed dependencies; confirm selected build and preserve notices if redistributed. Speech, voice, character art and output rights independent. No upstream code copied or install/download/generation authority from retention.",
-      "next_trial_or_retest_condition": "P1:8-12s cleared English take plus original stylised mouth shapes; compare raw cues and smoothed mapping with independent eye/head motion. Check closures, rests, excess switching, audio sync and owner naturalness judgement; save cues/settings/manual edits. Photo-realism remains unqualified.",
+      "next_trial_or_retest_condition": "Owner evaluate retained8s A/B;only then select a real stylised-dialogue use or a distinct language/voice follow-up. No automatic full production.",
       "evidence": [
         "docs/research/arsenal-gaps-2026-10-26.md",
-        "docs/experiment-queue.md"
+        "docs/experiment-queue.md",
+        "docs/experiments/rhubarb-stylised-mouth-2026-12-02.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_local_recognition_and_mouth_mapping",
+          "evidence": "docs/experiments/rhubarb-stylised-mouth-2026-12-02.md",
+          "outcome": "Official1.14x86_64binary runs here;30cues and8sencodedAB completed. Two closure midpoints and silent tail preserved;18/192face frames differ. Low-RMS/nonrest timing observations retained;human listening/owner naturalness pending."
+        }
       ]
     },
     {
@@ -2084,7 +2397,16 @@
       "next_trial_or_retest_condition": "P2 on next composite:known sRGB plate +linear CG +neutral/color patch ->explicit input/working/view/output transforms ->SDR encode ->second-player inspection. Check no double display transform, clipping/neutral shifts, alpha fringes and range/transfer tags; retain settings. Not calibration/automatic creative color matching.",
       "evidence": [
         "docs/research/arsenal-gaps-2026-10-26.md",
-        "docs/experiment-queue.md"
+        "docs/experiment-queue.md",
+        "docs/experiments/linear-sdr-handoff-2026-12-02.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "native_preflight_and_separate_analytic_branch",
+          "evidence": "docs/experiments/linear-sdr-handoff-2026-12-02.md",
+          "outcome": "Native OCIO/Blender/config path unavailable and not installed. Separate NumPy/FFmpeg analytic SDR branch completed;does not qualify this native framework. Actual config/application and second-player handoff remain reserve."
+        }
       ]
     },
     {
@@ -3363,32 +3685,44 @@
     },
     {
       "id": "nuance-emma",
-      "name": "Nuance Labs / Emma",
-      "url": "https://app.nuancelabs.ai/",
+      "name": "Nuance Labs · Emma / Nuplex API",
+      "url": "https://emma.nuancelabs.ai/",
       "source_urls": [
-        "https://app.nuancelabs.ai/"
+        "https://emma.nuancelabs.ai/",
+        "https://www.nuancelabs.ai/research/meet-emma-the-first-nuplex-persona",
+        "https://platform.nuancelabs.ai/",
+        "https://docs.nuancelabs.ai/js-sdk"
       ],
-      "reviewed": "2026-11-11",
-      "review_basis": "Primary public documentation/author description and retained source hashes; no runtime/model/service trial. Press case records are explicitly reference context.",
-      "upstream_revision": null,
-      "disposition": "reference_only",
-      "scope_and_findings": "Full-duplex conversational audiovisual persona reference. Not established arbitrary-character dubbing/offline export. App browser check; official overview readable.",
-      "licence_note": "Proprietary service, microphone/camera recording/consent/export terms unknown.",
-      "next_trial_or_retest_condition": "Only changed code/terms/backend/access plus a specific approved production need; no automatic unchanged retest.",
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Новый JS SDK описывает WebRTC full-duplex с камерой/микрофоном, backend session tokens и tool events. Personas-документация перечисляет фиксированные sam/sonia/mira; prompt меняет роль, не лицо/голос. Emma-demo не равна произвольному аватару или офлайн lip-sync экспорту.",
+      "licence_note": "Проприетарный сервис, кредиты по времени разговора и лимиты плана. Цена/экспорт/права на запись конкретного аккаунта не установлены; камера SDK включена по умолчанию.",
+      "next_trial_or_retest_condition": "После доступа:20с синтетического диалога, camera off; одна перебивка и пауза. Проверить barge-in, длительность/остаток кредита, clean shutdown и допустимость записи. Для ZERO — репетиция диалога, не замена канонического лица.",
       "evidence": [
-        "docs/research/tool-intake-2026-11-11.md"
+        "docs/research/tool-intake-2026-11-11.md",
+        "docs/research/tool-intake-2026-12-02-d.md"
       ],
       "stack_admission": {
         "basis": "documentation_only",
-        "current_host": "Apple Silicon arm64,16GiB unified RAM; observed10November2026",
-        "current_status": "Cloud reference, no session or device input",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser HTTPS/localhost, WebRTC/LiveKit; API key на сервере. Публичная platform-страница не прочиталась, сессия не запускалась.",
         "alternative_targets": [
-          "Authorised browser/API service after terms/cost/export admission"
+          "Only a selected documented platform/account after resource and terms check"
         ],
-        "requirements_and_unknowns": "Full-duplex conversational audiovisual persona reference. Not established arbitrary-character dubbing/offline export. App browser check; official overview readable. Exact resources, terms and access remain source-scoped; no runtime measurements here.",
-        "recheck_trigger": "Changed host/backend/version/permission plus owner-selected need; keep resource and rights gates independent."
+        "requirements_and_unknowns": "Новый JS SDK описывает WebRTC full-duplex с камерой/микрофоном, backend session tokens и tool events. Personas-документация перечисляет фиксированные sam/sonia/mira; prompt меняет роль, не лицо/голос. Emma-demo не равна произвольному аватару или офлайн lip-sync экспорту. Browser HTTPS/localhost, WebRTC/LiveKit; API key на сервере. Публичная platform-страница не прочиталась, сессия не запускалась.",
+        "recheck_trigger": "После доступа:20с синтетического диалога, camera off; одна перебивка и пауза. Проверить barge-in, длительность/остаток кредита, clean shutdown и допустимость записи. Для ZERO — репетиция диалога, не замена канонического лица."
       },
-      "proposed_trial_id": null
+      "proposed_trial_id": null,
+      "followup_reviews": [
+        {
+          "date": "2026-12-03",
+          "kind": "source_followup_no_execution",
+          "evidence": "docs/research/tool-intake-2026-12-02-d.md",
+          "outcome": "Новый JS SDK описывает WebRTC full-duplex с камерой/микрофоном, backend session tokens и tool events. Personas-документация перечисляет фиксированные sam/sonia/mira; prompt меняет роль, не лицо/голос. Emma-demo не равна произвольному аватару или офлайн lip-sync экспорту."
+        }
+      ]
     },
     {
       "id": "hailuo",
@@ -3823,7 +4157,14 @@
       "evidence": [
         "docs/experiments/givemotion-vet402-2026-11-16.md"
       ],
-      "followup_reviews": []
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "executed_trial",
+          "evidence": "docs/experiments/evilcharts-electron-valve-2026-12-02.md",
+          "outcome": "Existing0.1.6 baseline rendered same synthetic two-direction fixture;not a separate GiveMotion trial or new engine qualification."
+        }
+      ]
     },
     {
       "id": "manim-community",
@@ -4432,6 +4773,1605 @@
       "evidence": [
         "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md"
       ]
+    },
+    {
+      "id": "mistral-multimodal-embed",
+      "name": "Mistral Multimodal Embed / Clipstral",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "HF bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff; read 2 December 2026",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "1.24B total,1024-dimensional shared text/image/video embeddings. CPUfloat32 explicitly documented; macOS package selects CPU torch. H100 indexing statement is not a hardware minimum. Retrieval only:similarity is not identity/action verification or safe deletion authority.",
+      "licence_note": "Apache-2.0 model/code; supplied media rights separate. Custom repository code must be revision-reviewed before a future load. No installation or index executed.",
+      "next_trial_or_retest_condition": "Extend existing media-index/SOURCE-01 question:read-only50ownedimages+10shortclips,10RU/ENqueries,manualgold positives and top5 recall;compare existing metadata lookup. Pin source IDs;do not move/delete files.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Current Mac CPU path documented; latency,RAM and usable clip sampling untested.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "1.24B total,1024-dimensional shared text/image/video embeddings. CPUfloat32 explicitly documented; macOS package selects CPU torch. H100 indexing statement is not a hardware minimum. Retrieval only:similarity is not identity/action verification or safe deletion authority.",
+        "recheck_trigger": "Extend existing media-index/SOURCE-01 question:read-only50ownedimages+10shortclips,10RU/ENqueries,manualgold positives and top5 recall;compare existing metadata lookup. Pin source IDs;do not move/delete files."
+      }
+    },
+    {
+      "id": "tripo-studio-hd",
+      "name": "Tripo Studio H Series / HD Model",
+      "url": "https://www.tripo3d.ai/product-doc/ai-3d-models/h-series-hd-model",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "H3.1/H3.0/H2.5 public guide;2Dec2026 pricing observation,not account entitlement",
+      "disposition": "conditional",
+      "scope_and_findings": "Cloud text/image-to-textured3D generation; triangle topology,up to5Mfaces advertised. Separate from existing Orbit viewer and rig/action route. Retopology,UV,rigging and animation are additional steps,not implied production-ready acting. Tripo Studio MCP is a newly documented OAuth access route to this same service,not a separate generator;reference prices are model-version-specific.",
+      "licence_note": "Proprietary. Current pricing guide says Free with attribution/IPbelongsTripo and paid/private output ownership;older plan observations differ. Recheck actual plan,terms,privacy/export and shown cost before generation. Earlier15-credit base corresponds to selected older HD versions;new pinned Studio MCP reference listsHDv3.5base30before options. Actual selected account quote unknown;no explicit code reuse licence established for public MCPskillrepo.",
+      "next_trial_or_retest_condition": "Existing owned-prop trial after chosen interface/access/price/rights;StudioMCPcan be an alternative. Read-only connection/catalog first after owner selectsOAuth;no free-trial/retry assumption or generation forhandshake.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md",
+        "docs/research/tool-intake-2026-12-02-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Browser/cloud;account/access/credits not checked;no upload or generation.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Cloud text/image-to-textured3D generation; triangle topology,up to5Mfaces advertised. Separate from existing Orbit viewer and rig/action route. Retopology,UV,rigging and animation are additional steps,not implied production-ready acting.",
+        "recheck_trigger": "After owner selects access/budget:one owned simple prop→GLB,textures,two-view silhouette,scale,retopology needs and Blender reopening. Reuse existingrig family only for a later actual rig requirement."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "studio_mcp_access_credit_review",
+          "evidence": "docs/research/tool-intake-2026-12-02-b.md",
+          "upstream_revision": "1268d32bad8c3153f62ccb6ad373d571f42f910c",
+          "outcome": "OfficialOAuthremoteStudioMCP:personal accounts,sameStudioaccount/pool,noStudiofree trials/retries viaMCP. HDv3.5base30vsolderHD15documented;actual task/options/plan/exportquote unknown. No connector/skill installed,account accessed or operation submitted."
+        }
+      ]
+    },
+    {
+      "id": "unlimited-svg",
+      "name": "Baidu Unlimited-SVG · MLX / ZeroGPU follow-up",
+      "url": "https://huggingface.co/dennny123/Unlimited-SVG-mlx-8bit",
+      "reviewed": "2026-12-03",
+      "review_basis": "Initial primary-source intake retained;3December follow-up evidence below distinguishes executed scoped component/export from pre-inference access failure. No paid call or whole-tool qualification.",
+      "upstream_revision": "MLX943c534e25cb869bb7d755e813a2fa996ecdcc78;Space dd7eecb61f9e411fcf7678369b97dfb12e85dba3",
+      "disposition": "candidate",
+      "scope_and_findings": "Новый community MLX8bit route для Apple Silicon и hosted ZeroGPU дополняют прежнюю карточку. Автор MLX заявляет3.7GB weights/~5GB peak и~125tok/s на16GBM4; это не наши измерения. Нужна chunked SAM-attention правка, прямой stock mlx-vlm вызов может OOM. ZeroGPU metadata показывает RUNNING, не доказанный свободный GPU/успешный job.",
+      "licence_note": "Code/model MIT заявлены; сторонняя конверсия и input artwork проверяются отдельно. Не выполнять remote code и не открывать generated SVG scripts/external refs без проверки.",
+      "next_trial_or_retest_condition": "Recheck free quota after access changes;then evaluate exact text/layers on own panel. No model quality result yet.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md",
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Hosted synthetic input request failed ZeroGPU quota gate before inference;no model output or executed model-trial count. Recheck changed access only;no heavy local fallback.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Новый community MLX8bit route для Apple Silicon и hosted ZeroGPU дополняют прежнюю карточку. Автор MLX заявляет3.7GB weights/~5GB peak и~125tok/s на16GBM4; это не наши измерения. Нужна chunked SAM-attention правка, прямой stock mlx-vlm вызов может OOM. ZeroGPU metadata показывает RUNNING, не доказанный свободный GPU/успешный job. AppleSilicon MLX, community infer_mlx.py + SAM patch; отдельная среда/веса. Hosted вариант — upload/квота и доступ; ничего не запускалось.",
+        "recheck_trigger": "Recheck free quota after access changes;then evaluate exact text/layers on own panel. No model quality result yet."
+      },
+      "source_urls": [
+        "https://huggingface.co/dennny123/Unlimited-SVG-mlx-8bit",
+        "https://huggingface.co/spaces/akhaliq/Unlimited-SVG-ZeroGPU",
+        "https://huggingface.co/baidu/Unlimited-SVG",
+        "https://github.com/baidu/Unlimited-SVG"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-03",
+          "kind": "source_followup_no_execution",
+          "evidence": "docs/research/tool-intake-2026-12-02-d.md",
+          "outcome": "Новый community MLX8bit route для Apple Silicon и hosted ZeroGPU дополняют прежнюю карточку. Автор MLX заявляет3.7GB weights/~5GB peak и~125tok/s на16GBM4; это не наши измерения. Нужна chunked SAM-attention правка, прямой stock mlx-vlm вызов может OOM. ZeroGPU metadata показывает RUNNING, не доказанный свободный GPU/успешный job."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "access_check_before_inference",
+          "evidence": "docs/research/zero-unlimited-svg-access-2026-12-03.md",
+          "outcome": "Hosted synthetic input request failed ZeroGPU quota gate before inference;no model output or executed model-trial count. Recheck changed access only;no heavy local fallback."
+        }
+      ]
+    },
+    {
+      "id": "seed-audio-1-5",
+      "name": "BytePlus Seed Audio 1.5",
+      "url": "https://www.byteplus.com/en/contact-us/seedaudio",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "Public Seed Audio1.5 page;console selector dola-seed-audio-1-5-260928",
+      "disposition": "conditional",
+      "scope_and_findings": "Vendor advertises joint dialogue,ambience,effects,music;up to6minutes,30languages,separate post-production tracks and video/image/audio references. Not the existing Seed-TTS3.0 API. Actual stem export,pricing and console/Lark instructions not confirmed.",
+      "licence_note": "Proprietary cloud;price,usage/output/voice terms and account entitlement unknown. No contact form,sign-up,reference upload or paid call made.",
+      "next_trial_or_retest_condition": "Candidate only after budget/access check:one owned8–10s silent action with two clear sync events→sound;check timing,voice intelligibility,actual independent stems and one isolated sound revision against current stock+Kokoro method.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Cloud;contact/pricing/access gates. No local weights inferred.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Vendor advertises joint dialogue,ambience,effects,music;up to6minutes,30languages,separate post-production tracks and video/image/audio references. Not the existing Seed-TTS3.0 API. Actual stem export,pricing and console/Lark instructions not confirmed.",
+        "recheck_trigger": "Candidate only after budget/access check:one owned8–10s silent action with two clear sync events→sound;check timing,voice intelligibility,actual independent stems and one isolated sound revision against current stock+Kokoro method."
+      }
+    },
+    {
+      "id": "kvae-3",
+      "name": "Kandinsky KVAE 3.0 tokenizers",
+      "url": "https://github.com/kandinskylab/kvae",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "KVAE2D-3.0,KVAE3D-3.0,KVAE-Audio-Stereo;README blob retained",
+      "disposition": "reference_only",
+      "scope_and_findings": "Infrastructure encode/decode into generative-model latents:2D image,3D video(spatial+time),48kHzstereoaudio. KVAE3D does not create mesh/world assets. Not a standalone film/audio generator or a drop-in archival H264 compressor;downstream model must match its latent representation.",
+      "licence_note": "Repository MIT;recheck exact selected weight/dependency terms. No weight download,training or model substitution.",
+      "next_trial_or_retest_condition": "Reference until an owned model pipeline needs a tokenizer. Then one reconstruction/roundtrip and latent compatibility test;do not create a speculative production queue job now.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Model-engineering stack;no actual current-Mac admission established.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Infrastructure encode/decode into generative-model latents:2D image,3D video(spatial+time),48kHzstereoaudio. KVAE3D does not create mesh/world assets. Not a standalone film/audio generator or a drop-in archival H264 compressor;downstream model must match its latent representation.",
+        "recheck_trigger": "Reference until an owned model pipeline needs a tokenizer. Then one reconstruction/roundtrip and latent compatibility test;do not create a speculative production queue job now."
+      }
+    },
+    {
+      "id": "kandinsky-imagesr-2",
+      "name": "Kandinsky ImageSR 2.0 and Prune-2.7B",
+      "url": "https://huggingface.co/lvladikov/Kandinsky-ImageSR-2.0-Prune-2.7B",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "Official2.0+lvladikovpruned/healed2.7B;2Dec2026 card with MPS/MLX workflows",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Image restoration/upscale x1/x2/x4;pruned shape needs custom nodes. Author reports4.26GBtransformer file,4.45GBweightmemory versus8.01GBbaseline,not total runtime. MLX/MPS paths documented;MLX extra environment about1.3GB,plusVAE. Int8 does not reduce Mac execution memory/speed as on supported NVIDIA path. Author speed/fidelity figures not reproduced.",
+      "licence_note": "MIT main/pruned model declared;VAE and runtime have independent terms. Use authorised existing/dependency weights only. New detail can be invented;no factual restoration or temporal video stability guarantee.",
+      "next_trial_or_retest_condition": "Candidate after storage preflight:three owned face/text/texture crops versus Lanczos/current baseline atx2;inspect identity,lettering and invented detail. Then five adjacent frames for flicker before any video use. No model download today.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Best documented AppleSilicon candidate in this batch;actual memory/latency untested.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Image restoration/upscale x1/x2/x4;pruned shape needs custom nodes. Author reports4.26GBtransformer file,4.45GBweightmemory versus8.01GBbaseline,not total runtime. MLX/MPS paths documented;MLX extra environment about1.3GB,plusVAE. Int8 does not reduce Mac execution memory/speed as on supported NVIDIA path. Author speed/fidelity figures not reproduced.",
+        "recheck_trigger": "Candidate after storage preflight:three owned face/text/texture crops versus Lanczos/current baseline atx2;inspect identity,lettering and invented detail. Then five adjacent frames for flicker before any video use. No model download today."
+      }
+    },
+    {
+      "id": "reall3dviewer",
+      "name": "Reall3dViewer",
+      "url": "https://github.com/reall3d-com/Reall3dViewer",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "v3.3.0 release28Nov2026:addsSPXv4;README snapshot separately retained",
+      "disposition": "partial",
+      "scope_and_findings": "Three.js browser3DGS viewer:LOD/streaming,SH,measurement/annotations,PLY/splat/SPX/SPZ/SOG and specialised3DGS GLB. Requires an existing captured/generated splat;not image-to-world generation,mesh reconstruction or character rigging. Advertised150MpointFPS/95%compression not verified. Actual3.3.0own13,830splat runtime attempted:localdatafetchconfirmed,but0non-backgroundpixels. Blank-frame failure;cause unresolved,no global host/tool verdict.",
+      "licence_note": "MIT viewer;scene assets and upstream dependencies separate. Browser/code compatibility and capture/export must be tested on selected own scene.",
+      "next_trial_or_retest_condition": "Concrete input/loader/worker/backend diagnosis or changed route before another retry;do not repeat same blank test.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md",
+        "docs/experiments/reall3d-own-splat-negative-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Browser/WebGL candidate;current-Mac quality/performance not tested.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Three.js browser3DGS viewer:LOD/streaming,SH,measurement/annotations,PLY/splat/SPX/SPZ/SOG and specialised3DGS GLB. Requires an existing captured/generated splat;not image-to-world generation,mesh reconstruction or character rigging. Advertised150MpointFPS/95%compression not verified.",
+        "recheck_trigger": "Extend existing RECON-01 only at viewer/export scope:small owned splat,two10scamera paths,save/reopen configuration,holes/sorting/shimmer/mobile memory and capture check. No large demo scene downloaded."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_episode_preparation",
+          "evidence": "docs/experiments/reall3d-own-splat-negative-2026-12-02.md",
+          "outcome": "Reall3DViewer: own small splat nonblank failure: failed. Technical outcome separate from owner judgement and whole-pipeline eligibility."
+        }
+      ]
+    },
+    {
+      "id": "gsbox",
+      "name": "gsbox",
+      "url": "https://github.com/gotoeasy/gsbox",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "Current source README blob retained2Dec2026;no binary installed",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Cross-platform3DGS conversion/optimization CLI;PLY/splat/SPX/SPZ/SOG,LOD,transforms and merging. ItsGLB support targetsKHR_gaussian_splatting,not arbitrarymeshGLB. Complement to Reall3dViewer,not a scene generator.",
+      "licence_note": "GPL-3.0 CLI;distribution obligations and independent scene rights remain separate. No conversion/reduction performed.",
+      "next_trial_or_retest_condition": "Same RECON-01viewer branch:one owned PLY→SPXv4/otherselectedformat;compare point/SH/transform information,size,visual loss and viewer reopening. Conversion is not automatically lossless or95%smaller.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Cross-platform binaries/source documented;Mac build/version not executed.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Cross-platform3DGS conversion/optimization CLI;PLY/splat/SPX/SPZ/SOG,LOD,transforms and merging. ItsGLB support targetsKHR_gaussian_splatting,not arbitrarymeshGLB. Complement to Reall3dViewer,not a scene generator.",
+        "recheck_trigger": "Same RECON-01viewer branch:one owned PLY→SPXv4/otherselectedformat;compare point/SH/transform information,size,visual loss and viewer reopening. Conversion is not automatically lossless or95%smaller."
+      }
+    },
+    {
+      "id": "sana-video-2-5",
+      "name": "SANA-Video 2.5",
+      "url": "https://nvlabs.github.io/Sana/Video25/",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "arXiv2611.37711;project page Model soon on2Dec2026",
+      "disposition": "reference_only",
+      "scope_and_findings": "Announced16B audio-video generator,5–15s768p with synced sound. Fast GB200 timings are author benchmarks with specific student/engine/precision settings,not laptop performance. Linked Sana repository also contains otherimage/video/SoL models;their weights do not prove2.5availability.",
+      "licence_note": "Recheck exact2.5code/weights/dependency terms when released. Availability not established from generic Sana code licence. No install or GPU reservation.",
+      "next_trial_or_retest_condition": "Watch release,not active test. Once exact weights/license and a qualified GPU route exist,one short owned-reference motion+audio test against a current accepted route.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "GPU/release-gated;not a ready Mac production route.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Announced16B audio-video generator,5–15s768p with synced sound. Fast GB200 timings are author benchmarks with specific student/engine/precision settings,not laptop performance. Linked Sana repository also contains otherimage/video/SoL models;their weights do not prove2.5availability.",
+        "recheck_trigger": "Watch release,not active test. Once exact weights/license and a qualified GPU route exist,one short owned-reference motion+audio test against a current accepted route."
+      }
+    },
+    {
+      "id": "papermorph",
+      "name": "Papermorph",
+      "url": "https://github.com/DozenTwelve/Papermorph",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "README source blob retained2Dec2026;skill not installed or invoked",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Agent skill/engine for books→narrated interactive lessons,paper-puppet stories,documentaries,portrait shorts,MP4/SRT and SCORM. Not a crumpled-paper transition. Useful reference for source-first scripts/storyboards,clocked narration,style.json and one-source/multiple outputs;do not replace studio workflow wholesale.",
+      "licence_note": "MIT code,MathJaxApache;example images/audio/data retain their individual terms. Optional cloud voices/generation and agent model usage can cost money;not a free end-to-end promise.",
+      "next_trial_or_retest_condition": "Candidate only,course holds preserved:one paragraph of an owned/public-domain text→20–30smini lesson,one interaction,MP4+SRT;verify content fidelity,pacing and change one sentence without unrelated layout drift. Prefer adapting a thin route to existing tools.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Localweb/FFmpeg/Playwright;existingKokoro useful. No skill installation,subagents or provider calls.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Agent skill/engine for books→narrated interactive lessons,paper-puppet stories,documentaries,portrait shorts,MP4/SRT and SCORM. Not a crumpled-paper transition. Useful reference for source-first scripts/storyboards,clocked narration,style.json and one-source/multiple outputs;do not replace studio workflow wholesale.",
+        "recheck_trigger": "Candidate only,course holds preserved:one paragraph of an owned/public-domain text→20–30smini lesson,one interaction,MP4+SRT;verify content fidelity,pacing and change one sentence without unrelated layout drift. Prefer adapting a thin route to existing tools."
+      }
+    },
+    {
+      "id": "nemotron-labs-image",
+      "name": "NVIDIA Nemotron-Labs-Image-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "30Btotal/3Bactive;official HF model and ZeroGPU Space observed2Dec2026",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Autoregressive image generation with discrete image tokenizer,not a VLM description model and not a3B-sizedcheckpoint. Official sample usesLinuxCUDA13/Python3.12 andfourH10080GB;not a proven minimum. PublicSpace listing does not establish running inference or commercial clearance. 2Dec public API preflight rejected requested2000sGPUallocation on anonymous/free route before output;no model quality verdict. Non-commercial research remains eligible.",
+      "licence_note": "Model card governing terms explicitly restrict to non-commercial research/evaluation under NVIDIA licence. Not cleared for monetized/client production. Custom tokenizer/code and generated-output review separate.",
+      "next_trial_or_retest_condition": "Owner2Dec explicitly retains non-commercial projects as valid research scope. Run bounded technical evaluation on synthetic/public-permitted fixtures through an eligible free route;do not discard because of commercial-use restrictions or infer paid production clearance.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Retained for non-commercial technical research/evaluation. Commercial-production terms remain separate;actual free-demo access and hardware/resource admission still need testing.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Autoregressive image generation with discrete image tokenizer,not a VLM description model and not a3B-sizedcheckpoint. Official sample usesLinuxCUDA13/Python3.12 andfourH10080GB;not a proven minimum. PublicSpace listing does not establish running inference or commercial clearance.",
+        "recheck_trigger": "Owner2Dec explicitly retains non-commercial projects as valid research scope. Run bounded technical evaluation on synthetic/public-permitted fixtures through an eligible free route;do not discard because of commercial-use restrictions or infer paid production clearance."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "access_preflight",
+          "evidence": "docs/research/tool-intake-2026-12-02.md",
+          "outcome": "Synthetic request submitted;Space rejected2000sGPUrequest under free/anonymous limit.No paidupgrade,no output,no completed inference."
+        }
+      ]
+    },
+    {
+      "id": "depthpro2",
+      "name": "Apple Depth Pro 2",
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "S24M97MB;B97M386MB;L334M1.3GB;H872M3.5GB;focal23.5M94MB",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Monocular metric depth from images/video;useful candidate for parallax,occlusion and depth-aware graphics. Does not reveal hidden geometry or create full3D. Official example isCUDA;Appleauthorname does not prove optimisedMPS/MLX support. Temporal stability is author evaluation,not ours. 2Dec:one public hosted768x512synthetic depth request completed. Qualitative plane/silhouette separation observed;not metric/video/localMac qualification. Non-commercial research retained.",
+      "licence_note": "Apple Machine Learning Research Model licence:non-commercial scientific research/academic development only. No commercial-film use clearance inferred;small weights/ONNX do not change terms.",
+      "next_trial_or_retest_condition": "Owner2Dec explicitly retains non-commercial projects as valid research scope. Run bounded technical evaluation on synthetic/public-permitted fixtures through an eligible free route;do not discard because of commercial-use restrictions or infer paid production clearance.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md",
+        "docs/experiments/depthpro2-public-depth-probe-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Retained for non-commercial technical research/evaluation. Commercial-production terms remain separate;actual free-demo access and hardware/resource admission still need testing.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Monocular metric depth from images/video;useful candidate for parallax,occlusion and depth-aware graphics. Does not reveal hidden geometry or create full3D. Official example isCUDA;Appleauthorname does not prove optimisedMPS/MLX support. Temporal stability is author evaluation,not ours.",
+        "recheck_trigger": "Owner2Dec explicitly retains non-commercial projects as valid research scope. Run bounded technical evaluation on synthetic/public-permitted fixtures through an eligible free route;do not discard because of commercial-use restrictions or infer paid production clearance."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "noncommercial_hosted_probe",
+          "evidence": "docs/experiments/depthpro2-public-depth-probe-2026-12-02.md",
+          "outcome": "One real completed inference;source identifiesH+focal. 2.84send-to-endnotisolatedbenchmark.Ownerpending."
+        }
+      ]
+    },
+    {
+      "id": "depthpro2-onnx",
+      "name": "DepthPro2 ONNX / protortyp",
+      "url": "https://github.com/protortyp/depthpro2-onnx",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "Unofficial S/B focal-free/focal ONNX,TensorRT/ROS2 adapter;README blob2Dec2026",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Conversion/runtime adapter for DepthPro2. CPUFP32 route documented;CUDA/TensorRT benchmarks are RTX3090/Ryzen measurements,not AppleSilicon results. Table phrase Apple default denotes upstream PyTorch setting,not Mac hardware. No assumption of identical video window behaviour.",
+      "licence_note": "Apache-2.0 adapter does not relicense Apple research-only weights;commercial production remains unqualified. Review converted weight provenance and exact export.",
+      "next_trial_or_retest_condition": "Owner2Dec explicitly retains non-commercial projects as valid research scope. Run bounded technical evaluation on synthetic/public-permitted fixtures through an eligible free route;do not discard because of commercial-use restrictions or infer paid production clearance.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "Retained for non-commercial technical research/evaluation. Commercial-production terms remain separate;actual free-demo access and hardware/resource admission still need testing.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "Conversion/runtime adapter for DepthPro2. CPUFP32 route documented;CUDA/TensorRT benchmarks are RTX3090/Ryzen measurements,not AppleSilicon results. Table phrase Apple default denotes upstream PyTorch setting,not Mac hardware. No assumption of identical video window behaviour.",
+        "recheck_trigger": "Owner2Dec explicitly retains non-commercial projects as valid research scope. Run bounded technical evaluation on synthetic/public-permitted fixtures through an eligible free route;do not discard because of commercial-use restrictions or infer paid production clearance."
+      }
+    },
+    {
+      "id": "magi-2-preview",
+      "name": "MAGI-2 Preview / NVFP4 variant",
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "114Btotal/6Bactive;colinb83NVFP4derived from2dea51b64db47ee5b4402d36fd90829a0c58913b",
+      "disposition": "blocked",
+      "scope_and_findings": "10s audio-video text/image generator,low-res plus1080prefiner. Official route8HopperGPUs/about307GBbundle. Distinct from older480BMAGI-2research note. NVFP4preview transformer71.8GBis storage format,experts dequantised toBF16;not4bitcompute. Community Comfy route claims96GBGPU+64GBhostRAM,plus separateencoder/VAEs/refiner.",
+      "licence_note": "Core model declaredApache-2.0;review full selected text/audio/VAE dependency terms. Community quantisation does not remove original restrictions or requirements. No weights/provider call.",
+      "next_trial_or_retest_condition": "FuturequalifiedGPU/cloudonly with authorisedbudget anddisk. One10sowned-referenceaction+sound;compareidentity,motion,endingandquantisation quality. Not an experiment on this Mac.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "HeavyGPU/storage blocker;even71.8GBis not the whole pipeline.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "10s audio-video text/image generator,low-res plus1080prefiner. Official route8HopperGPUs/about307GBbundle. Distinct from older480BMAGI-2research note. NVFP4preview transformer71.8GBis storage format,experts dequantised toBF16;not4bitcompute. Community Comfy route claims96GBGPU+64GBhostRAM,plus separateencoder/VAEs/refiner.",
+        "recheck_trigger": "FuturequalifiedGPU/cloudonly with authorisedbudget anddisk. One10sowned-referenceaction+sound;compareidentity,motion,endingandquantisation quality. Not an experiment on this Mac."
+      }
+    },
+    {
+      "id": "ainvfx-paintaplate",
+      "name": "AInVFX Paint a plate",
+      "url": "https://github.com/AInVFX/ainvfx-paintaplate",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
+      "upstream_revision": "v1.12.0 release28Nov2026;current README requirements retained separately",
+      "disposition": "blocked",
+      "scope_and_findings": "ComfyUIplate-editing frontend/nodes:paint/erase/relight propagated throughshot,fluid/HDR/upscale,layer/graph export and scene recovery. Highly relevant to bounded scene fixes. Claimed untouched pixels refer to composite/matte context,not arbitrary lossyMP4 export. Currentfullrecipe16GBNVIDIAminimum,79GBmodels,64GBRAMrecommended;optionalmodel families can be omitted.",
+      "licence_note": "Apache-2.0code;FLUX,LTX,SAM,SeedVR2andotherweights have separate terms/gates/revenue conditions. Not blanketApache/free commercialpipeline. CurrentMacdoc points tocloud/Runpod;budget/terms/accessnotselected.",
+      "next_trial_or_retest_condition": "Conditional extension of existing R06-MASK-01:one owned5s plate,remove one prop or change one light;rawlinear/EXR outside-matte comparison,occlusion/track check,layers and saved-scene reopen. No install or repeat of existing local mask benchmark.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Apple Silicon macOS;resource-sensitive host,no new inference admission.",
+        "current_status": "NVIDIA/cloud,model/storage/licence gates;no local Mac admission.",
+        "alternative_targets": [
+          "Only exact documented runtime after access/terms/resource preflight"
+        ],
+        "requirements_and_unknowns": "ComfyUIplate-editing frontend/nodes:paint/erase/relight propagated throughshot,fluid/HDR/upscale,layer/graph export and scene recovery. Highly relevant to bounded scene fixes. Claimed untouched pixels refer to composite/matte context,not arbitrary lossyMP4 export. Currentfullrecipe16GBNVIDIAminimum,79GBmodels,64GBRAMrecommended;optionalmodel families can be omitted.",
+        "recheck_trigger": "Conditional extension of existing R06-MASK-01:one owned5s plate,remove one prop or change one light;rawlinear/EXR outside-matte comparison,occlusion/track check,layers and saved-scene reopen. No install or repeat of existing local mask benchmark."
+      }
+    },
+    {
+      "id": "vidu-stream",
+      "name": "Vidu Stream / S2 Avatar and Editing",
+      "url": "https://www.vidu.com/vidu-stream",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": null,
+      "disposition": "conditional",
+      "scope_and_findings": "По текущей странице это S2: разговорный/асинхронный аватар и потоковое редактирование героя,стиля,фона,одежды с референсами. Заявлены720p+ и взаимодействие с предметом. Фактические задержка,экспорт,API-доступ и цена неизвестны.",
+      "licence_note": "Proprietary service; account/API/input/output/privacy terms unverified. Некоммерческое исследование сохраняется как допустимая цель при подходящих условиях;доступ не подтверждён.",
+      "next_trial_or_retest_condition": "Условная альтернатива R06-VOICE-01/V2V-PRESERVE-01:после выбора доступа/бюджета один собственный вымышленный персонаж/8–10s,проверка sync/действия/сохранности/экспорта.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md"
+      ]
+    },
+    {
+      "id": "unsloth-studio-engine-mcp",
+      "name": "Unsloth Studio engine MCP workflow",
+      "url": "https://unsloth.ai/docs/basics/mcp/mcp-engines",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": "544fbea38e42359e19b8a4b73ce6b60980aff5bf",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Локальная модель управляет существующими Blender/Unity/Unreal/Godot/Figma/Roblox-мостами;это хост агента,не новый рендерер. Текущий guide требует Blender5.1+дляофициального моста;наш4.5.15 —иная ветка. Mac/CPU/Vulkan поддержка заявлена репозиторием,скорость не проверена.",
+      "licence_note": "Core Apache2.0;Studio UI/optional components AGPL3.0 per README/COPYING. Selected model/engine/plugin terms independent;small-model memory/compatibility not inferred.",
+      "next_trial_or_retest_condition": "Резерв PARAM-SHOT:сначала сравнить мост через имеющийся агент,потом при необходимости выбрать локальную модель. Никаких новых весов/хоста/upgrade пока не выбрано.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md"
+      ]
+    },
+    {
+      "id": "mcp-for-blender",
+      "name": "MCP for Blender (ahujasid; formerly blender-mcp)",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": "76da658ff1de1aa11549df8dcd4975b192b15a30",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Уже упоминавшийся community-мост теперь получает каноническую карточку. Текущий пакет2.4.1: bpy/socket,объекты,материалы,инспекция. Не Blender Foundation MCP. Генераторы/премиум —отдельные сервисы;host3.0+документирован.",
+      "licence_note": "Current2.4+ GPL3-or-later;versions<=2.3.4 MIT. Anonymous usage is on by default,content opt-in;full telemetry can be disabled. Arbitrary code/local service/config changes need scoped admission;no setup performed.",
+      "next_trial_or_retest_condition": "Ветка существующего PARAM-SHOT/video-guided-rig:пин версии,копия своей сцены,read-onlyинспекция,одна правка/undo/save/reopen,проверка неизменённых объектов. Не устанавливать через прочитанный installer автоматически.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md",
+        "docs/research/video-guided-rig-animation.md"
+      ]
+    },
+    {
+      "id": "blendrelay-mcp",
+      "name": "BlendRelay MCP",
+      "url": "https://github.com/shefq/blendrelay-mcp",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": "f080d89cea14907fb8ab74323a7761d0fe3810c1",
+      "disposition": "candidate",
+      "scope_and_findings": "Typed-инструменты Blender4.5+,правки выбранных объектов/граней,референсы,viewport-эскизы и checkpoints. Codex/Claude/Antigravity или внешний MCP-клиент. Диапазон host совпадает с нашим4.5.15;интеграция ещё не проверена.",
+      "licence_note": "MIT project;Blender/agent/provider/reference rights separate. Setup changes permissions/runtime folders;BLENDRELAY_DATA_DIR supports external storage. Typed tools do not prove selected-only isolation.",
+      "next_trial_or_retest_condition": "Приоритетный условный PARAM-SHOTтест:копия своей сцены,одна selected-onlyправка,сравнение остальных объектов,rollback/reopen и6–8sэкспорт;20minподготовки. Без нынешней установки.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md"
+      ]
+    },
+    {
+      "id": "trellis-2",
+      "name": "Microsoft TRELLIS.2",
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Ранее был технической ссылкой;теперь полная карточка.4B image-to-3D/O-Voxel,сетка и PBRсroughness/metallic/opacity. По авторам Linux,NVIDIA>=24GBVRAM,CUDAрасширения;H100цифры не являются нашим замером.",
+      "licence_note": "Model/code MIT;rendering dependencies including nvdiffrast/nvdiffrec have separate terms. Permissive licence does not establish available compute or input rights.",
+      "next_trial_or_retest_condition": "Резерв совместимого compute/demo:одна своя известная форма,сетка/PBR,два вида,силуэт/скрытые поверхности/прозрачность/масштаб и Blender-reopen. Без тяжёлых локальных загрузок.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md",
+        "docs/research/teardown-stablegen-2026-10-31.md"
+      ]
+    },
+    {
+      "id": "hunyuan3d-2",
+      "name": "Tencent Hunyuan3D-2",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": "f8db63096c8282cb27354314d896feba5ba6ff8a",
+      "disposition": "conditional",
+      "scope_and_findings": "Два этапа:форма и текстура. Mini/turbo/multiview/2.1 —разные модели,не одна проверенная возможность. READMEуказывает6GBдляформы и16GBдляполнойцепочки;Mac-работа не подтверждена.",
+      "licence_note": "Tencent2.0Communitylicence explicitly excludes EU/UK/SouthKorea territory,including hosted-service use. Noncommercial intent alone does not remove that condition. Exact selected variant/provider grant must be established;not MIT/Apache.",
+      "next_trial_or_retest_condition": "Сохранить в исследовательском резерве;выполнение только при подтверждённом применимом разрешении и compute. Затем один свой предмет:форма/текстура/экспорт. Никаких территориальных обходов.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-03",
+          "kind": "hosted_route_identity_clarification",
+          "evidence": "docs/research/tool-intake-2026-12-02-d.md",
+          "outcome": "Supplied TokenHub guide is Hy3D3.6 hosted API,not the existing Hunyuan3D-2 OSS runtime;check its own service contract. Existing model2.0terms and unexecuted status preserved."
+        }
+      ]
+    },
+    {
+      "id": "triposr",
+      "name": "TripoSR",
+      "url": "https://github.com/VAST-AI-Research/TripoSR",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": "107cefdc244c39106fa830359024f6a2f1c78871",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Отдельная открытая модель2024:одна картинка→сетка,vertex colour/опционально baked texture;не StudioHD/MCP/rig. run.pyявно выбирает CPUпри отсутствииCUDA;6GBVRAMотносится кdefaultCUDA. MPS/скорость/сборка расширения Macне проверены.",
+      "licence_note": "MITcode and pretrained model per official README;torchmcubes/dependencies/input rights separate. CPUfallback is a documented route,not an Apple Silicon runtime qualification.",
+      "next_trial_or_retest_condition": "Условный CPU/demobaseline после допуска весов/torchmcubes/ресурсов:своя известная форма,сетка,силуэт сдвух сторон,текстура и Blenderreopen. Ничего не скачано/установлено.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md"
+      ]
+    },
+    {
+      "id": "shaderagent",
+      "name": "ShaderAgent procedural materials",
+      "url": "https://github.com/VAST-AI-Research/ShaderAgent",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": "ee84ce7b0304873024e2178a78704884e0861659",
+      "disposition": "partial",
+      "scope_and_findings": "Референс→редактируемый BlendernodeDSL;MCP validate_dsl/render_dsl отдельно от полной designer/scorer/criticцепочки. Defaults:CUDA/OptiX,8B reranker+42MBLoRA,visionAPI,много поисковых рендеров.42GiBtrainingdata не обязательный inference-download. Actual2December code-component probe executed in retained Blender4.5.15LTS;full upstream pipeline remains unqualified.",
+      "licence_note": "MITsource only;bundled preview scenes CC BY-NC-SA3.0. MatScoreradapter research/noncommercial with mixed-data/territory provenance;not covered by source MIT. Retain noncommercial research;code-only own-scene and full-weight paths separately admitted.",
+      "next_trial_or_retest_condition": "Review retained short probe for actual scene fit;do not rerun unchanged. Full upstream pipeline/models/asset integration and higher quality require a separate concrete need.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md",
+        "docs/experiments/shaderagent-cold-carrier-2026-12-02.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_episode_preparation_trial",
+          "evidence": "docs/experiments/shaderagent-cold-carrier-2026-12-02.md",
+          "outcome": "ShaderAgent pure DSL: editable cold carrier material. See counted case for exact scope,corrections,technical checks and pending owner appraisal;no full production approval."
+        }
+      ]
+    },
+    {
+      "id": "nerfstudio",
+      "name": "Nerfstudio",
+      "url": "https://github.com/nerfstudio-project/nerfstudio",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": "50e0e3c70c775e89333256213363badbf074f29d",
+      "disposition": "reviewed_reserve",
+      "scope_and_findings": "Уже исследованный RECON-01 теперь получает недостающую карточку. Фото/видео→обучение NeRF/splat→viewer/путь камеры/рендер;не текстовый генератор и не толькоviewer. Документированный NVIDIA/CUDA/tiny-cuda-nnмаршрут не подтверждает нативное обучение наMac.",
+      "licence_note": "CoreApache2.0;chosen methods/dependencies/data/output rights independent. Available training compute not inferred from installed Blender or a splat viewer.",
+      "next_trial_or_retest_condition": "Существующий RECON-01:cleared multiview static scene,ограниченное обучение,held-outвиды/путь/экспорт/reopen при подходящем имеющемся compute. Не новая очередь реконструкции.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md",
+        "docs/research/reality-capture-2026-10-28.md"
+      ]
+    },
+    {
+      "id": "blueprint-architecture",
+      "name": "Blueprint procedural architecture recipe",
+      "url": "https://github.com/Nyxera0x/blueprint",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
+      "upstream_revision": "2d3463e42de902bef64157fdfb0dc1d09790b740",
+      "disposition": "partial",
+      "scope_and_findings": "Рецепт агента:размеры/план→код именованных Blenderдеталей,сравнение среференсом,сборка/пролёт. Три примера автора,не автоматический точныйCAD. Минимум4.2,автор тестировал5.2NVIDIA;наш4.5.15вдиапазоне,сам рецепт не проверен. Actual2December code-component probe executed in retained Blender4.5.15LTS;full upstream pipeline remains unqualified.",
+      "licence_note": "MITcode;author identifies PolyHaven/recorded SFX CC0 with source list;individual assets/refs separately admitted. Optional ElevenLabs music not selected. Default home-directory assets/output must be redirected to external studio.",
+      "next_trial_or_retest_condition": "Review retained short probe for actual scene fit;do not rerun unchanged. Full upstream pipeline/models/asset integration and higher quality require a separate concrete need.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-b.md",
+        "docs/experiments/blueprint-clinic-previs-2026-12-02.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_episode_preparation_trial",
+          "evidence": "docs/experiments/blueprint-clinic-previs-2026-12-02.md",
+          "outcome": "Blueprint primitives: cold clinic spatial animatic. See counted case for exact scope,corrections,technical checks and pending owner appraisal;no full production approval."
+        }
+      ]
+    },
+    {
+      "id": "embeddinggemma-2-text",
+      "name": "EmbeddingGemma 2 text retrieval",
+      "url": "https://huggingface.co/unsloth/embeddinggemma-2-GGUF",
+      "reviewed": "2026-12-02",
+      "review_basis": "Backfill of already executed24November text fixture and actual2December real-stock metadata follow-up;no new weights download.",
+      "upstream_revision": "UD-Q4_K_XL retained SHA256ea905fd08e8061db77a0031cbb5096d459d7cfd2bdd0ad2ba66e483f16719493",
+      "disposition": "partial",
+      "scope_and_findings": "12-card paraphrase fixture passed prior scope. Real149row video/GIF metadata inference executes;known actor source rank16 fails top5,support references rank1/4 satisfy context criterion. No neural vision or voluntary-action evidence.",
+      "licence_note": "Apache2.0 model card metadata on retained Unsloth GGUF;input/source rights separate. Text-only execution;vision/audio projections not loaded.",
+      "next_trial_or_retest_condition": "Do not repeat same metadata test unchanged. Review retrieval UI/identity constraints or separately admit actual visual embeddings if a production needs them.",
+      "evidence": [
+        "docs/experiments/embeddinggemma-tool-retrieval-2026-11-24.md",
+        "docs/experiments/episode-stock-text-retrieval-2026-12-02.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_episode_preparation_trial",
+          "evidence": "docs/experiments/episode-stock-text-retrieval-2026-12-02.md",
+          "outcome": "Real stock metadata retrieval: support context versus actor continuity. See counted case for exact scope,corrections,technical checks and pending owner appraisal;no full production approval."
+        }
+      ]
+    },
+    {
+      "id": "dimensional-drawing-motion",
+      "name": "Dimensional Drawing Motion component",
+      "url": "https://github.com/enesozturk/dimensional-drawing",
+      "reviewed": "2026-12-02",
+      "review_basis": "Backfill of28November Deft source review and actual pinned template/headless-player component execution on own8ssheet.",
+      "upstream_revision": "5c457437c8c83524308aad3b7443e81adcc13153",
+      "disposition": "partial",
+      "scope_and_findings": "Original carrier geometry in actual upstream clock/registration/morph helpers;3seek pairs,layer return and isolated same-length label edit pass. Own capture adapter;official CLI/Claude host and final visual preference unqualified.",
+      "licence_note": "MIT source at pinned upstream commit;own geometry and retained font separately admitted. No global skill install or ClaudeMotion/other-host licence inference.",
+      "next_trial_or_retest_condition": "Review retained8s for shot-specific reuse;do not repeat unchanged. Different component/host/longer lettering requires its own bounded question.",
+      "evidence": [
+        "docs/research/deft-skills-intake-2026-11-28.md",
+        "docs/experiments/dimensional-carrier-sheet-2026-12-02.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-02",
+          "kind": "bounded_internal_episode_preparation",
+          "evidence": "docs/experiments/dimensional-carrier-sheet-2026-12-02.md",
+          "outcome": "Dimensional Drawing Motion: own carrier sheet: passed. Technical outcome separate from owner judgement and whole-pipeline eligibility."
+        }
+      ]
+    },
+    {
+      "id": "pixelrag",
+      "name": "PixelRAG / pixelshot",
+      "url": "https://github.com/StarTrail-org/PixelRAG",
+      "reviewed": "2026-12-02",
+      "review_basis": "Primary README/pinnedpyproject/paper/modelcard read;no install,inference,APIquery or upload.",
+      "upstream_revision": "02f8a8e0e76823872c2cf26452061b35d22e0c77;pixelrag0.4.0;arXiv2606.28344v1",
+      "disposition": "candidate",
+      "scope_and_findings": "Visualdocument RAG:page/PDF/image tiles→visualembedding/index→VLMreader. Standalonecapture separated from ownindex and hostedWikipedia. MPSMac documented,not locallyqualified;large217GBprebuiltindex optional. Pythonmetadata>=3.12 overrides olderREADME3.10example. Not tested on actor/actionstock.",
+      "licence_note": "Apache2.0source;chosenembedding/LoRA/reader and input/hosted-service terms separate. OwnindexexampleQwen3VL2B;do not transfer paper's fine-tuned scores to base model or our stock.",
+      "next_trial_or_retest_condition": "Optional SOURCE-01 capture-only3page table/chart vs retained capture,exactvalues/labels/URLs/bytes;no weights. Small retrieval stage separately admitted. Not selected for execution.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-c.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "AppleSiliconMac,externalWork;existingcapture/model routes retained.",
+        "current_status": "No pixelshot/pixelrag oncheckedPATH;offPATHavailability unproven. No installation.",
+        "alternative_targets": [
+          "NativeMacMPS ownindex",
+          "LinuxCUDA",
+          "CPUFAISSserve;reader/encoder still separately required"
+        ],
+        "requirements_and_unknowns": "CompatiblePython>=3.12;nativeChrome capture;optionalPDFpoppler;Torch/Transformers/FAISS+chosenweights for indexing. Own-corpusmemory/quality/timing not measured. HostedWiki is not ownmediaindex.",
+        "recheck_trigger": "Owner selects boundedcapture or visualretrieval question with actualmodel/storage route."
+      }
+    },
+    {
+      "id": "cua-driver",
+      "name": "Cua Driver",
+      "url": "https://cua.ai/docs/cua-driver",
+      "reviewed": "2026-12-02",
+      "review_basis": "Officialdocs,pinnedDriverREADME/licensing/platform/permission source;PATH/app-path inspection only,no desktop operation/daemon/install/grants/config change.",
+      "upstream_revision": "26923219d9d7ad479f4c1da2e0fb8d136231a61f;main docs,installedrelease not verified",
+      "disposition": "candidate",
+      "scope_and_findings": "NativeUI observation/input layer with AX/pixels/MCP/CLI/SDK,background-first plusCDP/foreground escalations. Mac14+docs,TCCgrants;SpacesMac26+separate. Blender/canvas can requireforeground. ExistingUItools alreadyavailable;incrementalbenefit unmeasured.",
+      "licence_note": "DriverMIT;Spaces/DriverBenchFSL separate;optionalperception AGPL3OmniParser+ApachePPOCR/ONNX notices separate. Noncommercial research valid;source licence not agent/cloud cost waiver.",
+      "next_trial_or_retest_condition": "Optional ownSVGcopy label/export/reopen vs existingUIroute;check app-ownedoutput/focus/realcursor;no perceptionweights/logged-inprofile. Selectruntime/access/OSgrants first;no installer auto-connect now.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-c.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS computer-use tools available;standaloneDriver relationship/version unknown.",
+        "current_status": "No cua-driver oncheckedPATH or /Applications/CuaDriver.app;no claim about embedded/offPATHbuild. No new integration.",
+        "alternative_targets": [
+          "NativeMac14+",
+          "WindowsinteractiveDesktop",
+          "LinuxX11/Wayland with documented toolkit/compositor limits"
+        ],
+        "requirements_and_unknowns": "Selected signedruntime,Accessibility+ScreenRecording and exacttarget;background behaviour app-specific. No newMLweights needed for base driver;optionalperception separate. Provider costs unknown.",
+        "recheck_trigger": "Concrete UI-only production gap and scoped comparison;never infer blanket background editing."
+      }
+    },
+    {
+      "id": "reanimate",
+      "name": "Reanimate",
+      "url": "https://github.com/NiazMorshed2007/reanimate",
+      "reviewed": "2026-12-02",
+      "review_basis": "Native capture/inspection/reconstruction/compare executed on owned4sfixture,including known100msnegative control;existing browser/FFmpeg adapters declared. Earlier archival research had no canonical card.",
+      "upstream_revision": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "81frameclean reconstruction exact;100msdefect detected by native timing/pixel gates with offset0. Only adaptedCLI/ownedCSS-WAAPIat20fps,not arbitrary reconstruction or WebGL.",
+      "licence_note": "MIT at pinned upstream source;owned reference fixture. Fonts,browser and dependencies retain their own licences. Source rights do not grant rights to arbitrary captured websites.",
+      "next_trial_or_retest_condition": "Only for a concrete new need:nonlinear easing/layout or Canvas/WebGL/camera tracking;separate owned fixture and access check.",
+      "evidence": [
+        "docs/research/reanimate-2026-10-30.md",
+        "docs/experiments/reanimate-electron-valve-2026-12-02.md"
+      ]
+    },
+    {
+      "id": "threert",
+      "name": "ThreeRT",
+      "url": "https://github.com/meshy-dev/ThreeRT",
+      "reviewed": "2026-12-02",
+      "review_basis": "Native0.5.3 client,official installer hash,corrected setup/typecheck,status,stills and eight poses;negative nested-glass picture retained.",
+      "upstream_revision": "macOS0.5.3;installer SHA2568bc80251eb801bc1b115a994bcce5f5076cae5e3737dbce6c3c27890246be0a0",
+      "disposition": "partial",
+      "scope_and_findings": "Native AppleM4 hardware ray-tracing execution proven;three overlapping glass panes dark/noisy at observed live bounces2. Not selected for film;not60fps/temporal/glass qualification.",
+      "licence_note": "MIT engine;free closed-source official macOS client. Own fixture;third-party demo/content rights separate.",
+      "next_trial_or_retest_condition": "Only after effective native glass-depth settings or changed version;no repeated setup-only trial.",
+      "evidence": [
+        "docs/research/tool-intake-2026-11-18.md",
+        "docs/experiments/threert-arduview-transparency-2026-12-02.md"
+      ]
+    },
+    {
+      "id": "babylon-js",
+      "name": "Babylon.js",
+      "url": "https://github.com/BabylonJS/Babylon.js",
+      "reviewed": "2026-12-02",
+      "review_basis": "Independent8.38.0glTF implementation actually opened own saved GLB;64meshes/transforms/material roles and two8sfilms.",
+      "upstream_revision": "babylonjs8.38.0;loader8.38.0",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Independent import of named clear/opaque layers succeeds at retained scope;brightness differs;no exact-pixel,cross-machine or arbitrary-GLB qualification.",
+      "licence_note": "Apache2.0 engine/loaders;original geometry. Official studio environment private diagnostic only,its content rights separate.",
+      "next_trial_or_retest_condition": "Concrete compression/skins/animation or independent-machine need;do not repeat this same rigid-layer check.",
+      "evidence": [
+        "docs/experiments/glb-arduview-independent-2026-12-02.md"
+      ]
+    },
+    {
+      "id": "r2m",
+      "name": "R2M · Blender → 3ds Max",
+      "url": "https://getr2m.com/blender-to-3ds-max",
+      "source_urls": [
+        "https://getr2m.com/blender-to-3ds-max"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Прямой импорт .blend в 3ds Max, re-sync/live link, коллекции, экземпляры, материалы и камеры. Автор проверял Blender 3.6/5.2 и Max 2021–2027; сохранение кадрирования, модификаторов и материалов требует собственного сравнения.",
+      "licence_note": "Проприетарный плагин; заявлена 14-дневная проба. Обычная perpetual-цена €99 без VAT; текущая акция не основание для покупки. Лицензия Max отдельная.",
+      "next_trial_or_retest_condition": "Когда нужен Max: один свой .blend с instances/Geometry Nodes/камерой → импорт, затем одна правка и re-sync; сверить трансформы, связи, кадр и сохранённые Max-правки.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Windows с лицензированным 3ds Max; текущий native Mac не исполняет принимающую сторону.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Прямой импорт .blend в 3ds Max, re-sync/live link, коллекции, экземпляры, материалы и камеры. Автор проверял Blender 3.6/5.2 и Max 2021–2027; сохранение кадрирования, модификаторов и материалов требует собственного сравнения. Windows с лицензированным 3ds Max; текущий native Mac не исполняет принимающую сторону.",
+        "recheck_trigger": "Когда нужен Max: один свой .blend с instances/Geometry Nodes/камерой → импорт, затем одна правка и re-sync; сверить трансформы, связи, кадр и сохранённые Max-правки."
+      }
+    },
+    {
+      "id": "codebase-memory-mcp",
+      "name": "Codebase Memory MCP",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "source_urls": [
+        "https://github.com/DeusData/codebase-memory-mcp"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "356c9ac095f678922ac0dd7cc6f1bcbf848fd749",
+      "disposition": "candidate",
+      "scope_and_findings": "Локальный постоянный граф кода, документов и инфраструктуры, поиск связей/влияния изменений через CLI/MCP. Это структурная память репозитория, а не память сюжета и не поисковик видеосцен. CBM Lens — отдельный beta-компаньон.",
+      "licence_note": "MIT. Индексация не требует облачного ключа; установщик может менять конфиги клиентов/хуки, а browser-AI опционально скачивает модель. Ничего не подключено.",
+      "next_trial_or_retest_condition": "На отдельной копии маленького публичного рецепта: пять заранее известных зависимостей против rg/нынешнего чтения; точность, ложные связи, размер индекса, повторное открытие; без auto-connect.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Документированы native локальные маршруты; наличие бинарника и совместимость нашей среды не проверялись.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Локальный постоянный граф кода, документов и инфраструктуры, поиск связей/влияния изменений через CLI/MCP. Это структурная память репозитория, а не память сюжета и не поисковик видеосцен. CBM Lens — отдельный beta-компаньон. Документированы native локальные маршруты; наличие бинарника и совместимость нашей среды не проверялись.",
+        "recheck_trigger": "На отдельной копии маленького публичного рецепта: пять заранее известных зависимостей против rg/нынешнего чтения; точность, ложные связи, размер индекса, повторное открытие; без auto-connect."
+      }
+    },
+    {
+      "id": "lumine2",
+      "name": "Lumine 2",
+      "url": "https://www.lumine2-ai.org/",
+      "source_urls": [
+        "https://www.lumine2-ai.org/"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Агент Qwen3.5-9B смотрит игровой экран и управляет клавиатурой/мышью. Публичные прохождения и память SASH — результаты авторов; это не генератор игровых миров и не гарантированный постановщик сцены.",
+      "licence_note": "Код и модель заявляют Apache-2.0; dataset — CC BY 4.0, но права на сами игры/персонажей/записи отдельны.",
+      "next_trial_or_retest_condition": "Позже на подходящем узле: свой/разрешённый офлайн уровень, 30с навигации и повтор команды с отключением ввода; проверить тайм-аут/escape, действия и воспроизводимость. Не подключать личные игровые аккаунты автоматически.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Сервер Linux/WSL2 x86_64, Python3.13, CUDA13; адаптированы RTX5090/H100. Windows-клиент. Mac/Metal не подтверждены.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Агент Qwen3.5-9B смотрит игровой экран и управляет клавиатурой/мышью. Публичные прохождения и память SASH — результаты авторов; это не генератор игровых миров и не гарантированный постановщик сцены. Сервер Linux/WSL2 x86_64, Python3.13, CUDA13; адаптированы RTX5090/H100. Windows-клиент. Mac/Metal не подтверждены.",
+        "recheck_trigger": "Позже на подходящем узле: свой/разрешённый офлайн уровень, 30с навигации и повтор команды с отключением ввода; проверить тайм-аут/escape, действия и воспроизводимость. Не подключать личные игровые аккаунты автоматически."
+      }
+    },
+    {
+      "id": "h3-ncnn-vulkan",
+      "name": "MiniMax-H3 ncnn Vulkan",
+      "url": "https://github.com/nihui/h3-ncnn-vulkan",
+      "source_urls": [
+        "https://github.com/nihui/h3-ncnn-vulkan",
+        "https://huggingface.co/nihui-szyl/h3-ncnn/tree/main/h3"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "999ff0f103dcb24936e283babb376a697807be1f",
+      "disposition": "rights_blocked",
+      "scope_and_findings": "Порт MiniMax-H3: текст, ключевые кадры и мультимодальные референсы → видео со стереозвуком. Есть macOS universal/Vulkan, streaming весов. Это другой продукт, чем VEED Fabric H3. Поддержка binary ≠ проверенная скорость на Mac.",
+      "licence_note": "Runtime Apache-2.0, преобразованные веса сохраняют MiniMax H3 Community License: исключены EU/UK/ROK/USA, включая hosted use. Нужен применимый отдельный grant; некоммерческая цель это условие не снимает.",
+      "next_trial_or_retest_condition": "Только после разрешения и storage/compute admission: собственные первый/последний кадры, 2–3с; контакт/идентичность/звук/время/пик памяти. Никакой загрузки весов в этом разборе.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Основной T2VA-набор около128GB, полный около206GB, плюс десяткиGiB paging. Текущий лёгкий маршрут не выбран; CUDA не нужна, но Vulkan/RAM/диск обязательны.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Порт MiniMax-H3: текст, ключевые кадры и мультимодальные референсы → видео со стереозвуком. Есть macOS universal/Vulkan, streaming весов. Это другой продукт, чем VEED Fabric H3. Поддержка binary ≠ проверенная скорость на Mac. Основной T2VA-набор около128GB, полный около206GB, плюс десяткиGiB paging. Текущий лёгкий маршрут не выбран; CUDA не нужна, но Vulkan/RAM/диск обязательны.",
+        "recheck_trigger": "Только после разрешения и storage/compute admission: собственные первый/последний кадры, 2–3с; контакт/идентичность/звук/время/пик памяти. Никакой загрузки весов в этом разборе."
+      }
+    },
+    {
+      "id": "veed-fabric-h3",
+      "name": "VEED Fabric H3",
+      "url": "https://api.veed.io/models/fabric-h3",
+      "source_urls": [
+        "https://api.veed.io/models/fabric-h3"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Изображение+готовое speech-аудио+prompt → говорящий персонаж с управляемыми жестами/камерой. API принимает0.25–14с, отдаёт24fps; native768p, 1080p/2k — upscale. Демонстрации исполнения не доказывают стабильность нашего персонажа.",
+      "licence_note": "Проприетарный платный API, отдельный ключ/баланс. Опубликовано $0.125–0.25/с:10с примерно$1.25–2.50 до иных условий; это оценка, не расход. Права на портрет/голос и условия сервиса отдельно.",
+      "next_trial_or_retest_condition": "AVATAR6-LIPSYNC-01:8с своего вымышленного лица с существующей английской репликой; один жест и static camera. Сверить lip sync, лицо, руки, сохранённый звук и эффективное разрешение.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Облачный HTTP API, публично доступные input URL; local Mac только клиент. Account/credit access не проверялся.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Изображение+готовое speech-аудио+prompt → говорящий персонаж с управляемыми жестами/камерой. API принимает0.25–14с, отдаёт24fps; native768p, 1080p/2k — upscale. Демонстрации исполнения не доказывают стабильность нашего персонажа. Облачный HTTP API, публично доступные input URL; local Mac только клиент. Account/credit access не проверялся.",
+        "recheck_trigger": "AVATAR6-LIPSYNC-01:8с своего вымышленного лица с существующей английской репликой; один жест и static camera. Сверить lip sync, лицо, руки, сохранённый звук и эффективное разрешение."
+      }
+    },
+    {
+      "id": "karles22",
+      "name": "Immortal Arts · karles22",
+      "url": "https://tools.immortal-arts.com/",
+      "source_urls": [
+        "https://tools.immortal-arts.com/"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Cyсles как native Hydra2 render delegate для Houdini22 Solaris: USD/MaterialX, viewport/husk. Не библиотека всех VFX и не генератор сцен; соответствие Karma приближённое.",
+      "licence_note": "Проприетарный продукт с demo; Indie/Studio и Houdini-лицензия отдельно. Demo/водяной знак и подходящая edition проверяются до использования.",
+      "next_trial_or_retest_condition": "При появлении нужного Windows/Houdini хоста: один свой USD с прозрачностью/дисплейсментом →8с Karma/Cycles; проверить материалы/тени/движение/время и повторное открытие.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Windows10/11 x64, Houdini22.0.466; NVIDIA RTX20–50 или x86 CPU; RAM16GB min/32GB recommended. Нет Linux/macOS/ARM, AMD/Intel GPU не поддержаны.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Cyсles как native Hydra2 render delegate для Houdini22 Solaris: USD/MaterialX, viewport/husk. Не библиотека всех VFX и не генератор сцен; соответствие Karma приближённое. Windows10/11 x64, Houdini22.0.466; NVIDIA RTX20–50 или x86 CPU; RAM16GB min/32GB recommended. Нет Linux/macOS/ARM, AMD/Intel GPU не поддержаны.",
+        "recheck_trigger": "При появлении нужного Windows/Houdini хоста: один свой USD с прозрачностью/дисплейсментом →8с Karma/Cycles; проверить материалы/тени/движение/время и повторное открытие."
+      }
+    },
+    {
+      "id": "hunyuan3d-cloud",
+      "name": "Tencent Hy3D 3.6 · hosted API",
+      "url": "https://www.tencentcloud.com/document/product/1300/86390",
+      "source_urls": [
+        "https://www.tencentcloud.com/document/product/1300/86390",
+        "https://3d.hunyuan.tencent.com/"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Данная ссылка ведёт к Hy3D3.6 TokenHub API, а не к OSS Hunyuan3D-2. Асинхронная image-to-3D задача, по умолчанию OBJ/GLB; дополнительные STL/USDZ/FBX зависят от параметров. Browser-shell3d.hunyuan не доказывает доступность экспорта аккаунту.",
+      "licence_note": "Облачные TokenHub terms/биллинг/права на output проверяются отдельно. Нельзя автоматически перенести ни Apache/MIT, ни запреты Community2.0 на этот hosted контракт без чтения выбранных условий.",
+      "next_trial_or_retest_condition": "После проверки применимых условий: один свой простой prop → GLB, открыть в Blender; единицы/UV/оборотная сторона/holes/materials/file size. Не считать предмет готовой сценой.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Cloud account/API key/permission, job quota. Local Mac — клиент; текущая авторизация, бесплатные квоты и стоимость неизвестны.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Данная ссылка ведёт к Hy3D3.6 TokenHub API, а не к OSS Hunyuan3D-2. Асинхронная image-to-3D задача, по умолчанию OBJ/GLB; дополнительные STL/USDZ/FBX зависят от параметров. Browser-shell3d.hunyuan не доказывает доступность экспорта аккаунту. Cloud account/API key/permission, job quota. Local Mac — клиент; текущая авторизация, бесплатные квоты и стоимость неизвестны.",
+        "recheck_trigger": "После проверки применимых условий: один свой простой prop → GLB, открыть в Blender; единицы/UV/оборотная сторона/holes/materials/file size. Не считать предмет готовой сценой."
+      }
+    },
+    {
+      "id": "lemo-opuscar",
+      "name": "Lemo-Opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "source_urls": [
+        "https://github.com/lemomo-ai/lemo-opuscar",
+        "https://lemomo-ai.github.io/lemo-opuscar/"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Initial primary-source intake retained;3December follow-up evidence below distinguishes executed scoped component/export from pre-inference access failure. No paid call or whole-tool qualification.",
+      "upstream_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "disposition": "candidate",
+      "scope_and_findings": "99 авторских демонстраций/стилей с prompts и кодом без video-model. Особенно CRT ASCII, circuit-board, чертёжные и evidence styles. Автор ориентирует на Claude; воспроизводимость через Codex и наш стек не проверена.",
+      "licence_note": "Code MIT; demo-media CC BY4.0 с отдельными исключениями. Docs CC BY-NC4.0 имеют дополнительный grant для создания своих, включая коммерческие/клиентские фильмы; перепродажа/встраивание библиотеки в сервис не покрываются автоматически. Чужие assets/voice tracks отдельно.",
+      "next_trial_or_retest_condition": "Owner review of retained8s adapted nativeCRT;another style needs a distinct bounded question,not unchanged rerender.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Native makePost over own8s moving glyph scene;deterministic reset and text correction passed. Cold/lime adaptation;CRT benefit subtle at reduced size. Owner judgement unrecorded;not99-style/Codex-wide qualification.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "99 авторских демонстраций/стилей с prompts и кодом без video-model. Особенно CRT ASCII, circuit-board, чертёжные и evidence styles. Автор ориентирует на Claude; воспроизводимость через Codex и наш стек не проверена. Выборочная адаптация под уже установленный renderer; разные стили могут требовать Blender/браузер/шрифты. Не устанавливать весь toolkit или skill автоматически.",
+        "recheck_trigger": "Owner review of retained8s adapted nativeCRT;another style needs a distinct bounded question,not unchanged rerender."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-03",
+          "kind": "executed_scoped_component",
+          "evidence": "docs/experiments/zero-lemo-crt-2026-12-03.md",
+          "outcome": "Native makePost over own8s moving glyph scene;deterministic reset and text correction passed. Cold/lime adaptation;CRT benefit subtle at reduced size. Owner judgement unrecorded;not99-style/Codex-wide qualification."
+        }
+      ]
+    },
+    {
+      "id": "janestreet-socratic-tutor",
+      "name": "Jane Street · Socratic Tutor",
+      "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
+      "source_urls": [
+        "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+      "disposition": "reference_only",
+      "scope_and_findings": "SKILL с диагностикой, картой навыков, вопросами по одному, повторением и финальной проверкой. Полезен для методики уроков/интервью; не генератор видео и не следует запускать на обычном вопросе пользователя.",
+      "licence_note": "MIT репозитория. Прочитано как исследуемый документ; сторонние инструкции не установлены и не активированы.",
+      "next_trial_or_retest_condition": "Только выбранный учебный разбор:одна своя тема, короткий входной/выходной transfer-вопрос. Проверить, выявляет ли пробелы без нежелательного допроса; course holds сохраняются.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Метод для текущего агента; отдельный runtime не нужен. Результат требует реального диалога с обучаемым, не чтения файла.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "SKILL с диагностикой, картой навыков, вопросами по одному, повторением и финальной проверкой. Полезен для методики уроков/интервью; не генератор видео и не следует запускать на обычном вопросе пользователя. Метод для текущего агента; отдельный runtime не нужен. Результат требует реального диалога с обучаемым, не чтения файла.",
+        "recheck_trigger": "Только выбранный учебный разбор:одна своя тема, короткий входной/выходной transfer-вопрос. Проверить, выявляет ли пробелы без нежелательного допроса; course holds сохраняются."
+      }
+    },
+    {
+      "id": "kvyverse-octahedral-impostors",
+      "name": "Kvyverse · octahedral tree impostors",
+      "url": "https://x.com/vladkrutenyuk/status/2127454082696991104",
+      "source_urls": [
+        "https://x.com/vladkrutenyuk/status/2127454082696991104",
+        "https://x.com/vladkrutenyuk/status/2126703284819751200",
+        "https://kvyverse.com/octahedral-tree-impostors",
+        "https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "candidate",
+      "scope_and_findings": "По двум читаемым постам автора:64-view atlas, blending трёх видов,8silhouette strips и depth parallax для уменьшения ghosting. Это 2.5D оптимизация деревьев, не новые действия/персонажи и не полноценная геометрия для любых ракурсов. Страницы demo/editor — JS shells; интерактивная сцена не проверялась.",
+      "licence_note": "Открытость исходника в browser-editor не равна найденной OSS-лицензии. Право копировать конкретный код/дерево не установлено; метод можно отдельно реализовать на своих assets.",
+      "next_trial_or_retest_condition": "PREVIS-01:своя модель дерева,8с одинаковой lateral camera с near/far passes; mesh vs собственный impostor. Проверить silhouettes/parallax/seams, кадрирование и контролируемую нагрузку.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Three.js/WebGL/WebGPU route требует конкретной проверки; существующий локальный Three-стек подходит только как baseline.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "По двум читаемым постам автора:64-view atlas, blending трёх видов,8silhouette strips и depth parallax для уменьшения ghosting. Это 2.5D оптимизация деревьев, не новые действия/персонажи и не полноценная геометрия для любых ракурсов. Страницы demo/editor — JS shells; интерактивная сцена не проверялась. Three.js/WebGL/WebGPU route требует конкретной проверки; существующий локальный Three-стек подходит только как baseline.",
+        "recheck_trigger": "PREVIS-01:своя модель дерева,8с одинаковой lateral camera с near/far passes; mesh vs собственный impostor. Проверить silhouettes/parallax/seams, кадрирование и контролируемую нагрузку."
+      }
+    },
+    {
+      "id": "gemini-live",
+      "name": "Gemini 4 Live / Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Официальное объявление2Dec:streaming conversation/translation, proactive video preview и большая библиотека голосов. Это Live API, а не автоматически готовый dubbing/сведение фильма. Заявления о latency/quality принадлежат Google.",
+      "licence_note": "Проприетарный API/план, квоты и права на output отдельно. Voice replication ограничена Tier3 и consent verification; для проб достаточно preset, клонирование не требуется.",
+      "next_trial_or_retest_condition": "После отдельного admission:20с собственной EN-реплики →RU/FR streaming; числа/имена/negations, drift голоса, задержка и эхо. Не переносить Live-результат на точный SRT/time-aligned dubbing.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Gemini/Translate apps или AI Studio/Live API с rollout/account support. Наличие доступа в нашем аккаунте не проверялось.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Официальное объявление2Dec:streaming conversation/translation, proactive video preview и большая библиотека голосов. Это Live API, а не автоматически готовый dubbing/сведение фильма. Заявления о latency/quality принадлежат Google. Gemini/Translate apps или AI Studio/Live API с rollout/account support. Наличие доступа в нашем аккаунте не проверялось.",
+        "recheck_trigger": "После отдельного admission:20с собственной EN-реплики →RU/FR streaming; числа/имена/negations, drift голоса, задержка и эхо. Не переносить Live-результат на точный SRT/time-aligned dubbing."
+      }
+    },
+    {
+      "id": "reshoot-4d",
+      "name": "Reshoot 4D",
+      "url": "https://github.com/itsmetamike/reshoot-4d",
+      "source_urls": [
+        "https://github.com/itsmetamike/reshoot-4d",
+        "https://itsmetamike.github.io/reshoot-4d/"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "2b415960c552d270057e53abb7ace593edcbbebf",
+      "disposition": "conditional",
+      "scope_and_findings": "ComfyUI capture →4D/mannequin or4DGS →camera path →ReDirector →LTX2.3 final synthesis. Обещает изменить ракурс видео, а не просто zoom still. Скрытые части тела/фона достраиваются; идентичность и контакт требуют проверки.",
+      "licence_note": "Code AGPL3; GVHMR/SMPL-X и Turbo view LoRA имеют research/noncommercial ограничения, LTX/Gemma/dependencies отдельные. Некоммерческий тест остаётся допустимым направлением при выполнении конкретных terms; коммерческий маршрут отдельный.",
+      "next_trial_or_retest_condition": "Дальнейшая PREVIS/RECON-ветка:свой4с phone-shot, небольшой боковой сдвиг камеры, compare source/draft/final. Проверить лицо/руки/occlusion/ground contact и неизменность действия; затем import своей Blender camera.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Авторский reference Ubuntu24.04/RTX3090 24GB/64GBRAM; плановый disk allowance≥200GiB. Capture+среды тяжёлые; родной Mac-проход не доказан, не ставить сейчас.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "ComfyUI capture →4D/mannequin or4DGS →camera path →ReDirector →LTX2.3 final synthesis. Обещает изменить ракурс видео, а не просто zoom still. Скрытые части тела/фона достраиваются; идентичность и контакт требуют проверки. Авторский reference Ubuntu24.04/RTX3090 24GB/64GBRAM; плановый disk allowance≥200GiB. Capture+среды тяжёлые; родной Mac-проход не доказан, не ставить сейчас.",
+        "recheck_trigger": "Дальнейшая PREVIS/RECON-ветка:свой4с phone-shot, небольшой боковой сдвиг камеры, compare source/draft/final. Проверить лицо/руки/occlusion/ground contact и неизменность действия; затем import своей Blender camera."
+      }
+    },
+    {
+      "id": "modulify",
+      "name": "Modulify + templates",
+      "url": "https://modulify.ai",
+      "source_urls": [
+        "https://modulify.ai",
+        "https://modulify.ai/templates"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Prompt/screenshot/template →редактируемый website/web app; CMS/hosting заявлены. Templates — та же платформа, не второй инструмент. Свободное клонирование template не доказывает свободный source export/развёртывание без подписки.",
+      "licence_note": "Проприетарный SaaS; выбранный template/assets, лимиты генерации/host/export и commercial terms не подтверждены.",
+      "next_trial_or_retest_condition": "DESIGN-SKILLS-01:после выбора платформы одна непубликуемая страница в трёх viewport; проверить экспорт/адаптивность/сохранение и ровно одну chat-правку.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser/account; без создания проекта и платных вызовов.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Prompt/screenshot/template →редактируемый website/web app; CMS/hosting заявлены. Templates — та же платформа, не второй инструмент. Свободное клонирование template не доказывает свободный source export/развёртывание без подписки. Browser/account; без создания проекта и платных вызовов.",
+        "recheck_trigger": "DESIGN-SKILLS-01:после выбора платформы одна непубликуемая страница в трёх viewport; проверить экспорт/адаптивность/сохранение и ровно одну chat-правку."
+      }
+    },
+    {
+      "id": "landddding",
+      "name": "landddding.com · unverified",
+      "url": "https://landddding.com",
+      "source_urls": [
+        "https://landddding.com"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "reference_only",
+      "scope_and_findings": "Переданный домен не разрешился при двух прямых проверках с www/без; web reader тоже не открыл. Содержание и актуальность не подтверждены. Не подменён похожим по написанию сайтом.",
+      "licence_note": "Не установлены, поскольку источник недоступен. Не использовать материалы по предположению.",
+      "next_trial_or_retest_condition": "Повторить только после рабочего URL/изменения доступности; затем проверить оригинальные сайты и условия.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "ACCESS_FAILED:DNS для указанного домена; это не вывод обо всех похожих ресурсах.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Переданный домен не разрешился при двух прямых проверках с www/без; web reader тоже не открыл. Содержание и актуальность не подтверждены. Не подменён похожим по написанию сайтом. ACCESS_FAILED:DNS для указанного домена; это не вывод обо всех похожих ресурсах.",
+        "recheck_trigger": "Повторить только после рабочего URL/изменения доступности; затем проверить оригинальные сайты и условия."
+      }
+    },
+    {
+      "id": "motionin-design",
+      "name": "motionin.design",
+      "url": "https://motionin.design",
+      "source_urls": [
+        "https://motionin.design"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "candidate",
+      "scope_and_findings": "Текущий сайт — gallery premium/free interactive sections и готовых prompts, а не доказанный full-site prompt generator. Есть специфичные camera/scroll/physics-like descriptions; их выполнимость отдельная.",
+      "licence_note": "Free/Paid sections; доступность copy-prompt не даёт blanket licence на изображения/код/шрифты. Условия выбранной секции перед переносом.",
+      "next_trial_or_retest_condition": "DESIGN-SKILLS-01:одна своя section по методу, responsive/reduced-motion, seekable capture8с; без скопированных чужих фото и без замены общего сайта.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser/code-reference; зависимости выбранного примера (GSAP/Three/etc.) проверяются отдельно.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Текущий сайт — gallery premium/free interactive sections и готовых prompts, а не доказанный full-site prompt generator. Есть специфичные camera/scroll/physics-like descriptions; их выполнимость отдельная. Browser/code-reference; зависимости выбранного примера (GSAP/Three/etc.) проверяются отдельно.",
+        "recheck_trigger": "DESIGN-SKILLS-01:одна своя section по методу, responsive/reduced-motion, seekable capture8с; без скопированных чужих фото и без замены общего сайта."
+      }
+    },
+    {
+      "id": "iconly-design",
+      "name": "Iconly · app icon reference library",
+      "url": "https://iconly.design",
+      "source_urls": [
+        "https://iconly.design"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "reference_only",
+      "scope_and_findings": "Страница показывает иконки реальных apps/games/web; полезна для формы/контраста/плотности. Это не подтверждённый универсальный свободный icon pack.",
+      "licence_note": "Иконки/бренды сохраняют свои права. Перерисовка собственного символа предпочтительна копированию логотипа.",
+      "next_trial_or_retest_condition": "Перед использованием:сделать свой статусный знак в серии, проверить16/32px и контраст; не считать чужую иконку готовым asset.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser reference, runtime не нужен.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Страница показывает иконки реальных apps/games/web; полезна для формы/контраста/плотности. Это не подтверждённый универсальный свободный icon pack. Browser reference, runtime не нужен.",
+        "recheck_trigger": "Перед использованием:сделать свой статусный знак в серии, проверить16/32px и контраст; не считать чужую иконку готовым asset."
+      }
+    },
+    {
+      "id": "font-in-logo",
+      "name": "Font In Logo",
+      "url": "https://fontinlogo.com",
+      "source_urls": [
+        "https://fontinlogo.com"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "reference_only",
+      "scope_and_findings": "Поиск шрифтов известных логотипов, есть verified matches. Название гарнитуры не даёт право скачать/встроить её и не делает логотип подходящим для ZERO.",
+      "licence_note": "Лицензия каждой гарнитуры, embedding/server/video usage и trademark отдельно. Для текущей серии сохраняется принятый title style; ASCII касается внутренних сообщений.",
+      "next_trial_or_retest_condition": "Свой заголовок двумя уже разрешёнными гарнитурами, preview320px/кириллица и10с статуса; выбирать структуру, не копировать бренд.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser reference; шрифты не скачивались.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Поиск шрифтов известных логотипов, есть verified matches. Название гарнитуры не даёт право скачать/встроить её и не делает логотип подходящим для ZERO. Browser reference; шрифты не скачивались.",
+        "recheck_trigger": "Свой заголовок двумя уже разрешёнными гарнитурами, preview320px/кириллица и10с статуса; выбирать структуру, не копировать бренд."
+      }
+    },
+    {
+      "id": "recent-design",
+      "name": "Recent Design",
+      "url": "https://recent.design",
+      "source_urls": [
+        "https://recent.design"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "reference_only",
+      "scope_and_findings": "Коллекция web/interface/branding/motion/illustration/posters и launch videos. Наличие на главной не доказывает награду/эффективность каждого примера.",
+      "licence_note": "Референсы чужих работ, не asset licence; условия и оригинал конкретной работы отдельно.",
+      "next_trial_or_retest_condition": "Одна доска из трёх примеров под конкретный brief, затем собственный5–10с motion beat с зафиксированной причинной идеей.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser reference.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Коллекция web/interface/branding/motion/illustration/posters и launch videos. Наличие на главной не доказывает награду/эффективность каждого примера. Browser reference.",
+        "recheck_trigger": "Одна доска из трёх примеров под конкретный brief, затем собственный5–10с motion beat с зафиксированной причинной идеей."
+      }
+    },
+    {
+      "id": "60fps-design",
+      "name": "60fps.design",
+      "url": "https://60fps.design",
+      "source_urls": [
+        "https://60fps.design"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "reference_only",
+      "scope_and_findings": "Примеры анимаций реальных iOS интерфейсов; полезны для easing, transitions и interaction timing. Это inspiration/video library, не reusable source-code renderer.",
+      "licence_note": "Free/Pro access и права на экранную запись/бренды отдельно; просмотр не разрешает включать запись в фильм без основания.",
+      "next_trial_or_retest_condition": "По одной interaction измерить anticipation/action/settle, реализовать собственную8с сцену, проверить deterministic seek и reduced-motion.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser reference; никакого подключения/скрейпинга аккаунта.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Примеры анимаций реальных iOS интерфейсов; полезны для easing, transitions и interaction timing. Это inspiration/video library, не reusable source-code renderer. Browser reference; никакого подключения/скрейпинга аккаунта.",
+        "recheck_trigger": "По одной interaction измерить anticipation/action/settle, реализовать собственную8с сцену, проверить deterministic seek и reduced-motion."
+      }
+    },
+    {
+      "id": "footer-design",
+      "name": "Footer.design",
+      "url": "https://footer.design",
+      "source_urls": [
+        "https://footer.design"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "reference_only",
+      "scope_and_findings": "Курируемые footers по типографике, grid, animation и другим признакам. Полезно для ритма/иерархии; не готовые лицензированные end-card assets.",
+      "licence_note": "Чужие дизайны/логотипы отдельно; site browsing не переносит право копирования.",
+      "next_trial_or_retest_condition": "Один свой экран финальных credits:контраст, иерархия, mobile crop и достаточное время чтения. Не менять текущий delivery template ради галереи.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser reference.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Курируемые footers по типографике, grid, animation и другим признакам. Полезно для ритма/иерархии; не готовые лицензированные end-card assets. Browser reference.",
+        "recheck_trigger": "Один свой экран финальных credits:контраст, иерархия, mobile crop и достаточное время чтения. Не менять текущий delivery template ради галереи."
+      }
+    },
+    {
+      "id": "backgrounds-supply",
+      "name": "Backgrounds Supply",
+      "url": "https://backgrounds.supply",
+      "source_urls": [
+        "https://backgrounds.supply"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Коллекции full-resolution backgrounds, browser Gradient Lab и опциональная генерация. Для фактического обзора фон не должен выглядеть как документальный кадр.",
+      "licence_note": "Full-resolution/commercial licence связаны с доступом; Gradient Lab заявлен free. AI generation использует отдельные кредиты. Проверить выбранный output licence.",
+      "next_trial_or_retest_condition": "Свой neutral/cold gradient как baseline и один разрешённый фон;8с с текстом, проверить compression banding/контраст/движение и crop.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser/asset route; новая генерация не запускалась.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Коллекции full-resolution backgrounds, browser Gradient Lab и опциональная генерация. Для фактического обзора фон не должен выглядеть как документальный кадр. Browser/asset route; новая генерация не запускалась.",
+        "recheck_trigger": "Свой neutral/cold gradient как baseline и один разрешённый фон;8с с текстом, проверить compression banding/контраст/движение и crop."
+      }
+    },
+    {
+      "id": "posts-design",
+      "name": "posts.design",
+      "url": "https://posts.design",
+      "source_urls": [
+        "https://posts.design"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "reference_only",
+      "scope_and_findings": "Библиотека реальных posts,headers,OG брендов с поиском. Референс сетки и информационной иерархии, не набор разрешённых изображений для монтажа.",
+      "licence_note": "Доступ Free/paid и права на чужие картинки/бренды раздельны. Оригинальные assets не переносить автоматически.",
+      "next_trial_or_retest_condition": "Под один свой обзор сделать cover+OG с общими tokens; проверить обещание заголовка,320px и читаемость без копирования чужого бренда.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser reference.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Библиотека реальных posts,headers,OG брендов с поиском. Референс сетки и информационной иерархии, не набор разрешённых изображений для монтажа. Browser reference.",
+        "recheck_trigger": "Под один свой обзор сделать cover+OG с общими tokens; проверить обещание заголовка,320px и читаемость без копирования чужого бренда."
+      }
+    },
+    {
+      "id": "beui",
+      "name": "beUI",
+      "url": "https://beui.dev",
+      "source_urls": [
+        "https://beui.dev"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "candidate",
+      "scope_and_findings": "React/Next/React Native компоненты, motion/tokens, registry/MCP/skill и sounds. Может помочь экранной графике или демо-интерфейсу; не готовый видеоредактор.",
+      "licence_note": "Публичная библиотека MIT с сохранением notices; Pro имеет отдельную paid licence. Звуки/изображения выбранного компонента проверяются, не считать весь сайт одной MIT-выдачей.",
+      "next_trial_or_retest_condition": "DESIGN-SKILLS-01:один свой8с компонент с press/settle и reset; проверить out-of-order seek, export24fps, mobile. SFX сравнить с mute, не добавлять по умолчанию.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Existing browser React route possible; установка dependency/skill/MCP отдельно и не выполнялась.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "React/Next/React Native компоненты, motion/tokens, registry/MCP/skill и sounds. Может помочь экранной графике или демо-интерфейсу; не готовый видеоредактор. Existing browser React route possible; установка dependency/skill/MCP отдельно и не выполнялась.",
+        "recheck_trigger": "DESIGN-SKILLS-01:один свой8с компонент с press/settle и reset; проверить out-of-order seek, export24fps, mobile. SFX сравнить с mute, не добавлять по умолчанию."
+      }
+    },
+    {
+      "id": "wonderlist-design",
+      "name": "Wonderlist",
+      "url": "https://wonderlist.design",
+      "source_urls": [
+        "https://wonderlist.design"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Платная подборка127 website designs по категориям; обещает Figma-макеты. Это исходные layouts, не production website и не автоматическая адаптивная верстка.",
+      "licence_note": "Paid product; licence выбранного пакета, client reuse/redistribution и fonts/images требуется прочитать до использования. Рекламный timer не подтверждает выгодность.",
+      "next_trial_or_retest_condition": "DESIGN-SKILLS-01 при существующем доступе:один layout на свои assets →mobile/desktop; проверить editability,export и responsive assumptions.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser/Figma access, покупка не выбрана.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Платная подборка127 website designs по категориям; обещает Figma-макеты. Это исходные layouts, не production website и не автоматическая адаптивная верстка. Browser/Figma access, покупка не выбрана.",
+        "recheck_trigger": "DESIGN-SKILLS-01 при существующем доступе:один layout на свои assets →mobile/desktop; проверить editability,export и responsive assumptions."
+      }
+    },
+    {
+      "id": "mobbin",
+      "name": "Mobbin",
+      "url": "https://mobbin.com",
+      "source_urls": [
+        "https://mobbin.com"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "reference_only",
+      "scope_and_findings": "Референсы shipped screens/flows, есть MCP-направление и Free/account/paid access. Это сравнение реальных паттернов, а не licence на интерфейсы/изображения и не готовый генератор.",
+      "licence_note": "Доступ и права на конкретные screenshots отдельны; новый MCP/подписка не подключались. Утверждение эффективности UI требует данных, не позиции в галерее.",
+      "next_trial_or_retest_condition": "По конкретной UI-задаче сравнить3 relevant flows с текущим reference route; сверить покрытие и пригодность, не оценивать результат по количеству картинок.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser; existing Lazyweb-first UI policy сохраняется, новую параллельную систему не создавать.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Референсы shipped screens/flows, есть MCP-направление и Free/account/paid access. Это сравнение реальных паттернов, а не licence на интерфейсы/изображения и не готовый генератор. Browser; existing Lazyweb-first UI policy сохраняется, новую параллельную систему не создавать.",
+        "recheck_trigger": "По конкретной UI-задаче сравнить3 relevant flows с текущим reference route; сверить покрытие и пригодность, не оценивать результат по количеству картинок."
+      }
+    },
+    {
+      "id": "logo-to-use",
+      "name": "Logo To Use",
+      "url": "https://logotouse.com",
+      "source_urls": [
+        "https://logotouse.com"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Ресурс собственных/premium placeholder marks, не просто свободные логотипы известных компаний. Полезен для demo UI, но не как новая айдентика серии.",
+      "licence_note": "Коммерческая licence заявлена на Pro; free browsing не равен commercial download. Проверить выбранный знак и ограничения перепродажи/регистрации.",
+      "next_trial_or_retest_condition": "Перед включением в макет проверить licence и читаемость16–64px; заменить на свой нейтральный знак, если разрешение неизвестно.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Browser/asset route; ничего не скачано для фильма.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Ресурс собственных/premium placeholder marks, не просто свободные логотипы известных компаний. Полезен для demo UI, но не как новая айдентика серии. Browser/asset route; ничего не скачано для фильма.",
+        "recheck_trigger": "Перед включением в макет проверить licence и читаемость16–64px; заменить на свой нейтральный знак, если разрешение неизвестно."
+      }
+    },
+    {
+      "id": "paperanimation",
+      "name": "Paper Animation",
+      "url": "https://paperanimation.ai",
+      "source_urls": [
+        "https://paperanimation.ai"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Initial primary-source intake retained;3December follow-up evidence below distinguishes executed scoped component/export from pre-inference access failure. No paid call or whole-tool qualification.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Browser animation по своему изображению/keyword; есть paper/newspaper/magazine styles. Public copy противоречива по clean export: конкретный plan говорит Free с watermark. Custom paper textures,transparent PNG и batch отмечены roadmap, не текущие гарантированные функции.",
+      "licence_note": "Free watermarked; clean/private exports рекламируются $9/mo или $39 lifetime. Уточнить текущие terms/community visibility перед upload. Платёж не выбран; raw/template assets не считать OSS.",
+      "next_trial_or_retest_condition": "Only changed clean/custom-format access justifies a new Free-route comparison;current watermarked8fps portrait export is not selected for ZERO.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "Actual anonymous5.5s720x1280/8fps free exports with paper/green backgrounds. Repeating watermarks,portrait-art distortion and warm paper limit ZERO fit. Prefer retained nativeVAT;paid/alpha/custom format untested.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Browser animation по своему изображению/keyword; есть paper/newspaper/magazine styles. Public copy противоречива по clean export: конкретный plan говорит Free с watermark. Custom paper textures,transparent PNG и batch отмечены roadmap, не текущие гарантированные функции. Browser Mac/Windows/mobile, advertised no local GPU. Экспорт/кодек/alpha/цвет не проверены.",
+        "recheck_trigger": "Only changed clean/custom-format access justifies a new Free-route comparison;current watermarked8fps portrait export is not selected for ZERO."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-03",
+          "kind": "executed_free_export_comparison",
+          "evidence": "docs/experiments/zero-paperanimation-2026-12-03.md",
+          "outcome": "Actual anonymous5.5s720x1280/8fps free exports with paper/green backgrounds. Repeating watermarks,portrait-art distortion and warm paper limit ZERO fit. Prefer retained nativeVAT;paid/alpha/custom format untested."
+        }
+      ]
+    },
+    {
+      "id": "simulon",
+      "name": "Simulon / Spaces",
+      "url": "https://x.com/diveshnaidoo/status/2127823318170341383",
+      "source_urls": [
+        "https://x.com/diveshnaidoo/status/2127823318170341383",
+        "https://play.google.com/store/apps/details?id=com.simulon.simulon",
+        "https://apps.apple.com/ua/app/simulon/id6670765943?l=ru"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
+      "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
+      "disposition": "conditional",
+      "scope_and_findings": "Официальные stores описывают создание/повторное использование subjects, AR placement, AI relighting и prompt video. Пост разработчика показывает clone из2фото на iPhone — авторская демонстрация, не наш тест identity/export. Не доказан полный3D scene export.",
+      "licence_note": "Проприетарное приложение с in-app purchases; starter/free usage, custom assets требуют paid plan по store. Права likeness/voice, output и credits конкретного аккаунта не установлены.",
+      "next_trial_or_retest_condition": "После owner-selected device/access:свой нейтральный prop в5–10с phone shot; orbit/occlusion/shadow/масштаб, затем повтор subject в другом плане. Лицо/PLAUD только отдельным выбранным входом, не запускать paused проекты.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-02-d.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSilicon/macOS studio;no environment or provider admission in this intake.",
+        "current_status": "iOS/iPadOS и Android listings читаемы (Apple через web-reader); совместимость конкретного устройства/Spaces rollout/разрешения отдельно. Не считать MacApp по наличию AppStore-навигации.",
+        "alternative_targets": [
+          "Only a selected documented platform/account after resource and terms check"
+        ],
+        "requirements_and_unknowns": "Официальные stores описывают создание/повторное использование subjects, AR placement, AI relighting и prompt video. Пост разработчика показывает clone из2фото на iPhone — авторская демонстрация, не наш тест identity/export. Не доказан полный3D scene export. iOS/iPadOS и Android listings читаемы (Apple через web-reader); совместимость конкретного устройства/Spaces rollout/разрешения отдельно. Не считать MacApp по наличию AppStore-навигации.",
+        "recheck_trigger": "После owner-selected device/access:свой нейтральный prop в5–10с phone shot; orbit/occlusion/shadow/масштаб, затем повтор subject в другом плане. Лицо/PLAUD только отдельным выбранным входом, не запускать paused проекты."
+      }
+    },
+    {
+      "id": "svg-3d-design",
+      "name": "SVG & 3D Design · reference-guided workflow",
+      "url": "https://learn.chatgpt.com/guides/svg-3d-design",
+      "source_urls": [
+        "https://learn.chatgpt.com/guides/svg-3d-design",
+        "https://chatgpt.com/plugins/Plugin_13c5903473e081919917a1070fad1dd1?open_in_app"
+      ],
+      "reviewed": "2026-12-03",
+      "review_basis": "Official guide read;exact plugin not returned by discovery and not installed/executed. Manual method trials use existing nativeThree,not this plugin.",
+      "upstream_revision": null,
+      "disposition": "conditional",
+      "scope_and_findings": "Conceptreference→editableSVG/3D→codeanimation documented. Nativeplugin results,rights,dependencies and resources unverified;no freshGPTImage workflow measured.",
+      "licence_note": "Official guide/public plugin listing reviewed;plugin/package implementation licence and distribution terms not inspected. Own local authoredscene and retained Three MIT/DepartureMonoOFL evaluated separately. No permission inferred for upstream demo media.",
+      "next_trial_or_retest_condition": "Reconsider native plugin only after exact availability/instructions/terms are known;do not count manualThree results as plugin trial.",
+      "evidence": [
+        "docs/research/svg-3d-design-guide-2026-12-03.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "ExistingMac;no new runtime/plugin installed",
+        "current_status": "Exact plugin not found in current nonexhaustive discovery;manualmethod works through retained Three routes only.",
+        "alternative_targets": [
+          "Exact plugin environment after availability and rights check"
+        ],
+        "requirements_and_unknowns": "Plugininstructions/dependencies/rights unknown;guide demonstrates method,not portable performance.",
+        "recheck_trigger": "Exact plugin becomes available with inspectable instructions and a distinct bounded question."
+      }
     }
   ]
 }

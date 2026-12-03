@@ -1,0 +1,145 @@
+{
+  "schema": "framewright-editorial-sources-v1",
+  "issue": "studio-notes-10",
+  "date": "2026-11-30",
+  "edition": "weekly",
+  "article": "docs/editorial/2026-11-30-framewright-studio-notes-10.md",
+  "article_sha256": "cdb758ce76c7eb4a987503c59af4b19576746da53f6646e25d72446160e8c9e9",
+  "baseline_git_head": "efaf7c63306ef7753674448ad5c97ce3cca67f9b",
+  "previous_weekly_issue": "studio-notes-06",
+  "source_sha256": {
+    "docs/productions/practical-ai-bug-fixing-course.md": "109c3ce09fd569ecd1de23880ce5be1ae0d04623a3c058ca6a08f1b99be1c224",
+    "docs/experiments/zero-census-local-first-2026-11-29.md": "1fc51aa6f590445f240b8b0fd698a45d918335c3392a938ea065954cbab97f1c",
+    "docs/productions/zero-census-universe.md": "2af640ee213c4bf4496ca7037b2c4714aeaca7e42d24503aa602d9d51a399165",
+    "docs/productions/toy-town-review.md": "06b8a336dd0887d6e443bd8e07f0fd8b002879dcd7b45e88fd0ad3ada2a6fb5b",
+    "docs/productions/rooms-review.md": "6f2cc4fe2dc2f7e08706b162ae3087d56b0af5f6b6a5dec69cd5b51ac2aef2c4",
+    "docs/productions/slow-roads-review.md": "61997bbd02af465f8eef73f0815599f85a2b1e3bc9f718b5541ff961e1f47682",
+    "docs/productions/bruno-simon-portfolio-review.md": "2cb91afde27a8eb975203fd06eb4207027abab73d37682b27c536a0be5345b0a",
+    "docs/productions/beyond-the-render-episode-01.md": "ae87926168648648e404d7f8169f0166d43448fc3cb05ebb860449e2284a6bcd",
+    "docs/experiments/inkworks-mechanism-2026-11-29.md": "f393f249871269c92284c805d486c529a9849149d52c202f32743134f803a14f",
+    "docs/experiments/stopmotion-beat-2026-11-29.md": "d159b6f81a781488d193bfac0736dac81a512b66f8ae1f579dd11abd86be74f4",
+    "docs/tool-research.md": "6f7f53e784398c56de40aa0de99c2fbda5e817136ea013713bf7f653a3b90ef3",
+    "docs/public-evidence.json": "eb31968abcda24137b6691b7386f8e9f47ce66a6c01bac2f2af01446a0cc6808",
+    "skills/video-production-router/references/review-ledger.json": "b14ecde653bc1a06d9252bd261c4d286e8bf68682083512b3f22a753e8a5af5a",
+    "docs/book-milestone.md": "384e07793cf715b71f4c9f15f9b9268ca8de254d1c51083876eaef076c8891ae"
+  },
+  "publication": {
+    "state": "draft_owner_publishes",
+    "blog_url": null,
+    "landing_blog_card": "waiting_for_owner_blog_url",
+    "weekly_schedule": "unchanged"
+  },
+  "covered_capabilities": [
+    "educational-course-production",
+    "local-hybrid-trailer-production",
+    "browser-world-reviews",
+    "audio-first-production",
+    "scoped-tool-trials",
+    "source-accounting"
+  ],
+  "cover": {
+    "file": "productions/studio-notes-10/studio-notes-10-cover.png",
+    "sha256": "b5f9a48b0906e44cf5d9a19fd9cec56a1652b5d485027a6be8f8043fcc71260c",
+    "bytes": 2083986,
+    "width": 1672,
+    "height": 941,
+    "format": "PNG",
+    "headline": "A STUDIO THAT KEEPS LEARNING",
+    "series_issue_label": "FRAMEWRIGHT STUDIO NOTES 10",
+    "alt": "A silver film ribbon connects a sci-fi film frame, an open teaching notebook and a studio microphone on a charcoal and teal workbench. The headline reads A Studio That Keeps Learning, above the label Framewright Studio Notes 10.",
+    "tool": "built-in image_gen",
+    "text_accuracy_review": "operator_observed_exact_headline_and_issue_label",
+    "full_size_visual_review": "passed",
+    "reduced_640px_review": "passed",
+    "owner_approval": "not_recorded",
+    "prompt_file": "productions/studio-notes-10/cover-prompt.txt",
+    "prompt_sha256": "192ca34f20569a217bdf5e33e48dd9e71b8f79cdc72e8c8aa6887dbedbbb3aae",
+    "resource_accounting": {
+      "generation_calls": 1,
+      "external_paid_api_calls": 0,
+      "monetary_cost": "not_reported"
+    }
+  },
+  "youtube_examples": [
+    {
+      "url": "https://youtu.be/O2skpeL-RjY",
+      "source": "docs/experiments/zero-census-local-first-2026-11-29.md",
+      "title": "ZERO CENSUS — Trailer II | AI Sci-Fi Thriller",
+      "publication_provenance": "owner_provided_url",
+      "independent_check": "YouTube_oembed_HTTP200_metadata_only",
+      "checked_date": "2026-11-30",
+      "playback_and_uploaded_identity": "not_verified",
+      "audience_metrics": "unknown"
+    },
+    {
+      "url": "https://youtu.be/VfdXpggan5A",
+      "source": "docs/productions/toy-town-review.md",
+      "title": "Toy Town: A Tiny City to Get Lost In | Relaxing Walk",
+      "publication_provenance": "owner_provided_url",
+      "independent_check": "YouTube_oembed_HTTP200_metadata_only",
+      "checked_date": "2026-11-30",
+      "playback_and_uploaded_identity": "not_verified",
+      "audience_metrics": "unknown"
+    },
+    {
+      "url": "https://youtu.be/20s-xWA4tag",
+      "source": "docs/productions/beyond-the-render-episode-01.md",
+      "title": "AI Filmmaking: Two Trailers, Two Workflows | Beyond the Render #1",
+      "publication_provenance": "owner_provided_url",
+      "independent_check": "YouTube_oembed_HTTP200_metadata_only",
+      "checked_date": "2026-11-30",
+      "playback_and_uploaded_identity": "not_verified",
+      "audience_metrics": "unknown"
+    }
+  ],
+  "claim_limits": [
+    "Course package uploaded and owner-accepted; quality approval/public enrolment unconfirmed; no enrolment link or promo publication.",
+    "Flow bridge remains part of Trailer II; no wholly-local claim or measured labour savings.",
+    "Owner acceptance, metadata availability and audience results remain separate.",
+    "224 research/review cards,136 executed trial cases and181 film stories are distinct dated units; variants are not extra cases.",
+    "Substack paid-only per latest owner report; Spotify playback and YouTube Music remain unverified."
+  ],
+  "book_source": {
+    "status": "candidate_material",
+    "intended_reuse": [
+      "course-production",
+      "readability-correction",
+      "sound-led-storytelling",
+      "retained-source-reuse",
+      "scoped-trial-accounting"
+    ],
+    "chapters": [
+      "C02",
+      "C05",
+      "C07",
+      "C08",
+      "C09",
+      "C10"
+    ],
+    "cases": [
+      "P05"
+    ],
+    "gaps": [
+      "G01",
+      "G03",
+      "G07",
+      "G08",
+      "G09",
+      "G10"
+    ],
+    "chapter_approval": "not_given",
+    "new_reader_reproductions": 0,
+    "gap_status_changes": [],
+    "readiness_change": "No readiness gate closed; working source notes updated."
+  },
+  "publication_observations": [
+    {
+      "date": "2026-11-30",
+      "url": "https://abvx.xyz/writing/framewright-studio-that-keeps-learning-weekly-10",
+      "provenance": "owner_provided_url",
+      "independent_check": "HTTP200;canonical/title/description/OGcover checked",
+      "uploaded_text_and_cover_identity": "not_compared",
+      "audience_metrics": "unknown"
+    }
+  ]
+}
