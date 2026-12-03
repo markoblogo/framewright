@@ -186,3 +186,21 @@ class StudioEvidenceProjectionTest(unittest.TestCase):
             self.assertEqual(items[0]['changes']['observed_balance'],balance)
             self.assertTrue(radar_studio.export_project(self.project,self.exchange,'studio','management'))
         self.assertEqual(ids[0],ids[1])
+
+
+    def test_optional_publication_block_does_not_block_retained_output(self):
+        import radar_studio
+        self.cli('asset',self.project,'film','--kind','video-export')
+        master=self.project.parent/'master.txt';master.write_text('retained master fixture')
+        self.cli('retain',self.project,'film',master)
+        self.cli('task',self.project,'publication','--label','Optional upload')
+        self.cli('mark',self.project,'publication','--state','blocked','--evidence','Owner has not authorized upload')
+        data=json.loads(self.project.read_text());data['steps'][0]['optional']=True
+        self.project.write_text(json.dumps(data))
+        item=radar_studio.project_items(self.project,'own-film')[0]
+        self.assertEqual(item['changes']['status'],'ready_for_review')
+        self.assertEqual(item['changes']['blockers'],[])
+        data['steps'][0]['optional']=False;self.project.write_text(json.dumps(data))
+        item=radar_studio.project_items(self.project,'own-film')[0]
+        self.assertEqual(item['changes']['status'],'blocked')
+        self.assertEqual(item['changes']['blockers'],['Owner has not authorized upload'])

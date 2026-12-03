@@ -316,13 +316,15 @@ def archive_delivered(root,role,label,apply=False):
                 known[row['name']]=row
             candidates=[r for n,r in sorted(known.items())]
         atomic(manifest,{'role':role,'label':label,'confirmed_files':candidates})
-        moved=0
+        moved=0;reconciled=0
         for row in candidates:
             source=folder/'outbox'/row['name'];target=batch/row['name']
             if target.is_symlink():raise ValueError('Unsafe archived target')
             if target.exists():
                 if hashlib.sha256(target.read_bytes()).hexdigest()!=row['sha256']:raise ValueError('Archive changed')
-                if source.exists():raise ValueError('Duplicate active/archive path; reconcile explicitly')
+                if source.exists():
+                    if source.is_symlink() or hashlib.sha256(source.read_bytes()).hexdigest()!=row['sha256']:raise ValueError('Conflicting active/archive copies')
+                    source.unlink();reconciled+=1
                 continue
             if not source.exists() or hashlib.sha256(source.read_bytes()).hexdigest()!=row['sha256']:raise ValueError('Outbox changed during archive')
             os.rename(source,target);moved+=1
@@ -330,7 +332,7 @@ def archive_delivered(root,role,label,apply=False):
             fd=os.open(directory_path,os.O_RDONLY)
             try:os.fsync(fd)
             finally:os.close(fd)
-        result.update(moved=moved,manifest=str(manifest));return result
+        result.update(moved=moved,reconciled=reconciled,manifest=str(manifest));return result
 
 
 def drain(root,role,apply):
@@ -354,7 +356,7 @@ def drain(root,role,apply):
             else:
                 outcome={'message_id':row['message_id'],'result':'duplicate','reason':'Previously committed'}
                 ack=message('receipt',role,'ack:'+row['message_id'],digest(outcome),0,row['occurred_at'],outcome)
-                if not (Path(root)/role/'receipts'/(ack['message_id']+'.json')).exists():recovery.append(row)
+                if outbound(root,role,ack['message_id']) is None:recovery.append(row)
         except (OSError,ValueError,TypeError,KeyError):
             if len(outcomes)<25:outcomes.append({'result':'rejected','reason':'Invalid peer message'})
     order={'idea_menu':0,'association':0,'production_status':1,'analytics_snapshot':2,'receipt':3,'studio_delta':1}

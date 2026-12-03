@@ -363,3 +363,55 @@ class StudioConflictPrivacyTest(StudioDeltaContractTest):
             with tempfile.TemporaryDirectory() as t:
                 item=self.item(next_step=value)
                 with self.assertRaises(ValueError):wire.export_delta(Path(t),'radar',[item])
+
+
+class ReceiptDeliveryRecoveryTest(unittest.TestCase):
+    def test_two_failed_ack_publications_recover_without_reapplying(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);calls=[]
+            row=wire.message('idea_menu','radar','fixture','a'*64,0,'2026-12-02T10:00:00+00:00',{'fixture':True})
+            wire.publish(root,'radar',row)
+            def apply(data,row):
+                calls.append(row['message_id']);return 'applied','stored'
+            with patch.object(wire,'publish',side_effect=OSError('outbox unavailable')):
+                for _ in range(2):
+                    with self.assertRaises(OSError):wire.receive(root,'framewright',row,apply)
+            self.assertEqual(list((root/'framewright/outbox').glob('*.json')),[])
+            outcomes=wire.drain(root,'framewright',apply)
+            self.assertEqual([x['result'] for x in outcomes],['duplicate'])
+            self.assertEqual(calls,[row['message_id']])
+            ack=wire.read(next((root/'framewright/outbox').glob('*.json')))
+            self.assertEqual(wire.receive(root,'radar',ack,apply)['result'],'applied')
+            wire.archive_delivered(root,'framewright','confirmed',apply=True)
+            self.assertEqual(wire.drain(root,'framewright',apply),[])
+
+
+class LegacyArchiveRetryTest(unittest.TestCase):
+    setUp=StudioWorkflowTest.setUp
+    select=StudioWorkflowTest.select
+    def test_unchanged_legacy_export_can_be_archived_twice(self):
+        self.select()
+        first=self.studio.export_status(self.project,self.exchange)
+        wire.receive(self.exchange,'radar',first,lambda data,row:('applied','stored'))
+        wire.archive_delivered(self.exchange,'framewright','confirmed',apply=True)
+        second=self.studio.export_status(self.project,self.exchange)
+        self.assertEqual(first,second)
+        wire.archive_delivered(self.exchange,'framewright','confirmed',apply=True)
+        self.assertFalse((self.exchange/'framewright/outbox'/(first['message_id']+'.json')).exists())
+        self.assertEqual(wire.outbound(self.exchange,'framewright',first['message_id']),first)
+        self.assertEqual(wire.archive_delivered(self.exchange,'framewright','confirmed',apply=True)['moved'],0)
+
+
+    def test_conflicting_active_archive_bytes_are_not_deleted(self):
+        import json
+        self.select();first=self.studio.export_status(self.project,self.exchange)
+        wire.receive(self.exchange,'radar',first,lambda data,row:('applied','stored'))
+        wire.archive_delivered(self.exchange,'framewright','confirmed',apply=True)
+        self.studio.export_status(self.project,self.exchange)
+        active=self.exchange/'framewright/outbox'/(first['message_id']+'.json')
+        active.write_text(json.dumps(first,indent=1));before=active.read_bytes()
+        with self.assertRaises(ValueError):
+            wire.archive_delivered(self.exchange,'framewright','confirmed',apply=True)
+        self.assertEqual(active.read_bytes(),before)
+        self.assertTrue((self.exchange/'framewright/archive/confirmed'/active.name).exists())

@@ -79,10 +79,10 @@ def project_items(project,identity,projection='project'):
                     'video_id':video,'url':url,'master_sha256':pin['sha256'],'result':row['result'],
                     'as_of':row['recorded_at'],'visibility':row.get('visibility','unknown')},
                     W.digest(row),'project:'+identity,row['recorded_at'],provenance=JOURNAL_PROVENANCE[row['provenance']])
-    status='published' if any(x['changes']['result']=='published' for x in publications.values()) else 'blocked' if any(s['state']=='blocked' for s in data['steps']) else 'ready_for_review' if any(a.get('file') for a in data['artifacts'].values()) else 'selected'
+    status='published' if any(x['changes']['result']=='published' for x in publications.values()) else 'blocked' if any(s['state']=='blocked' and not s.get('optional') for s in data['steps']) else 'ready_for_review' if any(a.get('file') for a in data['artifacts'].values()) else 'selected'
     h=hashlib.sha256(project.read_bytes()).hexdigest()
     changes={'title':data.get('project',{}).get('goal',identity)[:400],'status':status,
-             'blockers':[s.get('evidence','')[:400] for s in data['steps'] if s['state']=='blocked'][:40],
+             'blockers':[s.get('evidence','')[:400] for s in data['steps'] if s['state']=='blocked' and not s.get('optional')][:40],
              'production_authorized':False}
     current.append(base(identity,'project',changes,h,'project:'+identity,provenance='retained_record'))
     return current+list(publications.values())
