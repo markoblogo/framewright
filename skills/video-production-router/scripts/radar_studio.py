@@ -7,6 +7,12 @@ import radar_wire as W
 
 BASE=Path(__file__).resolve().parent
 
+# Journal attestations are not automatically verified receipts on the wire.
+JOURNAL_PROVENANCE={
+    'owner_report':'owner_report','operator_observation':'operator_observation',
+    'supplied_report':'retained_record','independent_check':'retained_record',
+    'administrative_change':'retained_record'}
+
 def base(identity,kind,changes,source_hash,ref,changed=None,provenance='owner_report',authority='observation'):
     return dict(entity_id=identity,entity_type=kind,changes=changes,source_sha256=source_hash,source_ref=ref,
                 changed_at=changed,authority=authority,provenance=provenance)
@@ -49,7 +55,11 @@ def project_items(project,identity,projection='project'):
             if not selection['include_costs']:continue
             if event.get('kind') not in {'usage','settle'}:continue
             eid='cost:'+W.digest(event)[:40]
-            changes={'service_id':str(event.get('provider') or 'unknown'),'unit':event['unit'],
+            supplier=event['supplier']
+            matches={service['id'] for service in profile['services']
+                     if supplier.casefold() in {service['id'].casefold(),str(service.get('name','')).casefold()}}
+            service_id=next(iter(matches)) if len(matches)==1 else supplier
+            changes={'service_id':service_id,'unit':event['unit'],
                      'used_amount':event.get('amount'),'as_of':event.get('recorded_at'),'availability':'recorded_usage'}
             items.append(base(eid,'resource',changes,W.digest(event),'cost:'+eid,provenance='retained_record'))
         return items
@@ -66,7 +76,7 @@ def project_items(project,identity,projection='project'):
                 publications.append(base('youtube:'+video,'publication',{'project_id':identity,'platform':'youtube',
                     'video_id':video,'url':url,'master_sha256':pin['sha256'],'result':row['result'],
                     'as_of':row['recorded_at'],'visibility':row.get('visibility','unknown')},
-                    W.digest(row),'project:'+identity,row['recorded_at'],provenance=row['provenance']))
+                    W.digest(row),'project:'+identity,row['recorded_at'],provenance=JOURNAL_PROVENANCE[row['provenance']]))
     status='published' if any(x['changes']['result']=='published' for x in publications) else 'blocked' if any(s['state']=='blocked' for s in data['steps']) else 'ready_for_review' if data['artifacts'] else 'selected'
     h=hashlib.sha256(project.read_bytes()).hexdigest()
     changes={'title':data.get('project',{}).get('goal',identity)[:400],'status':status,

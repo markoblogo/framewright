@@ -76,3 +76,66 @@ class ManagementSelectionTest(unittest.TestCase):
         items=radar_studio.project_items(self.project,'studio','management')
         self.assertEqual([x['entity_id'] for x in items],['current'])
         self.assertEqual(items[0]['changes']['status'],'paused')
+
+
+class StudioEvidenceProjectionTest(unittest.TestCase):
+    from test_radar_exchange import StudioWorkflowTest as _Fixture
+    setUp=_Fixture.setUp
+
+    def cli(self,*args):
+        import subprocess
+        result=subprocess.run([sys.executable,str(Path(A.__file__).parent/'project.py'),*map(str,args)],capture_output=True,text=True)
+        self.assertEqual(result.returncode,0,result.stderr)
+
+    def test_every_journal_provenance_exports_publication_without_authority_upgrade(self):
+        import journal,radar_studio
+        master=self.project.parent/'master.txt';master.write_text('retained master fixture')
+        self.cli('asset',self.project,'film','--kind','video-export')
+        self.cli('retain',self.project,'film',master)
+        for provenance in sorted(journal.PROVENANCE):
+            with self.subTest(provenance=provenance):
+                self.cli('observe',self.project,'output:film','--kind','publication','--result','published',
+                         '--actor','fixture','--provenance',provenance,'--note','Observed upload',
+                         '--url','https://youtu.be/ABCDEFGHIJK','--visibility','public')
+                before=self.project.read_bytes()
+                items=radar_studio.project_items(self.project,'own-film')
+                self.assertEqual(items[0]['changes']['status'],'published')
+                publication=items[1]
+                self.assertEqual(publication['changes']['video_id'],'ABCDEFGHIJK')
+                self.assertEqual(publication['authority'],'observation')
+                expected=provenance if provenance in {'owner_report','operator_observation'} else 'retained_record'
+                self.assertEqual(publication['provenance'],expected)
+                self.assertTrue(radar_studio.export_project(self.project,self.exchange,'own-film'))
+                self.assertEqual(self.project.read_bytes(),before)
+
+    def test_selected_usage_preserves_supplier_and_ledger_without_exporting_reservations(self):
+        import costs,radar_studio
+        profile=self.project.parent/'management.json'
+        def retain_profile(include):
+            profile.write_text(json.dumps({'schema_version':1,'services':[
+                {'id':'google-flow','name':'Google Flow'},
+                {'id':'one','name':'Shared'}, {'id':'two','name':'Shared'}], 'work':[],
+                'exchange_selection':{'project_ids':[],'relationship_ids':[],
+                                      'service_ids':[],'include_costs':include}}))
+            self.cli('retain',self.project,'studio-management',profile,'--input','--replace')
+        retain_profile(True)
+        events=[]
+        for i,(kind,supplier) in enumerate([('usage','Google Flow'),('settle','google-flow'),
+                                          ('usage','Other Supplier'),('usage','Shared'),('reserve','Google Flow')]):
+            event=dict(id='cost-'+str(i),kind=kind,supplier=supplier,amount='2',unit='credits',
+                       operation='op-'+str(i),category='test',basis='fixture',provenance='owner_report',
+                       recorded_at='2026-12-02T10:00:00+00:00')
+            if kind=='settle':event['receipt']='receipt-1'
+            costs.validate_event(event);events.append(event)
+        data=json.loads(self.project.read_text())
+        data['costs']={'schema':'framewright-project-costs-v1','events':events}
+        data['costs_sha256']=costs.digest(data['costs'])
+        self.project.write_text(json.dumps(data));before=self.project.read_bytes()
+        items=radar_studio.project_items(self.project,'studio','management')
+        self.assertEqual([x['changes']['service_id'] for x in items],
+                         ['google-flow','google-flow','Other Supplier','Shared'])
+        self.assertTrue(all(x['changes']['used_amount']=='2' for x in items))
+        self.assertTrue(radar_studio.export_project(self.project,self.exchange,'studio','management'))
+        self.assertEqual(self.project.read_bytes(),before)
+        retain_profile(False)
+        self.assertEqual(radar_studio.project_items(self.project,'studio','management'),[])
