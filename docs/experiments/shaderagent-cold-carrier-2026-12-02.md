@@ -1,0 +1,13 @@
+# ShaderAgent pure DSL: editable cold carrier material
+
+<!-- framewright-accounting: {"kind": "executed_trial", "tool_ids": ["shaderagent", "blender"], "case_id": "shaderagent-cold-carrier-20261202"} -->
+
+2 December 2026. One bounded procedural-material trial using the actual pinned ShaderAgent graph parser/compiler,not the full vision/MatScorer agent. Own five-node/four-link material:generated coordinates→Noise→Bump→Principled→MaterialOutput. Cold metal and a lemon-lime marker on an original generic carrier;no product replica or inferred device capability.
+
+Pinned graph.py from VAST-AI-Research/ShaderAgent commit ee84ce7b0304873024e2178a78704884e0861659,SHA256bd664e453cfcd09f8808985cd4ea371323fb9b4a5f4d0070cf2a978e3305e1a2. Unmodified module loaded with a tiny package-context adapter providing ROOT_DIR and standard-library logger. Valid DSL produced actual Blender nodes;cycle/missing-node controls generated errors. Important API detail:from_dsl records errors instead of necessarily raising;callers must inspect graph.errors.
+
+Blender4.5.15LTS/CyclesCPU8sample preview,768×43212fps,6s72frames. Same camera orbit repeated for roughness0.28and0.65;only that shader input changed between A/B. Geometry hashes unchanged. Three sampled views per setting retained. Upstream structurally_equal raised NotImplementedError during execution. Instead,extracted DSL serialization agreement and actual Blender rebuilt-material pixel comparison were checked,alongside saved .blend reopening;five nodes/four links and edited roughness retained. The rebuilt PNG differs by at most1RGB8-bitcode;it is not pixel-identical and does not qualify exact image reproducibility. No claim that incomplete hand-authored DSL equals all Blender-default state.
+
+Five axes:readability—cool reflective material and inset visible;motion—controlled orbit around actual3D prop;drawing stability—same geometry across A/B;artifacts—coarse procedural surface/low-sample denoising limit assessed in sampled encoded views;control—single roughness edit,native graph and extracted DSL retained. Technical scoped pass;owner creative decision unrecorded. No image-to-material quality score,MatScorer,model weights,vision API,MCP installation,NC bundled preview scenes or automatic material search tested. It cannot provide missing acting by itself. Existing production decision ranks unchanged.
+
+Upstream: https://github.com/VAST-AI-Research/ShaderAgent/tree/ee84ce7b0304873024e2178a78704884e0861659 . MIT source only;other weights/assets have separate terms. No paid calls or new model downloads. Actual render timing retained privately;operator labour/peak memory unmeasured.

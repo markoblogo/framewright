@@ -180,3 +180,25 @@ Desktop 1280 and mobile 390/320 checks covered cover decoding, section order, li
 ## Two podcasts blog card —30 November2026
 
 The owner supplied https://abvx.xyz/writing/framewright-two-podcasts-beyond-the-render-run-signal and requested its Studio Notes card. The public article,canonical URL,title and1920×1080cover were checked anonymously. The new card leads the existing three-card featured grid;the former third card moves to Earlier notes. All previous destinations and the separate Beyond the Render section are preserved. Existing CSS/JS and the personal website remain unchanged. Publication and deployment receipts are retained privately with this scoped card update;no software release or scheduler change.
+
+
+## Weekly Studio Notes10 —30November2026
+
+Owner supplied https://abvx.xyz/writing/framewright-studio-that-keeps-learning-weekly-10. HTTP200,canonical,title/description and OGcover were checked. The article leads the existing three-card Studio Notes grid;the former third featured entry moves into Earlier notes,now seven cards. All nine previous article destinations remain. CSS/JS and existing podcast/film behaviour are unchanged. Desktop1249/mobile390 checks passed with a decoded new cover and no horizontal overflow. GitHub Pages commit `1b5c2d8bd01a1fcc8ef807ecae1e212398c8dc61`, run46476774038 succeeded;public HTML exactly matches the checked source. Existing public Sites mirror version15 deployed successfully from `596bed158d23f179317b9655f7378f87e3929f6f`;audience unchanged. Private receipts: records/landing-weekly10-20261130/. No software release.
+
+A separate compact media-section proposal was prepared locally for owner review;it is not part of that deployment. It groups a primary film with smaller podcast/article entries and shared archive links. Desktop/mobile checks are design evidence,not audience or conversion results.
+
+
+## Compact media hub —30November2026
+
+The owner approved and authorised the compact layout. The former film,podcast and blog sections now share one black/silver media hub:the existing newest-first video carousel on the left,and compact podcast/latest-note entries on the right. All previous navigation targets are retained. Ten Studio Notes entries and the selected film/course/case links remain in native disclosure archives. Existing header anchors `#work`, `#podcast` and `#studio-notes` still resolve;`#studio` addresses the combined section. The unchanged carousel core keeps its native playlist selection and previous/next behaviour.
+
+The podcast thumbnail creates a full-size,privacy-enhanced YouTube iframe only on click. Its native dialog supports Escape,the44pxclose button,focus return and iframe removal on close. The selected film pauses when the podcast opens. Without JavaScript,the podcast and archive destinations remain normal links/native disclosures.
+
+Local QA:desktop1249/1280;tablet768;portrait390/320;landscape844×390. No horizontal overflow;new controls at least44px;all10articles and case links accessible. Carousel next/previous roundtrip and actual muted playback observed. Podcast dialog bounds fit portrait and landscape;no podcast iframe before click or after close. Five retained playlist tests and JS syntax/whitespace checks passed. The desktop media region is about877px,versus about2749px before;this is a layout observation,not a performance or conversion metric.
+
+Published GitHub Pages commit `307a41f14958f94b21496780fc1dbcbb73b590a4`,run46481886165 succeeded. Public HTML/CSS/JS match checked local files. Existing public Sites mirror version16 deployed successfully from `222eea2b1a676139f237807dfa69df816fa20114`;audience unchanged. Private evidence:records/compact-media-live-20261130/. No software release or new service.
+
+### Updating the compact section
+
+For a new note,update the leading `.hub-notes` entry and its cover/date/description,refresh the two recent links,and add the article once to `#notes-archive` with its actual title,URL and description. Update the archive summary count. Preserve previous archive destinations;do not recreate the former three-card grid. Update podcast metadata/cover/links at the existing IDs and episode URL in its click handler;retain the complete YouTube series link and actual Substack access label. Archive selected production cases without removing their source links. Version HTML asset references after CSS/JS changes,and test carousel selection,dialog cleanup and narrow mobile fit before publishing.

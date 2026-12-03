@@ -175,3 +175,7 @@ Retain Piper/Tetiana as a low-quality explicit fallback with a visible warning;
 explicit provider choices and inspect new scripts/final integration. Other voices,
 languages,singing and cloning need separate review. Paper-cut/LCD picture treatment
 is independent of the voice engine. See [recipes](recipes.md).
+
+## Non-commercial research and production scopes
+
+Owner clarification2December2026:the studio regularly makes non-commercial projects and technical experiments. A non-commercial/research-only licence is not a blanket reason to discard a useful model or refuse a bounded evaluation. Retain the tool and a concrete eligible research test,while keeping exact permitted purpose,commercial-production eligibility,asset rights,access,cost and hardware as separate gates. Do not equate any non-commercial creative use with every research licence automatically. Use synthetic/public-permitted fixtures and existing free routes when suitable;no paid budget,large download or project resumption follows from this preference alone.

@@ -1,5 +1,18 @@
 # Tool review and test inventory
 
+[Большая подборка2–3December2026](research/tool-intake-2026-12-02-d.md):47URLs,28new review cards,Emma/SVG follow-ups and Hy3D hosted/OSS distinction. Code styles,SVG-MLX,impostors,paper/avatar/AR and design references;no installs,inference or executed trials.
+
+[PixelRAG and Cua Driver](research/tool-intake-2026-12-02-c.md):visual-document retrieval/capture and native UI control;two research cards,no runtime trials or new integrations. Current-source requirements and optional bounded probes recorded.
+
+
+[Next episode probes](experiments/dimensional-carrier-sheet-2026-12-02.md):8sanimated schematic and6sautomatic full-frame ASCII;[Reall3DViewer](experiments/reall3d-own-splat-negative-2026-12-02.md) gives blank output on own fixture. Three counted cases with explicit limits;[ASCII](experiments/zero-automatic-fullframe-ascii-2026-12-02.md). No full-film resumption.
+
+
+[Episode preparation probes](experiments/blueprint-clinic-previs-2026-12-02.md): actual stock-text retrieval (partial),Blueprint native moving-set preview and ShaderAgent editable material;three bounded cases,owner review pending. [Retrieval](experiments/episode-stock-text-retrieval-2026-12-02.md) · [Material](experiments/shaderagent-cold-carrier-2026-12-02.md). No full-film resumption.
+
+
+[2 December intake: Clipstral, SVG, audio, depth, restoration and 3D tools](research/tool-intake-2026-12-02.md):39 URLs /15 families;15 new scoped review records and3 existing follow-ups. Initial pass: no weights,installs,inference or paid calls. Subsequent owner-directed [DepthPro2 non-commercial hosted probe](experiments/depthpro2-public-depth-probe-2026-12-02.md) completed once;Nemotron free-route allocation rejected before inference. Existing production ranks unchanged.
+
 Latest dated intake: [OpenGame/Remotion skills/Motion Canvas/dooom](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md), [Yumina/OpenRouter/Video Explainer](research/yumina-openrouter-video-explainer-2026-11-26.md), [Watabou video locations](research/watabou-video-locations-2026-11-27.md), [Deft skills](research/deft-skills-intake-2026-11-28.md) and [Krea/Meshy/process-3D/Hy-MT3](research/krea-meshy-process-3d-hymt3-2026-11-28.md). Refer to the [single experiment queue](experiment-queue.md) for lifecycle and access blockers; reference analysis is not a completed trial.
 
 [29November game/motion intake](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md):OpenGame adds one bounded reserve family;official Remotion skills and a Motion Canvas depth/readability probe extend existing rows. dooom stays reference-only:3dsMax/Photoshop host and Windows gates. No installation or trial executed.
@@ -665,3 +678,33 @@ provider, general acting or measured production savings.
 ## Quixote-focused intake —16November2026
 
 [Deduplicated assessment and creative route](research/tool-intake-2026-11-16-quixote.md): Atlas sets, actual character performance, Sand3D mechanisms, BRIA masks, local Zonos voice and future CUDA reserves. Krea free quota excludes motion transfer; ChatGPT GIF product capability is confirmed but our acting/export test stays open. All supplied leads retained with access/licence gaps; no new generation or qualification.
+
+## Internal queue probes —2December2026
+
+[Named material edit/export/reload](experiments/glb-named-export-recolour-2026-12-02.md) and [analytic linear SDR handoff](experiments/linear-sdr-handoff-2026-12-02.md) executed as two case-counted trials. Existing239review records unchanged;qualification is scoped,with exact fresh-context rendering failure and unavailable native OCIO retained. Production rankings unchanged.
+
+## Three additional queue probes —2December2026
+
+- [rhubarb-stylised-mouth-20261202](experiments/rhubarb-stylised-mouth-2026-12-02.md)
+- [panorama-synthetic-plates-20261202](experiments/panorama-synthetic-plates-2026-12-02.md)
+- [parameter-shot-delay-20261202](experiments/parameter-shot-delay-2026-12-02.md)
+
+Three actual case-counted trials;variants/retries not extra entries. Existing239review identities unchanged;Rhubarb now tested at retained scope. Production rankings unchanged;owner listening/creative appraisal separate.
+
+## Second2December3D/MCP intake —research only
+
+[18URL/11-family review](research/tool-intake-2026-12-02-b.md):TripoStudioMCPupdates existingHD/rigrecords;communityBlenderMCP,TRELLIS.2andNerfstudio receive missing canonical cards from earlier references. BlendRelay/Blueprint/ShaderDSLare conditional existingPARAM/PREVIS/material branches;model/reconstruction/streaming alternatives keep access/compute/terms gates. Ten new review records total,not executions or activated families. Existing queue counts,146trial cases,pauses and rankings unchanged. Retained externalBlender4.5.15version preflight corrected;no setup or render performed.
+
+## Electron Tesla valve —2 December2026
+
+[EvilCharts native grid-block fixture](experiments/evilcharts-electron-valve-2026-12-02.md) and [Reanimate timing reconstruction/control](experiments/reanimate-electron-valve-2026-12-02.md):two actual bounded cases. Reanimate archival research was missing its canonical tool card;reconciled once,not a new extra test. No ranking/provider promotion.
+
+
+## ZERO short probes —3December2026
+
+[Native Lemo CRT](experiments/zero-lemo-crt-2026-12-03.md) and [Paper Animation Free](experiments/zero-paperanimation-2026-12-03.md):two executed scoped cases,with owner review unrecorded. [Unlimited-SVG quota check](research/zero-unlimited-svg-access-2026-12-03.md) stopped before inference and adds no executed model trial. Existing tool cards/application facets updated;no new film,provider or heavy environment.
+
+
+## Reference-guided SVG and3D —3December2026
+
+[Guide/plugin distinction](research/svg-3d-design-guide-2026-12-03.md);two executed manualnativeThreecases:[visor](experiments/zero-reference-visor-svg-2026-12-03.md) and [camera revision](experiments/zero-reference-3d-camera-2026-12-03.md). Exactplugin remains untested. No newfilm or wholeepisode resumption.

@@ -1,5 +1,13 @@
 # Grow the lab without growing unsupported claims
 
+[Electron Tesla valve probes](experiments/evilcharts-electron-valve-2026-12-02.md):native EvilCharts grid fixture vs GiveMotion;[Reanimate](experiments/reanimate-electron-valve-2026-12-02.md) reconstruction detects100mscontrol. Two executed cases,owner review pending;no copied measured data or universal tool qualification.
+
+[Next episode probes](experiments/dimensional-carrier-sheet-2026-12-02.md):8sanimated schematic and6sautomatic full-frame ASCII;[Reall3DViewer](experiments/reall3d-own-splat-negative-2026-12-02.md) gives blank output on own fixture. Three counted cases with explicit limits;[ASCII](experiments/zero-automatic-fullframe-ascii-2026-12-02.md). No full-film resumption.
+
+
+[Episode preparation probes](experiments/blueprint-clinic-previs-2026-12-02.md): actual stock-text retrieval (partial),Blueprint native moving-set preview and ShaderAgent editable material;three bounded cases,owner review pending. [Retrieval](experiments/episode-stock-text-retrieval-2026-12-02.md) · [Material](experiments/shaderagent-cold-carrier-2026-12-02.md). No full-film resumption.
+
+
 ## Recent bounded trials — 26–29 November 2026
 
 - **Engineering-drawing motion:** [Inkworks native mechanism](experiments/inkworks-mechanism-2026-11-29.md):8s local Chrome export with an original3moving-part drive;selected controls/geometry pass;owner adopted the look with the retained whole-page pixel-repeat caveat.
@@ -215,3 +223,16 @@ and interrupted local workers.
 ## No Further Claims closeout —4November2026
 
 [Repeatable character/manga process](methods/coherent-manga-production.md): approved references → linked shots → bounded generation → local correction → unified source-directed lettering → sound → two aspect layouts. [REL-C matrix](rel-c-readiness-2026-11-04.md) retains drift/contact/crop/reading-time/repeated-panel/720p limits; same-case cold resume now passes in bounded internal scope. Original local compositor used; Desu export, Speech Bubble Editor, Krita and OpenToonz remain unqualified reserves. No new tool installation or blanket promotion.
+
+## Internal warm-ups —2December2026
+
+- [Named GLB recolour/export/reload](experiments/glb-named-export-recolour-2026-12-02.md): isolated material and structural round trip pass; strict fresh-context pixels fail;8s silent study.
+- [Linear-light SDR handoff](experiments/linear-sdr-handoff-2026-12-02.md): analytic alpha/transfer and final metadata/patch checks pass after recorded correction;native OpenColorIO remains untested.
+
+## Three additional internal probes —2December2026
+
+- [rhubarb-stylised-mouth-20261202](experiments/rhubarb-stylised-mouth-2026-12-02.md)
+- [panorama-synthetic-plates-20261202](experiments/panorama-synthetic-plates-2026-12-02.md)
+- [parameter-shot-delay-20261202](experiments/parameter-shot-delay-2026-12-02.md)
+
+Three actual case-counted trials;variants/retries not extra entries. Existing239review identities unchanged;Rhubarb now tested at retained scope. Production rankings unchanged;owner listening/creative appraisal separate.
