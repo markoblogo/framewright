@@ -119,3 +119,30 @@ Both Feather Star 7/28-day export attempts against the retained actual acquisiti
 
 
 EmbeddingGemma2 closeout6November: the original retained2November idea was linked after publication as retrospective_observation. Radar applied its published status/video mapping and exact re-deliveries returned duplicate; acknowledgements returned to Framewright. No new project hook or acquisition was enabled. This operation acquired no current metrics; future normal-run analytics/recommendation feedback remains open. [Case and private receipt pointers](../productions/media-semantic-search.md).
+
+
+## Selected studio changes v2 —2 December2026
+
+The same local transport now accepts v2 studio_delta messages alongside unchanged v1 envelopes. Both independent repositories retain identical wire/schema copies. Closed field allowlists cover projects,relationships,resources,publications,distribution,metric references and blockers. Stable logical source references/hashes,authority,provenance,nullable event time,record time and per-entity revisions remain separate. Raw email/contact/token fields are refused.
+
+These are dated source assertions in the existing exchange state,not a second business registry or permission to write canonical projects/costs. Proposal is not an agreed order;receipt cannot authorise production. Cross-producer conflicts remain pending for owner reconciliation. Existing pauses are not lifted. Equal field content with only a new containing-file hash does not emit a duplicate grant. Received assertions never become export sources.
+
+A selected native project can opt in without inventing a research-menu association:
+
+    radar_exchange.py --exchange EXCHANGE --apply enable-studio PROJECT --project-id ID --projection project
+
+Use projection management only on the existing pinned studio-management checkpoint. Successful saves call the retained hook;unavailable storage records pending without fallback. At most50changed entities publish per call;deferred work is explicitly partial and continues on the next normal cycle. Source selection/opt-in is explicit.
+
+Drain scans at most5000files and attempts at most250per call. Already received files do not consume new-message capacity. A separate attempt cursor rotates pending retries;only processed/ACK markers prove receipt. Invalid entries do not consume the whole valid-message batch. The1MiB state/message ceiling still fails closed.
+
+Recoverable own-outbox rotation:
+
+    radar_exchange.py --exchange EXCHANGE archive-outbox --label confirmed-YYYYMM
+    radar_exchange.py --exchange EXCHANGE --apply archive-outbox --label confirmed-YYYYMM
+
+Preview writes nothing. Rotation checks peer processed/ACK identities,hashes and source revisions,then records a manifest and performs same-volume moves. It never resets markers or archives an unconfirmed file. Late receipts can validate against active or archived originals. Repeat/interrupted rotation is resumable;no automatic deletion is introduced.
+
+Radar's existing before/after YouTube run hooks support configured v2 assertion sources. Its complete_cycle function is also the single local step for the existing Nantes daily closeout. No schedule,new mail/API acquisition,film selection,experiment registration or public upload is added. The next actual scheduled cycle is a separate observation from synthetic tests and a manual reconciliation.
+
+
+Management projection requires an explicit exchange_selection in the existing pinned profile:project_ids,relationship_ids,service_ids and include_costs. Unselected/historical work is not replayed. Keep include_costs false unless the actual usage source scope is selected;reservations are never spending. A management source edit with identical selected field values does not emit a full catalogue. The dated source pin for the last meaningful change remains recoverable through the project journal.

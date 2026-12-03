@@ -215,3 +215,151 @@ class RecoveryFollowupTest(unittest.TestCase):
         self.assertEqual(row['payload']['selected_at'],'2026-11-05T12:00:00+00:00')
 
 if __name__=='__main__':unittest.main()
+
+
+class BoundedDeltaRecoveryTest(unittest.TestCase):
+    def test_delivered_files_do_not_block_a_new_message(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            old=[]
+            for n in range(251):
+                row=wire.message('idea_menu','radar',f'old-{n}','a'*64,0,
+                                 '2026-12-02T10:00:00+00:00',{'fixture':n})
+                wire.publish(root,'radar',row);old.append(row)
+            st=wire.state(root,'framewright')
+            st['processed']={x['message_id']:{'kind':x['kind'],'revision':x['source_revision'],'occurred_at':x['occurred_at']} for x in old}
+            wire.atomic(wire.directory(root,'framewright')/'state.json',st)
+            newest=wire.message('idea_menu','radar','newest','b'*64,1,
+                                '2026-12-02T11:00:00+00:00',{'new':True})
+            wire.publish(root,'radar',newest)
+            calls=[]
+            def apply(data,row):
+                calls.append(row['entity_key']);return 'applied','stored'
+            outcomes=wire.drain(root,'framewright',apply)
+            self.assertIn('newest',calls)
+            self.assertLessEqual(len(outcomes),250)
+
+
+class StudioDeltaContractTest(unittest.TestCase):
+    def item(self,**changes):
+        return {'entity_type':'project','entity_id':'zero','authority':'owner_decision',
+                'provenance':'owner_report','changed_at':None,'source_ref':'studio:profile',
+                'source_sha256':'c'*64,'changes':{'status':'paused',**changes}}
+    def test_v2_delta_retries_keep_pause_and_do_not_create_a_project(self):
+        import radar_exchange as studio
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            wire.export_delta(root,'radar',[self.item()])
+            outcomes=wire.drain(root,'framewright',studio.apply_message)
+            self.assertTrue(any(x['result']=='applied' for x in outcomes))
+            wire.export_delta(root,'radar',[self.item()])
+            wire.drain(root,'framewright',studio.apply_message)
+            data=wire.state(root,'framewright')['data']
+            self.assertEqual(data['studio_inbox']['project:zero']['changes']['status'],'paused')
+            self.assertFalse(list(root.rglob('project.json')))
+    def test_proposal_cannot_claim_an_agreed_order_or_contain_mail(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);item=self.item(status='agreed');item['authority']='proposal'
+            with self.assertRaises(ValueError):wire.export_delta(root,'radar',[item])
+            item=self.item();item['changes']['email_body']='secret mail'
+            with self.assertRaises(ValueError):wire.export_delta(root,'radar',[item])
+
+
+class RecoverableArchiveTest(unittest.TestCase):
+    def test_confirmed_original_and_late_receipt_survive_archival(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            row=wire.message('idea_menu','radar','fixture','a'*64,0,'2026-12-02T10:00:00+00:00',{'fixture':True})
+            wire.publish(root,'radar',row)
+            wire.receive(root,'framewright',row,lambda data,r:('applied','stored'))
+            marker=wire.state(root,'framewright')['processed'].copy()
+            plan=wire.archive_delivered(root,'radar','confirmed',apply=False)
+            self.assertEqual(len(plan['confirmed_files']),1)
+            wire.archive_delivered(root,'radar','confirmed',apply=True)
+            ack=wire.read(next((root/'framewright/outbox').glob('*.json')))
+            self.assertEqual(wire.receive(root,'radar',ack,lambda d,r:('rejected','unused'))['result'],'applied')
+            self.assertEqual(wire.outbound(root,'radar',row['message_id']),row)
+            self.assertEqual(wire.state(root,'framewright')['processed'],marker)
+            self.assertEqual(wire.archive_delivered(root,'radar','confirmed',apply=True)['moved'],0)
+
+    def test_unconfirmed_message_is_not_archived(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);row=wire.message('idea_menu','radar','pending','a'*64,0,'2026-12-02T10:00:00+00:00',{})
+            path=wire.publish(root,'radar',row)
+            self.assertEqual(wire.archive_delivered(root,'radar','confirmed',apply=True)['moved'],0)
+            self.assertTrue(path.exists())
+
+
+class StudioDeltaGuardsTest(StudioDeltaContractTest):
+    def test_new_source_file_hash_alone_does_not_duplicate_a_grant(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);item=self.item()
+            wire.export_delta(root,'radar',[item])
+            item['source_sha256']='d'*64
+            again=wire.export_delta(root,'radar',[item])
+            self.assertEqual(again['result'],'unchanged')
+            self.assertEqual(len(list((root/'radar/outbox').glob('*.json'))),1)
+
+    def test_conflicting_same_revision_does_not_change_received_state(self):
+        import radar_exchange as studio
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);wire.export_delta(root,'radar',[self.item()])
+            first=wire.read(next((root/'radar/outbox').glob('*.json')))
+            wire.receive(root,'framewright',first,studio.apply_message)
+            changed=__import__('copy').deepcopy(first['payload'])
+            c=changed['changes'][0];c['changes']['status']='active';c.pop('change_id');c['change_id']=wire.digest(c)
+            row=wire.message('studio_delta','radar','conflict',wire.digest(changed),1,first['occurred_at'],changed)
+            self.assertEqual(wire.receive(root,'framewright',row,studio.apply_message)['result'],'rejected')
+            self.assertEqual(wire.state(root,'framewright')['data']['studio_inbox']['project:zero']['changes']['status'],'paused')
+
+    def test_transport_never_changes_a_credit_ledger(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);s=wire.state(root,'framewright');s['data']['credit_ledger']={'remaining':7}
+            wire.atomic(wire.directory(root,'framewright')/'state.json',s)
+            wire.export_delta(root,'radar',[self.item()]);wire.drain(root,'framewright',wire.apply_delta)
+            self.assertEqual(wire.state(root,'framewright')['data']['credit_ledger'],{'remaining':7})
+
+    def test_old_metric_cannot_claim_current_availability(self):
+        item=self.item();item.update(entity_type='metrics_reference',changes={'platform':'youtube',
+            'period_start':'2000-01-01','period_end':'2000-01-07','as_of':'2000-01-08T00:00:00+00:00',
+            'timezone':'America/Los_Angeles','availability':'current'})
+        with self.assertRaises(ValueError):wire.studio_spec(item)
+
+    def test_new_envelope_is_not_accepted_under_old_version(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);wire.export_delta(root,'radar',[self.item()])
+            row=wire.read(next((root/'radar/outbox').glob('*.json')))
+            row['schema_version']=wire.VERSION
+            with self.assertRaises(ValueError):wire.validate(row)
+
+
+class PendingFairnessTest(unittest.TestCase):
+    def test_pending_batch_does_not_starve_later_messages(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);calls=[]
+            for n in range(260):
+                row=wire.message('idea_menu','radar',f'pending-{n}','a'*64,0,'2026-12-02T10:00:00+00:00',{'n':n})
+                wire.publish(root,'radar',row)
+            def apply(data,row):
+                calls.append(row['entity_key']);return 'pending','await owner'
+            wire.drain(root,'framewright',apply);wire.drain(root,'framewright',apply)
+            self.assertEqual(len(set(calls)),260)
+            self.assertEqual(wire.state(root,'framewright')['processed'],{})
+
+
+class StudioConflictPrivacyTest(StudioDeltaContractTest):
+    def test_conflicting_local_assertion_waits_without_overwriting(self):
+        import radar_exchange as studio
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            wire.export_delta(root,'framewright',[self.item()])
+            wire.export_delta(root,'radar',[self.item(status='active')])
+            outcomes=wire.drain(root,'framewright',studio.apply_message)
+            self.assertTrue(any(x['result']=='pending' for x in outcomes))
+            self.assertNotIn('project:zero',wire.state(root,'framewright')['data'].get('studio_inbox',{}))
+
+    def test_tokens_and_mail_addresses_do_not_cross_in_text(self):
+        for value in ['someone@example.test','access_token=very-private-value-123456']:
+            with tempfile.TemporaryDirectory() as t:
+                item=self.item(next_step=value)
+                with self.assertRaises(ValueError):wire.export_delta(Path(t),'radar',[item])

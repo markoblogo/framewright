@@ -35,3 +35,44 @@ class RealCheckpointTest(unittest.TestCase):
         result=subprocess.run([sys.executable,str(Path(A.__file__).parent/'project.py'),'describe',str(self.project),'--goal','Saved despite optional config','--note','test'],text=True,capture_output=True)
         self.assertEqual(result.returncode,0,result.stderr);self.assertIn('Saved checkpoint:',result.stdout);self.assertIn('pending',result.stdout)
         self.assertEqual(json.loads(self.project.read_text())['project']['goal'],'Saved despite optional config')
+
+
+class StudioCheckpointTest(unittest.TestCase):
+    from test_radar_exchange import StudioWorkflowTest as _Fixture
+    setUp=_Fixture.setUp
+    def test_studio_config_needs_no_radar_idea_and_preserves_project(self):
+        import radar_studio
+        radar_studio.enable(self.project,self.exchange,'own-film','project')
+        before=self.project.read_bytes()
+        result=A.checkpoint(self.project)
+        self.assertEqual(result['result'],'synced')
+        self.assertEqual(before,self.project.read_bytes())
+        self.assertFalse((self.project.parent/'radar-link.json').exists())
+    def test_unmounted_studio_exchange_is_pending_without_fallback(self):
+        import radar_studio
+        missing=self.root/'missing'/'exchange'
+        config={'version':2,'enabled':True,'exchange_root':str(missing),'project_id':'own-film','projection':'project'}
+        (self.project.parent/'radar-auto.json').write_text(json.dumps(config))
+        before=self.project.read_bytes()
+        self.assertEqual(A.checkpoint(self.project)['result'],'pending')
+        self.assertEqual(before,self.project.read_bytes())
+        self.assertFalse(missing.exists())
+
+
+class ManagementSelectionTest(unittest.TestCase):
+    from test_radar_exchange import StudioWorkflowTest as _Fixture
+    setUp=_Fixture.setUp
+    def test_only_selected_work_is_exported_not_a_closed_catalogue(self):
+        import subprocess,radar_studio
+        profile=self.project.parent/'management.json'
+        work=lambda identity,status:dict(id=identity,title=identity,category='own_production',status=status,priority=2,
+                   next_step='Wait for owner',blockers=[],budgets=[])
+        profile.write_text(json.dumps({'schema_version':1,'updated_at':'2026-12-02T10:00:00+00:00',
+          'services':[],'work':[work('current','paused'),work('old','done')],
+          'exchange_selection':{'project_ids':['current'],'relationship_ids':[],'service_ids':[],'include_costs':False}}))
+        result=subprocess.run([sys.executable,str(Path(A.__file__).parent/'project.py'),'retain',str(self.project),
+              'studio-management',str(profile),'--input'],capture_output=True,text=True)
+        self.assertEqual(result.returncode,0,result.stderr)
+        items=radar_studio.project_items(self.project,'studio','management')
+        self.assertEqual([x['entity_id'] for x in items],['current'])
+        self.assertEqual(items[0]['changes']['status'],'paused')
