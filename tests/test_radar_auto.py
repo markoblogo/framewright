@@ -204,3 +204,46 @@ class StudioEvidenceProjectionTest(unittest.TestCase):
         item=radar_studio.project_items(self.project,'own-film')[0]
         self.assertEqual(item['changes']['status'],'blocked')
         self.assertEqual(item['changes']['blockers'],['Owner has not authorized upload'])
+
+
+    def test_usage_settlement_and_refund_update_one_operation_assertion(self):
+        import costs,radar_studio,runpy
+        profile=self.project.parent/'management.json'
+        profile.write_text(json.dumps({'schema_version':1,'services':[{'id':'google-flow','name':'Google Flow'}],
+            'work':[],'exchange_selection':{'project_ids':[],'relationship_ids':[],
+                'service_ids':[],'include_costs':True}}))
+        self.cli('retain',self.project,'studio-management',profile,'--input')
+        data=json.loads(self.project.read_text());P=runpy.run_path(str(Path(A.__file__).parent/'project.py'))
+        identities=[]
+        for i,(kind,amount,expected) in enumerate([('usage','10','10'),('settle','8','8'),('adjust','-3','5')]):
+            event=dict(id='event-'+str(i),kind=kind,supplier='Google Flow',amount=amount,unit='credits',
+                operation='attempt-1',category='test',basis='fixture',provenance='owner_report')
+            if kind in {'settle','adjust'}:event['receipt']='receipt-'+str(i)
+            costs.record(data,event,P);self.project.write_text(json.dumps(data));before=self.project.read_bytes()
+            items=radar_studio.project_items(self.project,'studio','management')
+            self.assertEqual(len(items),1)
+            self.assertEqual(items[0]['changes']['used_amount'],expected)
+            self.assertEqual(items[0]['changes']['service_id'],'google-flow')
+            identities.append(items[0]['entity_id'])
+            self.assertTrue(radar_studio.export_project(self.project,self.exchange,'studio','management'))
+            self.assertEqual(self.project.read_bytes(),before)
+        self.assertEqual(len(set(identities)),1)
+
+    def test_export_locks_source_until_wire_commit(self):
+        import radar_studio,subprocess
+        original=radar_studio.E.project_data;before=self.project.read_bytes()
+        command=[sys.executable,str(Path(A.__file__).parent/'project.py'),'describe',str(self.project),
+                 '--goal','New checkpoint','--note','Concurrent writer fixture']
+        def read_during_writer_attempt(path):
+            data=original(path)
+            writer=subprocess.run(command,capture_output=True,text=True)
+            self.assertNotEqual(writer.returncode,0)
+            self.assertIn('Another writer',writer.stderr)
+            return data
+        with patch.object(radar_studio.E,'project_data',side_effect=read_during_writer_attempt):
+            radar_studio.export_project(self.project,self.exchange,'own-film')
+        self.assertEqual(self.project.read_bytes(),before)
+        writer=subprocess.run(command,capture_output=True,text=True)
+        self.assertEqual(writer.returncode,0,writer.stderr)
+        radar_studio.export_project(self.project,self.exchange,'own-film')
+        self.assertEqual(radar_studio.project_items(self.project,'own-film')[0]['changes']['title'],'New checkpoint')

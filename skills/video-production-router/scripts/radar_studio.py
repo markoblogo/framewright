@@ -51,18 +51,28 @@ def project_items(project,identity,projection='project'):
                          'availability':'dated_observation','expires_on':pool.get('expires_on'),'conditional':False}
                 pool_id='pool:'+W.digest({'service_id':service['id'],'pool_id':pool['id'],'unit':pool['unit']})[:40]
                 items.append(base(pool_id,'resource',changes,h,ref,pool.get('observed_at'),provenance='retained_record'))
-        # Export actual usage/settlement evidence only; reservations are not spending.
-        for event in data.get('costs',{}).get('events',[]):
-            if not selection['include_costs']:continue
-            if event.get('kind') not in {'usage','settle'}:continue
-            eid='cost:'+W.digest(event)[:40]
-            supplier=event['supplier']
+        # Reconcile charges per operation; reservations are not recorded spending.
+        operations={}
+        if selection['include_costs']:
+            for event in data.get('costs',{}).get('events',[]):
+                if event['kind']!='limit':operations.setdefault(event['operation'],[]).append(event)
+        C=runpy.run_path(str(BASE/'costs.py')) if operations else None
+        for operation,events in operations.items():
+            actual=[event for event in events if event['kind'] not in {'reserve','estimate'}]
+            if not any(event['kind'] in {'usage','settle','adjust','unknown'} for event in actual):continue
+            ledger={'schema':'framewright-project-costs-v1','events':actual}
+            summary=C['report']({'costs':ledger,'costs_sha256':C['digest'](ledger)})['units'][actual[0]['unit']]
+            supplier=actual[0]['supplier']
             matches={service['id'] for service in profile['services']
                      if supplier.casefold() in {service['id'].casefold(),str(service.get('name','')).casefold()}}
             service_id=next(iter(matches)) if len(matches)==1 else supplier
-            changes={'service_id':service_id,'unit':event['unit'],
-                     'used_amount':event.get('amount'),'as_of':event.get('recorded_at'),'availability':'recorded_usage'}
-            items.append(base(eid,'resource',changes,W.digest(event),'cost:'+eid,provenance='retained_record'))
+            eid='cost:'+W.digest({'project_id':identity,'operation':operation})[:40]
+            unknown=bool(summary['unknown_operations'])
+            changes={'service_id':service_id,'unit':actual[0]['unit'],
+                     'used_amount':None if unknown else summary['known_exposure'],
+                     'as_of':events[-1].get('recorded_at'),
+                     'availability':'unknown_cost_exposure' if unknown else 'reconciled_cost_exposure'}
+            items.append(base(eid,'resource',changes,W.digest(events),'cost:'+eid,provenance='retained_record'))
         return items
     if projection!='project':raise ValueError('Unknown projection')
     J=runpy.run_path(str(BASE/'journal.py'));effective=J['project'](data,{})['effective']
@@ -88,7 +98,9 @@ def project_items(project,identity,projection='project'):
     return current+list(publications.values())
 
 def export_project(project,root,identity,projection='project'):
-    return W.export_delta(root,'framewright',project_items(project,identity,projection))
+    project=Path(project);P=runpy.run_path(str(BASE/'project.py'))
+    with P['locked'](project):
+        return W.export_delta(root,'framewright',project_items(project,identity,projection))
 
 def enable(project,root,identity,projection):
     project=Path(project);W.key(identity);project_items(project,identity,projection);W.state(root,'framewright')
