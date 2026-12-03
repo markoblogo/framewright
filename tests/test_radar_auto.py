@@ -139,3 +139,50 @@ class StudioEvidenceProjectionTest(unittest.TestCase):
         self.assertEqual(self.project.read_bytes(),before)
         retain_profile(False)
         self.assertEqual(radar_studio.project_items(self.project,'studio','management'),[])
+
+
+    def test_planned_output_is_not_review_ready_until_retained(self):
+        import radar_studio
+        self.cli('asset',self.project,'film','--kind','video-export')
+        self.assertEqual(radar_studio.project_items(self.project,'own-film')[0]['changes']['status'],'selected')
+        master=self.project.parent/'master.txt';master.write_text('retained master fixture')
+        self.cli('retain',self.project,'film',master)
+        self.assertEqual(radar_studio.project_items(self.project,'own-film')[0]['changes']['status'],'ready_for_review')
+
+    def test_publication_aliases_coalesce_to_latest_removal(self):
+        import radar_studio
+        self.cli('asset',self.project,'film','--kind','video-export')
+        master=self.project.parent/'master.txt';master.write_text('retained master fixture')
+        self.cli('retain',self.project,'film',master)
+        urls=['https://youtu.be/ABCDEFGHIJK','https://www.youtube.com/watch?v=ABCDEFGHIJK']
+        for url,result in [(urls[0],'published'),(urls[1],'published'),(urls[0],'removed')]:
+            self.cli('observe',self.project,'output:film','--kind','publication','--result',result,
+                     '--actor','fixture','--provenance','owner_report','--note','Observed upload',
+                     '--url',url,'--visibility','public')
+            items=radar_studio.project_items(self.project,'own-film')
+            self.assertEqual(len(items),2)
+            self.assertEqual(items[1]['changes']['result'],result)
+            self.assertEqual(items[1]['changes']['url'],url)
+            self.assertEqual(items[0]['changes']['status'],'published' if result=='published' else 'ready_for_review')
+            self.assertTrue(radar_studio.export_project(self.project,self.exchange,'own-film'))
+
+    def test_credit_pool_identity_is_safe_and_stable_across_observations(self):
+        import radar_studio,radar_wire
+        profile=self.project.parent/'management.json'
+        data={'schema_version':1,'services':[{'id':'vendor','pools':[
+            {'id':'monthly','unit':'vendor/credits','opening_balance':'5',
+             'observed_at':'2026-12-02T10:00:00+00:00'}]}],'work':[],
+            'exchange_selection':{'project_ids':[],'relationship_ids':[],
+                                  'service_ids':['vendor'],'include_costs':False}}
+        ids=[]
+        for balance in ['5','4']:
+            data['services'][0]['pools'][0]['opening_balance']=balance
+            profile.write_text(json.dumps(data))
+            self.cli('retain',self.project,'studio-management',profile,'--input','--replace')
+            items=radar_studio.project_items(self.project,'studio','management')
+            self.assertEqual(len(items),1)
+            radar_wire.key(items[0]['entity_id']);ids.append(items[0]['entity_id'])
+            self.assertEqual(items[0]['changes']['unit'],'vendor/credits')
+            self.assertEqual(items[0]['changes']['observed_balance'],balance)
+            self.assertTrue(radar_studio.export_project(self.project,self.exchange,'studio','management'))
+        self.assertEqual(ids[0],ids[1])

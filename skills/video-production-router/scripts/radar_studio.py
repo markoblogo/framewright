@@ -49,7 +49,8 @@ def project_items(project,identity,projection='project'):
                 changes={'service_id':service['id'],'unit':pool['unit'],'grant_id':pool['id'],
                          'observed_balance':pool.get('opening_balance'),'as_of':pool.get('observed_at'),
                          'availability':'dated_observation','expires_on':pool.get('expires_on'),'conditional':False}
-                items.append(base(pool['unit'],'resource',changes,h,ref,pool.get('observed_at'),provenance='retained_record'))
+                pool_id='pool:'+W.digest({'service_id':service['id'],'pool_id':pool['id'],'unit':pool['unit']})[:40]
+                items.append(base(pool_id,'resource',changes,h,ref,pool.get('observed_at'),provenance='retained_record'))
         # Export actual usage/settlement evidence only; reservations are not spending.
         for event in data.get('costs',{}).get('events',[]):
             if not selection['include_costs']:continue
@@ -65,7 +66,7 @@ def project_items(project,identity,projection='project'):
         return items
     if projection!='project':raise ValueError('Unknown projection')
     J=runpy.run_path(str(BASE/'journal.py'));effective=J['project'](data,{})['effective']
-    current=[];publications=[]
+    current=[];publications={}
     for row in effective:
         if not row['subject'].startswith('output:'):continue
         output=row['subject'].split(':',1)[1];pin=data['artifacts'].get(output,{}).get('file')
@@ -73,17 +74,18 @@ def project_items(project,identity,projection='project'):
         if row['kind']=='publication' and row['result'] in {'published','removed'}:
             url=row.get('url');video=E.youtube_id(url) if url else None
             if video:
-                publications.append(base('youtube:'+video,'publication',{'project_id':identity,'platform':'youtube',
+                # Effective rows retain journal order; latest evidence wins across URL aliases.
+                publications[video]=base('youtube:'+video,'publication',{'project_id':identity,'platform':'youtube',
                     'video_id':video,'url':url,'master_sha256':pin['sha256'],'result':row['result'],
                     'as_of':row['recorded_at'],'visibility':row.get('visibility','unknown')},
-                    W.digest(row),'project:'+identity,row['recorded_at'],provenance=JOURNAL_PROVENANCE[row['provenance']]))
-    status='published' if any(x['changes']['result']=='published' for x in publications) else 'blocked' if any(s['state']=='blocked' for s in data['steps']) else 'ready_for_review' if data['artifacts'] else 'selected'
+                    W.digest(row),'project:'+identity,row['recorded_at'],provenance=JOURNAL_PROVENANCE[row['provenance']])
+    status='published' if any(x['changes']['result']=='published' for x in publications.values()) else 'blocked' if any(s['state']=='blocked' for s in data['steps']) else 'ready_for_review' if any(a.get('file') for a in data['artifacts'].values()) else 'selected'
     h=hashlib.sha256(project.read_bytes()).hexdigest()
     changes={'title':data.get('project',{}).get('goal',identity)[:400],'status':status,
              'blockers':[s.get('evidence','')[:400] for s in data['steps'] if s['state']=='blocked'][:40],
              'production_authorized':False}
     current.append(base(identity,'project',changes,h,'project:'+identity,provenance='retained_record'))
-    return current+publications
+    return current+list(publications.values())
 
 def export_project(project,root,identity,projection='project'):
     return W.export_delta(root,'framewright',project_items(project,identity,projection))
