@@ -123,3 +123,9 @@ footer .social-links{margin-left:auto}
 .media-hub .play-icon{color:var(--fg)}.hub-notes h3 a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;align-items:start}.media-hub .selected-work a{display:inline-flex;align-items:center;min-height:44px}
 /* Keep the full player and its close control inside short landscape viewports. */
 .podcast-dialog{max-height:calc(100dvh - 24px);overflow:auto}.podcast-dialog-screen{max-height:calc(100dvh - 100px)}
+
+/* Seven partner marks: fixed readable slots keep the continuous loop clear. */
+.collab-track{width:max-content;animation-duration:31s}.collab-set{flex:0 0 auto;gap:40px;padding-inline:20px}.collab-set>a,.collab-set>span{flex:0 0 170px;width:170px}.collab-wordmark{font-size:24px}
+@media(max-width:760px){.collab-set{gap:24px;padding-inline:12px}.collab-set>a,.collab-set>span{flex-basis:132px;width:132px}.collab-wordmark{font-size:18px}}
+.collab-window:focus-within .collab-set{flex:1 1 100%;width:100%;flex-wrap:wrap;padding:0;gap:16px}.collab-window:focus-within .collab-set>a{flex:1 1 140px;width:auto}
+@media(prefers-reduced-motion:reduce){.collab-track{width:100%;animation:none}.collab-set{flex:1 1 100%;width:100%;flex-wrap:wrap;padding:0;gap:16px}.collab-set>a{flex:1 1 140px;width:auto}.collab-copy{display:none}}
