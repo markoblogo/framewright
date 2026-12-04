@@ -3316,6 +3316,600 @@
             "portrait-recomposition"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "kokoro--device-full-20261203",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "screencast"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-english-narration"
+          ],
+          "version": "retained v1.0 ONNX voice/model files",
+          "scope": "Actual101.5sDevicefilm integration,not general tool qualification.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/device-daw.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Final decode,timebase,peak,loudness and source audio correlations pass;human listening pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full Device film viewing/listening pending",
+            "source": "docs/productions/device-daw.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "720p24H264AAC;24kHznarration/48kHzmix",
+            "timing": "Measured100.5sbody;active labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Physical listening and full-rate human motion review not recorded;native Device screenshots are not a moving UI capture."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Device",
+            "English review",
+            "native export"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "Not evidence for any specific feature/experiment. Consult original feature experiment IDs and case sources;no per-experiment application assessment was extracted."
+        },
+        {
+          "id": "kokoro--gob-review-20261203",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "screencast"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-english-narration"
+          ],
+          "version": "retained v1.0 ONNX voice/model files",
+          "scope": "Actual95.97sGOBsource-ledreview;no broad qualification or benchmark.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/gob-fiber-atlas.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Actual final decode/framecount/blackgap/loudness/peak/identcorrelation pass;human listening pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full GOB film viewing/listening pending",
+            "source": "docs/productions/gob-fiber-atlas.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "95.97s1080p30H264AAC;24kHzvoice/48kHzmix",
+            "timing": "Measured94.958sspeechbody;active labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Physical listening and owner full-rate creative review not recorded",
+            "Displayed routes/delays are modelled;not live network measurements"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "GOB",
+            "network atlas",
+            "English review",
+            "screencast"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "Not evidence for any specific feature/experiment. Consult original feature experiment IDs and case sources;no per-experiment application assessment was extracted."
+        },
+        {
+          "id": "kokoro--friendly-couriers-short-20261203",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "portrait",
+            "humour"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-english-narration"
+          ],
+          "version": "retained v1.0 ONNX voice/model files",
+          "scope": "Actual23srobotcouriersatire;not a technical military/autonomy assessment.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/friendly-couriers-short.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Actual final decode/framecount/blackgap/peak/loudness/identaudio checks pass;human listening pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner viewing/listening pending",
+            "source": "docs/productions/friendly-couriers-short.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "23s720x1280/30fpsH264AAC;24kHzvoice/48kHzmix",
+            "timing": "Measured voice takes;22sbody+1sident;active labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Physical listening/full-rate creative approval not recorded",
+            "Original source credits CCTV Military;independent original URL/public-use clearance not supplied"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "friendly robot couriers",
+            "portrait humour",
+            "Shorts",
+            "TikTok"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "Not evidence for any specific feature/experiment. Consult original feature experiment IDs and case sources;no per-experiment application assessment was extracted."
+        },
+        {
+          "id": "kokoro--microcontroland-full-20261203",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "technical-explainer"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-english-narration",
+            "natural-paragraph-timing"
+          ],
+          "version": "retained v1.0 ONNX voice/model files",
+          "scope": "3:05Microcontroland EnglishYouTube review;full owner viewing/listening pending.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/microcontroland.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Full decode/frame/audio/ident and delivery checks retained;not a listening or audience claim."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full-film owner review pending;pilot acceptance is separate",
+            "source": "docs/productions/microcontroland.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "184.9s1280x720/30fpsH264AAC;48kHzmix;separateSRT",
+            "timing": "Natural paragraph durations recorded;active labour/comparative speed unmeasured",
+            "cost": "No paid call;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Physical listening and full-rate creative review pending",
+            "Schematic3Dandgraphics are not physical/geographic evidence"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Microcontroland",
+            "ESP32",
+            "neural citizen",
+            "maker review"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One full-film use;not a new tool trial."
+        },
+        {
+          "id": "kokoro--golden-line-narration-20261203",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "measured"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "synthetic-english-narration",
+            "natural-paragraph-timing"
+          ],
+          "version": "kokoro-onnx0.6.1/modelv1.0 am_michael1.05",
+          "evidence": "tested",
+          "scope": "Separate natural-lengthEnglishscripts for two platforms.",
+          "sources": [
+            "docs/productions/golden-line.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Measuredvoice durationsandlocalASR anchors;No forcedvoice timecompression;Physical listening/creativeacceptancepending",
+              "source": "docs/productions/golden-line.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Measuredvoice durationsandlocalASR anchors;No forcedvoice timecompression;Physical listening/creativeacceptancepending",
+              "source": "docs/productions/golden-line.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Measuredvoice durationsandlocalASR anchors;No forcedvoice timecompression;Physical listening/creativeacceptancepending",
+              "source": "docs/productions/golden-line.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Measuredvoice durationsandlocalASR anchors;No forcedvoice timecompression;Physical listening/creativeacceptancepending",
+              "source": "docs/productions/golden-line.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Measuredvoice durationsandlocalASR anchors;No forcedvoice timecompression;Physical listening/creativeacceptancepending",
+              "source": "docs/productions/golden-line.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Measuredvoice durationsandlocalASR anchors;No forcedvoice timecompression;Physical listening/creativeacceptancepending"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Ownerreviewpending",
+            "source": "docs/productions/golden-line.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "1280x720and720x1280/30fpsH264AAC;trials7s/6s",
+            "timing": "Actualsource durations/cadences retained;comparative speed andactive labourunmeasured",
+            "cost": "No paidcall;localcompute/labourunpriced"
+          },
+          "limitations": [
+            "Measuredvoice durationsandlocalASR anchors",
+            "No forcedvoice timecompression",
+            "Physical listening/creativeacceptancepending"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "GoldenLine",
+            "train",
+            "WebGPU",
+            "goldenhour"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "Oneproductionapplication;aspect/retriesnotadditionalcases."
+        },
+        {
+          "id": "kokoro--erosion-voice-20261204",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "measured"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "synthetic-english-narration",
+            "natural-paragraph-timing"
+          ],
+          "version": "kokoro-onnx0.6.1/modelv1.0 am_michael1.05",
+          "evidence": "tested",
+          "scope": "Separate naturally timed scripts; Local exact-script/Whisper anchors; Physical listening and owner approval pending",
+          "sources": [
+            "docs/productions/codevember-erosion.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Separate naturally timed scripts; Local exact-script/Whisper anchors; Physical listening and owner approval pending",
+              "source": "docs/productions/codevember-erosion.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Separate naturally timed scripts; Local exact-script/Whisper anchors; Physical listening and owner approval pending",
+              "source": "docs/productions/codevember-erosion.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Separate naturally timed scripts; Local exact-script/Whisper anchors; Physical listening and owner approval pending",
+              "source": "docs/productions/codevember-erosion.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Separate naturally timed scripts; Local exact-script/Whisper anchors; Physical listening and owner approval pending",
+              "source": "docs/productions/codevember-erosion.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Separate naturally timed scripts; Local exact-script/Whisper anchors; Physical listening and owner approval pending",
+              "source": "docs/productions/codevember-erosion.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Separate naturally timed scripts; Local exact-script/Whisper anchors; Physical listening and owner approval pending"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner review pending",
+            "source": "docs/productions/codevember-erosion.md"
+          },
+          "resources": {
+            "hardware": "Existing Apple Silicon Mac/external Work",
+            "formats": "1280x720/720x1280 H264 AAC30fps;native PNG trial sources",
+            "timing": "Actual durations retained;active labour and comparative speed unmeasured",
+            "cost": "No paid call;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Separate naturally timed scripts",
+            "Local exact-script/Whisper anchors",
+            "Physical listening and owner approval pending"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Erosion",
+            "Codevember",
+            "canyon",
+            "exposure",
+            "light path"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One production application;variants/retries not extra cases."
+        },
+        {
+          "id": "kokoro--clipstral-voice-20261204",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "measured"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "synthetic-english-narration",
+            "natural-paragraph-timing"
+          ],
+          "version": "kokoro-onnx0.6.1/modelv1.0 am_michael1.05",
+          "evidence": "tested",
+          "scope": "Seven naturally timed paragraphs,no forced timecompression; LocalASR217/228wordanchors,exact-script29cues; Physical listening and full-film review pending",
+          "sources": [
+            "docs/productions/clipstral.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Seven naturally timed paragraphs,no forced timecompression; LocalASR217/228wordanchors,exact-script29cues; Physical listening and full-film review pending",
+              "source": "docs/productions/clipstral.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Seven naturally timed paragraphs,no forced timecompression; LocalASR217/228wordanchors,exact-script29cues; Physical listening and full-film review pending",
+              "source": "docs/productions/clipstral.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Seven naturally timed paragraphs,no forced timecompression; LocalASR217/228wordanchors,exact-script29cues; Physical listening and full-film review pending",
+              "source": "docs/productions/clipstral.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Seven naturally timed paragraphs,no forced timecompression; LocalASR217/228wordanchors,exact-script29cues; Physical listening and full-film review pending",
+              "source": "docs/productions/clipstral.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Seven naturally timed paragraphs,no forced timecompression; LocalASR217/228wordanchors,exact-script29cues; Physical listening and full-film review pending",
+              "source": "docs/productions/clipstral.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Seven naturally timed paragraphs,no forced timecompression; LocalASR217/228wordanchors,exact-script29cues; Physical listening and full-film review pending"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner full-film review pending;pilot acceptance is separate",
+            "source": "docs/productions/clipstral.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "1280x720/30fps H264AAC,48kHzmix,separateSRT",
+            "timing": "Actual95.9667sstory+29-frameident;active labour and comparative speed unmeasured",
+            "cost": "No paidcall;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Seven naturally timed paragraphs,no forced timecompression",
+            "LocalASR217/228wordanchors,exact-script29cues",
+            "Physical listening and full-film review pending"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Clipstral",
+            "video search",
+            "source-led review"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One full-film application;two prior accepted trials remain separately counted once."
         }
       ]
     },
@@ -8706,6 +9300,899 @@
             "portrait-recomposition"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--device-full-20261203",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "image"
+          ],
+          "styles": [
+            "editorial",
+            "screencast"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "deterministic-montage",
+            "native-audio-audition",
+            "canonical-brand-ending"
+          ],
+          "version": "FFmpeg 8.0.1",
+          "evidence": "tested",
+          "scope": "Actual101.5sDevicefilm integration,not general tool qualification.",
+          "sources": [
+            "docs/productions/device-daw.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded picture samples/source state inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/device-daw.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Final decode,timebase,peak,loudness and source audio correlations pass;human listening pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full Device film viewing/listening pending",
+            "source": "docs/productions/device-daw.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "720p24H264AAC;24kHznarration/48kHzmix",
+            "timing": "Measured100.5sbody;active labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Physical listening and full-rate human motion review not recorded;native Device screenshots are not a moving UI capture."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Device",
+            "English review",
+            "native export"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "ffmpeg--raincoat-robot-20261203",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "portrait",
+            "humour"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "manual-portrait-framing",
+            "platform-caption-variants",
+            "original-audio-replacement"
+          ],
+          "version": "FFmpeg 8.0.1",
+          "evidence": "tested",
+          "scope": "Actual20.8s720x1280Shorts/TikTokmanualreframeandcaptionvariants",
+          "sources": [
+            "docs/productions/raincoat-robot-short.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded portrait samples and source framing checked;no automatic tracking or general quality score.",
+              "source": "docs/productions/raincoat-robot-short.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded portrait samples and source framing checked;no automatic tracking or general quality score.",
+              "source": "docs/productions/raincoat-robot-short.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded portrait samples and source framing checked;no automatic tracking or general quality score.",
+              "source": "docs/productions/raincoat-robot-short.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded portrait samples and source framing checked;no automatic tracking or general quality score.",
+              "source": "docs/productions/raincoat-robot-short.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded portrait samples and source framing checked;no automatic tracking or general quality score.",
+              "source": "docs/productions/raincoat-robot-short.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Decode/aspect/framecount/blackgap/peakchecks pass;human listening/ownerreview pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner viewing/listening pending",
+            "source": "docs/productions/raincoat-robot-short.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "20.8s720x1280/30fpsH264AAC;separateSRT",
+            "timing": "Measured100.5sbody;active labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Suppliedclipcreator/public-usepermissionnotprovided",
+            "Physical listening not recorded",
+            "Original466x852source;720x1280deliveryisresized,notsuperresolution"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "raincoat robot",
+            "portrait humour",
+            "Shorts",
+            "TikTok"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "ffmpeg--gob-review-20261203",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "image"
+          ],
+          "styles": [
+            "editorial",
+            "screencast"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-led-screencast-edit",
+            "brief-editorial-overlays",
+            "canonical-brand-ending"
+          ],
+          "version": "FFmpeg 8.0.1",
+          "evidence": "tested",
+          "scope": "Actual95.97sGOBsource-ledreview;no broad qualification or benchmark.",
+          "sources": [
+            "docs/productions/gob-fiber-atlas.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded opening/contact/ending and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/gob-fiber-atlas.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Actual final decode/framecount/blackgap/loudness/peak/identcorrelation pass;human listening pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full GOB film viewing/listening pending",
+            "source": "docs/productions/gob-fiber-atlas.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "95.97s1080p30H264AAC;24kHzvoice/48kHzmix",
+            "timing": "Measured94.958sspeechbody;active labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Physical listening and owner full-rate creative review not recorded",
+            "Displayed routes/delays are modelled;not live network measurements"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "GOB",
+            "network atlas",
+            "English review",
+            "screencast"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "ffmpeg--stop-time-short-20261203",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "portrait",
+            "humour"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "scene-aware-colour-balance",
+            "sidechain-score-ducking",
+            "platform-caption-variants"
+          ],
+          "version": "FFmpeg 8.0.1",
+          "evidence": "tested",
+          "scope": "Actual128.92snativeportraitcolour/audio/captionfinishing;sourcefictionalcartoonretained.",
+          "sources": [
+            "docs/productions/claude-stop-time-short.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Original/graded/encodedsamples and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/claude-stop-time-short.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Original/graded/encodedsamples and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/claude-stop-time-short.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Original/graded/encodedsamples and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/claude-stop-time-short.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Original/graded/encodedsamples and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/claude-stop-time-short.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Original/graded/encodedsamples and full/reduced cover inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/claude-stop-time-short.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Both full decodes/framecounts/source-relativeblackgap/peak/loudness/voicealignmentchecks pass;human listening pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner viewing/listening pending",
+            "source": "docs/productions/claude-stop-time-short.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "128.92s720x1280/24fpsH264AAC;48kHzmix",
+            "timing": "Source story preserved;active labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Physical listening/full-rate creative approval not recorded",
+            "Original creator/source link not supplied",
+            "ASR captions are not certified transcription"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "time control cartoon",
+            "colour correction",
+            "Shorts",
+            "TikTok"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "ffmpeg--friendly-couriers-short-20261203",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "portrait",
+            "humour"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "manual-subject-reframe",
+            "platform-caption-variants",
+            "canonical-brand-ending"
+          ],
+          "version": "FFmpeg 8.0.1",
+          "evidence": "tested",
+          "scope": "Actual23srobotcouriersatire;not a technical military/autonomy assessment.",
+          "sources": [
+            "docs/productions/friendly-couriers-short.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded action/caption/ending and full/reduced cover samples inspected;no broad quality score or physical listening claim.",
+              "source": "docs/productions/friendly-couriers-short.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Actual final decode/framecount/blackgap/peak/loudness/identaudio checks pass;human listening pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner viewing/listening pending",
+            "source": "docs/productions/friendly-couriers-short.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "23s720x1280/30fpsH264AAC;24kHzvoice/48kHzmix",
+            "timing": "Measured voice takes;22sbody+1sident;active labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Physical listening/full-rate creative approval not recorded",
+            "Original source credits CCTV Military;independent original URL/public-use clearance not supplied"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "friendly robot couriers",
+            "portrait humour",
+            "Shorts",
+            "TikTok"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "ffmpeg--microcontroland-full-20261203",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "image",
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "technical-explainer"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-led-montage",
+            "diagram-and-screencast",
+            "canonical-brand-ending"
+          ],
+          "version": "FFmpeg 8.0.1",
+          "evidence": "tested",
+          "scope": "3:05Microcontroland EnglishYouTube review;full owner viewing/listening pending.",
+          "sources": [
+            "docs/productions/microcontroland.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded chapter and cover samples inspected;natural timing,source/diagram distinction and final brand checked. Full listening/creative review pending.",
+              "source": "docs/productions/microcontroland.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Full decode/frame/audio/ident and delivery checks retained;not a listening or audience claim."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full-film owner review pending;pilot acceptance is separate",
+            "source": "docs/productions/microcontroland.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "184.9s1280x720/30fpsH264AAC;48kHzmix;separateSRT",
+            "timing": "Natural paragraph durations recorded;active labour/comparative speed unmeasured",
+            "cost": "No paid call;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Physical listening and full-rate creative review pending",
+            "Schematic3Dandgraphics are not physical/geographic evidence"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Microcontroland",
+            "ESP32",
+            "neural citizen",
+            "maker review"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One full-film use;not a new tool trial."
+        },
+        {
+          "id": "ffmpeg--golden-line-film-20261203",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-led-montage",
+            "manual-portrait-adaptation",
+            "canonical-brand-ending"
+          ],
+          "version": "FFmpeg8.0.1/Pillow",
+          "evidence": "tested",
+          "scope": "1:49YTand37sTikTok,Englishvoice/quietscore;ownerpending.",
+          "sources": [
+            "docs/productions/golden-line.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exactframe/decode/soundchecksretained;Sourcegeometrypreserved;nativeportrait+manualcrops;Physical listening andownercreativepending",
+              "source": "docs/productions/golden-line.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exactframe/decode/soundchecksretained;Sourcegeometrypreserved;nativeportrait+manualcrops;Physical listening andownercreativepending",
+              "source": "docs/productions/golden-line.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Exactframe/decode/soundchecksretained;Sourcegeometrypreserved;nativeportrait+manualcrops;Physical listening andownercreativepending",
+              "source": "docs/productions/golden-line.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Exactframe/decode/soundchecksretained;Sourcegeometrypreserved;nativeportrait+manualcrops;Physical listening andownercreativepending",
+              "source": "docs/productions/golden-line.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exactframe/decode/soundchecksretained;Sourcegeometrypreserved;nativeportrait+manualcrops;Physical listening andownercreativepending",
+              "source": "docs/productions/golden-line.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Exactframe/decode/soundchecksretained;Sourcegeometrypreserved;nativeportrait+manualcrops;Physical listening andownercreativepending"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Ownerreviewpending",
+            "source": "docs/productions/golden-line.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "1280x720and720x1280/30fpsH264AAC;trials7s/6s",
+            "timing": "Actualsource durations/cadences retained;comparative speed andactive labourunmeasured",
+            "cost": "No paidcall;localcompute/labourunpriced"
+          },
+          "limitations": [
+            "Exactframe/decode/soundchecksretained",
+            "Sourcegeometrypreserved;nativeportrait+manualcrops",
+            "Physical listening andownercreativepending"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "GoldenLine",
+            "train",
+            "WebGPU",
+            "goldenhour"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "Oneproductionapplication;aspect/retriesnotadditionalcases."
+        },
+        {
+          "id": "ffmpeg--erosion-film-20261204",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "procedural-world"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-led-montage",
+            "portrait-context-treatment",
+            "canonical-ending"
+          ],
+          "version": "FFmpeg8.0.1/Pillow",
+          "evidence": "tested",
+          "scope": "Exact media/frame/audio checks retained; YouTube separate SRT,TikTok burned captions above ball; Owner creative and physical listening pending",
+          "sources": [
+            "docs/productions/codevember-erosion.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact media/frame/audio checks retained; YouTube separate SRT,TikTok burned captions above ball; Owner creative and physical listening pending",
+              "source": "docs/productions/codevember-erosion.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact media/frame/audio checks retained; YouTube separate SRT,TikTok burned captions above ball; Owner creative and physical listening pending",
+              "source": "docs/productions/codevember-erosion.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact media/frame/audio checks retained; YouTube separate SRT,TikTok burned captions above ball; Owner creative and physical listening pending",
+              "source": "docs/productions/codevember-erosion.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact media/frame/audio checks retained; YouTube separate SRT,TikTok burned captions above ball; Owner creative and physical listening pending",
+              "source": "docs/productions/codevember-erosion.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact media/frame/audio checks retained; YouTube separate SRT,TikTok burned captions above ball; Owner creative and physical listening pending",
+              "source": "docs/productions/codevember-erosion.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Exact media/frame/audio checks retained; YouTube separate SRT,TikTok burned captions above ball; Owner creative and physical listening pending"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner review pending",
+            "source": "docs/productions/codevember-erosion.md"
+          },
+          "resources": {
+            "hardware": "Existing Apple Silicon Mac/external Work",
+            "formats": "1280x720/720x1280 H264 AAC30fps;native PNG trial sources",
+            "timing": "Actual durations retained;active labour and comparative speed unmeasured",
+            "cost": "No paid call;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Exact media/frame/audio checks retained",
+            "YouTube separate SRT,TikTok burned captions above ball",
+            "Owner creative and physical listening pending"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Erosion",
+            "Codevember",
+            "canyon",
+            "exposure",
+            "light path"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One production application;variants/retries not extra cases."
+        },
+        {
+          "id": "ffmpeg--clipstral-pilots-20261204",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video",
+            "text"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "controlled-fixtures",
+            "source-bound-results",
+            "silent-pilot-packaging"
+          ],
+          "version": "FFmpeg8.0.1/Pillow",
+          "evidence": "tested",
+          "scope": "Two12s pilots,24scombined;silent onpurpose; Moving/static and no-ball controls tagged before inference; Source footage retained;no original audio/provider upload",
+          "sources": [
+            "docs/productions/clipstral-pilots.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Two12s pilots,24scombined;silent onpurpose; Moving/static and no-ball controls tagged before inference; Source footage retained;no original audio/provider upload",
+              "source": "docs/productions/clipstral-pilots.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Two12s pilots,24scombined;silent onpurpose; Moving/static and no-ball controls tagged before inference; Source footage retained;no original audio/provider upload",
+              "source": "docs/productions/clipstral-pilots.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Two12s pilots,24scombined;silent onpurpose; Moving/static and no-ball controls tagged before inference; Source footage retained;no original audio/provider upload",
+              "source": "docs/productions/clipstral-pilots.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Two12s pilots,24scombined;silent onpurpose; Moving/static and no-ball controls tagged before inference; Source footage retained;no original audio/provider upload",
+              "source": "docs/productions/clipstral-pilots.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Two12s pilots,24scombined;silent onpurpose; Moving/static and no-ball controls tagged before inference; Source footage retained;no original audio/provider upload",
+              "source": "docs/productions/clipstral-pilots.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Two12s pilots,24scombined;silent onpurpose; Moving/static and no-ball controls tagged before inference; Source footage retained;no original audio/provider upload"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner pilot review pending",
+            "source": "docs/productions/clipstral-pilots.md"
+          },
+          "resources": {
+            "hardware": "16GiB Apple Silicon Mac,CPU-only inference,external Work",
+            "formats": "12selected4sH264fixtures,16sampledframes224px;two12s1280x72030fpspilots",
+            "timing": "Text7queries6.36s after import/load;meanclip7.63s;not broad throughput benchmark",
+            "cost": "No paid call;2.483GBmodel,isolated217MB+runtime;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Two12s pilots,24scombined;silent onpurpose",
+            "Moving/static and no-ball controls tagged before inference",
+            "Source footage retained;no original audio/provider upload"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Clipstral",
+            "video retrieval",
+            "CPU",
+            "ranked video tiles"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One case per native trial;readiness retries and viewing copies not extra trials."
+        },
+        {
+          "id": "ffmpeg--clipstral-film-20261204",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "measured"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-led-review",
+            "accepted-pilot-reuse",
+            "canonical-brand-ending"
+          ],
+          "version": "FFmpeg8.0.1/Pillow",
+          "evidence": "tested",
+          "scope": "96.933s/2908frames;full decode and mix/ident correspondence; Intentionally still negative control1.7s;all other freeze runs<.5s; SeparateSRT;full-film owner judgement pending Owner requested source-caption cleanup;v2changes only267frames in3shots,with other decodedframes and AACstream identical.",
+          "sources": [
+            "docs/productions/clipstral.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "96.933s/2908frames;full decode and mix/ident correspondence; Intentionally still negative control1.7s;all other freeze runs<.5s; SeparateSRT;full-film owner judgement pending",
+              "source": "docs/productions/clipstral.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "96.933s/2908frames;full decode and mix/ident correspondence; Intentionally still negative control1.7s;all other freeze runs<.5s; SeparateSRT;full-film owner judgement pending",
+              "source": "docs/productions/clipstral.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "96.933s/2908frames;full decode and mix/ident correspondence; Intentionally still negative control1.7s;all other freeze runs<.5s; SeparateSRT;full-film owner judgement pending",
+              "source": "docs/productions/clipstral.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "96.933s/2908frames;full decode and mix/ident correspondence; Intentionally still negative control1.7s;all other freeze runs<.5s; SeparateSRT;full-film owner judgement pending",
+              "source": "docs/productions/clipstral.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "96.933s/2908frames;full decode and mix/ident correspondence; Intentionally still negative control1.7s;all other freeze runs<.5s; SeparateSRT;full-film owner judgement pending",
+              "source": "docs/productions/clipstral.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "96.933s/2908frames;full decode and mix/ident correspondence; Intentionally still negative control1.7s;all other freeze runs<.5s; SeparateSRT;full-film owner judgement pending"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner full-film review pending;pilot acceptance is separate",
+            "source": "docs/productions/clipstral.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "1280x720/30fps H264AAC,48kHzmix,separateSRT",
+            "timing": "Actual95.9667sstory+29-frameident;active labour and comparative speed unmeasured",
+            "cost": "No paidcall;local compute/labour unpriced"
+          },
+          "limitations": [
+            "96.933s/2908frames;full decode and mix/ident correspondence",
+            "Intentionally still negative control1.7s;all other freeze runs<.5s",
+            "SeparateSRT;full-film owner judgement pending",
+            "Check burned source commentary in all reuses,including grids/result cards;display cleanup does not change original inference input."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Clipstral",
+            "video search",
+            "source-led review"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One full-film application;two prior accepted trials remain separately counted once."
         }
       ]
     },
@@ -9977,6 +11464,267 @@
             "door-carrier-action"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--biocompute-20261203",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "editorial-motion-graphics"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "causal-signal-flow",
+            "spatial-temporal-patterns"
+          ],
+          "version": "Three.js0.187.0",
+          "scope": "Biocompute: flat flow versus three objects;accepted probe reused in full source-led film(v2opening/ident correction;illustration clips unchanged)",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/biocompute-three-object-2026-12-03.md",
+            "docs/productions/biocompute-3d-mind.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Stage labels checked in encoded720p samples;owner accepted probe. Independent comprehension measurement not performed.",
+              "source": "docs/experiments/biocompute-three-object-2026-12-03.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Explicit input/response/readout sequence;no biological inference.",
+              "source": "docs/experiments/biocompute-three-object-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled forward/reset states match exactly.",
+              "source": "docs/experiments/biocompute-three-object-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Authored conceptual geometry/classes,not lab data.",
+              "source": "docs/experiments/biocompute-three-object-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Local clock,known delays,source revision and encoded exports retained.",
+              "source": "docs/experiments/biocompute-three-object-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full decode,frame/aspect checks and sampled reset;native question/label revision also checked for Papermorph."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted both probes3December2026 and authorised full film. Full-film picture/listening review pending;no general provider qualification.",
+            "source": "docs/experiments/biocompute-three-object-2026-12-03.md"
+          },
+          "resources": {
+            "hardware": "local macOS/external Work",
+            "formats": "1280x72024fpsH264/AAC;separateSRT",
+            "timing": "Four-arm main capture53.514s;setup/voice/labour excluded",
+            "cost": "No incremental provider spend;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Illustration only;not scientific reproduction.",
+            "Native engine component tested,not arbitrary automatic production."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "biocompute",
+            "spatial temporal signals",
+            "brain cells",
+            "source-first lesson"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "three-scene--golden-line-camera-20261203",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "web-build"
+          ],
+          "styles": [
+            "golden-hour",
+            "procedural-world"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-camera-selection",
+            "live-page-capture",
+            "native-portrait-view"
+          ],
+          "version": "GoldenLine0.1.0/Three0.187.0,Chrome158,AppleMetal3",
+          "evidence": "tested",
+          "scope": "Eightnativecamera captures and state replay;notHyperframesrenderer qualification.",
+          "sources": [
+            "docs/experiments/golden-line-native-camera-2026-12-03.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Actualrouteprogress;14.3–32.2captureframes/s,not a benchmark;Compositorheightcrop padded without stretch;Globalshaderpixelrepeat and generalautoreframe unqualified",
+              "source": "docs/experiments/golden-line-native-camera-2026-12-03.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Actualrouteprogress;14.3–32.2captureframes/s,not a benchmark;Compositorheightcrop padded without stretch;Globalshaderpixelrepeat and generalautoreframe unqualified",
+              "source": "docs/experiments/golden-line-native-camera-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Actualrouteprogress;14.3–32.2captureframes/s,not a benchmark;Compositorheightcrop padded without stretch;Globalshaderpixelrepeat and generalautoreframe unqualified",
+              "source": "docs/experiments/golden-line-native-camera-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Actualrouteprogress;14.3–32.2captureframes/s,not a benchmark;Compositorheightcrop padded without stretch;Globalshaderpixelrepeat and generalautoreframe unqualified",
+              "source": "docs/experiments/golden-line-native-camera-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Actualrouteprogress;14.3–32.2captureframes/s,not a benchmark;Compositorheightcrop padded without stretch;Globalshaderpixelrepeat and generalautoreframe unqualified",
+              "source": "docs/experiments/golden-line-native-camera-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Actualrouteprogress;14.3–32.2captureframes/s,not a benchmark;Compositorheightcrop padded without stretch;Globalshaderpixelrepeat and generalautoreframe unqualified"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Ownerreviewpending",
+            "source": "docs/experiments/golden-line-native-camera-2026-12-03.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "1280x720and720x1280/30fpsH264AAC;trials7s/6s",
+            "timing": "Actualsource durations/cadences retained;comparative speed andactive labourunmeasured",
+            "cost": "No paidcall;localcompute/labourunpriced"
+          },
+          "limitations": [
+            "Actualrouteprogress;14.3–32.2captureframes/s,not a benchmark",
+            "Compositorheightcrop padded without stretch",
+            "Globalshaderpixelrepeat and generalautoreframe unqualified"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "GoldenLine",
+            "train",
+            "WebGPU",
+            "goldenhour"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "Oneproductionapplication;aspect/retriesnotadditionalcases."
+        },
+        {
+          "id": "three-scene--erosion-exposure-20261204",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "web-build"
+          ],
+          "styles": [
+            "sandstone",
+            "procedural-world"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-parameter-isolation",
+            "paired-camera-render"
+          ],
+          "version": "Native Erosion,Chrome158,AppleMetal3",
+          "evidence": "tested",
+          "scope": "180pairedframes,camera/ball max difference0; Fixed WB/SDR and native bake complete; Not a live throughput or owner-preference benchmark",
+          "sources": [
+            "docs/experiments/erosion-native-exposure-2026-12-04.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "180pairedframes,camera/ball max difference0; Fixed WB/SDR and native bake complete; Not a live throughput or owner-preference benchmark",
+              "source": "docs/experiments/erosion-native-exposure-2026-12-04.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "180pairedframes,camera/ball max difference0; Fixed WB/SDR and native bake complete; Not a live throughput or owner-preference benchmark",
+              "source": "docs/experiments/erosion-native-exposure-2026-12-04.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "180pairedframes,camera/ball max difference0; Fixed WB/SDR and native bake complete; Not a live throughput or owner-preference benchmark",
+              "source": "docs/experiments/erosion-native-exposure-2026-12-04.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "180pairedframes,camera/ball max difference0; Fixed WB/SDR and native bake complete; Not a live throughput or owner-preference benchmark",
+              "source": "docs/experiments/erosion-native-exposure-2026-12-04.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "180pairedframes,camera/ball max difference0; Fixed WB/SDR and native bake complete; Not a live throughput or owner-preference benchmark",
+              "source": "docs/experiments/erosion-native-exposure-2026-12-04.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "180pairedframes,camera/ball max difference0; Fixed WB/SDR and native bake complete; Not a live throughput or owner-preference benchmark"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner review pending",
+            "source": "docs/experiments/erosion-native-exposure-2026-12-04.md"
+          },
+          "resources": {
+            "hardware": "Existing Apple Silicon Mac/external Work",
+            "formats": "1280x720/720x1280 H264 AAC30fps;native PNG trial sources",
+            "timing": "Actual durations retained;active labour and comparative speed unmeasured",
+            "cost": "No paid call;local compute/labour unpriced"
+          },
+          "limitations": [
+            "180pairedframes,camera/ball max difference0",
+            "Fixed WB/SDR and native bake complete",
+            "Not a live throughput or owner-preference benchmark"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Erosion",
+            "Codevember",
+            "canyon",
+            "exposure",
+            "light path"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One production application;variants/retries not extra cases."
         }
       ]
     },
@@ -12769,6 +14517,92 @@
             "camera height"
           ],
           "granularity": "executed_case"
+        },
+        {
+          "id": "blender--golden-line-colour-20261203",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "neutral",
+            "golden-hour"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "display-referred-roundtrip",
+            "native-view-transform-comparison"
+          ],
+          "version": "Blender4.5.15LTSdefaultOCIOconfig",
+          "evidence": "tested",
+          "scope": "NativeStandard/AgX6s180frame comparison reused in fullfilm.",
+          "sources": [
+            "docs/experiments/golden-line-blender-colour-2026-12-03.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Standardworstframemeanerror1.920codes<4;AgXchangesalreadyrenderedinput;not a generalnegativequalityverdict;HDR/calibrateddisplay andstandalonePyOCIO unqualified",
+              "source": "docs/experiments/golden-line-blender-colour-2026-12-03.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Standardworstframemeanerror1.920codes<4;AgXchangesalreadyrenderedinput;not a generalnegativequalityverdict;HDR/calibrateddisplay andstandalonePyOCIO unqualified",
+              "source": "docs/experiments/golden-line-blender-colour-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Standardworstframemeanerror1.920codes<4;AgXchangesalreadyrenderedinput;not a generalnegativequalityverdict;HDR/calibrateddisplay andstandalonePyOCIO unqualified",
+              "source": "docs/experiments/golden-line-blender-colour-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Standardworstframemeanerror1.920codes<4;AgXchangesalreadyrenderedinput;not a generalnegativequalityverdict;HDR/calibrateddisplay andstandalonePyOCIO unqualified",
+              "source": "docs/experiments/golden-line-blender-colour-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Standardworstframemeanerror1.920codes<4;AgXchangesalreadyrenderedinput;not a generalnegativequalityverdict;HDR/calibrateddisplay andstandalonePyOCIO unqualified",
+              "source": "docs/experiments/golden-line-blender-colour-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Standardworstframemeanerror1.920codes<4;AgXchangesalreadyrenderedinput;not a generalnegativequalityverdict;HDR/calibrateddisplay andstandalonePyOCIO unqualified"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Ownerreviewpending",
+            "source": "docs/experiments/golden-line-blender-colour-2026-12-03.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "1280x720and720x1280/30fpsH264AAC;trials7s/6s",
+            "timing": "Actualsource durations/cadences retained;comparative speed andactive labourunmeasured",
+            "cost": "No paidcall;localcompute/labourunpriced"
+          },
+          "limitations": [
+            "Standardworstframemeanerror1.920codes<4",
+            "AgXchangesalreadyrenderedinput;not a generalnegativequalityverdict",
+            "HDR/calibrateddisplay andstandalonePyOCIO unqualified"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "GoldenLine",
+            "train",
+            "WebGPU",
+            "goldenhour"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "Oneproductionapplication;aspect/retriesnotadditionalcases."
         }
       ]
     },
@@ -12967,6 +14801,271 @@
           "search_terms": [],
           "granularity": "retained_scope_summary",
           "scope_note": "Not evidence for any specific feature/experiment. Consult original feature experiment IDs and case sources;no per-experiment application assessment was extracted."
+        },
+        {
+          "id": "motion-canvas--motioncanvas-microcontroland-site-20261203",
+          "tasks": [
+            "video",
+            "diagram"
+          ],
+          "inputs": [
+            "data",
+            "text"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "transparent-overlay",
+            "native-vector-timeline",
+            "screencast-composite"
+          ],
+          "version": "3.17.2",
+          "scope": "Bounded Microcontroland pilot;owner pending,no full-film acceptance. Reused in the full Microcontroland review;full-film judgement pending.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/motioncanvas-microcontroland-site-2026-12-03.md",
+            "docs/productions/microcontroland.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Panel separated from source;headline and key figures sampled.",
+              "source": "docs/experiments/motioncanvas-microcontroland-site-2026-12-03.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native moving marker and text states plus actual browser scrolling.",
+              "source": "docs/experiments/motioncanvas-microcontroland-site-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native deterministic vectors/text;no synthesis drift observed.",
+              "source": "docs/experiments/motioncanvas-microcontroland-site-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "RGBA alpha/composite sampled;239actual frames,not240.",
+              "source": "docs/experiments/motioncanvas-microcontroland-site-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Editable native scene,range,timing and panel placement retained.",
+              "source": "docs/experiments/motioncanvas-microcontroland-site-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Native output and retained bounded checks;see source and private QA."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted both retained probes for use;full film pending.",
+            "source": "docs/productions/microcontroland.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "239RGBA1280x720frames/24fps;10.5sH264AAC composite",
+            "timing": "Active labour and comparative render speed not measured",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Owner creative/listening pending",
+            "One overlay/site capture;not a general autonomous editing qualification"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Microcontroland",
+            "seven boards",
+            "ESP32",
+            "site explanation overlay"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "Case-specific evidence;no automatic production rank promotion."
+        },
+        {
+          "id": "motion-canvas--erosion-light-20261204",
+          "tasks": [
+            "video",
+            "diagram"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "sandstone",
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "progressive-light-path",
+            "isolated-header-edit"
+          ],
+          "version": "MotionCanvas3.17.2/Vite5.4.21/TypeScript5.9.3",
+          "evidence": "tested",
+          "scope": "241nativeframes per branch;240presented; Body pixel difference0 under header revision; Schematic,not calibrated lighttransport",
+          "sources": [
+            "docs/experiments/erosion-motioncanvas-light-2026-12-04.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "241nativeframes per branch;240presented; Body pixel difference0 under header revision; Schematic,not calibrated lighttransport",
+              "source": "docs/experiments/erosion-motioncanvas-light-2026-12-04.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "241nativeframes per branch;240presented; Body pixel difference0 under header revision; Schematic,not calibrated lighttransport",
+              "source": "docs/experiments/erosion-motioncanvas-light-2026-12-04.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "241nativeframes per branch;240presented; Body pixel difference0 under header revision; Schematic,not calibrated lighttransport",
+              "source": "docs/experiments/erosion-motioncanvas-light-2026-12-04.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "241nativeframes per branch;240presented; Body pixel difference0 under header revision; Schematic,not calibrated lighttransport",
+              "source": "docs/experiments/erosion-motioncanvas-light-2026-12-04.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "241nativeframes per branch;240presented; Body pixel difference0 under header revision; Schematic,not calibrated lighttransport",
+              "source": "docs/experiments/erosion-motioncanvas-light-2026-12-04.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "241nativeframes per branch;240presented; Body pixel difference0 under header revision; Schematic,not calibrated lighttransport"
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner review pending",
+            "source": "docs/experiments/erosion-motioncanvas-light-2026-12-04.md"
+          },
+          "resources": {
+            "hardware": "Existing Apple Silicon Mac/external Work",
+            "formats": "1280x720/720x1280 H264 AAC30fps;native PNG trial sources",
+            "timing": "Actual durations retained;active labour and comparative speed unmeasured",
+            "cost": "No paid call;local compute/labour unpriced"
+          },
+          "limitations": [
+            "241nativeframes per branch;240presented",
+            "Body pixel difference0 under header revision",
+            "Schematic,not calibrated lighttransport"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Erosion",
+            "Codevember",
+            "canyon",
+            "exposure",
+            "light path"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One production application;variants/retries not extra cases."
+        },
+        {
+          "id": "motion-canvas--clipstral-ranking-20261204",
+          "tasks": [
+            "video",
+            "diagram"
+          ],
+          "inputs": [
+            "video",
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "dark-interface"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-video-tiles",
+            "data-bound-ranking",
+            "source-time-seek"
+          ],
+          "version": "MotionCanvas3.17.2/Vite5.4.21",
+          "evidence": "tested",
+          "scope": "361nativeframes,360presented; 18source-time checks,maxRGBerror3.177<12; Three4slooped clips;brief crossing overlap explicit Reused in the complete1:37English review;not another trial.",
+          "sources": [
+            "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "361nativeframes,360presented; 18source-time checks,maxRGBerror3.177<12; Three4slooped clips;brief crossing overlap explicit",
+              "source": "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "361nativeframes,360presented; 18source-time checks,maxRGBerror3.177<12; Three4slooped clips;brief crossing overlap explicit",
+              "source": "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "361nativeframes,360presented; 18source-time checks,maxRGBerror3.177<12; Three4slooped clips;brief crossing overlap explicit",
+              "source": "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "361nativeframes,360presented; 18source-time checks,maxRGBerror3.177<12; Three4slooped clips;brief crossing overlap explicit",
+              "source": "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "361nativeframes,360presented; 18source-time checks,maxRGBerror3.177<12; Three4slooped clips;brief crossing overlap explicit",
+              "source": "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "361nativeframes,360presented; 18source-time checks,maxRGBerror3.177<12; Three4slooped clips;brief crossing overlap explicit"
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepts exact12s pilot for full-film reuse;no broader model/renderer verdict. Full-film review separate.",
+            "source": "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md"
+          },
+          "resources": {
+            "hardware": "16GiB Apple Silicon Mac,CPU-only inference,external Work",
+            "formats": "12selected4sH264fixtures,16sampledframes224px;two12s1280x72030fpspilots",
+            "timing": "Text7queries6.36s after import/load;meanclip7.63s;not broad throughput benchmark",
+            "cost": "No paid call;2.483GBmodel,isolated217MB+runtime;local compute/labour unpriced"
+          },
+          "limitations": [
+            "361nativeframes,360presented",
+            "18source-time checks,maxRGBerror3.177<12",
+            "Three4slooped clips;brief crossing overlap explicit"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Clipstral",
+            "video retrieval",
+            "CPU",
+            "ranked video tiles"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One case per native trial;readiness retries and viewing copies not extra trials."
         }
       ]
     },
@@ -16423,7 +18522,98 @@
         "3d"
       ],
       "rights_class": "conditional",
-      "licence_note_sha256": "fe7781ee09057b546d93e7748d09d1e7ea3bd60b209a03d9a7cc17b7a053d285"
+      "licence_note_sha256": "fe7781ee09057b546d93e7748d09d1e7ea3bd60b209a03d9a7cc17b7a053d285",
+      "applications": [
+        {
+          "id": "sand3d--sand3d-microcontroland-map-20261203",
+          "tasks": [
+            "3d",
+            "diagram"
+          ],
+          "inputs": [
+            "data",
+            "text"
+          ],
+          "styles": [
+            "editorial",
+            "isometric"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "named-assembly",
+            "prismatic-joint",
+            "camera-animation"
+          ],
+          "version": "1.7.0 / Blender4.5.15",
+          "scope": "Bounded Microcontroland pilot;owner pending,no full-film acceptance. Reused in the full Microcontroland review;full-film judgement pending.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/sand3d-microcontroland-map-2026-12-03.md",
+            "docs/productions/microcontroland.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Region labels inspected;initial icon occlusion corrected.",
+              "source": "docs/experiments/sand3d-microcontroland-map-2026-12-03.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Staggered boards and35mm paper feed plus native camera motion.",
+              "source": "docs/experiments/sand3d-microcontroland-map-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Deterministic solid geometry;sampled surfaces stable.",
+              "source": "docs/experiments/sand3d-microcontroland-map-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Small brain markers limit close reading;exit SRNA warning retained.",
+              "source": "docs/experiments/sand3d-microcontroland-map-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Named groups,joint pose,two camera views and cold GLB import checked.",
+              "source": "docs/experiments/sand3d-microcontroland-map-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Native output and retained bounded checks;see source and private QA."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted both retained probes for use;full film pending.",
+            "source": "docs/productions/microcontroland.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "8s1280x720/24fps,blend/GLB",
+            "timing": "Active labour and comparative render speed not measured",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Owner creative/listening pending",
+            "Schematic,not original hardware/geography/physics"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Microcontroland",
+            "seven boards",
+            "ESP32",
+            "country schematic"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "Case-specific evidence;no automatic production rank promotion."
+        }
+      ]
     },
     "cinecode": {
       "tasks": [
@@ -20519,7 +22709,93 @@
         "knowledge-graph"
       ],
       "rights_class": "conditional",
-      "licence_note_sha256": "ac2a014ddf310df79b78e7b27df7e7e9761df3ea7924862970780cdf2030f6be"
+      "licence_note_sha256": "ac2a014ddf310df79b78e7b27df7e7e9761df3ea7924862970780cdf2030f6be",
+      "applications": [
+        {
+          "id": "kg-to-3d--memllm-20261203",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "knowledge-graph"
+          ],
+          "styles": [
+            "editorial-motion-graphics"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-linked-topology",
+            "animated-flow-path"
+          ],
+          "version": "42408f3+2camera lines;Blender5.3",
+          "scope": "Adapted native five-node MemLLM topology scene",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/memllm-kg-to-3d-2026-12-03.md",
+            "docs/productions/memllm.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Cropped active/foreground blocks around native3–4s and small final overview retained;owner accepts this appearance for this film,not a technical framing pass.",
+              "source": "docs/experiments/memllm-kg-to-3d-2026-12-03.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Nativeextrusion,pathgrowth/highlights and camera;not compute simulation.",
+              "source": "docs/experiments/memllm-kg-to-3d-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled3/3matrix/hide/curveprogress resets exact;notallmaterials orencodedpixelidentity.",
+              "source": "docs/experiments/memllm-kg-to-3d-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "GenericP&IDforms,warmboard look and grain;not chipCAD.",
+              "source": "docs/experiments/memllm-kg-to-3d-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "5IDs/5edges exact;one inputlabel edit;camera adapterexplicit.",
+              "source": "docs/experiments/memllm-kg-to-3d-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "8s240frame720p30/full decode and sampled3/3geometryreplay pass;framing failure retained.Owner accepted use;fullfilm24fps reuses entire8s."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted both retained probes and authorised reuse in full film3December2026;full-film creative/listening review pending.Technical limitations are not erased.",
+            "source": "docs/experiments/memllm-kg-to-3d-2026-12-03.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork,Blender5.3/networkx3.7",
+            "formats": "Glossary/rolemap and native8slandscape scene",
+            "timing": "Preparation and render logs retained;not a controlled efficiencybenchmark.",
+            "cost": "No provider spend;compute/labour unpriced."
+          },
+          "limitations": [
+            "Only this constructed source-bound case;no broad method/engine qualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "memllm",
+            "host storage",
+            "attention",
+            "source boundaries"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
     },
     "hy-mt3": {
       "tasks": [
@@ -20561,7 +22837,96 @@
         "analysis"
       ],
       "rights_class": "conditional",
-      "licence_note_sha256": "0230d4520b14d9443810c60745cbf1aa3f62e491a260450392aea6d7eedddd3b"
+      "licence_note_sha256": "0230d4520b14d9443810c60745cbf1aa3f62e491a260450392aea6d7eedddd3b",
+      "applications": [
+        {
+          "id": "mistral-multimodal-embed--clipstral-retrieval-20261204",
+          "tasks": [
+            "analysis"
+          ],
+          "inputs": [
+            "video",
+            "text"
+          ],
+          "styles": [
+            "semantic-search"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-video-embeddings",
+            "staged-cpu-inference",
+            "positive-negative-controls"
+          ],
+          "version": "bfdaf7bd/PyTorch2.15/Transformers5.23.0,CPUfloat32",
+          "evidence": "tested",
+          "scope": "12selectedclips,4/4positive top1;not independent benchmark; Still-versus-moving control misses;absent query still ranks; Ordinary load resource-stopped;separate native encoder stages passed Reused in the complete1:37English review;not another trial.",
+          "sources": [
+            "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "12selectedclips,4/4positive top1;not independent benchmark; Still-versus-moving control misses;absent query still ranks; Ordinary load resource-stopped;separate native encoder stages passed",
+              "source": "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "12selectedclips,4/4positive top1;not independent benchmark; Still-versus-moving control misses;absent query still ranks; Ordinary load resource-stopped;separate native encoder stages passed",
+              "source": "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "12selectedclips,4/4positive top1;not independent benchmark; Still-versus-moving control misses;absent query still ranks; Ordinary load resource-stopped;separate native encoder stages passed",
+              "source": "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "12selectedclips,4/4positive top1;not independent benchmark; Still-versus-moving control misses;absent query still ranks; Ordinary load resource-stopped;separate native encoder stages passed",
+              "source": "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "12selectedclips,4/4positive top1;not independent benchmark; Still-versus-moving control misses;absent query still ranks; Ordinary load resource-stopped;separate native encoder stages passed",
+              "source": "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "12selectedclips,4/4positive top1;not independent benchmark; Still-versus-moving control misses;absent query still ranks; Ordinary load resource-stopped;separate native encoder stages passed"
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepts exact12s pilot for full-film reuse;no broader model/renderer verdict. Full-film review separate.",
+            "source": "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md"
+          },
+          "resources": {
+            "hardware": "16GiB Apple Silicon Mac,CPU-only inference,external Work",
+            "formats": "12selected4sH264fixtures,16sampledframes224px;two12s1280x72030fpspilots",
+            "timing": "Text7queries6.36s after import/load;meanclip7.63s;not broad throughput benchmark",
+            "cost": "No paid call;2.483GBmodel,isolated217MB+runtime;local compute/labour unpriced"
+          },
+          "limitations": [
+            "12selectedclips,4/4positive top1;not independent benchmark",
+            "Still-versus-moving control misses;absent query still ranks",
+            "Ordinary load resource-stopped;separate native encoder stages passed"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Clipstral",
+            "video retrieval",
+            "CPU",
+            "ranked video tiles"
+          ],
+          "granularity": "executed_case",
+          "scope_note": "One case per native trial;readiness retries and viewing copies not extra trials."
+        }
+      ]
     },
     "tripo-studio-hd": {
       "tasks": [
@@ -20716,7 +23081,93 @@
         "preproduction"
       ],
       "rights_class": "conditional",
-      "licence_note_sha256": "b8985494560811c2d3a4cc33b5c035c74052f3da970ddd37e09bcc77798a59af"
+      "licence_note_sha256": "b8985494560811c2d3a4cc33b5c035c74052f3da970ddd37e09bcc77798a59af",
+      "applications": [
+        {
+          "id": "papermorph--biocompute-20261203",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial-motion-graphics"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "causal-signal-flow",
+            "spatial-temporal-patterns"
+          ],
+          "version": "Papermorph f8b453f",
+          "scope": "Papermorph: source-first biocompute mini lesson;accepted probe reused in full source-led film(v2opening/ident correction;illustration clips unchanged)",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/papermorph-biocompute-2026-12-03.md",
+            "docs/productions/biocompute-3d-mind.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Stage labels checked in encoded720p samples;owner accepted probe. Independent comprehension measurement not performed.",
+              "source": "docs/experiments/papermorph-biocompute-2026-12-03.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Explicit input/response/readout sequence;no biological inference.",
+              "source": "docs/experiments/papermorph-biocompute-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled resets exact;native revision outside-label pixels unchanged.",
+              "source": "docs/experiments/papermorph-biocompute-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Authored conceptual geometry/classes,not lab data.",
+              "source": "docs/experiments/papermorph-biocompute-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Local clock,known delays,source revision and encoded exports retained.",
+              "source": "docs/experiments/papermorph-biocompute-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full decode,frame/aspect checks and sampled reset;native question/label revision also checked for Papermorph."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted both probes3December2026 and authorised full film. Full-film picture/listening review pending;no general provider qualification.",
+            "source": "docs/experiments/papermorph-biocompute-2026-12-03.md"
+          },
+          "resources": {
+            "hardware": "local macOS/external Work",
+            "formats": "1280x72024fpsH264/AAC;separateSRT",
+            "timing": "Four-arm main capture53.514s;setup/voice/labour excluded",
+            "cost": "No incremental provider spend;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Illustration only;not scientific reproduction.",
+            "Native engine component tested,not arbitrary automatic production."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "biocompute",
+            "spatial temporal signals",
+            "brain cells",
+            "source-first lesson"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
     },
     "nemotron-labs-image": {
       "tasks": [
@@ -22031,6 +24482,392 @@
       "rights_class": "conditional",
       "licence_note_sha256": "1b7b05817b01de867306ddd60827faaaeec9647cfd21684513cc1253e052db08",
       "applications": []
+    },
+    "domain-modeling": {
+      "tasks": [
+        "script",
+        "preproduction"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "c2918ae1ab94de9d45e8c4f360f0a95983da455704fdaea1b795fb3ece384e92",
+      "applications": [
+        {
+          "id": "domain-modeling--memllm-20261203",
+          "tasks": [
+            "script",
+            "preproduction"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-bound-domain-map"
+          ],
+          "version": "d80fa0f",
+          "scope": "Manual source-bound glossary and five edge cases",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/memllm-domain-model-2026-12-03.md",
+            "docs/productions/memllm.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Role map inspected720p;owner accepts retained approach3December.Full-film comprehension/listening pending.",
+              "source": "docs/experiments/memllm-domain-model-2026-12-03.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Text method;no motion claim.",
+              "source": "docs/experiments/memllm-domain-model-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "No renderer repeatability qualification.",
+              "source": "docs/experiments/memllm-domain-model-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Operator-authored simplification;no independentblindvalidation.",
+              "source": "docs/experiments/memllm-domain-model-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Definitions,placementmap and sourceexcerpts stored separately.",
+              "source": "docs/experiments/memllm-domain-model-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Fiveexactsourceexcerpts andexplicitconstructededgecaseverdicts;operatorcheck,notblindbenchmark."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted both retained probes and authorised reuse in full film3December2026;full-film creative/listening review pending.Technical limitations are not erased.",
+            "source": "docs/experiments/memllm-domain-model-2026-12-03.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork,Blender5.3/networkx3.7",
+            "formats": "Glossary/rolemap and native8slandscape scene",
+            "timing": "Preparation and render logs retained;not a controlled efficiencybenchmark.",
+            "cost": "No provider spend;compute/labour unpriced."
+          },
+          "limitations": [
+            "Only this constructed source-bound case;no broad method/engine qualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "memllm",
+            "host storage",
+            "attention",
+            "source boundaries"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
+    },
+    "device-daw": {
+      "tasks": [
+        "audio",
+        "music"
+      ],
+      "inputs": [
+        "midi",
+        "composition"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "89e7a54da6c70e33e23a874a9ff7a95d7ed95505d4ce28fd1360c4a9b1e70266",
+      "applications": [
+        {
+          "id": "device-daw--device-e09-20261203",
+          "tasks": [
+            "audio",
+            "music"
+          ],
+          "inputs": [
+            "midi",
+            "composition"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-midi-export",
+            "native-wav-export"
+          ],
+          "version": "0.5.0",
+          "scope": "Native0.5.0launch/load/save/4noteWAV/MIDIexports verified;movingcapture/humanlistening/fullDAW unqualified.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/device-four-note-export-2026-12-03.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native window/encoded samples inspected;no mobile UI qualification.",
+              "source": "docs/experiments/device-four-note-export-2026-12-03.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Moving capture not completed;transport/meter state only.",
+              "source": "docs/experiments/device-four-note-export-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Protected note/event or scene fields checked;not universal pixel identity.",
+              "source": "docs/experiments/device-four-note-export-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Save name/f32normalisation and capture limits retained.",
+              "source": "docs/experiments/device-four-note-export-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact native export and source fields verified;scope remains bounded.",
+              "source": "docs/experiments/device-four-note-export-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Recorded bounded outputs pass;capture,initial failure and owner review limits preserved."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner viewing/listening pending",
+            "source": "docs/experiments/device-four-note-export-2026-12-03.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "Native project/MIDI/WAV",
+            "timing": "Operation times retained;total labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Native0.5.0launch/load/save/4noteWAV/MIDIexports verified;movingcapture/humanlistening/fullDAW unqualified."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "device-daw",
+            "DeviceE09",
+            "native export"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
+    },
+    "editroom": {
+      "tasks": [
+        "video",
+        "editing"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "402d68513f59f75614106330ab9f813dfe1e64cb2e3efc7a30294239671b05cf",
+      "applications": [
+        {
+          "id": "editroom--device-e09-20261203",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "video",
+            "audio"
+          ],
+          "styles": [
+            "screencast"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-nle-assembly",
+            "bounded-native-title-correction",
+            "fresh-process-reopen"
+          ],
+          "version": "1.2.6",
+          "scope": "Actual1.2.6nativeMCP edit/save/restart/export on disclosed DGXscreen fallback;speed-gap failure and explicit correction retained;owner accepted retained video;separate Device audio/Daydream acceptance not implied.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/editroom-screencast-2026-12-03.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native window/encoded samples inspected;no mobile UI qualification.",
+              "source": "docs/experiments/editroom-screencast-2026-12-03.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Real source speed/cuts preserved.",
+              "source": "docs/experiments/editroom-screencast-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Protected note/event or scene fields checked;not universal pixel identity.",
+              "source": "docs/experiments/editroom-screencast-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Speed-gap failure corrected explicitly;baseline/native colour/font differ.",
+              "source": "docs/experiments/editroom-screencast-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact native export and source fields verified;scope remains bounded.",
+              "source": "docs/experiments/editroom-screencast-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Recorded bounded outputs pass;capture,initial failure and owner review limits preserved."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted retained Editroom probe: пробу посмотрел - ок. No acceptance inferred for Device WAV or Daydream.",
+            "source": "docs/experiments/editroom-screencast-2026-12-03.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "12scontrol→10.667s720p24H264AAC;native.room",
+            "timing": "Operation times retained;total labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Actual1.2.6nativeMCP edit/save/restart/export on disclosed DGXscreen fallback;speed-gap failure and explicit correction retained;owner accepted retained video;separate Device audio/Daydream acceptance not implied."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "editroom",
+            "DeviceE09",
+            "native export"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
+    },
+    "daydream": {
+      "tasks": [
+        "video",
+        "editing"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "a6b755a807851066503a8da525d8f0f81a6d67d2865d6c173c51cb593e2016c6",
+      "applications": [
+        {
+          "id": "daydream--device-e09-20261203",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "video",
+            "audio"
+          ],
+          "styles": [
+            "screencast"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-nle-assembly",
+            "bounded-native-title-correction",
+            "fresh-process-reopen",
+            "xml-export"
+          ],
+          "version": "0.0.228",
+          "scope": "0.0.228 normal owner launch restored access;20 local calls;native DGXscreen title/retime,undo/redo,explicit saved-project reopen,MP4 and XML verified. Preview error and unknown account allowance retained;owner accepted retained probe;full-film approval separate.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/daydream-screencast-2026-12-03.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native window/encoded samples inspected;no mobile UI qualification.",
+              "source": "docs/experiments/daydream-screencast-2026-12-03.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Real source speed/cuts preserved.",
+              "source": "docs/experiments/daydream-screencast-2026-12-03.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Structured native timeline identical after explicit reopen;no general pixel identity claim.",
+              "source": "docs/experiments/daydream-screencast-2026-12-03.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "MP4 has no detected black gap;native preview error observed.",
+              "source": "docs/experiments/daydream-screencast-2026-12-03.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact native export and source fields verified;scope remains bounded.",
+              "source": "docs/experiments/daydream-screencast-2026-12-03.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "MP4 decode/undo/redo/reopen pass;preview reliability/account quota/XML import not resolved."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the second native editing probe3December2026;full Device film not yet reviewed.",
+            "source": "docs/experiments/daydream-screencast-2026-12-03.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork",
+            "formats": "10.667s720p24H264AAC;native.daydream;PremiereXML+bakedcaption",
+            "timing": "Operation times retained;total labour unknown",
+            "cost": "No paid provider call;compute/labour unpriced"
+          },
+          "limitations": [
+            "Account allowance unknown;native preview error;XML downstream import untested;explicit saved-project reopen required."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "daydream",
+            "Device E09",
+            "native export"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
     }
   },
   "application_contract": {
