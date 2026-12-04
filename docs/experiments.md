@@ -236,3 +236,35 @@ and interrupted local workers.
 - [parameter-shot-delay-20261202](experiments/parameter-shot-delay-2026-12-02.md)
 
 Three actual case-counted trials;variants/retries not extra entries. Existing239review identities unchanged;Rhubarb now tested at retained scope. Production rankings unchanged;owner listening/creative appraisal separate.
+
+## Biocompute preparation —3December2026
+
+- [Flat flow versus three objects](experiments/biocompute-three-object-2026-12-03.md).
+- [Papermorph source-first mini lesson](experiments/papermorph-biocompute-2026-12-03.md).
+
+Two actual trials;variants are not extra cases. Technical gates pass;owner accepted both probes3December2026. Reused in the [full biocompute film](productions/biocompute-3d-mind.md),whose owner-reported release is linked in the case;separate full creative/listening review remains unrecorded. Editorial-graphics rankings reviewed and retained:these component scopes do not establish a superior chart provider.
+
+
+## MemLLM preparation —3December2026
+
+- [Domain glossary and five source-bound edge cases](experiments/memllm-domain-model-2026-12-03.md).
+- [Native kg-to-3d graph/Blender scene](experiments/memllm-kg-to-3d-2026-12-03.md).
+
+Two executed cases accepted by the owner and reused in the [127.167-second full MemLLM review film](productions/memllm.md). Native geometry remains an adapted topology illustration with known accepted framing limitations. Full-film viewing/listening review pending;zero additional trials,paid calls or model installs.
+
+
+## Device E09 preparation —3December2026
+
+- [Native four-note WAV/MIDI preflight](experiments/device-four-note-export-2026-12-03.md).
+- [Editroom real-screencast correction and restart](experiments/editroom-screencast-2026-12-03.md).
+- [Daydream blocked readiness;no montage executed](research/daydream-launch-2026-12-03.md).
+
+Two executed cases:Device export preflight and one editor comparison. Daydream is a setup no-run,not a second completed montage test. Full E09film not assembled;owner review and reliable Device motioncapture remain.
+
+
+### Device E09 follow-up — 3 December 2026
+
+Owner accepted the retained Editroom video. [Daydream native montage](experiments/daydream-screencast-2026-12-03.md) subsequently executed after normal owner launch:20 local calls,undo/redo,explicit saved-project reopen,MP4/XML. This adds one executed case;initial blocked readiness remains historical. Current total for this preparation:Device preflight plus two editor cases,no full film. Daydream viewing,preview reliability and account allowance remain separate.
+
+
+Device follow-up:both native editor probes are now owner-accepted. [Full Device film](productions/device-daw.md) completed with a native audio audition,real footage,English voice,original score and canonical ending;full-film review remains pending. One film,no additional trial.

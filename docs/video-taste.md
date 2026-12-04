@@ -22,6 +22,7 @@ copying settings into a competing policy. New inferred generalisations remain pr
 | VT-LIPSYNC | Visible character dialogue | Spoken lines without matching lips,and unexplained silent mouthmovement |
 | VT-CAPTIONS | YouTube and TikTok versions | Burned-in captions competing with a platform subtitle track |
 | VT-COVER | Publication packaging | Cover treatment detached from the accepted film |
+| VT-BRAND | A film includes an FW ending | Replacing the accepted logo-and-sound master with an invented text card |
 | VT-MIX | Voice-led exploratory tours | Background music competes with speech or needs needless fragment-by-fragment gaps |
 | VT-ENDING | Films intended for standalone playback | An abrupt stop after the final story beat |
 
@@ -180,6 +181,8 @@ Supply the timed subtitle track separately when preparing a publication package.
 Burn subtitles into the TikTok picture and keep them clear of the platform controls.
 Story text, interface labels and designed titles are part of the picture.
 
+Owner correction4December2026 — [Clipstralv2](productions/clipstral.md#owner-correction--source-subtitles4december2026):unrelated Russian source-commentary captions were missed in an English review. Inspect burned-in source text across every reuse,including thumbnail grids and result cards. Use a clean source or valid presentation crop while preserving source credit and action;do not silently substitute a cleaned display view for the actual indexed/tested input. An intentional foreign-language query demonstrated by the story is a different case.
+
 ## VT-ENDING — close standalone films
 
 **Rule:** give every film intended for standalone playback a deliberate
@@ -249,3 +252,10 @@ Owner1December2026: one stable series title and graphic language across covers, 
 
 
 Owner correction2December2026 — [Marble](productions/marble-portability.md#owner-directed-picture-revision--v2):the first review film still contained too much static world footage,clipped the scan figure top and used graphics detached from the world. When the owner supplies a moving walkthrough,inspect actual action intervals instead of recycling fixed plates. Frame complete content using the relevant full extent rather than central percentile bounds;check the encoded top and bottom through the camera pass. Graphic treatment should belong to that film. V2ivory/serif styling is a proposal for this moonlit world,not a global font rule or accepted style. Structural decode/pixel-change evidence did not establish the owner’s creative acceptance.
+
+
+## VT-BRAND — use the accepted ident when branding an ending
+
+Owner reiterated 3 December 2026 in [the biocompute correction](productions/biocompute-3d-mind.md#opening-and-canonical-ending-correction--3-december-2026): use the existing branded ending with logo and sound. This repeats [the canonical FW identity rule](productions/fw-identity.md#owner-correction--17november2026); it does not make an ident mandatory in every film. Do not invent a replacement wordmark/text card.
+
+**Check:** resolve the retained, aspect-matched accepted master before assembly; verify its artwork and original sound in the actual final export. Inspect the opening at frame zero as well as later samples so a publisher’s technical title plate cannot slip through a source excerpt. The prior biocompute contact sheet missed that initial source card; this was a missed application of existing brand policy, not a new preferred logo.

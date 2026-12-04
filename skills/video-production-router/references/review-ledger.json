@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -265,7 +265,17 @@
         "docs/experiments/zero-automatic-fullframe-ascii-2026-12-02.md",
         "docs/productions/warehouse-robot-safety-review.md",
         "docs/productions/cyborg-fly.md",
-        "docs/productions/infrashield.md"
+        "docs/productions/infrashield.md",
+        "docs/productions/golden-line.md",
+        "docs/experiments/golden-line-native-camera-2026-12-03.md",
+        "docs/experiments/golden-line-blender-colour-2026-12-03.md",
+        "docs/experiments/erosion-native-exposure-2026-12-04.md",
+        "docs/experiments/erosion-motioncanvas-light-2026-12-04.md",
+        "docs/productions/codevember-erosion.md",
+        "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md",
+        "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md",
+        "docs/productions/clipstral-pilots.md",
+        "docs/productions/clipstral.md"
       ],
       "followup_reviews": [
         {
@@ -411,6 +421,30 @@
           "kind": "owner_reported_publication",
           "evidence": "docs/productions/somnia-robot-humour-short.md",
           "outcome": "SomniaShorts/TikToklinksreported;YouTubeoEmbedmatchesABVtitle/channel,TikTokredirectresolved. Onefilm,notnewtrial orblanketcreativeacceptance."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "golden_line_scoped_production",
+          "evidence": "docs/productions/golden-line.md",
+          "outcome": "Actual GoldenLine production/camera/colour execution retained;technical checks separate from owner creative/listening judgement. Existing scoped rankings reviewed unchanged;no broad provider promotion."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "erosion_scoped_production",
+          "evidence": "docs/experiments/erosion-native-exposure-2026-12-04.md",
+          "outcome": "Actual native execution and final production retained;owner creative/listening judgement pending. Existing profiles reviewed unchanged;no general provider promotion."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "clipstral_owner_selected_pilots",
+          "evidence": "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md",
+          "outcome": "Actual native scoped execution retained,including resource stop and correction;owner review pending. No broad ranking promotion."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "clipstral_accepted_pilot_full_film_reuse",
+          "evidence": "docs/productions/clipstral.md",
+          "outcome": "Owner accepts both exact pilots;complete English film built with actual recorded results,moving footage and separate sound/caption QA. Full-film owner review pending;rankings reviewed unchanged."
         }
       ]
     },
@@ -563,7 +597,11 @@
         "docs/experiments/glb-arduview-independent-2026-12-02.md",
         "docs/experiments/fly-reflex-illustration-2026-12-02.md",
         "docs/experiments/playcanvas-fly-contact-2026-12-02.md",
-        "docs/experiments/infrashield-occlusion-engines-2026-12-02.md"
+        "docs/experiments/infrashield-occlusion-engines-2026-12-02.md",
+        "docs/experiments/biocompute-three-object-2026-12-03.md",
+        "docs/productions/biocompute-3d-mind.md",
+        "docs/experiments/golden-line-native-camera-2026-12-03.md",
+        "docs/experiments/erosion-native-exposure-2026-12-04.md"
       ],
       "followup_reviews": [
         {
@@ -623,6 +661,24 @@
           "kind": "owner_method_review",
           "evidence": "docs/experiments/zero-reference-visor-svg-2026-12-03.md",
           "outcome": "Owner positive on both reference-guided probes,especially visor. Prefer fullvector sensor insert for future ZEROselection;3D remains stylised staging. No generalplugin qualification or episode resumption."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "owner_accepted_probe_and_film_reuse",
+          "evidence": "docs/productions/biocompute-3d-mind.md",
+          "outcome": "Owner accepted biocompute probe;retained native component reused in111.833sfullfilm. Full-film review pending,no newtrial. Existing broad qualification and rankings unchanged."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "golden_line_scoped_production",
+          "evidence": "docs/experiments/golden-line-native-camera-2026-12-03.md",
+          "outcome": "Actual GoldenLine production/camera/colour execution retained;technical checks separate from owner creative/listening judgement. Existing scoped rankings reviewed unchanged;no broad provider promotion."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "erosion_scoped_production",
+          "evidence": "docs/experiments/erosion-native-exposure-2026-12-04.md",
+          "outcome": "Actual native execution and final production retained;owner creative/listening judgement pending. Existing profiles reviewed unchanged;no general provider promotion."
         }
       ]
     },
@@ -825,7 +881,10 @@
         "docs/experiments/assbench-reaction-cues-2026-11-27.md",
         "docs/productions/the-protector.md",
         "docs/productions/cursed-ai-slop.md",
-        "docs/productions/warehouse-robot-safety-review.md"
+        "docs/productions/warehouse-robot-safety-review.md",
+        "docs/productions/golden-line.md",
+        "docs/productions/codevember-erosion.md",
+        "docs/productions/clipstral.md"
       ],
       "followup_reviews": [
         {
@@ -857,6 +916,24 @@
           "kind": "production_reuse",
           "evidence": "docs/productions/somnia-robot-humour-short.md",
           "outcome": "18.7ssharedShorts/TikTokhumourrecut,sourcewindow/full-detaillayout;twoaf_heartcommenttakes andownmusic replacement. Technicalchecks passed;ownerpicture/listeningpending. Routine reuse,notnewtrial/provider qualification."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "golden_line_scoped_production",
+          "evidence": "docs/productions/golden-line.md",
+          "outcome": "Actual GoldenLine production/camera/colour execution retained;technical checks separate from owner creative/listening judgement. Existing scoped rankings reviewed unchanged;no broad provider promotion."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "erosion_scoped_production",
+          "evidence": "docs/productions/codevember-erosion.md",
+          "outcome": "Actual native execution and final production retained;owner creative/listening judgement pending. Existing profiles reviewed unchanged;no general provider promotion."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "clipstral_accepted_pilot_full_film_reuse",
+          "evidence": "docs/productions/clipstral.md",
+          "outcome": "Owner accepts both exact pilots;complete English film built with actual recorded results,moving footage and separate sound/caption QA. Full-film owner review pending;rankings reviewed unchanged."
         }
       ]
     },
@@ -1388,7 +1465,8 @@
         "docs/experiments/blender53-open-splat-2026-12-02.md",
         "docs/experiments/marble-package-linux-2026-12-02.md",
         "docs/productions/marble-portability.md",
-        "docs/experiments/infrashield-camera-height-2026-12-02.md"
+        "docs/experiments/infrashield-camera-height-2026-12-02.md",
+        "docs/experiments/golden-line-blender-colour-2026-12-03.md"
       ],
       "followup_reviews": [
         {
@@ -1485,6 +1563,12 @@
           "kind": "owner_picture_revision",
           "evidence": "docs/productions/marble-portability.md",
           "outcome": "Ownerreturnedv1clippedfigureandpresentation;v2complete-bounds camera,bothOSrerenders,288nativecolour-silhouettechecks pass. Owneracceptancepending;not a newtrialorblanketqualification."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "golden_line_scoped_production",
+          "evidence": "docs/experiments/golden-line-blender-colour-2026-12-03.md",
+          "outcome": "Actual GoldenLine production/camera/colour execution retained;technical checks separate from owner creative/listening judgement. Existing scoped rankings reviewed unchanged;no broad provider promotion."
         }
       ]
     },
@@ -1515,17 +1599,22 @@
       "id": "motion-canvas",
       "name": "Motion Canvas",
       "url": "https://github.com/motion-canvas/motion-canvas",
-      "reviewed": "2026-11-29",
-      "review_basis": "Primary-source documentation and licence review only; no installation, model download, voice upload, generation or paid call",
+      "reviewed": "2026-12-03",
+      "review_basis": "Primary-source review and bounded native local pilot;owner creative/listening judgement pending.",
       "upstream_revision": "7b91435c301d530351dcf5ebb91dd139c002e405",
       "disposition": "tested_scoped",
       "scope_and_findings": "3.17.2 native Renderer/ImageExporter main114s1080p30, separate36s portrait and text cover. Range-only QA rerenders preserved outside-range source hashes; FFmpeg masters decoded. Full owner review pending; no broad renderer/efficiency qualification.",
       "licence_note": "MIT core; exporter/dependencies/fonts/media separately reviewed.",
-      "next_trial_or_retest_condition": "Reuse one saved original composition; verify replay, dependency/API changes and full final owner review.",
+      "next_trial_or_retest_condition": "Owner review of retained Microcontroland pilot;extend only for a selected concrete production need.",
       "evidence": [
         "docs/research-review-2026-10-21.md",
         "docs/experiments/mn7r-promo.md",
-        "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md"
+        "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md",
+        "docs/experiments/motioncanvas-microcontroland-site-2026-12-03.md",
+        "docs/productions/microcontroland.md",
+        "docs/experiments/erosion-motioncanvas-light-2026-12-04.md",
+        "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md",
+        "docs/productions/clipstral.md"
       ],
       "followup_reviews": [
         {
@@ -1539,6 +1628,36 @@
           "kind": "source_review_only",
           "evidence": "docs/research/opengame-remotion-motioncanvas-dooom-2026-11-29.md",
           "outcome": "Existing native3.17.2 evidence retained; proposed depth/readability diagram follow-up extends the current family. No reinstall, new native render or broad qualification."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "native_microcontroland_probe",
+          "evidence": "docs/experiments/motioncanvas-microcontroland-site-2026-12-03.md",
+          "outcome": "3.17.2native239-frameRGBAoverlay composited with actual site capture;owner pending,no general provider qualification."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "owner_accepted_probes_full_film_reuse",
+          "evidence": "docs/productions/microcontroland.md",
+          "outcome": "Both probes owner accepted and used in full review;full-film viewing/listening pending. No new counted trial."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "erosion_scoped_production",
+          "evidence": "docs/experiments/erosion-motioncanvas-light-2026-12-04.md",
+          "outcome": "Actual native execution and final production retained;owner creative/listening judgement pending. Existing profiles reviewed unchanged;no general provider promotion."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "clipstral_owner_selected_pilots",
+          "evidence": "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md",
+          "outcome": "Actual native scoped execution retained,including resource stop and correction;owner review pending. No broad ranking promotion."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "clipstral_accepted_pilot_full_film_reuse",
+          "evidence": "docs/productions/clipstral.md",
+          "outcome": "Owner accepts both exact pilots;complete English film built with actual recorded results,moving footage and separate sound/caption QA. Full-film owner review pending;rankings reviewed unchanged."
         }
       ]
     },
@@ -3066,16 +3185,32 @@
       "id": "sand3d",
       "name": "sand3d",
       "url": "https://github.com/Sandflow-ai/sand3d",
-      "reviewed": "2026-11-06",
-      "review_basis": "Primary-source documentation review only; no install, model/provider call or runtime trial. See dated intake and private source receipts.",
-      "upstream_revision": null,
-      "disposition": "candidate",
-      "scope_and_findings": "Python modelling over bpy4.5/5.2 with named solids/parts/joints and GLB/URDF/USD/OBJ/STL; not physical simulation.",
+      "reviewed": "2026-12-03",
+      "review_basis": "Primary-source review and bounded native local pilot;owner creative/listening judgement pending.",
+      "upstream_revision": "07f0e41d9c1cba1edd36e9cd4c76e27f11541e5d",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Named seven-board schematic;8sBlender render,GLB cold import,120brain markers,35mmprismatic pose edit,two camera stills. Owner pending;not geography/physics/hardware fit.",
       "licence_note": "Apache-2.0 library; Blender/build/export/assets separate. Vendor token benchmark not measured studio savings.",
-      "next_trial_or_retest_condition": "SAND3D-01: three-part hinge, two cameras, one dimension change and reopen/export/render versus raw bpy; no dataset/model download.",
+      "next_trial_or_retest_condition": "Owner review of retained Microcontroland pilot;extend only for a selected concrete production need.",
       "evidence": [
         "docs/research/tool-intake-2026-11-06.md",
-        "docs/experiment-queue.md"
+        "docs/experiment-queue.md",
+        "docs/experiments/sand3d-microcontroland-map-2026-12-03.md",
+        "docs/productions/microcontroland.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-03",
+          "kind": "native_microcontroland_probe",
+          "evidence": "docs/experiments/sand3d-microcontroland-map-2026-12-03.md",
+          "outcome": "Seven-board GLB/cold-reopen/joint/two-camera8s test;owner pending,no physics or baseline-speed qualification."
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "owner_accepted_probes_full_film_reuse",
+          "evidence": "docs/productions/microcontroland.md",
+          "outcome": "Both probes owner accepted and used in full review;full-film viewing/listening pending. No new counted trial."
+        }
       ]
     },
     {
@@ -4715,16 +4850,18 @@
       "id": "kg-to-3d",
       "name": "Knowledge Graph to 3D",
       "url": "https://github.com/AtelierPlatonAI/kg-to-3d",
-      "reviewed": "2026-11-28",
-      "review_basis": "Primarydocumentation,publicsource/staticcode andread-onlylocalpreflight;noinstallation,render,inference,paidcall oraccountgrant.",
+      "reviewed": "2026-12-03",
+      "review_basis": "Executed native layout/BlenderEevee stills and owner-selected8sscene;explicit runtime camera adapter. Independent of documentation-only intake.",
       "upstream_revision": "42408f31133238e75219146557c2b324603dc4e5",
-      "disposition": "research_only",
-      "scope_and_findings": "ExistingBlender4.5.15/networkx3.7meetdeclaredbaseprerequisites;bundled224576Bgraphfixture. Staticcodeonly,notrendered. Topologyinvolume,notphysicalplantlayout.4:5defaults;explicitEeveeneededtoavoidautofallback.",
+      "disposition": "partial",
+      "scope_and_findings": "Bundled five-object fixture and own five-role MemLLM graph used actual native layout/builder;5IDs/5edges retained. Camera-fit/finaldolly adapter needed for16:9. GenericP&IDstyle,grain/selective labels remain;not chipCAD or full extraction pipeline. 8s240frame720p30nativeexport/3sampledgeometryresets pass,butencodedframingfails around3–4s. Technicalframingfailurepreserved;ownerlaterspecificallyauthorisedretainedfilmuse. Owner accepted retained appearance3December2026;reused in127.167sfullMemLLMreviewfilm.Fullfilmcreative/listeningpending.",
       "licence_note": "MITcode;SILOFLfonts/Three.jsMIT;EPAhosteddrawingsretainauthorsrights.",
-      "next_trial_or_retest_condition": "KG-TO-3D-01 onepath+lowresstillthenbounded6–8slandscape;noautomaticCPUfallbackor3D/BIMqualification.",
+      "next_trial_or_retest_condition": "Existing retained scope accepted for MemLLM;full-film review pending.Different source/domain,physical geometry or arbitrary aspect require a separately selected bounded check.No automatic rerun or whole-pipeline qualification.",
       "evidence": [
         "docs/research/krea-meshy-process-3d-hymt3-2026-11-28.md",
-        "docs/experiment-queue.md"
+        "docs/experiment-queue.md",
+        "docs/experiments/memllm-kg-to-3d-2026-12-03.md",
+        "docs/productions/memllm.md"
       ]
     },
     {
@@ -4786,7 +4923,9 @@
       "licence_note": "Apache-2.0 model/code; supplied media rights separate. Custom repository code must be revision-reviewed before a future load. No installation or index executed.",
       "next_trial_or_retest_condition": "Extend existing media-index/SOURCE-01 question:read-only50ownedimages+10shortclips,10RU/ENqueries,manualgold positives and top5 recall;compare existing metadata lookup. Pin source IDs;do not move/delete files.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-02.md"
+        "docs/research/tool-intake-2026-12-02.md",
+        "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md",
+        "docs/productions/clipstral.md"
       ],
       "stack_admission": {
         "basis": "documentation_only",
@@ -4797,7 +4936,21 @@
         ],
         "requirements_and_unknowns": "1.24B total,1024-dimensional shared text/image/video embeddings. CPUfloat32 explicitly documented; macOS package selects CPU torch. H100 indexing statement is not a hardware minimum. Retrieval only:similarity is not identity/action verification or safe deletion authority.",
         "recheck_trigger": "Extend existing media-index/SOURCE-01 question:read-only50ownedimages+10shortclips,10RU/ENqueries,manualgold positives and top5 recall;compare existing metadata lookup. Pin source IDs;do not move/delete files."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-04",
+          "kind": "clipstral_owner_selected_pilots",
+          "evidence": "docs/experiments/clipstral-cpu-retrieval-2026-12-04.md",
+          "outcome": "Actual native scoped execution retained,including resource stop and correction;owner review pending. No broad ranking promotion."
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "clipstral_accepted_pilot_full_film_reuse",
+          "evidence": "docs/productions/clipstral.md",
+          "outcome": "Owner accepts both exact pilots;complete English film built with actual recorded results,moving footage and separate sound/caption QA. Full-film owner review pending;rankings reviewed unchanged."
+        }
+      ]
     },
     {
       "id": "tripo-studio-hd",
@@ -5043,15 +5196,17 @@
       "id": "papermorph",
       "name": "Papermorph",
       "url": "https://github.com/DozenTwelve/Papermorph",
-      "reviewed": "2026-12-02",
-      "review_basis": "Primary README/model card/release documentation; no installation,inference,upload or paid usage.",
-      "upstream_revision": "README source blob retained2Dec2026;skill not installed or invoked",
-      "disposition": "reviewed_reserve",
-      "scope_and_findings": "Agent skill/engine for books→narrated interactive lessons,paper-puppet stories,documentaries,portrait shorts,MP4/SRT and SCORM. Not a crumpled-paper transition. Useful reference for source-first scripts/storyboards,clocked narration,style.json and one-source/multiple outputs;do not replace studio workflow wholesale.",
+      "reviewed": "2026-12-03",
+      "review_basis": "Executed native engine/component and existing export-adapter trial;separate from initial documentation intake.",
+      "upstream_revision": "f8b453fbeee73e9d8c8d365dd6a9be3169b0ab34",
+      "disposition": "partial",
+      "scope_and_findings": "Agent skill/engine for books→narrated interactive lessons,paper-puppet stories,documentaries,portrait shorts,MP4/SRT and SCORM. Not a crumpled-paper transition. Useful reference for source-first scripts/storyboards,clocked narration,style.json and one-source/multiple outputs;do not replace studio workflow wholesale. Executed20snative source-first lesson,question,MP4/SRT and one-phrase revision;sampled resets and outside-label pixels pass. Owner accepted this probe;reused in full film. Upstream full export/ingestion workflow remains untested;no independent comprehension measurement.",
       "licence_note": "MIT code,MathJaxApache;example images/audio/data retain their individual terms. Optional cloud voices/generation and agent model usage can cost money;not a free end-to-end promise.",
-      "next_trial_or_retest_condition": "Candidate only,course holds preserved:one paragraph of an owned/public-domain text→20–30smini lesson,one interaction,MP4+SRT;verify content fidelity,pacing and change one sentence without unrelated layout drift. Prefer adapting a thin route to existing tools.",
+      "next_trial_or_retest_condition": "Reuse the accepted native mini-lesson scope. Full-film owner review remains pending;new formats or upstream ingestion/export require a selected bounded question. No automatic course restart or provider promotion.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-02.md"
+        "docs/research/tool-intake-2026-12-02.md",
+        "docs/experiments/papermorph-biocompute-2026-12-03.md",
+        "docs/productions/biocompute-3d-mind.md"
       ],
       "stack_admission": {
         "basis": "documentation_only",
@@ -5062,7 +5217,15 @@
         ],
         "requirements_and_unknowns": "Agent skill/engine for books→narrated interactive lessons,paper-puppet stories,documentaries,portrait shorts,MP4/SRT and SCORM. Not a crumpled-paper transition. Useful reference for source-first scripts/storyboards,clocked narration,style.json and one-source/multiple outputs;do not replace studio workflow wholesale.",
         "recheck_trigger": "Candidate only,course holds preserved:one paragraph of an owned/public-domain text→20–30smini lesson,one interaction,MP4+SRT;verify content fidelity,pacing and change one sentence without unrelated layout drift. Prefer adapting a thin route to existing tools."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-03",
+          "kind": "owner_accepted_probe_and_film_reuse",
+          "evidence": "docs/productions/biocompute-3d-mind.md",
+          "outcome": "Owner accepted biocompute probe;retained native component reused in111.833sfullfilm. Full-film review pending,no newtrial. Existing broad qualification and rankings unchanged."
+        }
+      ]
     },
     {
       "id": "nemotron-labs-image",
@@ -6372,6 +6535,66 @@
         "requirements_and_unknowns": "Plugininstructions/dependencies/rights unknown;guide demonstrates method,not portable performance.",
         "recheck_trigger": "Exact plugin becomes available with inspectable instructions and a distinct bounded question."
       }
+    },
+    {
+      "id": "domain-modeling",
+      "name": "Domain Modeling (Matt Pocock)",
+      "url": "https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md",
+      "reviewed": "2026-12-03",
+      "review_basis": "Actual pinned method/format read and manual source-bound glossary/five-edge-case adaptation;not a model or renderer run.",
+      "upstream_revision": "d80fa0f4ebe0c5714af0adf8670336065233ecc6",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "One MemLLM glossary/role map and five source-linked constructed scenarios. Explicit host/KV/attention boundaries;baseline is underspecified,not an invented erroneous response. Operator check,not blind accuracy or audience improvement. Owner accepted retained appearance3December2026;reused in127.167sfullMemLLMreviewfilm.Fullfilmcreative/listeningpending.",
+      "licence_note": "MIT at pinned mattpocock/skills revision;manual method adapted to own glossary/diagram. Paper content retains its own terms;no upstream skill installed or copied to public repository.",
+      "next_trial_or_retest_condition": "Existing retained scope accepted for MemLLM;full-film review pending.Different source/domain,physical geometry or arbitrary aspect require a separately selected bounded check.No automatic rerun or whole-pipeline qualification.",
+      "evidence": [
+        "docs/research/deft-skills-intake-2026-11-28.md",
+        "docs/experiments/memllm-domain-model-2026-12-03.md",
+        "docs/productions/memllm.md"
+      ]
+    },
+    {
+      "id": "device-daw",
+      "name": "Device DAW",
+      "url": "https://github.com/devicedaw/device",
+      "reviewed": "2026-12-03",
+      "review_basis": "Actual source/build/readiness and bounded execution where explicitly recorded",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Native0.5.0launch/load/save/4noteWAV/MIDIexports verified;movingcapture/humanlistening/fullDAW unqualified.",
+      "licence_note": "AGPL-3.0-or-later code;own authored notes/sounds and exports;no app redistribution.",
+      "next_trial_or_retest_condition": "Review retained result and exact limitations;Daydream needs normal launch/free allowance before editing;no automatic rerun.",
+      "evidence": [
+        "docs/experiments/device-four-note-export-2026-12-03.md"
+      ]
+    },
+    {
+      "id": "editroom",
+      "name": "Editroom",
+      "url": "https://github.com/robbietilton/Editroom",
+      "reviewed": "2026-12-03",
+      "review_basis": "Actual source/build/readiness and bounded execution where explicitly recorded",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Actual1.2.6nativeMCP edit/save/restart/export on disclosed DGXscreen fallback;speed-gap failure and explicit correction retained;owner accepted retained video;separate Device audio/Daydream acceptance not implied.",
+      "licence_note": "MIT code;bundledFFmpegLGPL andothercomponents retain own terms;own source/control.",
+      "next_trial_or_retest_condition": "Review retained result and exact limitations;Daydream needs normal launch/free allowance before editing;no automatic rerun.",
+      "evidence": [
+        "docs/experiments/editroom-screencast-2026-12-03.md"
+      ]
+    },
+    {
+      "id": "daydream",
+      "name": "Daydream",
+      "url": "https://www.daydreamvideo.com/",
+      "reviewed": "2026-12-03",
+      "review_basis": "Actual source/build/readiness and bounded execution where explicitly recorded",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "0.0.228 normal owner launch restored access;20 local calls;native DGXscreen title/retime,undo/redo,explicit saved-project reopen,MP4 and XML verified. Preview error and unknown account allowance retained;owner accepted retained probe;full-film approval separate.",
+      "licence_note": "Proprietary vendor app;advertised Free allowance not verified in account. No output-use grant inferred.",
+      "next_trial_or_retest_condition": "Review retained probe;check preview reliability and actual free allowance before further use. No automatic rerun.",
+      "evidence": [
+        "docs/research/daydream-launch-2026-12-03.md",
+        "docs/experiments/daydream-screencast-2026-12-03.md"
+      ]
     }
   ]
 }
