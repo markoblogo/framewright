@@ -92,6 +92,12 @@ frame the actual confirmation at a readable scale immediately after the click.
 In the [Transit Speed comparison](experiments/transit-speed-one-step-2026-11-23.md),
 the owner found this sequence clearer than the full view with a pointer.
 
+
+Owner correction4December2026 — [motion-keeps V2](productions/motion-keeps.md#v2--owner-correction-captions-and-repetition): editorial captions collided with headings already embedded in source animation. Inspect source typography together with every added text layer in the encoded result; reserve separate space or crop a known non-action strip while retaining the demonstrated motion. The same cut repeated one 3D example and one laptop actor too often. Its revision uses source-range auditing and more varied relevant live footage. This applies the existing readability/scene-variety rules; changing labels or crops alone does not establish variety, and fixed footage percentages are not required.
+
+
+Owner correction4December2026 — [Nereo V2](productions/nereo-review.md#v2--owner-directed-visual-rebuild4december2026):the owner rejected a static three-card explanation,clipped model-family names/aspect-ratio labels and long inactive still holds in a video-generator review. Apply the existing motion and readability rules across the entire cut:retain whole meaningful UI components and their labels,inspect actual source boundaries and player occlusion,then choose shorter evidence views,real motion or purposeful authored object action. Moving a camera or slightly zooming an unchanged screenshot does not establish a good video-review sequence. V2uses original moving3Dand attributed official showcase excerpts;acceptance remains pending. The case’s3.2smaximum still-view duration is not a general rule.
+
 ## VT-FRAME — keep the subject and action visible in each format
 
 **Rule:** place overlays and reframe each requested output so they do not obscure

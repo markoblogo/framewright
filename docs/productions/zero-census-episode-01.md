@@ -50,3 +50,37 @@ The owner explicitly chose a replenishable external stock:incoming material is r
 ## Owner pause after the source-bound rough —1December2026
 
 The owner generally liked the new rough but identified unresolved problems and missing explanation,and explicitly paused video work to think. This is not full-film acceptance or a final runtime choice. New-source intake/cataloguing remains authorised;the current rough is retained unchanged. Additional clinical support,manual-control and before/after materials are candidates for the later discussion,not permission to revise the movie or an automatic increase in usable runtime. Resume only on owner direction;the mention of returning tomorrow is not an automatic schedule.
+
+## Scoped PLAUD agreement pilot — 4 December 2026
+
+Owner authorised a short contextual probe,not a full-episode restart. The29.375slandscape extract places a spoken agreement after deletion has already stopped,then uses two cold manga archive actions and returns to the two retained shells. Existing Nereo hand/device material is reused;missing movement/keyframe work was generated in Zopia. Jun,N17andClaire keep their rough voices;the archive narrator is distinct. Claire is heard from a room loudspeaker. The owner-requested end card uses the unchanged approved FWmark and official PLAUDwordmark. Historical/document status belongs to the fictional universe;no real-device reliability or legal-validity test is implied.
+
+The downloaded four-job material supports visible transfer,grip and file movement,but fine product lettering/rib geometry and requested rotation angle drift. These remain review limits. Full decode,705frames/24fps,encoded shot samples and reduced/player-occlusion check passed;owner creative/listening review is pending. This extends existing Zopia reference/object-contact/anime use,not another finished-film count. The previous whole-story rough and original owner pause remain separate.
+
+The owner then requested a compact series/episode opening for the PLAUDextract. V2adds1.75susing the fixed ZERO CENSUS mark,the rewritten episode titleWHOSE BODY IS THIS?,and“An excerpt featuring PLAUD”. Its31.125spicture preserves every prior decoded frame and the existing audio payload,offset1.75s;subtitles shift equally. This is a title-only revision,not a new film,provider trial or full-episode acceptance.
+
+At owner request,the same31.125sPLAUDexcerpt received a landscape YouTube publication package:series-consistent cover,two title angles,story-context Englishcopy and separate timed subtitles. This is packaging of the existing short;the full episode remains separately unreleased. No additional generation or trial count.
+
+## Published PLAUD excerpt — 4 December 2026
+
+The owner supplied [the standalone ZERO CENSUS × PLAUD scene](https://youtu.be/RraR8qh5nQ8) after receiving its YouTube package. YouTube oEmbed matches the scene title and ABV channel. This publication concerns the short contextual excerpt only;the complete episode remains unreleased and its review/rework waits remain separate. No uploaded-file byte identity,visibility,monetisation or separate creative/listening verdict was established. No new generation or additional film/trial count.
+
+## Owner-resumed expansion and causal probes — 4 December 2026
+
+The owner resumed expansion toward seven minutes,allowing useful stock from other episode pools. An expanded screenplay candidate budgets420seconds;this is not a measured finished film. Two contextual moving probes were exported:A26seconds tests independent verification while preserving an unknown earlier signal;B34seconds tests a blocked stop request,failed latch attempt,andcleanup isolation without disconnecting medical support. English temporary cast andquiet score;separate YouTube subtitles. Four authorised Zopia jobs produced a derived panel,nonverbal N17decision,andtwo hand actions. Existing Nereo gaze material reused;no newNereojobs. Native costs retained privately.
+
+Original SVG/Three service schematics reuse the owner-preferred visor language;short contour views distinguish transfer/support/cleanup rather than implying reconstructed anatomy. Sampled finger-switch contact andconnected support cable retained.62-second combined review/1488frames fully decoded;standard delivery passed. Creative/listening acceptance of these new scenes remains pending. They are production continuations of this episode,not four tool discoveries or a second published film. The full episode remains unreleased. Final assembly must use only the genuinely new PLAUDcore,retain the accepted unresponsive-shell care ending,andfinish with FW×Zopia production credit followed by FW×PLAUD integration credit.
+
+## Expanded full-film review candidate — 4 December 2026
+
+The owner explicitly accepted both causal probes andrequested the complete episode. A6:52.667/9904frameEnglishreviewcandidate now integrates those methods,new labelled archival actions,the17.875sPLAUDcore,andthe two canonical FW×Zopia/FW×PLAUDendings. Full decode,BT709/aspect/frame checks,softscore levels,separate82-lineEnglishsubtitles,cover andstandard delivery checks passed. Full-film listening/creative acceptance andpublication remain pending. A too-short citysource was replaced without tail freezing;four movementarchivewindows were changed after contextual phase review. This is the same episode,not another film ornew provider test;no newcloudjobs.
+
+## Published full episode — 5 December 2026
+
+The owner supplied [ZERO CENSUS — Whose Body Is This? | Episode I](https://youtu.be/1-qA1gc_ofk) following the expanded6:52.667delivery. YouTubeoEmbed matches the exact title andABVchannel. This records publication of the complete episode separately from the earlierPLAUDexcerpt. The retained local master includes the native PLAUDscene andFW×ZopiafollowedbyFW×PLAUDendings;production andintegration roles remain distinct. Uploaded-file identity,visibility,metrics andan independent full-film listening/creative verdict were not established by this metadata check. One episode across revisions/excerpt variants;no extra film/trial count.
+
+## Source-stock continuity method — 5 December 2026
+
+Post-publication development keeps one primary source per hash and lightweight scene/style views. Source-bound snapshots and verified transfers distinguish imports, exact duplicates, related encodings and restricted references. Several encodings of one action do not add story coverage; container length is not useful screen time.
+
+A change of appearance needs a motivated cut and a clear local action. Faces, voices and objects orient viewers without proving identity. Allocate visual roles separately: a brief appearance transition, a comic-style city interlude, or material reserved for a horror story. These are development methods, not a new completed episode or tool trial. Unreleased scripts, source catalogues and operational records remain private.

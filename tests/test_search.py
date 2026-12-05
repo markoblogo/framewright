@@ -335,10 +335,14 @@ class ArsenalSearchTest(unittest.TestCase):
         r=self.search('--task','editing','--input','book-art','--evidence','tested')
         self.assertNotIn('moviepy',[x['id'] for x in r['results']])
         r=self.search('--task','transcription','--evidence','tested')
-        self.assertEqual([x['id'] for x in r['results']], ['mlx-whisper'])
-        self.assertFalse(r['results'][0]['eligible_for_feature_planning'])
+        self.assertEqual([x['id'] for x in r['results']], ['mlx-whisper', 'parakeet-mlx'])
+        self.assertTrue(all(not row['eligible_for_feature_planning'] for row in r['results']))
         self.assertIn('No general ASR/lyric alignment qualification', ' '.join(r['results'][0]['limits']))
-        for candidate in ['parakeet-mlx', 'whisperx', 'whisper']:
+        parakeet=next(row for row in r['results'] if row['id']=='parakeet-mlx')
+        app=next(a for a in parakeet['applications'] if a['id']=='parakeet-mlx--subtitle-trim-20261204')
+        self.assertIn('timing gate fails',app['quality']['artifacts']['note'])
+        self.assertEqual(parakeet['coverage'],[])
+        for candidate in ['whisperx', 'whisper']:
             self.assertEqual(self.search('--task', 'transcription', '--tool', candidate,
                                          '--evidence', 'tested')['results'], [])
         self.assertEqual(self.search('--task', 'transcription', '--language', 'uk',
@@ -346,6 +350,19 @@ class ArsenalSearchTest(unittest.TestCase):
         candidates=self.search('--task','transcription','--evidence','any')
         self.assertEqual({x['id'] for x in candidates['results']},{'mlx-whisper','parakeet-mlx','whisperx','whisper'})
         self.assertTrue(all(not x['eligible_for_feature_planning'] for x in candidates['results']))
+
+    def test_retained_trial_input_filters_find_scoped_applications_without_provider_promotion(self):
+        cases=[('nereo','video','image','nereo--reference-generation-20261204'),
+               ('parakeet-mlx','transcription','audio','parakeet-mlx--subtitle-trim-20261204'),
+               ('blendrelay-mcp','3d','3d','blendrelay-mcp--motion-keeps-20261204'),
+               ('reanimate','video','video','reanimate--motion-keeps-20261204')]
+        for tool,task,input_kind,application in cases:
+            with self.subTest(tool=tool):
+                rows=self.search('--task',task,'--tool',tool,'--input',input_kind,
+                                 '--evidence','tested')['results']
+                self.assertEqual([row['id'] for row in rows],[tool])
+                self.assertIn(application,[a['id'] for a in rows[0]['applications']])
+                self.assertFalse(rows[0]['eligible_for_feature_planning'])
 
     def test_cross_format_evidence_is_not_promoted_and_unknown_style_has_no_match(self):
         r=self.search('--task','diagram','--input','book-art','--feature','workflow-diagram',

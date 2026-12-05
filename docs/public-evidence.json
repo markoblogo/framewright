@@ -1033,7 +1033,7 @@
       "id": "zero-census-episode-01",
       "source": "docs/productions/zero-census-episode-01.md",
       "basis": "registered_finished_export",
-      "index_note": "One601.5slandscape export;full decode passed. Owner stopped around2:10 and rejected current viewingexperience30Nov:prolongedstills,repeats,weakgraphics. Returnedforstructuralrework;notpublished. Onefilm,revisionscountonce."
+      "index_note": "Full expanded episode owner-reported published https://youtu.be/1-qA1gc_ofk;YouTubeoEmbed matches title/ABVchannel. Local412.6667smaster,older284.75srough,rejected initialexport andpublished31.125sPLAUDexcerpt are one episode with variants. Uploaded-file identity,visibility andseparate full-film creative/listening acceptance not inferred."
     },
     {
       "id": "claude-code-dgx-spark-tower",
@@ -1172,6 +1172,48 @@
       "source": "docs/productions/clipstral.md",
       "basis": "completed_film",
       "index_note": "English1:37YouTube review. Two existing pilots accepted/reused;v2removes unrelated sourceRussian captions in3robot appearances while preserving exact sound and other frames. Full-film owner review pending;one film,no extra trials. Owner-reported YouTube release: https://youtu.be/vYGGJdo4w1g ; visibility/upload bytes unverified; creative/listening acceptance not inferred."
+    },
+    {
+      "id": "flicker-vs-cut-20261204",
+      "source": "docs/productions/flicker-vs-cut.md",
+      "basis": "completed_film",
+      "index_note": "80.27sEnglishYouTube film;two exact accepted preparation trials reused,realcamera/nightstreet,quiet originalscore/canonicalending.Full-film owner review pending;one film,no extra trials. Owner-reported YouTube publication: https://youtu.be/Gsb9rFFK1kw ;officialoEmbedtitle/channelmatch,visibility/uploadbytes unverified;creative/listening acceptance separate."
+    },
+    {
+      "id": "motion-keeps-20261204",
+      "source": "docs/productions/motion-keeps.md",
+      "basis": "completed_film",
+      "index_note": "121.17sEnglishYouTube guide,V2corrects textcollisions/repeats with fourfresh/sevenrealsources;bothacceptedpilots reused.Exactaudio retained.SeparateownerV2creative/listeningreviewnotinferred;samefilm/twotrials. Owner-reported publication4December2026:https://youtu.be/0vVDVUjM_x8;visibility/uploadedbytes/metricsnotverified."
+    },
+    {
+      "id": "subtitle-trim-20261204",
+      "source": "docs/productions/subtitle-trim.md",
+      "basis": "completed_film",
+      "index_note": "204.967sEnglishYouTube film;two accepted12s nativepilots,real footage/photo,measuredwaveform,quietoriginalscore/canonicalending.Full-filmreviewpending;two existingtrials countedonce. Owner suppliedhttps://youtu.be/7QGfC0fhTts on4December2026;oEmbed expectedtitle/ABVchannel match. Visibility,uploadidentity,metrics and separatequality verdict unverified."
+    },
+    {
+      "id": "diverge-review-20261204",
+      "source": "docs/productions/diverge-review.md",
+      "basis": "registered_finished_export",
+      "index_note": "One82.033sEnglishYouTubenative-siteoverview;localvoice,originalquietscore,canonicalending. Technicaldeliverypassed;ownercreative/listeningreviewnotinferred. No new trial. Owner-reported publication4December2026:https://youtu.be/qggHinBTIC4;oEmbedtitlematches;visibility/uploadidentitynotinferred."
+    },
+    {
+      "id": "trustable-review-20261204",
+      "source": "docs/productions/trustable-review.md",
+      "basis": "registered_finished_export",
+      "index_note": "One183.267sEnglishYouTubereview;declared-versus-observedfunctions,actualreports,Englishvoice,score,canonicalending. Ownercreative/listeningreviewnotinferred. Owner-reported publication4December2026:https://youtu.be/Lbj1eOANkFU;oEmbedtitlematches;visibility/uploadidentitynotinferred."
+    },
+    {
+      "id": "nereo-review-20261204",
+      "source": "docs/productions/nereo-review.md",
+      "basis": "registered_finished_export",
+      "index_note": "One157.9sEnglishreview;owner-reportedYouTubepublication https://youtu.be/EokWX6u3RT0.V2visualrebuildwithoriginal3D,completeUIandattributedshowcase;fiveactualtests/20credits.Noadditionalfilm/trialcount;uploaded-byteidentityandseparatecreative/listeningacceptancenotinferred."
+    },
+    {
+      "id": "year-end-productivity-20261204",
+      "source": "docs/productions/year-end-productivity-short.md",
+      "basis": "completed_film",
+      "index_note": "One9.8s720x1280portraitmeme;shared master. Owner suppliedYouTubeShorts https://youtube.com/shorts/3f7oosNlGKY andTikTok https://vt.tiktok.com/ZSsGC5BpA/.Two platformpublications count asonefilm;upload identity/metrics not independently established."
     }
   ],
   "trials": [
@@ -2172,6 +2214,54 @@
       "source": "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md",
       "basis": "executed_bounded_trial",
       "index_note": "Native moving Video cards from actual ranking JSON;source-time checks;one bounded case,not full film."
+    },
+    {
+      "id": "deflicker-framelens-20261204",
+      "source": "docs/experiments/deflicker-framelens-2026-12-04.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One executed native pilot case;setup/retries not extra cases. Owner review pending;no complete film or broad qualification."
+    },
+    {
+      "id": "deflicker-drawio-20261204",
+      "source": "docs/experiments/deflicker-drawio-2026-12-04.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One executed native pilot case;setup/retries not extra cases. Owner review pending;no complete film or broad qualification."
+    },
+    {
+      "id": "motion-blendrelay-20261204",
+      "source": "docs/experiments/motion-keeps-blendrelay-2026-12-04.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One executednativepilotcase includingnegativecontrol,render/reconstruction and retries.Ownerreviewpending,no fullfilm or broadproviderqualification."
+    },
+    {
+      "id": "motion-reanimate-easing-20261204",
+      "source": "docs/experiments/motion-keeps-easing-2026-12-04.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One executednativepilotcase includingnegativecontrol,render/reconstruction and retries.Ownerreviewpending,no fullfilm or broadproviderqualification."
+    },
+    {
+      "id": "subtitle-filmcraft-20261204",
+      "source": "docs/experiments/subtitle-trim-filmcraft-2026-12-04.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One executed bounded trial; owner review pending. FilmCraft native caption retime pass; Parakeet launch/words pass but onset timing gate fails. Smoke/retry not extra cases."
+    },
+    {
+      "id": "subtitle-parakeet-20261204",
+      "source": "docs/experiments/subtitle-trim-parakeet-2026-12-04.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One executed bounded trial; owner review pending. FilmCraft native caption retime pass; Parakeet launch/words pass but onset timing gate fails. Smoke/retry not extra cases."
+    },
+    {
+      "id": "trustable-document-review-20261204",
+      "source": "docs/experiments/trustable-document-review-2026-12-04.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded suite:earlier80wordfixture,850wordarticle,30wordattributedcontrol,blindGeminiassessment/clarification. No generalaccuracy/AI-authorship qualification."
+    },
+    {
+      "id": "nereo-reference-generation-20261204",
+      "source": "docs/experiments/nereo-reference-generation-2026-12-04.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded manual suite,five outputs;T2I/I2I/I2V with credit reconciliation,native downloads and decode. Visual/product/mouth drift limits retained;owner acceptance pending."
     }
   ]
 }

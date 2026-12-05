@@ -1,5 +1,9 @@
 # Tool review and test inventory
 
+[Подборка 5 декабря](research/tool-intake-2026-12-05.md):16 ссылок/8 семейств;6 новых карточек и3 обновления. Геометрия,архивный поиск,монтаж,изображения,HDR,игры иVLM;только исследование,без новых испытаний.
+
+[Подборка4December2026](research/tool-intake-2026-12-04.md):12URLs/7families;5newcanonicalreviewcards,2sourcefollow-ups. Editable diagrams,CPUvoicecleanup,maskedimageediting,VFX andXRhardware reference;no installations,inference or executed trials.
+
 [Большая подборка2–3December2026](research/tool-intake-2026-12-02-d.md):47URLs,28new review cards,Emma/SVG follow-ups and Hy3D hosted/OSS distinction. Code styles,SVG-MLX,impostors,paper/avatar/AR and design references;no installs,inference or executed trials.
 
 [PixelRAG and Cua Driver](research/tool-intake-2026-12-02-c.md):visual-document retrieval/capture and native UI control;two research cards,no runtime trials or new integrations. Current-source requirements and optional bounded probes recorded.
@@ -473,7 +477,7 @@ A documented feature, code licence and model/media licence are separate claims.
 | [MLX-Audio](https://github.com/Blaizzy/mlx-audio) | **supported_scoped**: [Kokoro English TTS pilot](../experiments/2026-10-15/mn7r-manim-mlx.md);not Ukrainian/diarization/cloning. Setup snapshot exceeded planned budget | Reuse environment/model;new exact model/language/task needs rights/resources and listening gates |
 | [pyannote-audio](https://github.com/pyannote/pyannote-audio) | **candidate**: Speaker diarization/embeddings. Anonymous speaker clusters are not verified real-person identity. | Two-speaker20–30s sample with manual turns/overlap; inspect model conditions, token/telemetry and local-vs-premium route first. |
 | [mlx-whisper](https://github.com/ml-explore/mlx-examples) | **supported_scoped**: SIRTET retained corrected English word timings; the later Shorts used retained tiny.en for lexical screening. This does not qualify general song alignment, pronunciation or every Whisper model. | Same10–15s EN narration and known transcript as Parakeet/WhisperX; errors, timing and real resource use. Singing separately. |
-| [parakeet-mlx](https://github.com/senstella/parakeet-mlx) | **candidate**: Apple Silicon implementation of Parakeet ASR, documented word-level caption outputs; speed/accuracy unmeasured here. | Share the transcription fixture/model budget; record exact language/model, omitted words, timestamps and output SRT. |
+| [parakeet-mlx](https://github.com/senstella/parakeet-mlx) | **tested_scoped**: [4Dec local English fixture](experiments/subtitle-trim-parakeet-2026-12-04.md):18/18words,2.018GiB MLX peak;one262ms onset fails250ms criterion, raw SRT holds need cleanup. | Share the transcription fixture/model budget; record exact language/model, omitted words, timestamps and output SRT. |
 | [claude-video / Watch](https://github.com/bradautomates/claude-video) | **candidate**: Documented Agent Skills/Codex path, sampled frames plus transcript; this is not proof of continuous video/audio understanding. | Existing local10–15s owned MP4; inspect planned paths/dependencies/cloud fallback first. Compare known visual events and transcript, no automatic installs/uploads. |
 | [Prompt Motion](https://prompt-motion.com/) | **reference_only**: Public catalogue, prompts/skills and customizer; creator-owned material. Improved prompt may be Untested while original has a video. | Brief → metadata filters → shortlist → finalist → original bounded prompt adaptation → agreed render/QA. Current trial stops at prompt. |
 
@@ -708,3 +712,7 @@ Three actual case-counted trials;variants/retries not extra entries. Existing239
 ## Reference-guided SVG and3D —3December2026
 
 [Guide/plugin distinction](research/svg-3d-design-guide-2026-12-03.md);two executed manualnativeThreecases:[visor](experiments/zero-reference-visor-svg-2026-12-03.md) and [camera revision](experiments/zero-reference-3d-camera-2026-12-03.md). Exactplugin remains untested. No newfilm or wholeepisode resumption.
+
+## Nereo — bounded reference generation,4December2026
+
+[Executed five-output suite](experiments/nereo-reference-generation-2026-12-04.md):images,short reaction/product motion,credit reconciliation. Product lettering/mouth constraints remain imperfect;manual scope only,no provider/ranking promotion.

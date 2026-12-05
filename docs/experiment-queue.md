@@ -69,7 +69,7 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | REVERSE-STYLE-01 | closed | partial | [Known28s narrated-edit comparison complete](experiments/reverse-style-known-edit-2026-11-26.md):6/6authored boundaries exact,2source-loop seams;camera labels unreliable. OCR/ASR/listening unavailable,not passed;curated style export. | [archive L31](history/experiment-queue-through-2026-11-26.md) |
 | STATE-01 | closed | conducted | Existing state controls plus actual late registration/isolated-process recovery of accepted Radar18v3 passed; not fresh-agent/clean-machine/source rebuild qualification. [New case](experiments/radar18-selected-delivery-recovery-2026-11-26.md). | [archive L416](history/experiment-queue-through-2026-11-26.md) |
 | VIDEO-MD-01 | closed | conducted | [Boundary-only OTIO/relocated library reopen passed](experiments/video-md-otio-reopen-2026-11-26.md);288/288comparison pictures match. Kdenlive QuickSetup blocked GUIimport; audio/effects/layers unqualified. | [archive L23](history/experiment-queue-through-2026-11-26.md) |
-| ASR-PARAKEET-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1325](history/experiment-queue-through-2026-11-26.md) |
+| ASR-PARAKEET-01 | reserve | partial | [4Dec native launch/EnglishSRT trial](experiments/subtitle-trim-parakeet-2026-12-04.md):18/18words,2.018GiBMLX;one262ms onset fails250ms gate and raw long holds need editorial cleanup. Owner review pending;reserve follow-up,not new family. | [archive L1325](history/experiment-queue-through-2026-11-26.md) |
 | AUTOPILOT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L192](history/experiment-queue-through-2026-11-26.md) |
 | AUTOPROD-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L90](history/experiment-queue-through-2026-11-26.md) |
 | Awwwards MCP/index | reserve | partial | Public-page capture used; full MCP/search/index comparison unqualified. | [case](research-review-2026-10-19.md) |
@@ -373,3 +373,24 @@ Two owner-selected bounded cases executed:[actual staged CPU retrieval](experime
 ## Clipstral full-film reuse —4December2026
 
 Owner accepts both E02pilots and authorises the [complete YouTube review](productions/clipstral.md). Actual retrieval and native moving-ranking outputs reused;no re-inference,new trial family or additional trial count. Existing scopes/rankings stay bounded;full-film review separate.
+
+
+## Tool intake —4December2026,proposals only
+
+[Seven-family source review](research/tool-intake-2026-12-04.md) retains drawio-design as an INSIGHT-ILLUSTRATION-01 variation,GigaEdge as an alternative to the existing INWORLD-ISOLATE-01 audio-cleanup question,and FLUX3.1Image as an IMAGE-SCULPT-01 alternative after access/budget admission. AR:S_Track extends conditional RECON-01/R06-MASK-01 on a compatibleWindows environment;PICO is hardware reference. ExistingH3/GeminiLive cards updated without duplicates. Five new research cards,zero new active families or executed trials;counts,rankings and all pauses unchanged.
+
+4December2026 follow-up:REVERSE-VIDEO-02 [single-OpenCV native FrameLens control](experiments/deflicker-framelens-2026-12-04.md) executes;hard edit exact,pulse false cuts0,dissolve missed,old zoom limit unresolved. INSIGHT-ILLUSTRATION-01 [drawio-design](experiments/deflicker-drawio-2026-12-04.md) executes native editable diagram/PNG/SVG/XML/reopen and10sadapter reveal. Owner review pending;two scoped cases,no broad family completion or ranking promotion.
+
+[Flicker/cut full-film reuse](productions/flicker-vs-cut.md):owner accepts both exact FrameLens/drawio pilots;80.27sEnglish film built with realcamera/nightstreet and canonicalending.Full-film review pending,no additional trials or broad family qualification.
+
+[Motion-keeps preparation pilots](productions/motion-keeps-pilots.md):native BlendRelay direct-core edit/rollback keeps169outside-window frames exact;explicit off-target operation is not selection enforcement.Reanimate nonlinear reconstruction121frames exact;endpoint-matchedlinear negativecontrol fails. Two executed extensions,owner review pending;no new family,fullfilm or ranking promotion.
+
+[Motion-keeps full-film reuse](productions/motion-keeps.md):both nativeBlendRelay/Reanimate pilots accepted;121.17sEnglishfilm built with realinserts,originalscore and canonicalending. Full-filmownerreviewpending;no additionaltrial/rankingpromotion.
+
+4December2026: owner selected [FilmCraft native caption ripple extension](experiments/subtitle-trim-filmcraft-2026-12-04.md) and [Parakeet local ASR trial](experiments/subtitle-trim-parakeet-2026-12-04.md). Two executed cases;two12s pilots await owner. Existing family lifecycle counts unchanged;no full film or paused course/PLAUD activation.
+
+[Subtitle-trim full-film reuse](productions/subtitle-trim.md):both nativepilots owneraccepted;204.967sEnglishfilm with realfootage/photo,actualwaveform,quietscore and canonicalending. Full-filmreviewpending;rawParakeettimingfailure unchanged,no additionaltrial.
+
+## Research follow-up — 5 December 2026
+
+[Sixteen-link intake](research/tool-intake-2026-12-05.md) adds six discovery cards and updates OpenMotion, Lumine 2 and FLUX 3.1 without duplicate trials. Proposed lightweight order: Arkivism provenance search under SOURCE-01; Forma geometry/GLB under PREVIS-01 / GLB-NAMED-01; a new pinned OpenMotion panel revision under MOTION-COMPONENT-01. FLUX 3.1 / Klein remain conditional IMAGE-SCULPT-01 alternatives; Qwen4 action analysis waits for RESOURCE-01 before SOURCE-01 / EVAL-01. Pillowfort is an access-gated game branch; GlowNet a controlled-access research reference. Noncommercial routes remain valid candidates under their actual terms. No installation, inference, provider promotion, active-family count change or closed-case reopening. Existing owner pauses and scopes remain.

@@ -1,5 +1,7 @@
 # Grow the lab without growing unsupported claims
 
+[Flicker/cut preparation pilots](productions/deflicker-pilots.md):clean-runtime FrameLens detects the exact hard edit without pulse false cuts,but misses the dissolve;native editable draw.io measured-signal diagram passes label-isolation/XML-reopen checks. Two executed cases;owner review pending,not a full film.
+
 [Electron Tesla valve probes](experiments/evilcharts-electron-valve-2026-12-02.md):native EvilCharts grid fixture vs GiveMotion;[Reanimate](experiments/reanimate-electron-valve-2026-12-02.md) reconstruction detects100mscontrol. Two executed cases,owner review pending;no copied measured data or universal tool qualification.
 
 [Next episode probes](experiments/dimensional-carrier-sheet-2026-12-02.md):8sanimated schematic and6sautomatic full-frame ASCII;[Reall3DViewer](experiments/reall3d-own-splat-negative-2026-12-02.md) gives blank output on own fixture. Three counted cases with explicit limits;[ASCII](experiments/zero-automatic-fullframe-ascii-2026-12-02.md). No full-film resumption.
@@ -268,3 +270,13 @@ Owner accepted the retained Editroom video. [Daydream native montage](experiment
 
 
 Device follow-up:both native editor probes are now owner-accepted. [Full Device film](productions/device-daw.md) completed with a native audio audition,real footage,English voice,original score and canonical ending;full-film review remains pending. One film,no additional trial.
+
+[Flicker/cut full-film reuse](productions/flicker-vs-cut.md):owner accepts both exact FrameLens/drawio pilots;80.27sEnglish film built with realcamera/nightstreet and canonicalending.Full-film review pending,no additional trials or broad family qualification.
+
+[Motion-keeps preparation pilots](productions/motion-keeps-pilots.md):native BlendRelay direct-core edit/rollback keeps169outside-window frames exact;explicit off-target operation is not selection enforcement.Reanimate nonlinear reconstruction121frames exact;endpoint-matchedlinear negativecontrol fails. Two executed extensions,owner review pending;no new family,fullfilm or ranking promotion.
+
+[Motion-keeps full-film reuse](productions/motion-keeps.md):both nativeBlendRelay/Reanimate pilots accepted;121.17sEnglishfilm built with realinserts,originalscore and canonicalending. Full-filmownerreviewpending;no additionaltrial/rankingpromotion.
+
+[Subtitle-trim preparation pilots](productions/subtitle-trim-pilots.md):FilmCraft native24-frame caption ripple/save/reopen/export passes. Parakeet MLX launches on16GiB M4,recovers18/18words at2.018GiB MLX allocation;one262ms onset fails250ms gate and raw long holds require editorial cleanup. Two executed trials,two12s previews;owner review pending,no full film.
+
+[Subtitle-trim full-film reuse](productions/subtitle-trim.md):both nativepilots owneraccepted;204.967sEnglishfilm with realfootage/photo,actualwaveform,quietscore and canonicalending. Full-filmreviewpending;rawParakeettimingfailure unchanged,no additionaltrial.
