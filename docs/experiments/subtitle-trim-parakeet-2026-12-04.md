@@ -1,0 +1,20 @@
+# Parakeet MLX: launch, memory and raw SRT after a cut
+<!-- framewright-accounting: {"kind":"executed_trial","tool_ids":["parakeet-mlx","ffmpeg"],"case_id":"subtitle-parakeet-20261204"} -->
+
+4 December 2026. ASR-PARAKEET-01 selected bounded launch/memory/English-caption trial. **Launch and word recovery pass; the predeclared ±250ms phrase-start gate fails on one phrase.** Owner review pending. No silent transcript/timing correction or full-film authorisation.
+
+[Runtime](https://github.com/senstella/parakeet-mlx)0.8.0, MLX/Metal0.32.5, Python isolated on external storage. [mlx-community/parakeet-tdt-0.6b-v3](https://huggingface.co/mlx-community/parakeet-tdt-0.6b-v3), revision ed2b7e8c15f9aaa0b5772e2efb986255eaef7e15;2,508,288,736-byte weights SHA25605e01c7f396c298cf7d23f61da7b504adeab698f0aaeafd9c82d198625464592. Code Apache2; weights CC-BY4.0, attribution required. Only weights downloaded; own synthetic fixture audio stays local/offline. Initial XET transfer stalled; standard HTTP retry completed with exact checksum, failure receipt retained. No access protection altered.
+
+Apple M4,16GiB unified memory; initial memory_pressure free54%, external Work54GiB free before install. MLX allocation cap6GiB/cache256MiB. Four-second smoke: load58.07s, inference9.83s, MLX peak1.83GiB. Actual19.2s cut fixture: load81.13s, inference4.63s, **MLX allocation peak2,166,797,924bytes=2.018GiB**. Separate macOS ru_maxrss300,843,008bytes; it does not include the same accounting as MLX and is neither added nor substituted. These are single observations, not end-to-end speed or total-machine-memory guarantees. Provider charge0EUR; local compute/operator labour unknown.
+
+Fixture: same owned English voice/picture as [FilmCraft](subtitle-trim-filmcraft-2026-12-04.md), source20s minus middle0.8s. Native transcribe, aligned result, tokens and native CLI to_srt retained. All18 normalised words exactly recovered;36 subword tokens are not36 words. Five raw sentence starts0.56/4.08/8.08/12.64/16.16s. Reference phrase onsets use first source sample above0.02 amplitude, not human forced alignment. Largest start error−262.125ms against±250ms criterion: **fail**, unchanged threshold. Other errors−220/−227/−164/−216ms. Initial checker assert stopped on this real failure; persisted as a failed criterion instead of loosening the gate.
+
+Raw endings hold captions up to2.580s after thresholded speech offset, including long pauses. They are shown unchanged against deliberately stale original SRT in a12s landscape review, source4–16s. Existing Whisper smallCPU reference also recovered18/18words,109.33s including load; different runtime/timing definitions, no speed superiority claim.
+
+Readability: sampled encoded labels/caption panes inspected; one shared fixture voice. Motion: colour-marker/source-clock reference remains common, no generated character test. Drawing stability: not assessed as generative image task. Artifacts: premature phrase onset and overlong holds visible; no hidden cleanup. Controllability: pinned local model, resource cap, raw JSON/SRT and explicit cut; no word-level alignment qualification from sentence starts. Candidate for local English transcription with editorial timing cleanup, **not finished automatic captions**. Other languages/noisy audio/speakers/long clips remain untested; no production provider promotion. Owner creative/listening review pending.
+
+Private subtitle-trim-20261204 retains checksum/preflight/resources/raw results/nativeSRT/failed gate/comparison and standard delivery; one bounded trial including smoke and retry, not separate trials or film. The existing reserve family records execution; no course/PLAUD restart or new queue family.
+
+## Owner acceptance and full-film reuse
+
+Owner4December2026 viewed and accepted both exact12s pilots:«ок,просмотрел — тесты зафиксированы,собирай полный ролик». They are reused in the [204.967s complete English film](../productions/subtitle-trim.md). Full-film creative/listening review remains separate;Parakeet failed timing gate/raw hold limitations are not superseded. No new trial.
