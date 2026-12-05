@@ -335,10 +335,14 @@ class ArsenalSearchTest(unittest.TestCase):
         r=self.search('--task','editing','--input','book-art','--evidence','tested')
         self.assertNotIn('moviepy',[x['id'] for x in r['results']])
         r=self.search('--task','transcription','--evidence','tested')
-        self.assertEqual([x['id'] for x in r['results']], ['mlx-whisper'])
-        self.assertFalse(r['results'][0]['eligible_for_feature_planning'])
+        self.assertEqual([x['id'] for x in r['results']], ['mlx-whisper', 'parakeet-mlx'])
+        self.assertTrue(all(not row['eligible_for_feature_planning'] for row in r['results']))
         self.assertIn('No general ASR/lyric alignment qualification', ' '.join(r['results'][0]['limits']))
-        for candidate in ['parakeet-mlx', 'whisperx', 'whisper']:
+        parakeet=next(row for row in r['results'] if row['id']=='parakeet-mlx')
+        app=next(a for a in parakeet['applications'] if a['id']=='parakeet-mlx--subtitle-trim-20261204')
+        self.assertIn('timing gate fails',app['quality']['artifacts']['note'])
+        self.assertEqual(parakeet['coverage'],[])
+        for candidate in ['whisperx', 'whisper']:
             self.assertEqual(self.search('--task', 'transcription', '--tool', candidate,
                                          '--evidence', 'tested')['results'], [])
         self.assertEqual(self.search('--task', 'transcription', '--language', 'uk',
