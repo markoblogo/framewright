@@ -351,6 +351,19 @@ class ArsenalSearchTest(unittest.TestCase):
         self.assertEqual({x['id'] for x in candidates['results']},{'mlx-whisper','parakeet-mlx','whisperx','whisper'})
         self.assertTrue(all(not x['eligible_for_feature_planning'] for x in candidates['results']))
 
+    def test_retained_trial_input_filters_find_scoped_applications_without_provider_promotion(self):
+        cases=[('nereo','video','image','nereo--reference-generation-20261204'),
+               ('parakeet-mlx','transcription','audio','parakeet-mlx--subtitle-trim-20261204'),
+               ('blendrelay-mcp','3d','3d','blendrelay-mcp--motion-keeps-20261204'),
+               ('reanimate','video','video','reanimate--motion-keeps-20261204')]
+        for tool,task,input_kind,application in cases:
+            with self.subTest(tool=tool):
+                rows=self.search('--task',task,'--tool',tool,'--input',input_kind,
+                                 '--evidence','tested')['results']
+                self.assertEqual([row['id'] for row in rows],[tool])
+                self.assertIn(application,[a['id'] for a in rows[0]['applications']])
+                self.assertFalse(rows[0]['eligible_for_feature_planning'])
+
     def test_cross_format_evidence_is_not_promoted_and_unknown_style_has_no_match(self):
         r=self.search('--task','diagram','--input','book-art','--feature','workflow-diagram',
                       '--width','1080','--height','1920','--evidence','tested','--combinations')

@@ -9799,7 +9799,7 @@
           "resources": {
             "hardware": "ExistingAppleSiliconMac/externalWork",
             "formats": "20.8s720x1280/30fpsH264AAC;separateSRT",
-            "timing": "Measured100.5sbody;active labour unknown",
+            "timing": "20.8s portrait master;active labour and render time unmeasured",
             "cost": "No paid provider call;compute/labour unpriced"
           },
           "limitations": [
@@ -10795,8 +10795,8 @@
           },
           "resources": {
             "hardware": "ExistingAppleSiliconMac/externalWork",
-            "formats": "20.8s720x1280/30fpsH264AAC;separateSRT",
-            "timing": "Measured100.5sbody;active labour unknown",
+            "formats": "720x1280 H264/AAC30fps;294 picture frames;one shared Shorts/TikTok master;no invented dialogue transcript",
+            "timing": "Picture9.8s;container9.821s preserves original AAC tail;no retiming;active labour/render time unmeasured",
             "cost": "No paid provider call;compute/labour unpriced"
           },
           "limitations": [
@@ -13660,6 +13660,9 @@
             "middle cut"
           ]
         }
+      ],
+      "inputs": [
+        "audio"
       ]
     },
     "claude-video": {
@@ -24314,6 +24317,9 @@
           ],
           "granularity": "specific_bounded_trial"
         }
+      ],
+      "inputs": [
+        "3d"
       ]
     },
     "trellis-2": {
@@ -24752,7 +24758,8 @@
         "graphics"
       ],
       "inputs": [
-        "composition"
+        "composition",
+        "video"
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "bd4a2bfb04127a3473f9b3c8046f53bcf767bce9b094c81ce05b0cb11a88fc0e",
@@ -26298,6 +26305,10 @@
             "image to video"
           ]
         }
+      ],
+      "inputs": [
+        "text",
+        "image"
       ]
     },
     "forma-rust": {
