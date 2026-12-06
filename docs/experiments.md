@@ -1,5 +1,17 @@
 # Grow the lab without growing unsupported claims
 
+[Nereo character actions](experiments/nereo-jun-actions-2026-12-06.md): one new bounded two-scene suite with unused reference material; cinematic finger/gaze and manga mechanical-hand motion. Partial prompt adherence; owner review pending. No new queue family,full film or provider qualification.
+
+[Source-context full film](productions/source-context-review.md): two accepted pilots reused in a complete English YouTube film with real footage, original score and canonical ending. Owner-reported publication is recorded in the linked case; separate creative/listening appraisal is unrecorded. No additional trials or ranking promotion.
+
+[Source-context cut](experiments/source-context-phrase-edge-2026-12-05.md) and [Gemini visible qualifier](experiments/gemini-visible-context-2026-12-05.md):two executed cases/two15s preparation pilots;nativeframe/PCMpreservation and a clean visualcontrol. Both pilots were accepted for reuse; later film/publication is recorded in the case. No new ranks or audio-review qualification.
+
+[Partial-render full film](productions/partial-render-review.md):two accepted native pilots reused in150.9sEnglishYouTube film,with realfootage/nativeUI,originalscore andcanonicalending. Owner-reported publication is recorded in the linked case; separate creative/listening appraisal is unrecorded. No additional trials or rank changes.
+
+[Native range / cue timing pilots](experiments/hyperframes-native-range-2026-12-05.md):HyperFrames native90frame range versus full export;[OpenMotion](experiments/openmotion-overlay-timing-2026-12-05.md) twelve-frame edit with protected video/audio. Two executed cases;owner review pending,no fullfilm.
+
+[Horizon/crop preparation](productions/horizon-crop-pilots.md):three executed cases—Arkivism archive search,FrameLens controlled motion labels and native Blender roll/crop illustration. Two silent8s pilots;owner review pending,no completed film.
+
 [Flicker/cut preparation pilots](productions/deflicker-pilots.md):clean-runtime FrameLens detects the exact hard edit without pulse false cuts,but misses the dissolve;native editable draw.io measured-signal diagram passes label-isolation/XML-reopen checks. Two executed cases;owner review pending,not a full film.
 
 [Electron Tesla valve probes](experiments/evilcharts-electron-valve-2026-12-02.md):native EvilCharts grid fixture vs GiveMotion;[Reanimate](experiments/reanimate-electron-valve-2026-12-02.md) reconstruction detects100mscontrol. Two executed cases,owner review pending;no copied measured data or universal tool qualification.
@@ -280,3 +292,17 @@ Device follow-up:both native editor probes are now owner-accepted. [Full Device 
 [Subtitle-trim preparation pilots](productions/subtitle-trim-pilots.md):FilmCraft native24-frame caption ripple/save/reopen/export passes. Parakeet MLX launches on16GiB M4,recovers18/18words at2.018GiB MLX allocation;one262ms onset fails250ms gate and raw long holds require editorial cleanup. Two executed trials,two12s previews;owner review pending,no full film.
 
 [Subtitle-trim full-film reuse](productions/subtitle-trim.md):both nativepilots owneraccepted;204.967sEnglishfilm with realfootage/photo,actualwaveform,quietscore and canonicalending. Full-filmreviewpending;rawParakeettimingfailure unchanged,no additionaltrial.
+
+## 5 December: small source-scoped visual trials
+
+- [Forma miniature,strict GLB and one-parameter edit](experiments/forma-miniature-prop-2026-12-05.md).
+- [Papermorph photographic paper card and bounded colour edit](experiments/papermorph-photo-card-2026-12-05.md).
+
+Two executed cases;private fixtures stay local,owner creative review pending.
+[Horizon/crop full-film reuse](productions/horizon-crop.md):two accepted8s pilots reused in122.533sEnglishYouTube film,with three previously countedtests,real sourcefootage,quietscore andcanonicalending. Full-film review pending;no additionaltrials,newfamilies orproviderpromotion.
+
+[Brik ZERO media suite](experiments/brik-zero-media-2026-12-05.md): reusable image/video filter and preset worked; Relight continuity, enhancement format and Speed download limitations are retained. One executed case; owner review pending.
+
+## Radar04 parity probes —5December2026
+
+[Domain Modeling](experiments/deft-parity-domain-model-2026-12-05.md) and[EVAL-01](experiments/eval-parity-production-2026-12-05.md):two executed bounded cases,two17/22s review pilots. Owner accepted both scoped probes with a lower-label correction;reused in [the full film](productions/parity-capture.md). No new evaluation framework.

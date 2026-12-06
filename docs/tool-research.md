@@ -1,5 +1,13 @@
 # Tool review and test inventory
 
+[Source-context full film](productions/source-context-review.md): two accepted pilots reused in a complete English YouTube film with real footage, original score and canonical ending. Owner-reported publication is recorded in the linked case; separate creative/listening appraisal is unrecorded. No additional trials or ranking promotion.
+
+[Source-context cut](experiments/source-context-phrase-edge-2026-12-05.md) and [Gemini visible qualifier](experiments/gemini-visible-context-2026-12-05.md):two executed cases/two15s preparation pilots;nativeframe/PCMpreservation and a clean visualcontrol. Both pilots were accepted for reuse; later film/publication is recorded in the case. No new ranks or audio-review qualification.
+
+[Partial-render full film](productions/partial-render-review.md):two accepted native pilots reused in150.9sEnglishYouTube film,with realfootage/nativeUI,originalscore andcanonicalending. Owner-reported publication is recorded in the linked case; separate creative/listening appraisal is unrecorded. No additional trials or rank changes.
+
+5December update: [native HyperFrames range](experiments/hyperframes-native-range-2026-12-05.md) and [OpenMotion cue timing](experiments/openmotion-overlay-timing-2026-12-05.md) executed as two bounded cases. Both exact pilots were accepted for reuse; later film/publication is recorded in the case. No extra trial or rank promotion. Current-upstream OpenMotion panel test remains a separate unexecuted question.
+
 [Подборка 5 декабря](research/tool-intake-2026-12-05.md):16 ссылок/8 семейств;6 новых карточек и3 обновления. Геометрия,архивный поиск,монтаж,изображения,HDR,игры иVLM;только исследование,без новых испытаний.
 
 [Подборка4December2026](research/tool-intake-2026-12-04.md):12URLs/7families;5newcanonicalreviewcards,2sourcefollow-ups. Editable diagrams,CPUvoicecleanup,maskedimageediting,VFX andXRhardware reference;no installations,inference or executed trials.
@@ -716,3 +724,10 @@ Three actual case-counted trials;variants/retries not extra entries. Existing239
 ## Nereo — bounded reference generation,4December2026
 
 [Executed five-output suite](experiments/nereo-reference-generation-2026-12-04.md):images,short reaction/product motion,credit reconciliation. Product lettering/mouth constraints remain imperfect;manual scope only,no provider/ranking promotion.
+
+
+## Tool intake supplement — 5 December 2026
+
+[Qwen4 SSD recipe, Mimvox and Claude Wrapped](research/tool-intake-2026-12-05-b.md):two new documentation-only cards and one existing-model follow-up. Quantised storage metadata is not runtime admission; NC voice research remains eligible. Wrapped demo-first review excludes personal collection. No executed trials, films, provider/ranking or family-count change.
+
+[Brik](experiments/brik-zero-media-2026-12-05.md) — conditional creative reserve after ZERO image/video tests. Free export branding, actual file checks and failed operations are retained. No automatic provider promotion.

@@ -100,6 +100,8 @@ Owner correction4December2026 — [Nereo V2](productions/nereo-review.md#v2--own
 
 ## VT-FRAME — keep the subject and action visible in each format
 
+Owner6December2026 — [ZERO CENSUS EpisodeII trailer](productions/zero-census-episode02-trailer.md#owner-correction-6december2026--v2):for this mixed-aspect fiction trailer,the owner rejected small square/portrait clips on blurred or empty fields in either final aspect. Audit the entire edit,not only attached timestamps. Choose subject-safe full-canvas crops,meaningful paired/triptych material or deliberate parallel views;do not stretch faces or fill space with unrelated clips. Keep the local story understandable without revealing its answer. Co-brand marks need matched visible size/axes and a cross centred between them. This is scoped to the trailer;it does not prohibit requested background defocus in real-footage/family films or impose a fixed panel count.
+
 **Rule:** place overlays and reframe each requested output so they do not obscure
 the relevant body, object or action. For ordinary footage reframing, enlarge proportionally and crop to fill; do not infer nonuniform deformation from “stretch” or “fill the screen”. Review the actual vertical result even if it
 is a crop of a landscape master.
@@ -123,6 +125,8 @@ Owner standing instruction28November2026:[Zopia v2 correction](productions/zopia
 
 Owner29November2026,ZeroCensuslocalstudy:review GIF activity in the exact selected time window;file extension and changed pixels do not establish useful action. Rain can work on one illustrated city shot and fail on a quiet still or inside a spacecraft. The ASCII city effect was liked,but its woman remained static,so this film uses2–3seconds. Use event sound to cause readable action (steps → switch → window light),not merely accompany a static picture. See [revision case](experiments/zero-census-local-first-2026-11-29.md#trailer-ii-revision--owner-corrections-and-production-probe).
 
+Owner correction5December2026 — [parity full film](productions/parity-capture.md#owner-correction-lower-labels):pilot acceptance did not excuse lower hash/service/status lines hidden by controls. Remove unnecessary technical strings from the picture;keep required explanatory text above the actual overlay area andinspect encoded frames with native controls visible. In this720pfilm all added text ends above y536;that composition-specific margin isnot a universal platform specification. Secondary credits arealso moved oromitted when theyare obscured.
+
 ## VT-DIEGETIC — interfaces should inhabit the story world
 
 **Scope:** sci-fi narrative maps,signaltraces and similar in-world interfaces. Owner28November2026 accepted ZERO CENSUS but found its diagrams weak/too flat,and preferred the RUN//SIGNAL visor direction. Use meaningful environment/perspective/depth,layered navigation and event-responsive cues;keep requiredlabels above playercontrols and preserve faces/action. Check the moving interface in context,not only an isolatedgraphic. Straight readable editorial tables remain valid;this does not impose3D on everychart. The acceptedtrailer is not reopened.
@@ -134,6 +138,8 @@ Owner29November2026,ZeroCensuslocalstudy:review GIF activity in the exact select
 Owner correction1December2026 — [ZERO CENSUS gap-bridge review](experiments/zero-census-gap-bridges-2026-12-01.md#owner-review--1-december2026):working graphics are not automatically in the series style. Establish one stable ZERO CENSUS language across title/episode cards,documents,status/error/confirmation screens and visor;the tests did not approve their present palette,fonts or generic interface design. Recognition should combine01A live-action reaction structure with01Bsymbolic inserts in place of document cutaways. Physical action03is preferred to visor04;05conditional;06current symbolic before/after failed,reason not recorded. Keep the rejection scoped to that implementation. A final graphic profile still needs concrete samples and selection;do not invent an approved style from this feedback or reopen full production.
 
 ## VT-VOICE — natural performance, scoped voice choices
+
+Owner5December2026 — [source-context V2](productions/source-context-review.md#owner-correction--spoken-comparison-bridge): a deliberate A/B repeat of the same opening words sounded like accidental duplication. The owner requested a short spoken introduction before the corrected version. In comparable narrated comparisons, make the version change audible as well as visible. This does not prohibit deliberate repeated quotations or establish approval of the revised mix.
 
 **Rule:** follow [voice selection](voice-selection.md): natural expressive narration
 where an eligible route is available; stock Supertonic stays reserve-only. Ukrainian
