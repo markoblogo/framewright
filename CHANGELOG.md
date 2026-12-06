@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-## 0.13.0 — candidate, not published
+## 0.13.0 — 2026-12-06 — experimental
 
 - Prioritise the owner's studio: reusable material and methods, correction memory,
   reliable continuation and honest resource observations; external-user transfer

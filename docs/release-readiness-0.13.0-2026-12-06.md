@@ -1,7 +1,8 @@
-# v0.13.0 candidate readiness — 6 December 2026
+# v0.13.0 readiness — 6 December 2026
 
-Preparation is owner-authorised; publication and merge are not authorised by
-this record. Baseline: published v0.12.0. Candidate scope:
+Owner authorised merging PR #107 and publishing 0.13.0 on 6 December 2026.
+The reviewed head and merged source must retain passing checks; verify the tag
+and uploaded assets after publication. Baseline: published v0.12.0. Release scope:
 [reliable studio reuse and correction](release-notes-0.13.0.md).
 
 ## Evidence and gate status
@@ -14,7 +15,7 @@ this record. Baseline: published v0.12.0. Candidate scope:
 | Full offline checks | Local: 677 tests passed, 18 skipped; remaining integrity/matrix/package stages passed after current-source hash refresh. Exact-head full CI remains the publication gate |
 | Extracted archive and v0.12.0 checkpoint compatibility | PASS: standalone package smoke, unchanged v0.12.0-created checkpoint and both real package reopens on the studio Mac |
 | Candidate branch CI | Exact-commit check is required; its GitHub run is the status authority, not this preparation record |
-| Tag, merge and GitHub release | Not performed; require separate authorisation |
+| Tag, merge and GitHub release | Owner-authorised; the [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.13.0), tag target and exact assets determine actual publication |
 
 ## Limits
 

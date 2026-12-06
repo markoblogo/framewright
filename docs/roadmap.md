@@ -1,6 +1,6 @@
 # Framewright roadmap
 
-Updated 6 December 2026. Version **0.12.0**: [selected-delivery recovery scope](release-notes-0.12.0.md). [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.12.0) and exact assets determine public availability. Previous published baseline:[0.11.0](release-notes-0.11.0.md).
+Updated 6 December 2026. Version **0.13.0**: [reliable studio reuse and correction](release-notes-0.13.0.md). [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.13.0) and exact assets determine public availability. Previous published baseline: [v0.12.0](release-notes-0.12.0.md).
 [Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
 [archived operational history](history/next-cycle-through-2026-11-14.md) preserves superseded status text.
 This is the priority and milestone map. A roadmap entry does not start production,
@@ -71,9 +71,11 @@ v0.12.0 remains the latest published experimental prerelease. The current consol
 
 ## Next release goal
 
-Prepared candidate: [v0.13.0 scope](release-notes-0.13.0.md) and
-[readiness checks](release-readiness-0.13.0-2026-12-06.md). Preparation does not
-change the latest published release or authorise merge/tag/publication.
+Owner selected the [v0.13.0 scope](release-notes-0.13.0.md) and authorised its
+merge/publication on 6 December. [Readiness checks](release-readiness-0.13.0-2026-12-06.md)
+and the actual GitHub release remain distinct. The goals below govern this
+increment and guide the next owner-selected production improvement; publication
+does not automatically select a new version, production or release scope.
 
 ### Owner-adopted strategy — 6 December 2026
 

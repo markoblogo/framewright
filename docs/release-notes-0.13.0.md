@@ -1,9 +1,11 @@
-# v0.13.0 candidate — reliable studio reuse and correction
+# v0.13.0 — reliable studio reuse and correction
 
-Experimental prerelease candidate, prepared 6 December 2026. **Not published.**
-Version and artifacts are prepared for owner review; no tag, merge or GitHub
-release follows from preparation. The [readiness record](release-readiness-0.13.0-2026-12-06.md)
-separates local checks, CI, packaging and actual publication.
+Experimental prerelease, 6 December 2026. The owner authorised merging PR #107
+and publishing 0.13.0 after the prepared checks. The
+[GitHub release and exact assets](https://github.com/markoblogo/framewright/releases/tag/v0.13.0)
+are the authority for availability. The
+[readiness record](release-readiness-0.13.0-2026-12-06.md) separates local checks,
+CI, packaging and actual publication.
 
 ## Useful increment
 
@@ -51,12 +53,13 @@ accepted the YouTube/TikTok finals. No new generation was needed for V2.
 The ZIP contains the router skill, scripts, references and MIT licence. Keep a
 backup of local customisations before replacing an installed skill; private
 projects, production media, providers, renderers and models remain separate.
-Check the candidate archive against SHA256SUMS. Existing v0.12.0 checkpoints are
+Check the downloaded archive against SHA256SUMS. Existing v0.12.0 checkpoints are
 not migrated merely by opening them. See the [recovery contract](../skills/video-production-router/references/projects.md#reopen-an-accepted-review-delivery).
 
 Source-specific stabilisation, prompt adherence, acting and transcription remain
 bounded by their tests. Full human labour, full production savings and universal
 quality are unmeasured. No model evaluation, provider generation, automatic
 publication, customer deployment or clean-machine qualification is claimed.
-Optional documentation links pinned to v0.13.0 resolve publicly only after an
-explicitly authorised tag/release publication.
+Optional documentation links are pinned to the v0.13.0 source tag. The release
+archive remains a router skill; the complete source and case documentation
+are available through that tag.

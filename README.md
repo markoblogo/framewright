@@ -16,7 +16,8 @@ Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
 open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
-[Prepared v0.13.0 candidate](docs/release-notes-0.13.0.md) — not yet published.
+[v0.13.0 release scope](docs/release-notes-0.13.0.md) ·
+[GitHub release and downloads](https://github.com/markoblogo/framewright/releases/tag/v0.13.0).
 
 The research unit is a real production: a creative result, the combination of
 tools and techniques behind it, and the revisions that made it work. Findings,

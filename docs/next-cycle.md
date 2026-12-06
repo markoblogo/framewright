@@ -5,13 +5,14 @@ Updated 6 December 2026. [Start / continue / correct](start-here.md) ·
 
 ## Current baseline
 
-**v0.12.0** is the published experimental prerelease:
-[selected-delivery recovery and limits](release-notes-0.12.0.md). Subsequent method updates
-and production records do not create another release. Private daily priorities,
-commitments and account resources are maintained outside this public programme.
-
-The [v0.13.0 candidate](release-notes-0.13.0.md) is in preparation under the
-[new readiness criteria](release-readiness-0.13.0-2026-12-06.md); it is not published.
+**v0.13.0** is the owner-selected experimental release scope:
+[reliable studio reuse and correction](release-notes-0.13.0.md). The
+[GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.13.0)
+and exact assets establish publication. Its predecessor,
+[v0.12.0](release-notes-0.12.0.md), supplies selected-delivery recovery.
+Private daily priorities, commitments and account resources remain outside this
+public programme. The [readiness record](release-readiness-0.13.0-2026-12-06.md)
+keeps checks, owner authority and publication distinct.
 
 ## Owner-adopted direction — 6 December 2026
 
