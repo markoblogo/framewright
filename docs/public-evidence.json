@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -1214,6 +1214,60 @@
       "source": "docs/productions/year-end-productivity-short.md",
       "basis": "completed_film",
       "index_note": "One9.8s720x1280portraitmeme;shared master. Owner suppliedYouTubeShorts https://youtube.com/shorts/3f7oosNlGKY andTikTok https://vt.tiktok.com/ZSsGC5BpA/.Two platformpublications count asonefilm;upload identity/metrics not independently established."
+    },
+    {
+      "id": "horizon-crop-20261205",
+      "source": "docs/productions/horizon-crop.md",
+      "basis": "completed_film",
+      "index_note": "122.533sEnglishYouTube film;two accepted pilots,three prior trials,real source clips,English narration,originalscore/canonicalending. Full-film owner review pending;one film,no extra trials. Owner-reported YouTube publication: https://youtu.be/MdKhuVPx4t4 ;officialoEmbedtitle/channelmatch,visibility/uploadbytes unverified;creative/listening acceptance separate."
+    },
+    {
+      "id": "partial-render-review-20261205",
+      "source": "docs/productions/partial-render-review.md",
+      "basis": "completed_film",
+      "index_note": "150.9sEnglishYouTube film;two accepted native pilots,real footage/UI,originalscore/canonicalending. Full-film owner review pending;no new trial counts. Owner-reported YouTube publication: https://youtu.be/nkQaoGb1EAo ;officialoEmbedtitle/channelmatch,visibility/uploadbytes unverified;creative/listening acceptance separate."
+    },
+    {
+      "id": "source-context-review-20261205",
+      "source": "docs/productions/source-context-review.md",
+      "basis": "completed_film",
+      "index_note": "151.9s English YouTube V2;spoken comparison bridge,two accepted pilots,real footage,original score and canonical ending. Owner review pending;no new trials. Owner-reported YouTube publication: https://youtu.be/r8hXlXDwvNE ;officialoEmbedtitle/channelmatch,visibility/uploadbytes unverified;creative/listening acceptance separate."
+    },
+    {
+      "id": "ram-altman-review-20261205",
+      "source": "docs/productions/ram-altman-review.md",
+      "basis": "completed_film",
+      "index_note": "98.233sEnglishYouTube and29.233sTikTok own-gameplay first look;8GBJumbleBox result,tutorialloss,originalscore andcanonicalendings. Owner creative/listening review pending;no newtrial or upload. Owner-reported YouTube https://youtu.be/69JM1mmBjXI and TikTok https://vt.tiktok.com/ZSsWDyQtn/ ;YouTube officialtitle/channel match,TikTokredirectresolved;playback/uploadbytes unverified."
+    },
+    {
+      "id": "playmyps5-concept-review-20261205",
+      "source": "docs/productions/playmyps5-concept-review.md",
+      "basis": "completed_film",
+      "index_note": "86.766sEnglishYouTube and29.800sTikTok conceptreview;labelled authorarchive,original3D/currentpausedinterface,score andcanonicalendings. No ownplaytest;ownerreviewpending;no newtrial/upload. Owner-reported YouTube https://youtu.be/gdnkQmjy5Kg and TikTok https://vt.tiktok.com/ZSsWH8GXa/ ;YouTube officialtitle/channel match,TikTokredirectresolved;playback/uploadbytes unverified."
+    },
+    {
+      "id": "brik-review-20261205",
+      "source": "docs/productions/brik-review.md",
+      "basis": "completed_film",
+      "index_note": "135.500s English YouTube review with actual Brik UI,ZERO suite results,original score andcanonicalFWending;ownerreviewpending. Oneexistingtrial;noTikTok/upload. Owner-reported YouTube https://youtu.be/TQttD_92l2w; official title/channel match. Playback and uploaded-byte identity unverified."
+    },
+    {
+      "id": "borderlands-science-20261205",
+      "source": "docs/productions/borderlands-science.md",
+      "basis": "completed_film",
+      "index_note": "191.833s English YouTube research explainer:official puzzle excerpts,authored3Dalignment,dated milestones andscientific limits. Ownerreviewpending;no newtrial/TikTok/upload. Owner-reported YouTube https://youtu.be/ArfmxCNCaRU; official title/channel match. Playback and uploaded-byte identity unverified."
+    },
+    {
+      "id": "parity-capture-20261205",
+      "source": "docs/productions/parity-capture.md",
+      "basis": "registered_finished_export",
+      "index_note": "One124.466s EnglishYouTube film. Owner-reported publication6December2026: https://youtu.be/n5zeTdTZA-s . YouTube oEmbed confirms title/ABVchannel;playback,visibility,uploadedbytes andseparate creative/listening appraisal unverified. Two existing accepted bounded pilots;noadditionaltrial."
+    },
+    {
+      "id": "zero-episode02-trailer-20261206",
+      "source": "docs/productions/zero-census-episode02-trailer.md",
+      "basis": "registered_finished_export",
+      "index_note": "One88sYouTube/58sTikToktrailer,V2composition/brandrevision. Owner-reported publications6December2026: https://youtu.be/7yDxmI2SdJM and https://vt.tiktok.com/ZSs7NsN7t/. Corrected portrait cover explicitly accepted. Independent visibility,uploaded bytes,metrics and separate listening appraisal not verified. One film,no new trial."
     }
   ],
   "trials": [
@@ -2262,6 +2316,84 @@
       "source": "docs/experiments/nereo-reference-generation-2026-12-04.md",
       "basis": "registered_executed_trial",
       "index_note": "One bounded manual suite,five outputs;T2I/I2I/I2V with credit reconciliation,native downloads and decode. Visual/product/mouth drift limits retained;owner acceptance pending."
+    },
+    {
+      "id": "forma-miniature-prop-20261205",
+      "source": "docs/experiments/forma-miniature-prop-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded native-component case;baseline,revisions,retries and8s capture count once. Private reference/media not distributed;owner review pending."
+    },
+    {
+      "id": "papermorph-photo-card-20261205",
+      "source": "docs/experiments/papermorph-photo-card-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded native-component case;baseline,revisions,retries and8s capture count once. Private reference/media not distributed;owner review pending."
+    },
+    {
+      "id": "arkivism-source-search-20261205",
+      "source": "docs/experiments/arkivism-source-search-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded case including controls/retries/downloads;owner review pending,no completed film."
+    },
+    {
+      "id": "horizon-framelens-20261205",
+      "source": "docs/experiments/horizon-framelens-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded case including controls/retries/downloads;owner review pending,no completed film."
+    },
+    {
+      "id": "horizon-blender-roll-20261205",
+      "source": "docs/experiments/horizon-blender-roll-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded case including controls/retries/downloads;owner review pending,no completed film."
+    },
+    {
+      "id": "hyperframes-native-range-20261205",
+      "source": "docs/experiments/hyperframes-native-range-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded case including repair/retries;owner review pending,no fullfilm."
+    },
+    {
+      "id": "openmotion-overlay-timing-20261205",
+      "source": "docs/experiments/openmotion-overlay-timing-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded case including repair/retries;owner review pending,no fullfilm."
+    },
+    {
+      "id": "source-context-edge-20261205",
+      "source": "docs/experiments/source-context-phrase-edge-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded context case including controls/retries;two15s pilots awaitowner;no completedfilm."
+    },
+    {
+      "id": "gemini-context-visual-20261205",
+      "source": "docs/experiments/gemini-visible-context-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded context case including controls/retries;two15s pilots awaitowner;no completedfilm."
+    },
+    {
+      "id": "brik-zero-media-20261205",
+      "source": "docs/experiments/brik-zero-media-2026-12-05.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One boundedZEROimage/video/custom-tool suite;workingPNG/MP4andpreset,Relightcontinuity/enhanceformat/Speeddownloadlimits;ownerreviewpending."
+    },
+    {
+      "id": "parity-domain-model-20261205",
+      "source": "docs/experiments/deft-parity-domain-model-2026-12-05.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "Manual Domain Modeling on original synthetic calculator;five cases and17.133s pilot;owner accepted bounded pilot reuse;lower labels corrected in fullfilm."
+    },
+    {
+      "id": "parity-production-eval-20261205",
+      "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "Actual output comparison/voice-preserving pilot export pluslabelled controls;22s review;no Promptfoo/model run;owner accepted bounded pilot reuse;lower labels corrected in fullfilm."
+    },
+    {
+      "id": "nereo-jun-actions-20261206",
+      "source": "docs/experiments/nereo-jun-actions-2026-12-06.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One two-scene/four-job manual suite;strict native decodes and sampled visual review. Partial prompt adherence;owner pending,no fullfilm or provider qualification."
     }
   ]
 }
