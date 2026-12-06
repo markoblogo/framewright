@@ -1,5 +1,9 @@
 # Tool review and test inventory
 
+[Game-Anything / AGX](experiments/game-anything-zero-2026-12-06.md):original ZERO memory checkpoint,native launch/input/reset andAPI video capture. Trusted automatic recording remains partial;owner visual/play review pending. One bounded case,including retries;no provider promotion.
+
+[Подборка 6 декабря](research/tool-intake-2026-12-06.md): 31 уникальный URL, 26 репозиториев и два метода; 21 новая исследовательская карточка и пять существующих субъектов. SFX, бумажные миниатюры, Rust-video, монтаж, game skills и MCP; только чтение источников, без новых испытаний и production-допуска.
+
 [Source-context full film](productions/source-context-review.md): two accepted pilots reused in a complete English YouTube film with real footage, original score and canonical ending. Owner-reported publication is recorded in the linked case; separate creative/listening appraisal is unrecorded. No additional trials or ranking promotion.
 
 [Source-context cut](experiments/source-context-phrase-edge-2026-12-05.md) and [Gemini visible qualifier](experiments/gemini-visible-context-2026-12-05.md):two executed cases/two15s preparation pilots;nativeframe/PCMpreservation and a clean visualcontrol. Both pilots were accepted for reuse; later film/publication is recorded in the case. No new ranks or audio-review qualification.
@@ -731,3 +735,7 @@ Three actual case-counted trials;variants/retries not extra entries. Existing239
 [Qwen4 SSD recipe, Mimvox and Claude Wrapped](research/tool-intake-2026-12-05-b.md):two new documentation-only cards and one existing-model follow-up. Quantised storage metadata is not runtime admission; NC voice research remains eligible. Wrapped demo-first review excludes personal collection. No executed trials, films, provider/ranking or family-count change.
 
 [Brik](experiments/brik-zero-media-2026-12-05.md) — conditional creative reserve after ZERO image/video tests. Free export branding, actual file checks and failed operations are retained. No automatic provider promotion.
+
+## FreeDJ browser follow-up — 6 December 2026
+
+[Executed owned-music trial](experiments/freedj-browser-music-2026-12-06.md): native cue/tempo/loop/SLIP/reverse and CDJ/XDJ screens observed. Separate recorder and external mix; hardware/stems untested. Existing tool identity, no rank promotion.

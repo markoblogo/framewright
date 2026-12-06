@@ -292,6 +292,19 @@ in whole-project status without cancelling the selected delivery.
 See [recovery evidence](../../../docs/experiments/selected-final-recovery.md) and
 [the fresh-agent Good Dog check](../../../docs/experiments/session-recovery-2026-11-01.md).
 
+## Owner publication as acceptance
+
+Owner rule, 6 December 2026: the owner's publication of an identified delivered
+version also accepts that result for the studio. Record creative and listening
+acceptance on that exact retained version as `owner_report`, linking the owner's
+publication/confirmation. No second acceptance question is needed. This is not
+independent QA, proof of remote byte identity, audience success, commercial rights
+or provider qualification. An ambiguous version, a third party's repost or a
+later modification does not inherit that acceptance. Historical rejection remains
+attached to the earlier version. Apply the normal technical, selection and
+review-supersession checks before binding a delivery; publication does not bypass
+file/receipt integrity or permit automatic execution/publication.
+
 ## Reopen an accepted review delivery
 
 After building and checking the [standard delivery page](preview.md), attach its

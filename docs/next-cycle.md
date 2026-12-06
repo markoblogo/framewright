@@ -1,14 +1,31 @@
 # Production and research direction
 
-Updated 30 November 2026. [Start / continue / correct](start-here.md) ·
+Updated 6 December 2026. [Start / continue / correct](start-here.md) ·
 [Public scope](public-scope.md) · [Roadmap](roadmap.md).
 
 ## Current baseline
 
-**v0.12.0** is the published experimental prerelease:
-[selected-delivery recovery and limits](release-notes-0.12.0.md). Subsequent method updates
-and production records do not create another release. Private daily priorities,
-commitments and account resources are maintained outside this public programme.
+**v0.13.0** is the owner-selected experimental release scope:
+[reliable studio reuse and correction](release-notes-0.13.0.md). The
+[GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.13.0)
+and exact assets establish publication. Its predecessor,
+[v0.12.0](release-notes-0.12.0.md), supplies selected-delivery recovery.
+Private daily priorities, commitments and account resources remain outside this
+public programme. The [readiness record](release-readiness-0.13.0-2026-12-06.md)
+keeps checks, owner authority and publication distinct.
+
+## Owner-adopted direction — 6 December 2026
+
+Prioritise the owner's production studio: creative quality, reuse of available
+material and proven methods, fewer repeated corrections, reliable continuation
+and visible resource use. Keep the repository open under MIT. Another computer,
+external users and independent-operator handoff are not active goals or release
+conditions. Demand-led deployment can be selected separately when needed.
+
+The [next release goal](roadmap.md#next-release-goal) replaces earlier tentative
+version/transfer mappings. It requires a useful production improvement verified
+on a real case, not completion of every production or the experiment queue.
+This strategy selects no new film, paid test or software publication.
 
 ## Selected production learning
 

@@ -109,14 +109,14 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | I2V-FREE-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1195](history/experiment-queue-through-2026-11-26.md) |
 | IMAGE-SCULPT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L156](history/experiment-queue-through-2026-11-26.md) |
 | INSIGHT-ILLUSTRATION-01 | reserve | partial | Fly reflex8sabstract/insect arms executed2Dec;technical export/reset/cue windows pass. Owner comprehension and wider explanatory use remain. | [fly illustration](experiments/fly-reflex-illustration-2026-12-02.md) |
-| INWORLD-ISOLATE-01 | reserve | partial | Controlled offline comparison accepted; real owned noise follow-up remains before a default-production claim. | [archive L53](history/experiment-queue-through-2026-11-26.md) |
+| INWORLD-ISOLATE-01 | reserve | partial | Controlled comparison accepted earlier; quiet owned location follow-up executed. Same-model ASR differs; checked field reference/listening and accuracy benefit remain unresolved. No default adoption. | [field follow-up](experiments/inworld-location-asr-2026-12-06.md); [archive L53](history/experiment-queue-through-2026-11-26.md) |
 | Independent environment reproduction | reserve | partial | CrossOSmacOSarm64→Linuxx86_64 on SAMEphysicalMac executed:same scene/camera,8srender and minimalrelocatedpackage pass. Different physicalmachine/operator still untested;this is not that broader qualification. | [trial](experiments/marble-package-linux-2026-12-02.md) |
 | IngeTrazo filming set | reserve | not_recorded | One room/edit/reopen/GLB/camera trial after local bridge and asset preflight; app logs do not establish execution. | [case](research/ingetrazo.md) |
 | KINO-EDIT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L184](history/experiment-queue-through-2026-11-26.md) |
 | LEMO-ANIMI-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L31](history/experiment-queue-through-2026-11-26.md) |
 | LINE-BOIL-01 | closed | rejected | Owner prefers A and rejects B:rigid lighthouse vibrates unnaturally. Technical registration/decode passed,but creative use failed;not adopted. General illustration use rejected for this implementation;physical-vibration examples untested,not queued. | [trial](experiments/line-boil-lighthouse-2026-11-27.md) |
 | LOCAL-VIDEO-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1195](history/experiment-queue-through-2026-11-26.md) |
-| MACWHISPER-SRT-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L104](history/experiment-queue-through-2026-11-26.md) |
+| MACWHISPER-SRT-01 | reserve | partial | Installed Small WhisperKit and actual SRT export tested; 6/6 synthetic English meaning anchors retained. Owner listening/timing review remains. | [trial](experiments/macwhisper-srt-2026-12-06.md) |
 | MAGO-AUTHOR-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L196](history/experiment-queue-through-2026-11-26.md) |
 | MANGA-PANEL-01 | reserve | partial | EpisodeI8sA/B executed;operator rejected pasted-window/flat-cupB. HybridC uses additional generated source phases,not a matched-input superiority result. Owner review pending. | [executed suite](experiments/zero-census-episode-01-storytelling-2026-11-30.md);[archive L1259](history/experiment-queue-through-2026-11-26.md) |
 | MEGASCANS-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L190](history/experiment-queue-through-2026-11-26.md) |
@@ -416,3 +416,25 @@ Owner accepts both E02pilots and authorises the [complete YouTube review](produc
 
 SOURCE-01 [Arkivism search](experiments/arkivism-source-search-2026-12-05.md),REVERSE-VIDEO-02 [FrameLens roll/zoom](experiments/horizon-framelens-2026-12-05.md) and PARAM-SHOT-01 [native Blender roll/crop](experiments/horizon-blender-roll-2026-12-05.md) executed as three bounded cases. [Two8s pilots](productions/horizon-crop-pilots.md) await owner review. Source/gyro-container admission is separate from sensor synchronization or native Gyroflow execution. Existing lifecycle rows,earlier misses and numerical rankings unchanged;no new family,film,paid call or provider promotion.
 [Horizon/crop full-film reuse](productions/horizon-crop.md):two accepted8s pilots reused in122.533sEnglishYouTube film,with three previously countedtests,real sourcefootage,quietscore andcanonicalending. Full-film review pending;no additionaltrials,newfamilies orproviderpromotion.
+
+## 6 December — cardboard skyline moving-shadow pilots
+
+Two bounded extensions executed: [Blender lamp-distance control](experiments/blender-cardboard-shadow-2026-12-06.md) under PARAM-SHOT-01 and [continuous native ThreeRT capture](experiments/threert-cardboard-shadow-2026-12-06.md) under THREERT-01. [Two8s pilots](productions/cardboard-shadow-pilots.md);ThreeRT accepted by owner,Blender pending. Real physical tracking remains open;native temporal noise remains partial. Two cases including retries,no new lifecycle rows or active allocations;rankings unchanged. No full film or publication.
+
+## Transcript pilots —6December2026
+
+[MACWHISPER-SRT-01](experiments/macwhisper-srt-2026-12-06.md):actual installed Small WhisperKit/export executed;6/6semantic anchors on synthetic English,owner timing/listening review pending. [INWORLD-ISOLATE-01](experiments/inworld-location-asr-2026-12-06.md):new quiet real-location follow-up executed;matched ASR wording differs,accuracy benefit not established without a checked reference. Both short pilots ready for owner review;reserve/default/rankings unchanged.
+
+6December2026 record-diff follow-up:DEFT-DOMAIN-MODEL-01 [stable-ID/interpretation case](experiments/record-domain-model-2026-12-06.md) passes seven fixed expectations andactual CSV/SQLite comparison. INSIGHT-ILLUSTRATION-01 [drawio-design correspondence case](experiments/record-drawio-correspondence-2026-12-06.md) exports two editable native graphs,retains duplicate-ID ambiguity and adds a14sseparate adapter replay. Two new bounded cases;owner review pending,existing production graphics rankings unchanged.
+
+6 December 2026: [deduplicated intake](research/tool-intake-2026-12-06.md) records 21 new source-review cards and five existing subjects. Optional SFX, paper-city and renderer-readiness probes are proposed against existing families; none selected or executed. No new lifecycle rows, active allocations, ranking changes or repeat of the closed Inkworks case.
+
+6December2026 owner-selected [Game-Anything / AGX checkpoint](experiments/game-anything-zero-2026-12-06.md):PREVIS-01 / PARAM-SHOT-01 andEVAL-01 practice applied to one new original localgame-to-video case. Nativevalidation/APIcapture executed;trustedrecording partial;owner pending. Existing OpenGame andblockedgamebranches remain unchanged.
+
+## Owner-selected DJ follow-up — 6 December 2026
+
+[FreeDJ browser music workflow](experiments/freedj-browser-music-2026-12-06.md) executed as one bounded case. Loop edit retained for owner listening; external tempo-change mix separate. Existing MUSIC-CUE-01 remains closed; no new active queue family.
+
+## Folies Douces production follow-ups — 6 December 2026
+
+[REVERSE-VIDEO-02 real handheld extracts](experiments/folies-douces-framelens-2026-12-06.md):FrameLens uncertain in both;manual selection retained. [French VOICE-EXPORT-01 application](experiments/folies-douces-french-voice-2026-12-06.md):local export plus SmallASR diagnostic,proper-name mismatch/listening limit retained. Two bounded cases,no new active family or ranking change.

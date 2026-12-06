@@ -2,6 +2,25 @@
 
 ## Unreleased
 
+## 0.13.0 — 2026-12-06 — experimental
+
+- Prioritise the owner's studio: reusable material and methods, correction memory,
+  reliable continuation and honest resource observations; external-user transfer
+  and another computer are not release gates.
+- Apply owner publication as revision-bound acceptance, preserving old rejections
+  and keeping technical QA, remote identity and audience claims separate.
+- Reconcile selected delivery examples on real gallery and ZERO trailer projects;
+  retain worked framing, source-specific stabilisation and selective-generation cases.
+- Refresh the search example against the current scoped catalogue; retain the
+  published v0.12.0 project format and verify extraction/compatibility separately.
+
+## 0.12.0 — 2026-11-26 — experimental
+
+- Bind accepted masters to their existing review package and recover exact files,
+  restart actions and remaining waits through the project brief.
+- Reject changed/rejected package bindings and preserve earlier project formats.
+  See [published scope](docs/release-notes-0.12.0.md).
+
 ## 0.11.0 — 2026-11-22 — experimental
 
 - Rank tools by production task, with tested applications, fallbacks, and a separate queue for untested candidates. Surface access and cost conditions before suggesting a test.

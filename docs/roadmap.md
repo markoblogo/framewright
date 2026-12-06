@@ -1,6 +1,6 @@
 # Framewright roadmap
 
-Updated 30 November 2026. Version **0.12.0**: [selected-delivery recovery scope](release-notes-0.12.0.md). [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.12.0) and exact assets determine public availability. Previous published baseline:[0.11.0](release-notes-0.11.0.md).
+Updated 6 December 2026. Version **0.13.0**: [reliable studio reuse and correction](release-notes-0.13.0.md). [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.13.0) and exact assets determine public availability. Previous published baseline: [v0.12.0](release-notes-0.12.0.md).
 [Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
 [archived operational history](history/next-cycle-through-2026-11-14.md) preserves superseded status text.
 This is the priority and milestone map. A roadmap entry does not start production,
@@ -20,7 +20,7 @@ claim. Previously published versions are not made private by changing navigation
 
 [AI editor/agent screen](research/ai-video-editors-market-2026-11-27.md),M3/M4,R05/R09:retain24 labels as dated reference;queue only two conditional reserve probes(Editroom,Daydream). Proposed differentiation strengthens the existing research-driven studio positioning;it does not adopt a rebrand or build another NLE. No production priority,account,installation or spending change.
 
-## Current production order
+## Historical production order — 26 November 2026
 
 26 November2026: owner selected a multi-step strengthening plan after closing the
 20-topic Radar slate. Follow [the five-move plan](studio-strengthening-plan-2026-11-26.md):
@@ -67,9 +67,79 @@ and delivery. Apply them when the next suitable production is selected.
 
 ## Closeout —30 November2026
 
-v0.12.0 remains the latest published experimental prerelease. The current consolidation adds source-linked production,course/podcast delivery,small accepted probes,artwork/publication methods and updated statuses;it does not establish a new selected software-release scope. The v0.13.0 row below remains a working hypothesis:matched repeat-use evidence with active review time/revision measurements is not recorded as complete. Independent operator/clean-machine proof remains unqualified and is required only for a release claiming it. Udemy marketplace approval is a separate publication gate,not a universal software-release prerequisite. No version bump,tag or new release follows from this closeout.
+v0.12.0 remains the latest published experimental prerelease. The current consolidation adds source-linked production,course/podcast delivery,small accepted probes,artwork/publication methods and updated statuses;it does not establish a new selected software-release scope. At that dated closeout, the v0.13.0 row below was a working hypothesis, now superseded by the 6 December goal:matched repeat-use evidence with active review time/revision measurements is not recorded as complete. Independent operator/clean-machine proof remains unqualified and is required only for a release claiming it. Udemy marketplace approval is a separate publication gate,not a universal software-release prerequisite. No version bump,tag or new release follows from this closeout.
 
 ## Next release goal
+
+Owner selected the [v0.13.0 scope](release-notes-0.13.0.md) and authorised its
+merge/publication on 6 December. [Readiness checks](release-readiness-0.13.0-2026-12-06.md)
+and the actual GitHub release remain distinct. The goals below govern this
+increment and guide the next owner-selected production improvement; publication
+does not automatically select a new version, production or release scope.
+
+### Owner-adopted strategy — 6 December 2026
+
+Framewright develops first as the owner's working production studio. Keep the
+repository public and MIT-licensed. Prioritise useful improvements to real work;
+there is no active goal to distribute the project to external users. Another
+computer, an independent operator, a universal installer or a first customer is
+not a release prerequisite. Earlier M6/REL-D mappings below are historical,
+demand-led options, not a parallel obligation or a new release target. A future
+need on another stack or a selected client engagement gets its own scoped test.
+
+### Selected scope — reliable reuse and correction in the studio
+
+The next release should make the next real production easier to complete and
+correct while retaining the owner's creative judgement. Its priorities are:
+
+1. **Reuse material and methods.** Find suitable retained footage, references,
+   voices, music and accepted recipes through the existing catalogue. Explain
+   actual gaps before generating; record what was reused and what was created.
+2. **Carry corrections forward.** Apply relevant owner feedback before the full
+   export: framing, readable and safely placed text, varied moving imagery,
+   character continuity, sound or source-specific stabilisation as applicable.
+   Qualify each method only for the case where it was actually reviewed.
+3. **Continue and correct reliably.** Recover the selected version, inputs,
+   decisions, remaining waits and review package after a session break on the
+   supported studio setup. Make a bounded correction without losing accepted work.
+4. **Account for effort and resources.** In existing records, separate observed
+   credits, processing/wait time, active human work and revision rounds. Leave
+   missing observations unknown; generation savings are not total production
+   savings. No universal savings multiplier is a release claim.
+
+### Readiness and acceptance
+
+Use one owner-selected real production with a retained predecessor or reusable
+baseline; existing case evidence may supply that baseline. Do not start a film
+merely to satisfy this page. In the existing project/case records retain:
+
+- A concrete before/after: at least one previous method or owner correction
+  actually reused, the resulting change, its limits and what still needed repair.
+  A source list, another render or a larger catalogue alone is insufficient.
+- An accepted final or bounded corrected excerpt, with the applicable creative,
+  listening and technical checks kept distinct. On the same studio setup,
+  verify fresh-session recovery and the selected correction/reopen path using
+  retained inputs; reuse current valid evidence instead of repeating tests.
+- One reusable recipe/rule/tooling change carried into the existing route,
+  source-linked documentation, available resource observations and the relevant
+  validation/compatibility checks against the latest published baseline.
+
+Report each criterion as verified, partial or not tested. Missing savings data
+must not become an efficiency claim. Unfinished evidence stays unfinished; a
+narrower release scope requires a separate owner decision. Not every priority
+requires new code, and no new dashboard, database or benchmark suite is implied.
+
+Readiness triggers an owner review of scope and limitations, not publication.
+A version/date, tag, release, push or merge requires its own authorisation.
+Accumulated productions, a queue count and every unrelated pending task are not
+additional release gates. This decision revises strategy and goals; it does not
+claim the next release ready or authorise its implementation/publication.
+
+## Historical release planning — superseded where it conflicts with 6 December
+
+The records below preserve what was proposed or tested at the time. Current
+strategy and readiness criteria are defined above; historical version hypotheses,
+production timing and external-transfer goals do not override them.
 
 ### Audit — 24 November 2026
 
@@ -105,12 +175,13 @@ separate owner decisions.
 | Milestone | Proposed release and exit evidence |
 | --- | --- |
 | **Recover the selected delivery (M1/M2, RV01/RV02)** | **Published26November2026:v0.12.0 bounded recovery scope.** The retained checks recover a selected revision,review/restart route,master,subtitles or lesson materials,current wait and next permitted action. M04 and another complete package,plus a rights-cleared extracted-package smoke,provide same-Mac evidence;independent-machine proof is excluded. |
-| **Carry a correction into the next comparable production (M3/M4, RV01)** | **v0.13.0 working hypothesis.** On M05 if selected, or another comparable owner-selected production, reuse the promo sequence and check caption/title clearance before full export. Keep the route still specific to the episode. Retain one bounded correction and measure active review time, revision rounds, reuse and recurring issues. Propose a release when a reusable workflow improvement is verified. |
-| **Transfer to another operator (M6 / REL-D)** | Later candidate, version open. An independent operator completes a bounded handoff or recovery in their own environment. Record setup, help required and outcome. This work runs in parallel. BOOK-01 retains its reader reproduction and editorial gates. |
+| **Carry a correction into the next comparable production (M3/M4, RV01)** | **Historical v0.13.0 hypothesis, superseded by the 6 December goal above.** On M05 if selected, or another comparable owner-selected production, reuse the promo sequence and check caption/title clearance before full export. Keep the route still specific to the episode. Retain one bounded correction and measure active review time, revision rounds, reuse and recurring issues. Propose a release when a reusable workflow improvement is verified. |
+| **Transfer to another operator (historical M6 / REL-D)** | Deferred unless a concrete owner need or client engagement is separately selected. No active external-transfer goal, proposed release version or release dependency. Existing evidence and BOOK-01's separate editorial scope remain retained. |
 
 Before an authorised release, agree the scope, consolidate the selected diff,
-check exact-head CI, verify clean extraction and upgrade from v0.11.0 on a
-retained-project fixture, and prepare release notes and checksums. Record the
+check exact-head CI and relevant package extraction/upgrade compatibility from
+the latest published baseline on the supported studio setup, and prepare release
+notes and checksums. Record the
 owner's separate publication decision. Candidate version numbers are proposals.
 
 M04 follows its production sequence: outdoor feedback, full YouTube workout
@@ -120,7 +191,7 @@ to selected production needs. Automated social publishing remains
 [research](research/social-publishing-audit-2026-11-22.md).
 
 **0.10.0 goal,adopted14November and shipped17November2026: less repeated explanation when continuing or correcting a film.**
-The next release objective is not yet selected;the criteria below retain this bounded increment and its limits.
+This historical increment is shipped. The current next-release objective is the owner-adopted 6 December scope above.
 
 **Discussion proposal,19November—not adopted:** reliable delivery and reuse across social films and teaching lessons in the existing studio. Candidate evidence:accepted social/course packages through one shared interface,a real repeat or cold reopen/download check,and recorded human intervention/rework for the next selected case. Functional scope and version still need selection;this proposal is not the release-timing decision below.
 
@@ -236,7 +307,7 @@ of portable production methods, not a requirement for applying them.
 | A recoverable production | Continue after a pause; correct a scene without losing accepted work | Exact-version inputs, outputs and decisions; successful interruption/recovery and bounded correction |
 | Better repeat production | Reuse design, sources, voices, characters and decisions for a new episode | Comparable second production, measured operator effort and documented reuse; no assumed savings |
 | An arsenal that solves problems | New tools improve a specific weak point | Bounded comparison against the existing method, feature/version/host scope and retained failures |
-| Transferable knowledge | Another operator can use the methods and contribute experience | Reproduction, external handoff, worked cases with and without Framewright; book-readiness evidence |
+| Retained production knowledge | The studio reuses methods and decisions in later work | Worked cases and recoverable recipes; external handoff and book evidence only if separately selected, not release gates |
 
 ## Owner-adopted creative improvements — 10 November 2026
 
@@ -270,7 +341,7 @@ enters near-term admission. Requirements, licences and qualification stay separa
 
 ## Owner decision — transfer and release sequencing, 13 November 2026
 
-Transfer to another operator or connected project is a **parallel workstream**, not a prerequisite for every next release or for production progress. Pursue and measure it on an actual handoff when needed, such as SSI or a future AzurMenton integration. The existing same-host internal handoff remains bounded evidence; this decision does not complete M6 / REL-D or establish external-user, cross-machine or unattended operation. A release may instead be scoped to the changes actually verified, with ordinary current checks, compatibility, accurate notes and an owner decision to publish. A release that specifically claims portable independent operation still needs evidence for that claim. No version or release is authorised by this decision.
+**Historical decision; superseded by 6 December where it assigns active transfer work.** Transfer to another operator or connected project is a **parallel workstream**, not a prerequisite for every next release or for production progress. Pursue and measure it on an actual handoff when needed, such as SSI or a future AzurMenton integration. The existing same-host internal handoff remains bounded evidence; this decision does not complete M6 / REL-D or establish external-user, cross-machine or unattended operation. A release may instead be scoped to the changes actually verified, with ordinary current checks, compatibility, accurate notes and an owner decision to publish. A release that specifically claims portable independent operation still needs evidence for that claim. No version or release is authorised by this decision.
 
 [13November release-direction proposal](release-direction-2026-11-13.md): the owner subsequently authorised preparing and publishing the scoped experimental0.9.0 consolidation; [notes/audit](release-notes-0.9.0.md) distinguish preparation from canonical publication. Then prioritise a case-informed M1–M4 route/recovery/correction increment; no future production is started by the release. KORG is a separate deferred audio trial; current companion-app outcomes are retained.
 
@@ -310,13 +381,18 @@ scope. A blocked experiment does not block unrelated approved production.
 | **M3 — A repeatable second production** | Bounded REL-B repeat/alternate-format evidence complete; general savings unproven | A comparable second episode and one alternate format reuse accepted design/materials with their own reviews. Exercise short/long/missing-optional template controls. Measure active work, setup, render/wait, context recovery and avoidable rework separately under RV01. Depends on an accepted baseline from M2 or a suitable existing film. |
 | **M4 — Controlled expansion that improves a route** | Partial: catalogue/workbench and many scoped trials exist | One observed production weakness → bounded candidate comparison → exact feature qualification or rejection → repeat on another suitable production. Preserve a proven fallback. Extend cost/resource/platform coverage in small sourced batches. Can accompany M1–M3; does not require testing the whole queue. |
 | **M5 — A coherent short fiction** | Verified bounded internal scope; release publication checked separately | No Further Claims: accepted linked chase, completed131.25s fiction, local corrections, sound and two aspects. [REL-C matrix](rel-c-readiness-2026-11-04.md) separates manual/owner review from independent recovery. No rig, general contact, automated whole-route or audience claim. |
-| **M6 — Transfer and independent use** | Partial: SSI reports approved private delivery; unattended cycle unproven; book base drafted | Another operator completes or resumes a bounded route from the handoff; record setup/support needs and unknowns. SSI reports three owner-approved videos delivered privately on1November; independent full listening and unattended future generation still need their own evidence. BOOK-01 remains its existing separate gate: cleared, reproducible cases and a useful sample chapter with/without Framewright. Optional community packets follow explicit opt-in and review; no telemetry or mandatory sharing. |
+| **M6 — Transfer and independent use (deferred, opt-in; no release dependency)** | Historical evidence, not an active goal. Partial: SSI reports approved private delivery; unattended cycle unproven; book base drafted | Only if separately selected: another operator completes or resumes a bounded route from the handoff; record setup/support needs and unknowns. SSI reports three owner-approved videos delivered privately on1November; independent full listening and unattended future generation still need their own evidence. BOOK-01 remains its existing separate gate: cleared, reproducible cases and a useful sample chapter with/without Framewright. Optional community packets follow explicit opt-in and review; no telemetry or mandatory sharing. |
 
 M1 and M2 are the immediate product focus; M3 demonstrates the practical benefit.
 M4 supports those milestones continuously but with bounded trials. M5 is the creative
-destination, not a reason to rush character tooling. M6 draws on completed work.
+destination, not a reason to rush character tooling. M6 is retained as a demand-led
+option only; it creates no standing work or release obligation.
 
 ## Release checkpoints
+
+The 6 December next-release goal above governs the current cycle. REL-A/B/C
+remain useful capability evidence categories when relevant to the selected scope;
+they are not cumulative mandatory gates. REL-D is retired from release planning.
 
 Releases follow capability milestones, not a weekly schedule, tool count or each
 merged PR. These are **readiness gates**, not instructions to publish. On reaching
@@ -329,7 +405,7 @@ packages or create a GitHub release. No version number/date is assigned in advan
 | **REL-A — A usable production loop** | M1 + M2, primarily R01–R03 | Readable selected offer, bounded execution, real pilot/film, one targeted correction, fresh-session recovery and accepted local delivery. Updated examples/docs, green relevant checks and resolved review findings. R01 or R02 alone does not reach this gate. |
 | **REL-B — Repeat production and reuse** | M3 + a relevant M4 repeat, primarily R04–R05 | Second comparable production and alternate format, tested template boundaries, observed reuse/effort and a scoped candidate confirmed on another suitable case. Bundle related improvements rather than releasing after each tool test. |
 | **REL-C — Coherent character production** | M5, primarily R07 plus needed R06 adapters | Accepted interaction/continuity pilot and completed coherent fiction; versioned hero/set, readable contact/action, correction/recovery and documented limits. A successful rig or single render is insufficient. |
-| **REL-D — Transferable operation** | M6 when there is a distinct usable product increment | Another operator's reproducible route/handoff, support/setup evidence and portable instructions. May join REL-B/C if achieved together; book-readiness alone is not a software release. |
+| **REL-D — Transferable operation (historical; retired as a release gate)** | No current release mapping | Preserve prior handoff results. Qualify deployment only for a separately selected concrete need; no independent-user or clean-machine prerequisite. |
 
 [11November internal operator handoff](experiments/operator-handoff-2026-11-11.md)
 now demonstrates one received eight-second project revision/export/reopen on the
