@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -102,7 +102,7 @@
       "id": "framelens-ai",
       "name": "FrameLens AI",
       "url": "https://github.com/suqivision/framelens-ai",
-      "reviewed": "2026-12-04",
+      "reviewed": "2026-12-05",
       "review_basis": "Retained prospective native pilot,encoded checks and source-bound comparison;owner review pending.",
       "upstream_revision": "0.1.0.dev0 commit cf9dc8c0a46aea49940dd3ff34520ddd0371fcac;new isolated core runtime with one headlessOpenCV4.14wheel",
       "disposition": "tested_scoped",
@@ -113,7 +113,9 @@
         "docs/experiments/framelens-adaptive-review-2026-11-25.md",
         "docs/research/reverse-video-2026-11-25.md",
         "docs/experiments/deflicker-framelens-2026-12-04.md",
-        "docs/productions/flicker-vs-cut.md"
+        "docs/productions/flicker-vs-cut.md",
+        "docs/experiments/horizon-framelens-2026-12-05.md",
+        "docs/productions/horizon-crop.md"
       ],
       "followups": [
         {
@@ -121,6 +123,18 @@
           "kind": "deflicker_accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/flicker-vs-cut.md",
           "outcome": "Owner accepted both exact preparation pilots;80.27sEnglish guide built with source-bound results and actual movingstock. Full-film creative/listening review pending;limits retained,rankings unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "kind": "bounded_horizon_pilot",
+          "evidence": "docs/experiments/horizon-framelens-2026-12-05.md",
+          "outcome": "Four controlled8s native cases return static,roll-left,push-in,roll-left. Strong digital zoom only;combined motion yields one dominant label. Prior gentle zoom/dissolve limits remain. Owner review pending;rankings unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "kind": "horizon_full_film_reuse",
+          "evidence": "docs/productions/horizon-crop.md",
+          "outcome": "Two exact pilots owneraccepted;122.533sEnglish film with realfootage,three retainedtrialresults,originalscore/canonicalending. Full-film review pending;limits/ranks unchanged."
         }
       ]
     },
@@ -226,7 +240,9 @@
         "docs/experiments/jekyll-toki-pona.md",
         "experiments/2026-10-19/evidence/jekyll-book-promo.json",
         "experiments/2026-10-21/evidence/playmcp-service-review.json",
-        "docs/experiments/playmcp-service-review.md"
+        "docs/experiments/playmcp-service-review.md",
+        "docs/experiments/hyperframes-native-range-2026-12-05.md",
+        "docs/productions/partial-render-review.md"
       ],
       "followup_reviews": [
         {
@@ -242,6 +258,22 @@
           "version": "0.8.185",
           "evidence": "docs/experiments/ssi-brand-profiles.md",
           "outcome": "Three English voice-only1080x1920/30fps films40.0/56.6/79.4s reuse pinned branding; encoded decode and settled holds recorded. Partner acceptance/publication owner-reported. Two-worker oilseeds disk-margin failure retained; single-worker streaming succeeded. Accepted-source transfer is not receiving-runtime or scheduled-delivery qualification."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/experiments/hyperframes-native-range-2026-12-05.md",
+          "basis": "executed_trial",
+          "evidence": "docs/experiments/hyperframes-native-range-2026-12-05.md",
+          "upstream_revision": "retained local0.9.7",
+          "finding": "HyperFrames — native range against a full export;bounded native export evidence,owner pending;see limits in case.",
+          "probe": "Owner review of two exact pilots;no full-film authority yet."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/productions/partial-render-review.md",
+          "basis": "production_reuse",
+          "evidence": "docs/productions/partial-render-review.md",
+          "finding": "Two exact pilots owneraccepted;150.9sEnglish fullfilm built with realfootage/nativeUI,originalscore andcanonicalending;fullfilm ownerreview pending,no newtrial."
         }
       ]
     },
@@ -295,7 +327,20 @@
         "docs/productions/motion-keeps.md",
         "docs/experiments/subtitle-trim-filmcraft-2026-12-04.md",
         "docs/experiments/subtitle-trim-parakeet-2026-12-04.md",
-        "docs/productions/subtitle-trim.md"
+        "docs/productions/subtitle-trim.md",
+        "docs/experiments/horizon-framelens-2026-12-05.md",
+        "docs/experiments/horizon-blender-roll-2026-12-05.md",
+        "docs/productions/horizon-crop.md",
+        "docs/productions/partial-render-review.md",
+        "docs/experiments/source-context-phrase-edge-2026-12-05.md",
+        "docs/productions/source-context-review.md",
+        "docs/productions/ram-altman-review.md",
+        "docs/productions/playmyps5-concept-review.md",
+        "docs/productions/brik-review.md",
+        "docs/productions/borderlands-science.md",
+        "docs/experiments/deft-parity-domain-model-2026-12-05.md",
+        "docs/experiments/eval-parity-production-2026-12-05.md",
+        "docs/productions/parity-capture.md"
       ],
       "followup_reviews": [
         {
@@ -465,6 +510,34 @@
           "kind": "clipstral_accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/clipstral.md",
           "outcome": "Owner accepts both exact pilots;complete English film built with actual recorded results,moving footage and separate sound/caption QA. Full-film owner review pending;rankings reviewed unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/productions/partial-render-review.md",
+          "basis": "production_reuse",
+          "evidence": "docs/productions/partial-render-review.md",
+          "finding": "Two exact pilots owneraccepted;150.9sEnglish fullfilm built with realfootage/nativeUI,originalscore andcanonicalending;fullfilm ownerreview pending,no newtrial."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/experiments/source-context-phrase-edge-2026-12-05.md",
+          "basis": "executed_trial",
+          "evidence": "docs/experiments/source-context-phrase-edge-2026-12-05.md",
+          "finding": "Source-bound phrase-edge cuts;exactfixture only,owner pending;no rank promotion."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/productions/source-context-review.md",
+          "basis": "production_reuse",
+          "evidence": "docs/productions/source-context-review.md",
+          "finding": "Two exact pilots owner accepted and reused in a 149.4s English film; real footage, original score, canonical ending. Full-film owner review pending; no new trial or broad qualification."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/productions/source-context-review.md",
+          "basis": "production_reuse",
+          "evidence": "docs/productions/source-context-review.md",
+          "finding": "Owner-requested V2 adds a 2.5s spoken separator between A/B versions;protected picture/audio and shifted captions verified. Owner review pending;no new trial or rank change."
         }
       ],
       "followups": [
@@ -509,6 +582,12 @@
           "kind": "subtitle_trim_accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/subtitle-trim.md",
           "outcome": "Owner accepted exact two12s pilots;204.967sEnglishfilm built with native results,real inserts,actual waveform,originalscore/canonicalending.Full-filmreviewpending;rawParakeet gate failure remains,no broad timing qualification."
+        },
+        {
+          "date": "2026-12-05",
+          "kind": "horizon_full_film_reuse",
+          "evidence": "docs/productions/horizon-crop.md",
+          "outcome": "Two exact pilots owneraccepted;122.533sEnglish film with realfootage,three retainedtrialresults,originalscore/canonicalending. Full-film review pending;limits/ranks unchanged."
         }
       ]
     },
@@ -547,7 +626,12 @@
       "licence_note": "MIT repository; distributed browser, site access and captured assets have their own terms.",
       "next_trial_or_retest_condition": "Retest for a generated-media download, a new authenticated service or direct Ego CLI automation.",
       "evidence": [
-        "docs/experiments/ego-lite-tulvo-2026-11-23.md"
+        "docs/experiments/ego-lite-tulvo-2026-11-23.md",
+        "docs/productions/ram-altman-review.md",
+        "docs/productions/playmyps5-concept-review.md",
+        "docs/productions/brik-review.md",
+        "docs/productions/borderlands-science.md",
+        "docs/productions/parity-capture.md"
       ]
     },
     {
@@ -961,7 +1045,15 @@
         "docs/productions/clipstral.md",
         "docs/productions/flicker-vs-cut.md",
         "docs/productions/motion-keeps.md",
-        "docs/productions/subtitle-trim.md"
+        "docs/productions/subtitle-trim.md",
+        "docs/productions/horizon-crop.md",
+        "docs/productions/partial-render-review.md",
+        "docs/productions/source-context-review.md",
+        "docs/productions/ram-altman-review.md",
+        "docs/productions/playmyps5-concept-review.md",
+        "docs/productions/brik-review.md",
+        "docs/productions/borderlands-science.md",
+        "docs/productions/parity-capture.md"
       ],
       "followup_reviews": [
         {
@@ -1011,6 +1103,27 @@
           "kind": "clipstral_accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/clipstral.md",
           "outcome": "Owner accepts both exact pilots;complete English film built with actual recorded results,moving footage and separate sound/caption QA. Full-film owner review pending;rankings reviewed unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/productions/partial-render-review.md",
+          "basis": "production_reuse",
+          "evidence": "docs/productions/partial-render-review.md",
+          "finding": "Two exact pilots owneraccepted;150.9sEnglish fullfilm built with realfootage/nativeUI,originalscore andcanonicalending;fullfilm ownerreview pending,no newtrial."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/productions/source-context-review.md",
+          "basis": "production_reuse",
+          "evidence": "docs/productions/source-context-review.md",
+          "finding": "Two exact pilots owner accepted and reused in a 149.4s English film; real footage, original score, canonical ending. Full-film owner review pending; no new trial or broad qualification."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/productions/source-context-review.md",
+          "basis": "production_reuse",
+          "evidence": "docs/productions/source-context-review.md",
+          "finding": "Owner-requested V2 adds a 2.5s spoken separator between A/B versions;protected picture/audio and shifted captions verified. Owner review pending;no new trial or rank change."
         }
       ],
       "followups": [
@@ -1031,6 +1144,12 @@
           "kind": "subtitle_trim_accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/subtitle-trim.md",
           "outcome": "Owner accepted exact two12s pilots;204.967sEnglishfilm built with native results,real inserts,actual waveform,originalscore/canonicalending.Full-filmreviewpending;rawParakeet gate failure remains,no broad timing qualification."
+        },
+        {
+          "date": "2026-12-05",
+          "kind": "horizon_full_film_reuse",
+          "evidence": "docs/productions/horizon-crop.md",
+          "outcome": "Two exact pilots owneraccepted;122.533sEnglish film with realfootage,three retainedtrialresults,originalscore/canonicalending. Full-film review pending;limits/ranks unchanged."
         }
       ]
     },
@@ -1384,7 +1503,9 @@
       "evidence": [
         "skills/video-production-router/references/media-review.md",
         "docs/experiments/gemini-media-review.md",
-        "docs/experiments/trustable-document-review-2026-12-04.md"
+        "docs/experiments/trustable-document-review-2026-12-04.md",
+        "docs/experiments/gemini-visible-context-2026-12-05.md",
+        "docs/productions/source-context-review.md"
       ],
       "followup_reviews": [
         {
@@ -1392,6 +1513,20 @@
           "kind": "text_only_blind_document_review",
           "evidence": "docs/experiments/trustable-document-review-2026-12-04.md",
           "outcome": "4HydrogenHighwebchat;source-access claim retracted,no independent source retrieval. Human-led/mixed style impression,no authorship percentage. Existing media/audio qualification unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/experiments/gemini-visible-context-2026-12-05.md",
+          "basis": "executed_trial",
+          "evidence": "docs/experiments/gemini-visible-context-2026-12-05.md",
+          "finding": "Gemini — visible qualifier with a clean control;exactfixture only,owner pending;no rank promotion."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/productions/source-context-review.md",
+          "basis": "production_reuse",
+          "evidence": "docs/productions/source-context-review.md",
+          "finding": "Two exact pilots owner accepted and reused in a 149.4s English film; real footage, original score, canonical ending. Full-film owner review pending; no new trial or broad qualification."
         }
       ]
     },
@@ -1550,7 +1685,7 @@
       "id": "blender",
       "name": "Blender",
       "url": "https://github.com/blender/blender",
-      "reviewed": "2026-12-02",
+      "reviewed": "2026-12-05",
       "review_basis": "Primary-source documentation and licence review only; no installation, model download, voice upload, generation or paid call",
       "upstream_revision": "2858241a2b1fa67e173d4af6b3ff4f7fbd5a9ec2",
       "disposition": "partial",
@@ -1574,7 +1709,12 @@
         "docs/experiments/infrashield-camera-height-2026-12-02.md",
         "docs/experiments/golden-line-blender-colour-2026-12-03.md",
         "docs/experiments/motion-keeps-blendrelay-2026-12-04.md",
-        "docs/productions/motion-keeps.md"
+        "docs/productions/motion-keeps.md",
+        "docs/experiments/horizon-blender-roll-2026-12-05.md",
+        "docs/productions/horizon-crop.md",
+        "docs/productions/playmyps5-concept-review.md",
+        "docs/productions/borderlands-science.md",
+        "docs/productions/parity-capture.md"
       ],
       "followup_reviews": [
         {
@@ -1691,6 +1831,18 @@
           "kind": "motion_keeps_accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/motion-keeps.md",
           "outcome": "Owner accepts exacttwo silentpilots;121.17sEnglishguide built with recordedresults,realstock,originalscore/canonicalending.Full-filmcreative/listeningpending;nativecore/inspection-derived limits and rankprofiles unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "kind": "bounded_horizon_pilot",
+          "evidence": "docs/experiments/horizon-blender-roll-2026-12-05.md",
+          "outcome": "Native isolated roll edit preserves path,lens,actor and mesh;repeat/reset and fresh reopen pass.8s geometric crop illustration passes full mask coverage and sampled inverse alignment. Not Gyroflow or a physical calibration. Owner review pending;rankings unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "kind": "horizon_full_film_reuse",
+          "evidence": "docs/productions/horizon-crop.md",
+          "outcome": "Two exact pilots owneraccepted;122.533sEnglish film with realfootage,three retainedtrialresults,originalscore/canonicalending. Full-film review pending;limits/ranks unchanged."
         }
       ]
     },
@@ -4517,7 +4669,9 @@
       "evidence": [
         "docs/research/openmotion-motion-md-2026-11-17.md",
         "docs/experiments/openmotion-reuse-2026-11-17.md",
-        "docs/research/tool-intake-2026-12-05.md"
+        "docs/research/tool-intake-2026-12-05.md",
+        "docs/experiments/openmotion-overlay-timing-2026-12-05.md",
+        "docs/productions/partial-render-review.md"
       ],
       "followup_reviews": [
         {
@@ -4528,6 +4682,22 @@
           "upstream_revision": "c6e3feca2e6c2bd4a8f940d43b9792cc0c9eaa43",
           "finding": "CurrentREADME exposeseditableStudio,references/brandkit,versionedassets andfixedversionMP4;publish/schedule remainComing. MCPcounts differ acrossREADMEsections;verify pinnedactualschema beforeadoptingnewversion. Retainedfcbaa2b trials/status unchanged.",
           "probe": "MOTION-COMPONENT-01 follow-up onlywhenselected:8s owncomiccity panels,one labelrevision,export/reopen andunchangedoutsidepixels onthe pinnedcurrentbuild;do not reopenclosedreferencecase solelyfromREADME."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/experiments/openmotion-overlay-timing-2026-12-05.md",
+          "basis": "executed_trial",
+          "evidence": "docs/experiments/openmotion-overlay-timing-2026-12-05.md",
+          "upstream_revision": "fcbaa2b0296167b0f14f47aa6c414f5bdd41316f",
+          "finding": "OpenMotion — a twelve-frame cue revision with protected media;bounded native export evidence,owner pending;see limits in case.",
+          "probe": "Owner review of two exact pilots;no full-film authority yet."
+        },
+        {
+          "date": "2026-12-05",
+          "source": "docs/productions/partial-render-review.md",
+          "basis": "production_reuse",
+          "evidence": "docs/productions/partial-render-review.md",
+          "finding": "Two exact pilots owneraccepted;150.9sEnglish fullfilm built with realfootage/nativeUI,originalscore andcanonicalending;fullfilm ownerreview pending,no newtrial."
         }
       ]
     },
@@ -5340,17 +5510,18 @@
       "id": "papermorph",
       "name": "Papermorph",
       "url": "https://github.com/DozenTwelve/Papermorph",
-      "reviewed": "2026-12-03",
+      "reviewed": "2026-12-05",
       "review_basis": "Executed native engine/component and existing export-adapter trial;separate from initial documentation intake.",
       "upstream_revision": "f8b453fbeee73e9d8c8d365dd6a9be3169b0ab34",
       "disposition": "partial",
-      "scope_and_findings": "Agent skill/engine for books→narrated interactive lessons,paper-puppet stories,documentaries,portrait shorts,MP4/SRT and SCORM. Not a crumpled-paper transition. Useful reference for source-first scripts/storyboards,clocked narration,style.json and one-source/multiple outputs;do not replace studio workflow wholesale. Executed20snative source-first lesson,question,MP4/SRT and one-phrase revision;sampled resets and outside-label pixels pass. Owner accepted this probe;reused in full film. Upstream full export/ingestion workflow remains untested;no independent comprehension measurement.",
+      "scope_and_findings": "Agent skill/engine for books→narrated interactive lessons,paper-puppet stories,documentaries,portrait shorts,MP4/SRT and SCORM. Not a crumpled-paper transition. Useful reference for source-first scripts/storyboards,clocked narration,style.json and one-source/multiple outputs;do not replace studio workflow wholesale. Executed20snative source-first lesson,question,MP4/SRT and one-phrase revision;sampled resets and outside-label pixels pass. Owner accepted this probe;reused in full film. Upstream full export/ingestion workflow remains untested;no independent comprehension measurement. 5December scoped extension:8s real photographic cutout card,native layer tweens/reset and one-colour revision;technical checks pass,owner preference pending.",
       "licence_note": "MIT code,MathJaxApache;example images/audio/data retain their individual terms. Optional cloud voices/generation and agent model usage can cost money;not a free end-to-end promise.",
       "next_trial_or_retest_condition": "Reuse the accepted native mini-lesson scope. Full-film owner review remains pending;new formats or upstream ingestion/export require a selected bounded question. No automatic course restart or provider promotion.",
       "evidence": [
         "docs/research/tool-intake-2026-12-02.md",
         "docs/experiments/papermorph-biocompute-2026-12-03.md",
-        "docs/productions/biocompute-3d-mind.md"
+        "docs/productions/biocompute-3d-mind.md",
+        "docs/experiments/papermorph-photo-card-2026-12-05.md"
       ],
       "stack_admission": {
         "basis": "documentation_only",
@@ -5368,6 +5539,14 @@
           "kind": "owner_accepted_probe_and_film_reuse",
           "evidence": "docs/productions/biocompute-3d-mind.md",
           "outcome": "Owner accepted biocompute probe;retained native component reused in111.833sfullfilm. Full-film review pending,no newtrial. Existing broad qualification and rankings unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "kind": "executed_native_component_trial",
+          "case_id": "papermorph-photo-card-20261205",
+          "version": "f8b453fbeee73e9d8c8d365dd6a9be3169b0ab34 native JS/CSS",
+          "evidence": "docs/experiments/papermorph-photo-card-2026-12-05.md",
+          "outcome": "One8s nonverbal photographic greeting card in unmodified native engine,plus one decorative accent-colour revision. No book/PDF/SCORM or upstream automatic export workflow. Technical checks passed;owner preference pending;no broad provider qualification."
         }
       ]
     },
@@ -6767,7 +6946,9 @@
       "evidence": [
         "docs/research/deft-skills-intake-2026-11-28.md",
         "docs/experiments/memllm-domain-model-2026-12-03.md",
-        "docs/productions/memllm.md"
+        "docs/productions/memllm.md",
+        "docs/experiments/deft-parity-domain-model-2026-12-05.md",
+        "docs/productions/parity-capture.md"
       ]
     },
     {
@@ -6985,10 +7166,34 @@
       "disposition": "tested_scoped",
       "scope_and_findings": "One bounded five-output suite:T2I,I2I,I2V;credit reconciliation and strict video decode. Product morphology/lettering drift and no-speech violation retained;no general acting or automatic production qualification.",
       "licence_note": "Proprietary hosted service;selected-account and per-asset terms apply. Official product imagery used as owner-selected reference;no blanket licence or paid API authority inferred.",
-      "next_trial_or_retest_condition": "No additional generation now per owner;future episode requires selected scene and fresh quote. Current episode production remains in another selected provider.",
+      "next_trial_or_retest_condition": "Owner review of two new action probes before trailer use;future generations require selected scope and quote. Prior tested limits retained.",
       "evidence": [
         "docs/experiments/nereo-reference-generation-2026-12-04.md",
-        "docs/productions/nereo-review.md"
+        "docs/productions/nereo-review.md",
+        "docs/experiments/nereo-jun-actions-2026-12-06.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-06",
+          "kind": "executed_scoped_character_action_trial",
+          "case_id": "nereo-jun-actions-20261206",
+          "version": "Hosted6December2026;Seedream5.5/Seedance2.0Fast",
+          "evidence": "docs/experiments/nereo-jun-actions-2026-12-06.md",
+          "outcome": "Two keyframes/two silent6.041667s motions;strict decode passed. Cinematic finger/gaze action and manga finger-pad-contact/withdrawal observed. Mouth/reaction/palm compliance partial;owner pending. No automatic provider or fullfilm qualification."
+        },
+        {
+          "date": "2026-12-06",
+          "kind": "owner_accepted_scoped_reuse",
+          "case_id": "nereo-jun-actions-20261206",
+          "evidence": "docs/productions/zero-census-episode02-trailer.md",
+          "outcome": "Owner accepted both exact action fragments fortrailer/fullEpisodeII;reused inone88s/58strailer. No newjobs/trial/generalqualification. Fulltrailerreviewpending."
+        },
+        {
+          "date": "2026-12-06",
+          "kind": "assembly_revision_not_new_trial",
+          "evidence": "docs/productions/zero-census-episode02-trailer.md",
+          "outcome": "RawG1/G2remainowneraccepted;fulltrailerV1rejectedforframing/clarity/brandlayout. V2reframeswithparallelstock andclarifiedstory,matchingmarkheights. No newproviderjob orrawmodelqualityqualification;fullV2ownerpending."
+        }
       ]
     },
     {
@@ -6996,25 +7201,36 @@
       "name": "Forma (wrong-nebula)",
       "url": "https://github.com/wrong-nebula/forma",
       "reviewed": "2026-12-05",
-      "review_basis": "Primary documentation/model metadata andsource licences reviewed;no installation,weights,inference,privateupload orpaidcall. Author claims are notour measurements.",
+      "review_basis": "Primary-source research followed by one scoped local npm0.4.5 WASM execution;retained separately from broad native/MCP/render claims.",
       "upstream_revision": "5cecae80d791c63d0e9524996b51a3183d6f472c",
-      "disposition": "conditional",
-      "scope_and_findings": "Polyhedral modelling engine with CLI, MCP and WASM, semantic selectors, strict mesh checks and SVG/PNG/GLB output. STEP is faceted; BLEND needs an optional Blender bridge. The author benchmark covers six dimensioned tasks, not complete filmmaking.",
+      "disposition": "partial",
+      "scope_and_findings": "Polyhedral modelling engine with CLI, MCP and WASM, semantic selectors, strict mesh checks and SVG/PNG/GLB output. STEP is faceted; BLEND needs an optional Blender bridge. The author benchmark covers six dimensioned tasks, not complete filmmaking. Executed npm0.4.5 WASM54-part miniature/strictGLB/revision and8sindependent viewer;scoped evidence only. CLI receives authored text,not a reference image.",
       "licence_note": "GPL-3.0 source. Running it is not restricted to noncommercial use; distribution and third-party inputs have separate conditions.",
-      "next_trial_or_retest_condition": "PREVIS-01 / GLB-NAMED-01: admit a pinned lightweight runtime, make one dimensioned recorder-like prop, check units, holes, bevels, manifold output and independent GLB reopening, then revise one parameter. No installation in this review.",
+      "next_trial_or_retest_condition": "Reuse the bounded authored-prop scope;MCP/nativeRust,arbitrary geometry,photogrammetry and production rendering remain separately unqualified.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-05.md"
+        "docs/research/tool-intake-2026-12-05.md",
+        "docs/experiments/forma-miniature-prop-2026-12-05.md"
       ],
       "stack_admission": {
-        "basis": "documentation_only",
+        "basis": "documentation_and_scoped_local_execution",
         "current_host": "Existing AppleSilicon/macOS studio;research only,not runtimeadmission.",
-        "current_status": "Native/WASM documented forcross-platform use;our Mac execution,format fidelity andtimings unmeasured. Fullrendering/rigging/retargeting remain roadmap companions.",
+        "current_status": "Node22.14.0 on AppleSiliconmacOS runs pinned npm0.4.5WASM:54-part strictGLB and one parameter revision. No nativeRustbuild,MCPtransport,weights or cloud call.",
         "alternative_targets": [
           "Selected compatible local/server/hosted route afterterms,access andresource review"
         ],
         "requirements_and_unknowns": "Polyhedral modelling engine with CLI, MCP and WASM, semantic selectors, strict mesh checks and SVG/PNG/GLB output. STEP is faceted; BLEND needs an optional Blender bridge. The author benchmark covers six dimensioned tasks, not complete filmmaking. Native/WASM documented forcross-platform use;our Mac execution,format fidelity andtimings unmeasured. Fullrendering/rigging/retargeting remain roadmap companions.",
-        "recheck_trigger": "PREVIS-01 / GLB-NAMED-01: admit a pinned lightweight runtime, make one dimensioned recorder-like prop, check units, holes, bevels, manifold output and independent GLB reopening, then revise one parameter. No installation in this review."
-      }
+        "recheck_trigger": "Owner review of8sorbit;new geometry formats/nativeRust/MCP/otherhost need their own bounded admission. Existing paper-photo/camera applications do not qualify automatic reconstruction."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-05",
+          "kind": "executed_native_component_trial",
+          "case_id": "forma-miniature-prop-20261205",
+          "version": "forma-3d0.4.5 WASM / Node22.14.0",
+          "evidence": "docs/experiments/forma-miniature-prop-2026-12-05.md",
+          "outcome": "One authored54-part miniature,strict GLB baseline/revision and8s independent Three.js camera orbit. Illustration dimensions,not photo reconstruction or physical measurement. Technical checks passed;owner preference pending;no broad provider qualification."
+        }
+      ]
     },
     {
       "id": "glownet-netflix",
@@ -7046,25 +7262,41 @@
       "name": "Arkivism",
       "url": "https://arkivism.com/",
       "reviewed": "2026-12-05",
-      "review_basis": "Primary documentation/model metadata andsource licences reviewed;no installation,weights,inference,privateupload orpaidcall. Author claims are notour measurements.",
+      "review_basis": "Actual browser search,three sample downloads,decode/visual and original metadata checks.",
       "upstream_revision": "Public homepage,sources andterms dated3December2026",
-      "disposition": "conditional",
-      "scope_and_findings": "Archive-image/video discovery by description, colour and similarity, with credits and original-source links. Search needs no account. Terms qualify the homepage public-domain claim with country-specific checks. Actual search relevance and download usability remain untested.",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Five actual video queries;three decoded archival shot downloads and original metadata checked. Useful near-match streetcar/night-city/panel candidates;one unavailable card,no exact prosthetic/bicycle gyro source. Territory/derivative limits retained.",
       "licence_note": "Verify each original source and applicable territory; metadata can be wrong. Service rate limits apply. Public-domain status does not settle rights in depicted people or marks.",
-      "next_trial_or_retest_condition": "SOURCE-01: five visual queries, three source records and one small permitted original. Check content, resolution, credit, territory and original URL. No signup or download trial performed.",
+      "next_trial_or_retest_condition": "Owner selects exact archival use;recheck source/territory and resolution. No blanket modern-scene or gyro-source qualification.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-05.md"
+        "docs/research/tool-intake-2026-12-05.md",
+        "docs/experiments/arkivism-source-search-2026-12-05.md",
+        "docs/productions/horizon-crop.md"
       ],
       "stack_admission": {
-        "basis": "documentation_only",
+        "basis": "executed_scoped",
         "current_host": "Existing AppleSilicon/macOS studio;research only,not runtimeadmission.",
-        "current_status": "Browsersearch isdocumented free;relevance,download usability andsource-rights accuracy not yet tested.",
+        "current_status": "Five actual video queries;three decoded archival shot downloads and original metadata checked. Useful near-match streetcar/night-city/panel candidates;one unavailable card,no exact prosthetic/bicycle gyro source. Territory/derivative limits retained.",
         "alternative_targets": [
           "Selected compatible local/server/hosted route afterterms,access andresource review"
         ],
         "requirements_and_unknowns": "Archive-image/video discovery by description, colour and similarity, with credits and original-source links. Search needs no account. Terms qualify the homepage public-domain claim with country-specific checks. Actual search relevance and download usability remain untested. Browsersearch isdocumented free;relevance,download usability andsource-rights accuracy not yet tested.",
-        "recheck_trigger": "SOURCE-01: five visual queries, three source records and one small permitted original. Check content, resolution, credit, territory and original URL. No signup or download trial performed."
-      }
+        "recheck_trigger": "Owner selects exact archival use;recheck source/territory and resolution. No blanket modern-scene or gyro-source qualification."
+      },
+      "followups": [
+        {
+          "date": "2026-12-05",
+          "kind": "bounded_horizon_pilot",
+          "evidence": "docs/experiments/arkivism-source-search-2026-12-05.md",
+          "outcome": "Five actual video queries;three decoded archival shot downloads and original metadata checked. Useful near-match streetcar/night-city/panel candidates;one unavailable card,no exact prosthetic/bicycle gyro source. Territory/derivative limits retained. Owner review pending;rankings unchanged."
+        },
+        {
+          "date": "2026-12-05",
+          "kind": "horizon_full_film_reuse",
+          "evidence": "docs/productions/horizon-crop.md",
+          "outcome": "Two exact pilots owneraccepted;122.533sEnglish film with realfootage,three retainedtrialresults,originalscore/canonicalending. Full-film review pending;limits/ranks unchanged."
+        }
+      ]
     },
     {
       "id": "google-pillowfort",
@@ -7099,22 +7331,32 @@
       "review_basis": "Primary documentation/model metadata andsource licences reviewed;no installation,weights,inference,privateupload orpaidcall. Author claims are notour measurements.",
       "upstream_revision": "849378c8db0d4537b7c6731738147378729d8920",
       "disposition": "conditional",
-      "scope_and_findings": "Text/image/video-to-text MoE with a native 1M context. Official metadata lists 56.823B stored parameters and 113,646,523,896 BF16 bytes including PLE/MTP. Active-per-token size is not total storage or RAM; this is analysis, not video generation.",
+      "scope_and_findings": "Text/image/video-to-text MoE with a native 1M context. Official metadata lists 56.823B stored parameters and 113,646,523,896 BF16 bytes including PLE/MTP. Active-per-token size is not total storage or RAM; this is analysis, not video generation. 5 December follow-up: pinned Unsloth UD-IQ4_XS two shards plus F16 projector total 32,935,823,904 bytes; lazy PLE supported in upstream llama.cpp. Social-author speed/context claims not replicated.",
       "licence_note": "Apache-2.0 model card; runtimes, quantisations, cloud terms and input rights remain route-specific. Research does not authorise private uploads or paid calls.",
-      "next_trial_or_retest_condition": "SOURCE-01 / EVAL-01 after RESOURCE-01 admission: twelve labelled fixtures, structured action/uncertainty output, rapid-morph and absent-action controls. Compare manual truth; appearance alone cannot establish identity. No weights downloaded.",
+      "next_trial_or_retest_condition": "RESOURCE-01: pinned qwen4_moe-capable runtime and 4K text/one-image smoke first; measure unified memory, swap, IO and correctness. Then existing SOURCE-01 / EVAL-01 twelve-fixture action controls; no weights downloaded or inference executed.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-05.md"
+        "docs/research/tool-intake-2026-12-05.md",
+        "docs/research/tool-intake-2026-12-05-b.md"
       ],
       "stack_admission": {
         "basis": "documentation_only",
         "current_host": "Existing AppleSilicon/macOS studio;research only,not runtimeadmission.",
-        "current_status": "Native113.65GB≈105.85GiB weights;quantisation/vision/PLE/KV/runtime footprint mustbechecked. HFblogdocumentsMLX/GGUF;our runtime untested. Cloudcatalogue exists;no endpointcall orbilling verified.",
+        "current_status": "BF16 remains113.65GB. Quantised metadata-only route: UD-IQ4_XS two shards plus F16 projector32.94GB/30.67GiB; lazy PLE needs SSD IO/page cache. Separate12GBVRAM+16GBRAM social recipe is not equivalent to16GiB unified memory; Mac peak/speed/vision untested.",
         "alternative_targets": [
           "Selected compatible local/server/hosted route afterterms,access andresource review"
         ],
-        "requirements_and_unknowns": "Text/image/video-to-text MoE with a native 1M context. Official metadata lists 56.823B stored parameters and 113,646,523,896 BF16 bytes including PLE/MTP. Active-per-token size is not total storage or RAM; this is analysis, not video generation. Native113.65GB≈105.85GiB weights;quantisation/vision/PLE/KV/runtime footprint mustbechecked. HFblogdocumentsMLX/GGUF;our runtime untested. Cloudcatalogue exists;no endpointcall orbilling verified.",
-        "recheck_trigger": "SOURCE-01 / EVAL-01 after RESOURCE-01 admission: twelve labelled fixtures, structured action/uncertainty output, rapid-morph and absent-action controls. Compare manual truth; appearance alone cannot establish identity. No weights downloaded."
-      }
+        "requirements_and_unknowns": "Requires upstream qwen4_moe support, pinned compatible build, separate disk admission, runtime/PLE/KV buffers and local measurement. Configured262K and author44tok/s do not establish achieved recall or Mac performance.",
+        "recheck_trigger": "RESOURCE-01: pinned qwen4_moe-capable runtime and 4K text/one-image smoke first; measure unified memory, swap, IO and correctness. Then existing SOURCE-01 / EVAL-01 twelve-fixture action controls; no weights downloaded or inference executed."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-05",
+          "source": "docs/research/tool-intake-2026-12-05-b.md",
+          "basis": "documentation_only",
+          "upstream_revision": "Unsloth85a51187d937d87d799be9a10fa30732ee31432c;llama.cpp a105b192467c08611c1a00aec4f322bb947275ee",
+          "finding": "Exact X post recovered by matching public API ID/URL; lazy-SSD recipe corroborated by primary runtime/model sources; no local model execution."
+        }
+      ]
     },
     {
       "id": "flux-3-image-klein",
@@ -7139,6 +7381,85 @@
         ],
         "requirements_and_unknowns": "Distinct image editing/generation checkpoint. Its 5.6B transformer has a separate encoder/autoencoder and default 9B prompt upsampler. Up to ten references and bounding boxes; boxes do not lock outside pixels. Vendor GPU figures are not Mac measurements. VendorB2001024²peaks31GBBF16/26GBFP8/25GBNVFP4withoutupsampler;upsampler addsabout28GB inthat setup. These arenotMac measurements. Rawfile401;publiccard/API/licence readable;no accessagreement accepted.",
         "recheck_trigger": "IMAGE-SCULPT-01: after applicable access and compute admission, use fictional references and one requested edit. Measure outside-area drift; do not expect bounding boxes to satisfy the different FLUX 3.1 hard-mask contract."
+      }
+    },
+    {
+      "id": "mimvox",
+      "name": "Mimvox",
+      "url": "https://github.com/tarpetos/mimvox",
+      "upstream_revision": "1920c3af1f62664f7dbeec49c3d0c39f6c65d421",
+      "disposition": "conditional",
+      "scope_and_findings": "Local desktop TTS, permitted voice cloning, audiobooks and Redub wrapper. OmniVoice zero-shot and optional RVC training; translated speech with retained music/SFX, not demonstrated lip-sync. Declared AppleSilicon MPS/CUDA/ROCm support; not locally executed.",
+      "licence_note": "PolyForm Noncommercial1.0.0 code; OmniVoice and NLLB weights CC BY-NC4.0 plus component/tokenizer terms. Noncommercial research remains a candidate; commercial-use permission not established. Optional Seed-VC bundle distribution has separate GPL conditions.",
+      "next_trial_or_retest_condition": "VOICE-EXPORT-01 / EVAL-01 after RESOURCE-01: minimal speech+OmniVoice, no initial training; authorised15–30s reference, short English/Ukrainian lines, listening/text, timing and memory. Redub is a separate later20s owned synthetic fixture.",
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "AppleSilicon/macOS16GiB shared memory; not installed.",
+        "current_status": "Declared minimal speech/one-engine about13GB; fuller stack30–33GB; setup34/40GB free-space guard. No local disk or peak memory measurement.",
+        "alternative_targets": [
+          "Windows/Linux CUDA",
+          "Linux ROCm",
+          "AppleSilicon MPS",
+          "CPU slow documented fallback"
+        ],
+        "requirements_and_unknowns": "Exact selected components, external data directory, space guard and measured peak memory required. Author M5Pro support does not prove16GiB-host performance. API/MCP off bydefault; no ports enabled.",
+        "recheck_trigger": "Select minimal noncommercial fixture and admit disk/memory; no personal/child voice cloning or training in research review."
+      },
+      "reviewed": "2026-12-05",
+      "review_basis": "Pinned primary documentation and selected source review only; no installation, inference, private upload, collection or paid calls.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-05-b.md"
+      ]
+    },
+    {
+      "id": "claude-wrapped-2026",
+      "name": "Claude Wrapped 2026",
+      "url": "https://github.com/tipsai/claude-wrapped-2026",
+      "upstream_revision": "4bf37c5f9f5af3b9285625e357cd481c9c9a36e7",
+      "disposition": "conditional",
+      "scope_and_findings": "Local Claude Code/Claude.ai/Desktop/git year recap in about30 vertical stories; WebGL/procedural music and1080x1920 PNG. Not native Codex analytics or established MP4 export. Reviewed selected collector/server/formula/extractor paths; no collection or runtime/network test. Time/tokens/API-equivalent cost include heuristics; ROI is not actual savings.",
+      "licence_note": "MIT repository code; third-party assets/fonts and published personal/project data require their own provenance/scope. No private histories collected or published.",
+      "next_trial_or_retest_condition": "EVAL-01 demo-first without collect; synthetic known session/gap/overlap fixtures, estimate labels, hidden-project effect and PNG export. Future personal recap requires selected data scope; no new active family.",
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing macOS studio; no install or history collection.",
+        "current_status": "Node22+ and modern browser; zero npm dependencies/no build per package and README. No model/GPU weights; no runtime measurement.",
+        "alternative_targets": [
+          "Windows/Linux Node22+",
+          "Modern browser demo"
+        ],
+        "requirements_and_unknowns": "Server defaults127.0.0.1; reviewed UI reads local JSON, extractor uses same-site authenticated GET. Not full security/network audit. Collector copies downloaded web export despite README move wording. Screens may expose project/session names.",
+        "recheck_trigger": "Run included invented-data demo only, then synthetic fixture correctness; do not invoke collect or account export incidentally."
+      },
+      "reviewed": "2026-12-05",
+      "review_basis": "Pinned primary documentation and selected source review only; no installation, inference, private upload, collection or paid calls.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-05-b.md"
+      ]
+    },
+    {
+      "id": "brik",
+      "name": "Brik",
+      "url": "https://brik.space/",
+      "disposition": "conditional",
+      "scope_and_findings": "One ZERO media suite: custom image/video filter, PNG/MP4 and preset recall worked. Relight changed architecture; enhancement advertised 1080p60 but returned 1728x992 at24fps; the4x Speed download matched source bytes. Conditional reserve for visual treatments.",
+      "licence_note": "Hosted Brik SaaS by Wix;Free exports preserveBrik watermark. Account/content terms andthird-party galleryassets remain separate;no generalcommercialrights conclusion. PrivateDraft tested;no publication.",
+      "next_trial_or_retest_condition": "Retest a specific changed export or requirement after owner selection; no automatic upgrade or repeat of the whole suite.",
+      "reviewed": "2026-12-05",
+      "review_basis": "AuthenticatedFreeUI andactual downloadedZEROoutputs;bounded partialexecuted suite.",
+      "evidence": [
+        "docs/experiments/brik-zero-media-2026-12-05.md",
+        "docs/productions/brik-review.md"
+      ],
+      "stack_admission": {
+        "basis": "recorded_execution",
+        "current_host": "ExistingEgoLite/macOS,externalWorkstorage;noinstall.",
+        "current_status": "Conditional forsmall mediaeffects;Freewatermark andfailedoperations retained.",
+        "alternative_targets": [
+          "Modern desktopbrowser;untestedotherhosts"
+        ],
+        "requirements_and_unknowns": "Online account and current quota required; 14 credits used in the published suite; per-operation debits, peak RAM, comparative effort and paid rendering remain unknown. Account allowances stay private.",
+        "recheck_trigger": "Changed requirement/exportimplementation,withnewboundedcase."
       }
     }
   ]

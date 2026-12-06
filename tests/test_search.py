@@ -94,11 +94,14 @@ class ArsenalSearchTest(unittest.TestCase):
         for tool,technique in [('hyperframes','native-audio'),('hyperframes','typography')]:
             self.assertEqual(self.search('--tool',tool,'--technique',technique,'--evidence','tested')['results'],[])
         apps=self.search('--tool','hyperframes','--evidence','tested')['results'][0]['applications']
-        self.assertEqual(len(apps),1)
-        self.assertEqual(apps[0]['id'],'hyperframes--retained-scope')
-        self.assertNotIn('experiment_id',apps[0])
-        self.assertEqual(apps[0]['techniques'],[])
-        self.assertTrue(apps[0]['scope'].startswith('Tool-level'))
+        summaries=[app for app in apps if app['id']=='hyperframes--retained-scope']
+        self.assertEqual(len(summaries),1)
+        summary=summaries[0]
+        self.assertNotIn('experiment_id',summary)
+        self.assertEqual(summary['techniques'],[])
+        self.assertTrue(summary['scope'].startswith('Tool-level'))
+        native=self.search('--tool','hyperframes','--technique','native-range-export','--evidence','tested')['results'][0]['applications']
+        self.assertEqual([app['id'] for app in native],['hyperframes--native-range-review'])
 
     def test_application_facets_must_match_one_scope(self):
         import runpy

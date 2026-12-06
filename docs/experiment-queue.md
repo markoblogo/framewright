@@ -1,5 +1,15 @@
 # Experiment queue — reconciled 26 November; intake updated 3 December 2026
 
+[Nereo character actions](experiments/nereo-jun-actions-2026-12-06.md): one new bounded two-scene suite with unused reference material; cinematic finger/gaze and manga mechanical-hand motion. Partial prompt adherence retained; the owner accepted both exact clips for the trailer and full Episode II. One suite; no new queue family or provider qualification.
+
+[Source-context full film](productions/source-context-review.md): two accepted pilots reused in a complete English YouTube film with real footage, original score and canonical ending. Owner-reported publication is recorded in the linked case; separate creative/listening appraisal is unrecorded. No additional trials or ranking promotion.
+
+[Source-context cut](experiments/source-context-phrase-edge-2026-12-05.md) and [Gemini visible qualifier](experiments/gemini-visible-context-2026-12-05.md):two executed cases/two15s preparation pilots;nativeframe/PCMpreservation and a clean visualcontrol. Both pilots were accepted for reuse; the full-film case records the later publication. No new ranks or audio-review qualification.
+
+[Partial-render full film](productions/partial-render-review.md):two accepted native pilots reused in150.9sEnglishYouTube film,with realfootage/nativeUI,originalscore andcanonicalending. Owner-reported publication is recorded in the linked case; separate creative/listening appraisal is unrecorded. No additional trials or rank changes.
+
+5December update: [native HyperFrames range](experiments/hyperframes-native-range-2026-12-05.md) and [OpenMotion cue timing](experiments/openmotion-overlay-timing-2026-12-05.md) executed as two bounded cases. The owner accepted both exact pilots for full-film reuse; publication is recorded in the linked film case. No extra trial or rank promotion. Current-upstream OpenMotion panel test remains a separate unexecuted question.
+
 This is the current lifecycle view of the existing queue, not permission to execute trials. [Strengthening plan](studio-strengthening-plan-2026-11-26.md) · [Current work](next-cycle.md) · [Audit](audits/step1-order-2026-11-26.md).
 
 ## Counting contract
@@ -82,7 +92,7 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | COST-01 | reserve | partial | Synthetic/local reservations and cost records executed; not paid dispatcher or reconciled live charges. | [archive L289](history/experiment-queue-through-2026-11-26.md) |
 | Claudemy facial naturalness | reserve | partial | Accepted spoken micro-lesson; artificial facial motion remains a separate short follow-up. | [case](experiments/framewright-micro-lesson.md) |
 | DESIGN-SKILLS-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L65](history/experiment-queue-through-2026-11-26.md) |
-| EVAL-01 | reserve | partial | Six offline decision contracts implemented; production-level repeated benefit not yet established. | [archive L407](history/experiment-queue-through-2026-11-26.md) |
+| EVAL-01 | reserve | partial | Six offline contracts plus [bounded production follow-up](experiments/eval-parity-production-2026-12-05.md):pinned outputs,actual voice-preserving export,negative controls. No Promptfoo/model evaluation;owner accepted pilot reuse with lower-label correction;repeat benefit remains open. | [archive L407](history/experiment-queue-through-2026-11-26.md) |
 | EXPLODED-VIEW-01 | closed | accepted_scoped | Native original three-part Blender A/B8s completed;geometry/frame/return/decode checks pass.15min preparation cap missed(18m01s to checked media);owner accepts both treatments,A preferred for this module only;no universal ranking. Not Liquid Photos/photo-to-3D or portrait qualification. | [trial](experiments/exploded-view-module-2026-11-28.md) |
 | EmbeddingGemma media-index follow-up | reserve | partial | Tool cards and real149-row text metadata executed;actor retrieval misses top5,support context helps. Vision remains untested. | [new case](experiments/episode-stock-text-retrieval-2026-12-02.md) |
 | Emerging Images shader | closed | conducted | Matched8s silent A/B rendered with native type0 GLSL and documented colour/time adapter;source/seek/fresh-page/decode checks passed. Owner adopts as additional tool with colour-output adaptation;other types unqualified. | [trial](experiments/emerging-images-8s-2026-11-26.md) |
@@ -277,7 +287,7 @@ Five bounded reserve proposals from the separate owner-selected review;not resum
 | Trial | Lifecycle | Result | Bounded scope / conditions | Source |
 |---|---|---|---|---|
 | DEFT-REFERENCE-CONTRACT-01 | reserve | not_recorded | One existing brief/reference→adapted constraints;15min,no render/newstate. Not activated. | [intake](research/deft-skills-intake-2026-11-28.md) |
-| DEFT-DOMAIN-MODEL-01 | reserve | partial | [MemLLM source glossary/five edge cases executed](experiments/memllm-domain-model-2026-12-03.md);operator source reading,not blind accuracy;owner accepted retained scope;reused in [full film](productions/memllm.md). No schema migration. | [intake](research/deft-skills-intake-2026-11-28.md) |
+| DEFT-DOMAIN-MODEL-01 | reserve | partial | [MemLLM source glossary/five edge cases executed](experiments/memllm-domain-model-2026-12-03.md);operator source reading,not blind accuracy;owner accepted retained scope;reused in [full film](productions/memllm.md). No schema migration. New [synthetic rounding/policy case](experiments/deft-parity-domain-model-2026-12-05.md):five fixtures,audited rewrite and17s pilot;owner accepted scoped reuse with lower-label correction;[full film](productions/parity-capture.md). | [intake](research/deft-skills-intake-2026-11-28.md) |
 | INKWORKS-MECHANISM-01 | closed | accepted_scoped | Owner adopted engineering-drawing video route with caveat:mesh transforms repeat,but full-page pixel identity did not pass. Native Chrome8s/selected controls tested;WebKit/alpha/fullsmoke unqualified. Optional retests not activated. | [trial](experiments/inkworks-mechanism-2026-11-29.md) |
 | DIMENSIONAL-DRAWING-MOTION-01 | closed | conducted | Own8scarrier sheet executed with pinned template/headless kit;3clock-repeat pairs,layer return and isolated label edit pass. Own capture adapter;official CLI/Claude host and owner creative judgement remain unqualified. | [case](experiments/dimensional-carrier-sheet-2026-12-02.md) |
 | STOPMOTION-BEAT-01 | closed | accepted_scoped | Both corrected8s variants accepted;B perceived as more natural in this cassette scene. Retain smooth/posegrid as scoped options,not universalranking. Nativehelpers/wholebars and formaladmission/music-sync/per-armtiming gaps unchanged;no rerenderqueued. | [case](experiments/stopmotion-beat-2026-11-29.md) |
@@ -394,3 +404,15 @@ Owner accepts both E02pilots and authorises the [complete YouTube review](produc
 ## Research follow-up — 5 December 2026
 
 [Sixteen-link intake](research/tool-intake-2026-12-05.md) adds six discovery cards and updates OpenMotion, Lumine 2 and FLUX 3.1 without duplicate trials. Proposed lightweight order: Arkivism provenance search under SOURCE-01; Forma geometry/GLB under PREVIS-01 / GLB-NAMED-01; a new pinned OpenMotion panel revision under MOTION-COMPONENT-01. FLUX 3.1 / Klein remain conditional IMAGE-SCULPT-01 alternatives; Qwen4 action analysis waits for RESOURCE-01 before SOURCE-01 / EVAL-01. Pillowfort is an access-gated game branch; GlowNet a controlled-access research reference. Noncommercial routes remain valid candidates under their actual terms. No installation, inference, provider promotion, active-family count change or closed-case reopening. Existing owner pauses and scopes remain.
+
+5December owner-selected local extensions: [Forma miniature](experiments/forma-miniature-prop-2026-12-05.md) under PREVIS-01 / GLB-NAMED-01 and [Papermorph photo card](experiments/papermorph-photo-card-2026-12-05.md) under MOTION-COMPONENT-01. Two8s native-component cases with revisions/controls;technical checks pass,owner preference pending. No new tool identity,active family,provider/ranking promotion,paid call or private upload.
+
+
+## Research supplement — 5 December 2026
+
+[Three-source review](research/tool-intake-2026-12-05-b.md):Mimvox becomes a conditional VOICE-EXPORT-01 / EVAL-01 candidate after RESOURCE-01, minimal zero-shot before training; use only authorised noncommercial fixtures. Qwen4 extends its existing RESOURCE-01 → SOURCE-01 / EVAL-01 route with pinned GGUF/lazy-SSD metadata, not a local execution or speed result. Claude Wrapped offers an optional demo/synthetic EVAL-01 question for creator recaps; no personal collect, active family or new scheduler. None of these probes executed; owner pauses and provider ranks unchanged.
+
+## 5 December — horizon/crop preparation
+
+SOURCE-01 [Arkivism search](experiments/arkivism-source-search-2026-12-05.md),REVERSE-VIDEO-02 [FrameLens roll/zoom](experiments/horizon-framelens-2026-12-05.md) and PARAM-SHOT-01 [native Blender roll/crop](experiments/horizon-blender-roll-2026-12-05.md) executed as three bounded cases. [Two8s pilots](productions/horizon-crop-pilots.md) await owner review. Source/gyro-container admission is separate from sensor synchronization or native Gyroflow execution. Existing lifecycle rows,earlier misses and numerical rankings unchanged;no new family,film,paid call or provider promotion.
+[Horizon/crop full-film reuse](productions/horizon-crop.md):two accepted8s pilots reused in122.533sEnglishYouTube film,with three previously countedtests,real sourcefootage,quietscore andcanonicalending. Full-film review pending;no additionaltrials,newfamilies orproviderpromotion.

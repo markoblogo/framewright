@@ -1066,6 +1066,87 @@
             "editable signal graphic"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "framelens-ai--horizon-framelens-20261205",
+          "tasks": [
+            "analysis"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-motion-analysis"
+          ],
+          "version": "0.1.0.dev0 cf9dc8c0a46aea49940dd3ff34520ddd0371fcac;OpenCV-headless4.14",
+          "scope": "Four controlled8s native cases return static,roll-left,push-in,roll-left. Strong digital zoom only;combined motion yields one dominant label. Prior gentle zoom/dissolve limits remain.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/horizon-framelens-2026-12-05.md",
+            "docs/productions/horizon-crop.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Four separate readable English controls in encoded pilot.",
+              "source": "docs/experiments/horizon-framelens-2026-12-05.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Object-only/static,roll and conspicuous zoom match expected sets.",
+              "source": "docs/experiments/horizon-framelens-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Authored controls,not a generative-consistency test.",
+              "source": "docs/experiments/horizon-framelens-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Combined motion only gets dominant label;prior gentle zoom/dissolve misses retained.",
+              "source": "docs/experiments/horizon-framelens-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Frozen control script and unchanged native default pipeline.",
+              "source": "docs/experiments/horizon-framelens-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Four controlled8s native cases return static,roll-left,push-in,roll-left. Strong digital zoom only;combined motion yields one dominant label. Prior gentle zoom/dissolve limits remain."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepts exact8s silentpilot and authorises fullfilmreuse;not general accuracy/fullfilm listeningapproval.",
+            "source": "docs/productions/horizon-crop.md"
+          },
+          "resources": {
+            "hardware": "Existing AppleSiliconMac;external studio;CPU/browser/native runtime",
+            "formats": "1280x72024fpsH264;8s pilot;JSON/native scene evidence",
+            "timing": "6.61–15.75s native analysis per8scontrol;not end-to-end",
+            "cost": "No paid call;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Four controlled8s native cases return static,roll-left,push-in,roll-left. Strong digital zoom only;combined motion yields one dominant label. Prior gentle zoom/dissolve limits remain.",
+            "Owner creative review pending;one bounded case,no provider or numerical ranking promotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "horizon",
+            "crop",
+            "roll",
+            "zoom"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -1935,6 +2016,91 @@
             "label change"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "openmotion--protected-overlay-timing",
+          "tasks": [
+            "video",
+            "graphics"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "technical-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-versioned-export",
+            "twelve-frame-overlay-edit",
+            "protected-media",
+            "independent-reopen"
+          ],
+          "version": "retainedfcbaa2b;native HyperFrames0.9.7",
+          "scope": "OpenMotion — a twelve-frame cue revision with protected media;12s960x54030fps controlled fixture.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/openmotion-overlay-timing-2026-12-05.md",
+            "docs/productions/partial-render-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Intentional A overlap visible;corrected B labels separated.",
+              "source": "docs/experiments/openmotion-overlay-timing-2026-12-05.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Real moving background and timed cues inspected in encoded frames.",
+              "source": "docs/experiments/openmotion-overlay-timing-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Authored source deterministic;lossy pixels not identical.",
+              "source": "docs/experiments/openmotion-overlay-timing-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Initial nested fixture lost graphics;repaired single-scene version;limits retained.",
+              "source": "docs/experiments/openmotion-overlay-timing-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native version edit/export/reopen;audio A/B exact.",
+              "source": "docs/experiments/openmotion-overlay-timing-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Native commands/export,full decode and numeric controls;see range-audio/compression/authoring limits."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepts exact9s/12s preparation pilots5December;not fullfilm listening/creative review or universal tool adoption."
+          },
+          "resources": {
+            "hardware": "Current Mac Apple M4 per native probe;Work storage;RAM tier/peak/swap unmeasured",
+            "time": "Native measured wall times in source;preparation repair work unmeasured,20minute target was not demonstrated",
+            "cost": "No paid calls;local compute/labour unpriced"
+          },
+          "limitations": [
+            "One bounded retained-runtime fixture;no general upgrade qualification.",
+            "Lossy encoded pixels differ;interactive UI not checked.",
+            "No broader source-preservation claim beyond the pinned fixture."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "partial render",
+            "overlay timing",
+            "native export"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -2105,6 +2271,89 @@
           "search_terms": [],
           "granularity": "retained_scope_summary",
           "scope_note": "Not evidence for any specific feature/experiment. Consult original feature experiment IDs and case sources;no per-experiment application assessment was extracted."
+        },
+        {
+          "id": "hyperframes--native-range-review",
+          "tasks": [
+            "video",
+            "graphics"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "technical-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-range-export",
+            "decoded-range-comparison"
+          ],
+          "version": "local HyperFrames0.9.7;Node26.11.1",
+          "scope": "HyperFrames — native range against a full export;12s960x54030fps controlled fixture.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/hyperframes-native-range-2026-12-05.md",
+            "docs/productions/partial-render-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Target text legible;intentional overlap reproduced.",
+              "source": "docs/experiments/hyperframes-native-range-2026-12-05.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Real moving background and timed cues inspected in encoded frames.",
+              "source": "docs/experiments/hyperframes-native-range-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Authored source deterministic;lossy pixels not identical.",
+              "source": "docs/experiments/hyperframes-native-range-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Initial nested fixture lost graphics;repaired single-scene version;limits retained.",
+              "source": "docs/experiments/hyperframes-native-range-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native90frame range;frame comparison passed within compression;range audio differs.",
+              "source": "docs/experiments/hyperframes-native-range-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Native commands/export,full decode and numeric controls;see range-audio/compression/authoring limits."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepts exact9s/12s preparation pilots5December;not fullfilm listening/creative review or universal tool adoption."
+          },
+          "resources": {
+            "hardware": "Current Mac Apple M4 per native probe;Work storage;RAM tier/peak/swap unmeasured",
+            "time": "Native measured wall times in source;preparation repair work unmeasured,20minute target was not demonstrated",
+            "cost": "No paid calls;local compute/labour unpriced"
+          },
+          "limitations": [
+            "One bounded retained-runtime fixture;no general upgrade qualification.",
+            "Lossy encoded pixels differ;interactive UI not checked.",
+            "Range audio offset18.667ms;no speed win in measured small fixture."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "partial render",
+            "overlay timing",
+            "native export"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -4249,6 +4498,594 @@
             "English tutorial",
             "native comparison"
           ]
+        },
+        {
+          "id": "kokoro--horizon-crop-20261205",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "technical-explainer",
+            "chalk-navy-blue-coral"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-english-narration",
+            "natural-take-timing",
+            "quiet-score-mix"
+          ],
+          "version": "Kokoro v1 ONNX/am_michael,1.02generation speed",
+          "scope": "Natural generated English am_michael takes for122.533sfilm;no speechretiming. Local model unchanged.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/horizon-crop.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/horizon-crop.md",
+              "note": "Exactscript separateSRT,32cues;nativeASRanchors checked."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/horizon-crop.md",
+              "note": "Not a visualmotiontest."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/horizon-crop.md",
+              "note": "Not a drawingtest."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/horizon-crop.md",
+              "note": "ASR spelling/numeral/name/verbending differences retained;physical listeningpending."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/horizon-crop.md",
+              "note": "Paragraph takes at speed1.0;no forcedretiming;actual generateddurations retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "273scriptwords,263ASRanchors,32SRTcues,encodedmix/canonicalaudio checks. Not physical listening."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full-film listening/creative review pending.",
+            "source": "docs/productions/horizon-crop.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac,local ONNXCPU",
+            "formats": "24kHz stockvoice converted to48kHz mix;AACfinal",
+            "timing": "Natural measuredtakes;active labour and peakmemory unmeasured",
+            "cost": "No providercall or modeldownload"
+          },
+          "limitations": [
+            "ASR and levels are not physical listening or generalvoicequalification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "English",
+            "horizon",
+            "narration"
+          ]
+        },
+        {
+          "id": "kokoro--ram-altman-20261205",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "pixel-gameplay-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "actual-gameplay",
+            "manual-aspect-edit"
+          ],
+          "version": "Kokoro v1 ONNX / am_michael1.04",
+          "scope": "One own-gameplay review pair;exact contribution and limits in source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/ram-altman-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded gameplay/HUD and aspect-specific captions sampled;YouTubeSRT separate.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Not a visualmotiontest.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Not a drawingtest.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "ASR anchors216/225YT,65/66TT;physical listeningpending.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "am_michael speed1.04,naturalutterancelengths,no forcedspeechretiming.",
+              "source": "docs/productions/ram-altman-review.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Final decode,dimensions,framecounts,encodedsamples andcanonicalendingchecks;not physical listening."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full-film creative/listening review pending."
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork;peakmemory unmeasured",
+            "formats": "1280x720 and720x1280,30fpsH264/AAC",
+            "timing": "Natural take/capturetimes retained;active productionlabour not fully measured",
+            "cost": "No paidprovider/purchase/modeldownload;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Campaign not completed;phonecontrols untested.",
+            "One game;UI sampling andcanvascomposition limits retained.",
+            "No generaltool ranking orqualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "RAM Altman",
+            "browser gameplay",
+            "portrait review"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "kokoro--playmyps5-20261205",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "shared-console-miniature",
+            "concept-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "authored-controller-handoff",
+            "labelled-archive-edit",
+            "manual-portrait"
+          ],
+          "version": "Kokoro v1 ONNX am_michael1.04",
+          "scope": "One85.8sbodyYouTube/28.833sbodyTikTok conceptreview;precise contribution/limits in source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/playmyps5-concept-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Encoded gameplay/source credits and two captionlayouts sampled;YouTubeSRT separate."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Not a visualmotiontest."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Not a drawingtest."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Exact scriptwithASRanchors andnatural take lengths;physical listeningpending."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Source windows,3Dscene/range/frame map,naturalvoice takes and two aspectrecipes retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Final decode,dimensions/framecounts,endingpixel/audio andencodedsamplechecks;not livequeue/latency/physical listening."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner acceptedconceptreviewdespitepause;full-film creative/listeningjudgement pending."
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork;peakRAM unmeasured",
+            "formats": "1280x720 and720x1280 H264/AAC30fps;3Dnative15fps;sourceVFRnormalised",
+            "timing": "Natural take/capture/renderlogs retained;active productionlabour not fully measured",
+            "cost": "No paidprovider/purchase/newmodel;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Live servicepaused;no ownturn/latency/hardware/device test.",
+            "Archive attribution is not blanket rights to source-game assets.",
+            "Nativecapturetruncation and3Dsamplecadence remain scoped case limits."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "PlayMyPS5",
+            "one console",
+            "shared controller",
+            "concept review"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "kokoro--brik-review-20261205",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "product-review",
+            "source-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-output-comparison",
+            "edited-screencast"
+          ],
+          "version": "KokoroONNXv1 am_michael1.04",
+          "scope": "One135.5s English YouTube review;source cadence andBrikFree exportlimits remain separate.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/brik-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Native UI is shown without competing editorial headers;source labels,comparison strips andcover sampled."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Not a visual motion test."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Not a drawing test."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "310-word script;274 exactASRanchors;human listening pending."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Exact source ranges,measured voice takes,separateSRT andnative ending retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Masterdecode,framecount,aspect/BT709,endingpicture/audio andstandarddelivery;not audience orhumanlistening validation."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the YouTube publication URL on5December2026. Creative/listening andtool-quality judgements remain separate;publication is not a new adoption decision."
+          },
+          "resources": {
+            "hardware": "ExistingMac andexternalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativecover1280x720",
+            "timing": "Naturalvoice takes andcapture timings retained;active productionlabour not fully measured",
+            "cost": "No purchase/newmodel;Briksuite observed14existingcredits;localcompute unpriced"
+          },
+          "limitations": [
+            "VFR/low-rate source captures remain visible.",
+            "NewBriktool exportwas watermarked;paidrenderer untested.",
+            "ASR andlevel checks do not replacehuman listening."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Brik",
+            "ZERO",
+            "media effects",
+            "native export"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "kokoro--borderlands-science-20261205",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "science-explainer",
+            "game-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "sequence-alignment-illustration",
+            "attributed-source-commentary"
+          ],
+          "version": "KokoroONNXv1 am_michael1.04",
+          "scope": "One191.833s EnglishYouTube research explainer;not a scientific replication or actualgameplay session.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/borderlands-science.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Official game controls and scores remain intact;authored labels and cover inspected atnative andsmall sizes."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Not a visual motion test."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Not a drawing test."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "409script words;374exactASRanchors;human listening pending."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Measured narration,chapter/shot EDL,exact source ranges andeditable Blender/graphic recipes retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Fullmasterdecode,framecount,aspect/BT709,endingpicture/audio andstandarddelivery;not audience orhumanlistening validation."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the YouTube publication URL on5December2026. Creative/listening andtool-quality judgements remain separate;publication is not a new adoption decision."
+          },
+          "resources": {
+            "hardware": "ExistingMac andexternalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativecover1280x720;Blender scene15fps",
+            "timing": "Voice generation andcapture timings retained;totalactive labour unmeasured;slow cold startup observed",
+            "cost": "No purchase,newmodel orpaidprovider job;localcompute unpriced"
+          },
+          "limitations": [
+            "Official excerpts are not our own gameplay.",
+            "Native15fps3D andVFRsource cadence remain distinct from30fps delivery.",
+            "ASR/level checks do not replacehuman listening."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Borderlands Science",
+            "citizen science",
+            "DNA",
+            "microbiome"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "kokoro--parity-probes-20261205",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "process-explainer",
+            "receipt-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "controlled-negative-examples",
+            "voice-preservation"
+          ],
+          "version": "KokoroONNXv1 am_michael1.04",
+          "scope": "Two17.133/22s landscape pilots;five synthetic calculator cases andbounded media revision. Not Promptfoo orblindactor evaluation.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/eval-parity-production-2026-12-05.md",
+            "docs/productions/parity-capture.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "Definitions andpolicies separated;two totals andresult states inspected in native/encoded samples. Owner found lower service/hash lines occluded;fullfilm removes these andraises labels;pilot masters remain historical."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "Not assessed for this textual/audio method."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "Not assessed for this textual/audio method."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "No blackframes;five bounded cases,source identity anddecoded audio checked."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "Exact source/fixture/voice pins,editable recipe andexplicit pending owner review retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Local fixtures,fullmedia decode,aspect/BT709,pinned reference/voice andstandard delivery checks."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted both bounded pilots forreuse,with mandatory lower-label correction. Fullfilm review pending;not blanket adoption."
+          },
+          "resources": {
+            "hardware": "Existing16GBMac/externalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT",
+            "timing": "Natural voice andbounded command times retained;totalmanual preparation/review time unknown",
+            "cost": "No provider purchase/call,newmodel or install;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Five constructed cases do not prove general program correctness.",
+            "Manualmethod application isnot a blind benchmark.",
+            "Internal assertion capture isbounded to its owned export wrapper."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "legacy",
+            "rounding",
+            "baseline",
+            "parity",
+            "Radar04"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "kokoro--parity-capture-20261205",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "process-explainer",
+            "receipt-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "reference-comparison",
+            "control-safe-labels"
+          ],
+          "version": "RetainedKokoroONNX am_michael1.04;two acceptedpilot takes reused",
+          "scope": "One124.466s fullEnglish film;original synthetic calculator andreal illustrative footage. Reuses two accepted bounded methods.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/parity-capture.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Added labels above y536;actual native-control samples andnative/small cover inspected."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Not assessed for this audio application."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Not assessed for this audio application."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Full decode/sourcebounds,wholeheadline,canonicalending andcontrols checked;no unintendedbody blackframe."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Inputs,reference,sourcecode,voice,shotEDL andeditable recipes retained;negativecontrols labelled."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full3734-frame decode,BT709,exactbrandpixels,brand-audio correlation,sourcebounds andstandarddeliverychecks."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Fullfilm creative/listening review pending;pilot acceptance isseparate."
+          },
+          "resources": {
+            "hardware": "Existing16GBMac andexternalWork;peakmemory unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativebrowser cadence retained",
+            "timing": "Natural voice/EDL retained;totalmanual preparation time unknown",
+            "cost": "No newmodel/install/provider call/purchase;compute/labour unpriced"
+          },
+          "limitations": [
+            "Five synthetic cases do not prove all program behaviour.",
+            "Native browser capture roughly3fps and3D12fps areconformed to30fps,not native30fps.",
+            "Full-film creative/listening acceptance remains pending."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "legacy",
+            "rounding",
+            "baseline",
+            "parity",
+            "Radar04"
+          ],
+          "granularity": "specific_production_application"
         }
       ]
     },
@@ -10812,6 +11649,615 @@
             "source audio preservation"
           ],
           "granularity": "executed_case"
+        },
+        {
+          "id": "ffmpeg--source-context-20261205",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "fictional-screen-demo"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-bound-cut",
+            "phrase-edge-context"
+          ],
+          "version": "FFmpeg8.0.1;FFV1/PCM;1/48000timeline",
+          "scope": "Source-bound phrase-edge cuts;originalEnglishfixture only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/source-context-phrase-edge-2026-12-05.md",
+            "docs/productions/source-context-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Large condition/case labels sampled in encoded pilot;no overlap.",
+              "source": "docs/experiments/source-context-phrase-edge-2026-12-05.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Originalsourceaction preserved on selectedframe indices.",
+              "source": "docs/experiments/source-context-phrase-edge-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Losslessnativepixel/frameexactness verified.",
+              "source": "docs/experiments/source-context-phrase-edge-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Initial16sampleconcatpadding repaired;previewloss remains.",
+              "source": "docs/experiments/source-context-phrase-edge-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact cutbounds and sourcehashes fixed.",
+              "source": "docs/experiments/source-context-phrase-edge-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Declared nativeframe/PCMcontrols or two exactcaller-bound visualcomparisons passed;no broad feature qualification."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted exact 15s preparation pilots on 5 December 2026; full-film listening/creative review and general tool adoption remain separate."
+          },
+          "resources": {
+            "hardware": "LocalMacM4/16GiB;Workstorage;Gemini remotehardware unknown",
+            "time": "Nativecombinedcut/control12.102s;per-arm/modelwall/labour unmeasured",
+            "cost": "No paidAPIkeyorpaidfallback;localcompute/labour unpriced;invoiceaudit notperformed"
+          },
+          "limitations": [
+            "One narrowEnglishsynthetic fixture;no generalquality/rank claim.",
+            "Losslessnativeexactness is not AACpreview sample identity."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "context preservation",
+            "qualifier",
+            "source cut"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--ram-altman-20261205",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "pixel-gameplay-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "actual-gameplay",
+            "manual-aspect-edit"
+          ],
+          "version": "Retained FFmpeg8/Pillow localrecipe",
+          "scope": "One own-gameplay review pair;exact contribution and limits in source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/ram-altman-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded gameplay/HUD and aspect-specific captions sampled;YouTubeSRT separate.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Actualgameplay capture;canvas30fps,nativeDOMUI lower-rate;no benchmark.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native game imagery;no imagegeneration or identity-consistency evaluation.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Capture CSSvignette omitted;SDKscreencastACK route unavailable;explicit localcaption fallback.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Normal browser input,known source ranges,independent aspectcuts,naturalvoice takes andcanonicalendings.",
+              "source": "docs/productions/ram-altman-review.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Final decode,dimensions,framecounts,encodedsamples andcanonicalendingchecks;not physical listening."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full-film creative/listening review pending."
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork;peakmemory unmeasured",
+            "formats": "1280x720 and720x1280,30fpsH264/AAC",
+            "timing": "Natural take/capturetimes retained;active productionlabour not fully measured",
+            "cost": "No paidprovider/purchase/modeldownload;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Campaign not completed;phonecontrols untested.",
+            "One game;UI sampling andcanvascomposition limits retained.",
+            "No generaltool ranking orqualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "RAM Altman",
+            "browser gameplay",
+            "portrait review"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ffmpeg--playmyps5-20261205",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "shared-console-miniature",
+            "concept-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "authored-controller-handoff",
+            "labelled-archive-edit",
+            "manual-portrait"
+          ],
+          "version": "RetainedFFmpeg8/Pillow localrecipe",
+          "scope": "One85.8sbodyYouTube/28.833sbodyTikTok conceptreview;precise contribution/limits in source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/playmyps5-concept-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Encoded gameplay/source credits and two captionlayouts sampled;YouTubeSRT separate."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Original keyframedcontroller/camera/signalaction plusvalidatedauthorarchive;no live-game test."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Authored3Dgeometry stable;figurines are rigid illustrations,not naturalacting."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "One0.133scapture rejected;native15fps3D andlow-ratepausedDOM limits retained."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Source windows,3Dscene/range/frame map,naturalvoice takes and two aspectrecipes retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Final decode,dimensions/framecounts,endingpixel/audio andencodedsamplechecks;not livequeue/latency/physical listening."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner acceptedconceptreviewdespitepause;full-film creative/listeningjudgement pending."
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork;peakRAM unmeasured",
+            "formats": "1280x720 and720x1280 H264/AAC30fps;3Dnative15fps;sourceVFRnormalised",
+            "timing": "Natural take/capture/renderlogs retained;active productionlabour not fully measured",
+            "cost": "No paidprovider/purchase/newmodel;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Live servicepaused;no ownturn/latency/hardware/device test.",
+            "Archive attribution is not blanket rights to source-game assets.",
+            "Nativecapturetruncation and3Dsamplecadence remain scoped case limits."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "PlayMyPS5",
+            "one console",
+            "shared controller",
+            "concept review"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ffmpeg--brik-review-20261205",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "image",
+            "audio"
+          ],
+          "styles": [
+            "product-review",
+            "source-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-output-comparison",
+            "edited-screencast"
+          ],
+          "version": "RetainedFFmpeg/Pillow local finishing",
+          "scope": "One135.5s English YouTube review;source cadence andBrikFree exportlimits remain separate.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/brik-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Native UI is shown without competing editorial headers;source labels,comparison strips andcover sampled."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Actual low-rate UI captures andprovider videos retained;native VFR normalised to30fps."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Image filter preserves source geometry;Relight changes station architecture."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "LargeFreewatermark andfailed format/retime checks explicitly shown;no generic quality claim."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Exact source ranges,measured voice takes,separateSRT andnative ending retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Masterdecode,framecount,aspect/BT709,endingpicture/audio andstandarddelivery;not audience orhumanlistening validation."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the YouTube publication URL on5December2026. Creative/listening andtool-quality judgements remain separate;publication is not a new adoption decision."
+          },
+          "resources": {
+            "hardware": "ExistingMac andexternalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativecover1280x720",
+            "timing": "Naturalvoice takes andcapture timings retained;active productionlabour not fully measured",
+            "cost": "No purchase/newmodel;Briksuite observed14existingcredits;localcompute unpriced"
+          },
+          "limitations": [
+            "VFR/low-rate source captures remain visible.",
+            "NewBriktool exportwas watermarked;paidrenderer untested.",
+            "ASR andlevel checks do not replacehuman listening."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Brik",
+            "ZERO",
+            "media effects",
+            "native export"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ffmpeg--borderlands-science-20261205",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "image",
+            "audio"
+          ],
+          "styles": [
+            "science-explainer",
+            "game-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "sequence-alignment-illustration",
+            "attributed-source-commentary"
+          ],
+          "version": "RetainedFFmpeg/Pillow local finishing",
+          "scope": "One191.833s EnglishYouTube research explainer;not a scientific replication or actualgameplay session.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/borderlands-science.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Official game controls and scores remain intact;authored labels and cover inspected atnative andsmall sizes."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Normal-playback source clips plus native15fps Blender tile movement and30fps original diagrams;no motion interpolation."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Authored sequence tiles retain labels/geometry through gap insertion;schematic microbes/tree are labelled illustrations."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "No story-body black frame;full decode andexact source bounds checked;native ending remains intact."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Measured narration,chapter/shot EDL,exact source ranges andeditable Blender/graphic recipes retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Fullmasterdecode,framecount,aspect/BT709,endingpicture/audio andstandarddelivery;not audience orhumanlistening validation."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the YouTube publication URL on5December2026. Creative/listening andtool-quality judgements remain separate;publication is not a new adoption decision."
+          },
+          "resources": {
+            "hardware": "ExistingMac andexternalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativecover1280x720;Blender scene15fps",
+            "timing": "Voice generation andcapture timings retained;totalactive labour unmeasured;slow cold startup observed",
+            "cost": "No purchase,newmodel orpaidprovider job;localcompute unpriced"
+          },
+          "limitations": [
+            "Official excerpts are not our own gameplay.",
+            "Native15fps3D andVFRsource cadence remain distinct from30fps delivery.",
+            "ASR/level checks do not replacehuman listening."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Borderlands Science",
+            "citizen science",
+            "DNA",
+            "microbiome"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ffmpeg--parity-probes-20261205",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "image",
+            "audio",
+            "data"
+          ],
+          "styles": [
+            "process-explainer",
+            "receipt-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "controlled-negative-examples",
+            "voice-preservation"
+          ],
+          "version": "FFmpeg8.0.1/Pillow12 local route",
+          "scope": "Two17.133/22s landscape pilots;five synthetic calculator cases andbounded media revision. Not Promptfoo orblindactor evaluation.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/eval-parity-production-2026-12-05.md",
+            "docs/productions/parity-capture.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "Definitions andpolicies separated;two totals andresult states inspected in native/encoded samples. Owner found lower service/hash lines occluded;fullfilm removes these andraises labels;pilot masters remain historical."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "Progressive focus/reveal in short explanatory clips;not a general motion qualification."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "Authored receipts and labels are deterministic;not a generative-image stability test."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "No blackframes;five bounded cases,source identity anddecoded audio checked."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/eval-parity-production-2026-12-05.md",
+              "note": "Exact source/fixture/voice pins,editable recipe andexplicit pending owner review retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Local fixtures,fullmedia decode,aspect/BT709,pinned reference/voice andstandard delivery checks."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted both bounded pilots forreuse,with mandatory lower-label correction. Fullfilm review pending;not blanket adoption."
+          },
+          "resources": {
+            "hardware": "Existing16GBMac/externalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT",
+            "timing": "Natural voice andbounded command times retained;totalmanual preparation/review time unknown",
+            "cost": "No provider purchase/call,newmodel or install;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Five constructed cases do not prove general program correctness.",
+            "Manualmethod application isnot a blind benchmark.",
+            "Internal assertion capture isbounded to its owned export wrapper."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "legacy",
+            "rounding",
+            "baseline",
+            "parity",
+            "Radar04"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ffmpeg--parity-capture-20261205",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "image",
+            "audio"
+          ],
+          "styles": [
+            "process-explainer",
+            "receipt-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "reference-comparison",
+            "control-safe-labels"
+          ],
+          "version": "RetainedFFmpeg8.0.1/Pillow12 local finishing",
+          "scope": "One124.466s fullEnglish film;original synthetic calculator andreal illustrative footage. Reuses two accepted bounded methods.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/parity-capture.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Added labels above y536;actual native-control samples andnative/small cover inspected."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Actual demo interactions,brief realhardware/keyboard/paperwork,andone native12fps conceptualmodule swap;no interpolation."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Authored receipts and3Dgeometry retain identity;not agenerative stability benchmark."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Full decode/sourcebounds,wholeheadline,canonicalending andcontrols checked;no unintendedbody blackframe."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Inputs,reference,sourcecode,voice,shotEDL andeditable recipes retained;negativecontrols labelled."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full3734-frame decode,BT709,exactbrandpixels,brand-audio correlation,sourcebounds andstandarddeliverychecks."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Fullfilm creative/listening review pending;pilot acceptance isseparate."
+          },
+          "resources": {
+            "hardware": "Existing16GBMac andexternalWork;peakmemory unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativebrowser cadence retained",
+            "timing": "Natural voice/EDL retained;totalmanual preparation time unknown",
+            "cost": "No newmodel/install/provider call/purchase;compute/labour unpriced"
+          },
+          "limitations": [
+            "Five synthetic cases do not prove all program behaviour.",
+            "Native browser capture roughly3fps and3D12fps areconformed to30fps,not native30fps.",
+            "Full-film creative/listening acceptance remains pending."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "legacy",
+            "rounding",
+            "baseline",
+            "parity",
+            "Radar04"
+          ],
+          "granularity": "specific_production_application"
         }
       ]
     },
@@ -13170,6 +14616,426 @@
             "comic photoreal closing"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "id": "ego-lite--ram-altman-20261205",
+          "tasks": [
+            "screen-capture"
+          ],
+          "inputs": [
+            "html"
+          ],
+          "styles": [
+            "pixel-gameplay-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "actual-gameplay",
+            "manual-aspect-edit"
+          ],
+          "version": "Ego guide2.2.1 / canvasMediaRecorderVP8",
+          "scope": "One own-gameplay review pair;exact contribution and limits in source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/ram-altman-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded gameplay/HUD and aspect-specific captions sampled;YouTubeSRT separate.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Actualgameplay capture;canvas30fps,nativeDOMUI lower-rate;no benchmark.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native game imagery;no imagegeneration or identity-consistency evaluation.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Capture CSSvignette omitted;SDKscreencastACK route unavailable;explicit localcaption fallback.",
+              "source": "docs/productions/ram-altman-review.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Normal browser input,known source ranges,independent aspectcuts,naturalvoice takes andcanonicalendings.",
+              "source": "docs/productions/ram-altman-review.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Final decode,dimensions,framecounts,encodedsamples andcanonicalendingchecks;not physical listening."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Full-film creative/listening review pending."
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork;peakmemory unmeasured",
+            "formats": "1280x720 and720x1280,30fpsH264/AAC",
+            "timing": "Natural take/capturetimes retained;active productionlabour not fully measured",
+            "cost": "No paidprovider/purchase/modeldownload;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Campaign not completed;phonecontrols untested.",
+            "One game;UI sampling andcanvascomposition limits retained.",
+            "No generaltool ranking orqualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "RAM Altman",
+            "browser gameplay",
+            "portrait review"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ego-lite--playmyps5-20261205",
+          "tasks": [
+            "screen-capture"
+          ],
+          "inputs": [
+            "html"
+          ],
+          "styles": [
+            "shared-console-miniature",
+            "concept-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "authored-controller-handoff",
+            "labelled-archive-edit",
+            "manual-portrait"
+          ],
+          "version": "Ego guide2.2.1 / nativevideo.captureStream andactualDOMsamples",
+          "scope": "One85.8sbodyYouTube/28.833sbodyTikTok conceptreview;precise contribution/limits in source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/playmyps5-concept-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Encoded gameplay/source credits and two captionlayouts sampled;YouTubeSRT separate."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Original keyframedcontroller/camera/signalaction plusvalidatedauthorarchive;no live-game test."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Authored3Dgeometry stable;figurines are rigid illustrations,not naturalacting."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "One0.133scapture rejected;native15fps3D andlow-ratepausedDOM limits retained."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Source windows,3Dscene/range/frame map,naturalvoice takes and two aspectrecipes retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Final decode,dimensions/framecounts,endingpixel/audio andencodedsamplechecks;not livequeue/latency/physical listening."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner acceptedconceptreviewdespitepause;full-film creative/listeningjudgement pending."
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork;peakRAM unmeasured",
+            "formats": "1280x720 and720x1280 H264/AAC30fps;3Dnative15fps;sourceVFRnormalised",
+            "timing": "Natural take/capture/renderlogs retained;active productionlabour not fully measured",
+            "cost": "No paidprovider/purchase/newmodel;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Live servicepaused;no ownturn/latency/hardware/device test.",
+            "Archive attribution is not blanket rights to source-game assets.",
+            "Nativecapturetruncation and3Dsamplecadence remain scoped case limits."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "PlayMyPS5",
+            "one console",
+            "shared controller",
+            "concept review"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ego-lite--brik-review-20261205",
+          "tasks": [
+            "screen-capture"
+          ],
+          "inputs": [
+            "html"
+          ],
+          "styles": [
+            "product-review",
+            "source-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "native-output-comparison",
+            "edited-screencast"
+          ],
+          "version": "Ego guide2.2.1 / actualUIcaptures andnative downloads",
+          "scope": "One135.5s English YouTube review;source cadence andBrikFree exportlimits remain separate.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/brik-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Native UI is shown without competing editorial headers;source labels,comparison strips andcover sampled."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Actual low-rate UI captures andprovider videos retained;native VFR normalised to30fps."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Image filter preserves source geometry;Relight changes station architecture."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "LargeFreewatermark andfailed format/retime checks explicitly shown;no generic quality claim."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/brik-review.md",
+              "note": "Exact source ranges,measured voice takes,separateSRT andnative ending retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Masterdecode,framecount,aspect/BT709,endingpicture/audio andstandarddelivery;not audience orhumanlistening validation."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the YouTube publication URL on5December2026. Creative/listening andtool-quality judgements remain separate;publication is not a new adoption decision."
+          },
+          "resources": {
+            "hardware": "ExistingMac andexternalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativecover1280x720",
+            "timing": "Naturalvoice takes andcapture timings retained;active productionlabour not fully measured",
+            "cost": "No purchase/newmodel;Briksuite observed14existingcredits;localcompute unpriced"
+          },
+          "limitations": [
+            "VFR/low-rate source captures remain visible.",
+            "NewBriktool exportwas watermarked;paidrenderer untested.",
+            "ASR andlevel checks do not replacehuman listening."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Brik",
+            "ZERO",
+            "media effects",
+            "native export"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ego-lite--borderlands-science-20261205",
+          "tasks": [
+            "screen-capture"
+          ],
+          "inputs": [
+            "web-build"
+          ],
+          "styles": [
+            "science-explainer",
+            "game-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "sequence-alignment-illustration",
+            "attributed-source-commentary"
+          ],
+          "version": "Ego guide2.2.1 / normal playback capture andnative press download",
+          "scope": "One191.833s EnglishYouTube research explainer;not a scientific replication or actualgameplay session.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/borderlands-science.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Official game controls and scores remain intact;authored labels and cover inspected atnative andsmall sizes."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Normal-playback source clips plus native15fps Blender tile movement and30fps original diagrams;no motion interpolation."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Authored sequence tiles retain labels/geometry through gap insertion;schematic microbes/tree are labelled illustrations."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "No story-body black frame;full decode andexact source bounds checked;native ending remains intact."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Measured narration,chapter/shot EDL,exact source ranges andeditable Blender/graphic recipes retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Fullmasterdecode,framecount,aspect/BT709,endingpicture/audio andstandarddelivery;not audience orhumanlistening validation."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the YouTube publication URL on5December2026. Creative/listening andtool-quality judgements remain separate;publication is not a new adoption decision."
+          },
+          "resources": {
+            "hardware": "ExistingMac andexternalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativecover1280x720;Blender scene15fps",
+            "timing": "Voice generation andcapture timings retained;totalactive labour unmeasured;slow cold startup observed",
+            "cost": "No purchase,newmodel orpaidprovider job;localcompute unpriced"
+          },
+          "limitations": [
+            "Official excerpts are not our own gameplay.",
+            "Native15fps3D andVFRsource cadence remain distinct from30fps delivery.",
+            "ASR/level checks do not replacehuman listening."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Borderlands Science",
+            "citizen science",
+            "DNA",
+            "microbiome"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ego-lite--parity-capture-20261205",
+          "tasks": [
+            "screen-capture"
+          ],
+          "inputs": [
+            "web-build"
+          ],
+          "styles": [
+            "process-explainer",
+            "receipt-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "reference-comparison",
+            "control-safe-labels"
+          ],
+          "version": "Ego guide2.2.1 / actual native screenshots andcontrol-occlusion check",
+          "scope": "One124.466s fullEnglish film;original synthetic calculator andreal illustrative footage. Reuses two accepted bounded methods.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/parity-capture.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Added labels above y536;actual native-control samples andnative/small cover inspected."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Actual demo interactions,brief realhardware/keyboard/paperwork,andone native12fps conceptualmodule swap;no interpolation."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Authored receipts and3Dgeometry retain identity;not agenerative stability benchmark."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Full decode/sourcebounds,wholeheadline,canonicalending andcontrols checked;no unintendedbody blackframe."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Inputs,reference,sourcecode,voice,shotEDL andeditable recipes retained;negativecontrols labelled."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full3734-frame decode,BT709,exactbrandpixels,brand-audio correlation,sourcebounds andstandarddeliverychecks."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Fullfilm creative/listening review pending;pilot acceptance isseparate."
+          },
+          "resources": {
+            "hardware": "Existing16GBMac andexternalWork;peakmemory unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativebrowser cadence retained",
+            "timing": "Natural voice/EDL retained;totalmanual preparation time unknown",
+            "cost": "No newmodel/install/provider call/purchase;compute/labour unpriced"
+          },
+          "limitations": [
+            "Five synthetic cases do not prove all program behaviour.",
+            "Native browser capture roughly3fps and3D12fps areconformed to30fps,not native30fps.",
+            "Full-film creative/listening acceptance remains pending."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "legacy",
+            "rounding",
+            "baseline",
+            "parity",
+            "Radar04"
+          ],
+          "granularity": "specific_production_application"
         }
       ]
     },
@@ -14121,6 +15987,90 @@
             "Trustable",
             "blind source review"
           ]
+        },
+        {
+          "id": "gemini-media-review--source-context-20261205",
+          "tasks": [
+            "media-review",
+            "analysis"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "fictional-screen-demo"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "visible-qualifier-comparison",
+            "clean-control",
+            "caller-bound-review"
+          ],
+          "version": "UI Gemini4Hydrogen;backend snapshot unknown;1FPS",
+          "scope": "Gemini — visible qualifier with a clean control;originalEnglishfixture only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/gemini-visible-context-2026-12-05.md",
+            "docs/productions/source-context-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Large condition/case labels sampled in encoded pilot;no overlap.",
+              "source": "docs/experiments/gemini-visible-context-2026-12-05.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Not a motiondefect or motiongeneration test.",
+              "source": "docs/experiments/gemini-visible-context-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Not a drawinggeneration test.",
+              "source": "docs/experiments/gemini-visible-context-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "No missing-condition falsepositive in one cleancontrol;not generalabsence ofhallucination.",
+              "source": "docs/experiments/gemini-visible-context-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Onecallerboundfilepernewsesson;rawJSONreadwithoutrepair.",
+              "source": "docs/experiments/gemini-visible-context-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Declared nativeframe/PCMcontrols or two exactcaller-bound visualcomparisons passed;no broad feature qualification."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted exact 15s preparation pilots on 5 December 2026; full-film listening/creative review and general tool adoption remain separate."
+          },
+          "resources": {
+            "hardware": "LocalMacM4/16GiB;Workstorage;Gemini remotehardware unknown",
+            "time": "Nativecombinedcut/control12.102s;per-arm/modelwall/labour unmeasured",
+            "cost": "No paidAPIkeyorpaidfallback;localcompute/labour unpriced;invoiceaudit notperformed"
+          },
+          "limitations": [
+            "One narrowEnglishsynthetic fixture;no generalquality/rank claim.",
+            "Mutedvisualinput;prioraudiofailure unresolved.",
+            "LargeEnglishtext;1FPS,time tolerance1s;onlytwo comparisons."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "context preservation",
+            "qualifier",
+            "source cut"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -15414,6 +17364,347 @@
           ],
           "granularity": "executed_case",
           "scope_note": "Oneproductionapplication;aspect/retriesnotadditionalcases."
+        },
+        {
+          "id": "blender--horizon-blender-roll-20261205",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-roll",
+            "crop-illustration"
+          ],
+          "version": "4.5.15LTS Workbench build5afeabba6097",
+          "scope": "Native isolated roll edit preserves path,lens,actor and mesh;repeat/reset and fresh reopen pass.8s geometric crop illustration passes full mask coverage and sampled inverse alignment. Not Gyroflow or a physical calibration.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/horizon-blender-roll-2026-12-05.md",
+            "docs/productions/horizon-crop.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Source-window boundary and live metrics inspected in encoded frames.",
+              "source": "docs/experiments/horizon-blender-roll-2026-12-05.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Continuous native camera/object movement;both panes8s.",
+              "source": "docs/experiments/horizon-blender-roll-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Saved-state reset and fresh reopen pass at sampled frames.",
+              "source": "docs/experiments/horizon-blender-roll-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Simplified Workbench look and resampling;not physical-camera footage.",
+              "source": "docs/experiments/horizon-blender-roll-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Roll-only modification preserves path,lens,mesh and actor;no invalid corner pixels.",
+              "source": "docs/experiments/horizon-blender-roll-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Native isolated roll edit preserves path,lens,actor and mesh;repeat/reset and fresh reopen pass.8s geometric crop illustration passes full mask coverage and sampled inverse alignment. Not Gyroflow or a physical calibration."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepts exact8s silentpilot and authorises fullfilmreuse;not general accuracy/fullfilm listeningapproval.",
+            "source": "docs/productions/horizon-crop.md"
+          },
+          "resources": {
+            "hardware": "Existing AppleSiliconMac;external studio;CPU/browser/native runtime",
+            "formats": "1280x72024fpsH264;8s pilot;JSON/native scene evidence",
+            "timing": "148.07s native render;688521216B sampled parentRSS;not aggregate peak",
+            "cost": "No paid call;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Native isolated roll edit preserves path,lens,actor and mesh;repeat/reset and fresh reopen pass.8s geometric crop illustration passes full mask coverage and sampled inverse alignment. Not Gyroflow or a physical calibration.",
+            "Owner creative review pending;one bounded case,no provider or numerical ranking promotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "horizon",
+            "crop",
+            "roll",
+            "zoom"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--playmyps5-20261205",
+          "tasks": [
+            "3d",
+            "video",
+            "graphics"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "shared-console-miniature",
+            "concept-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "authored-controller-handoff",
+            "labelled-archive-edit",
+            "manual-portrait"
+          ],
+          "version": "Blender5.3.0 02f0899d78e3 / Eevee16samples / native15fps",
+          "scope": "One85.8sbodyYouTube/28.833sbodyTikTok conceptreview;precise contribution/limits in source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/playmyps5-concept-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Encoded gameplay/source credits and two captionlayouts sampled;YouTubeSRT separate."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Original keyframedcontroller/camera/signalaction plusvalidatedauthorarchive;no live-game test."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Authored3Dgeometry stable;figurines are rigid illustrations,not naturalacting."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "One0.133scapture rejected;native15fps3D andlow-ratepausedDOM limits retained."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/playmyps5-concept-review.md",
+              "note": "Source windows,3Dscene/range/frame map,naturalvoice takes and two aspectrecipes retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Final decode,dimensions/framecounts,endingpixel/audio andencodedsamplechecks;not livequeue/latency/physical listening."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner acceptedconceptreviewdespitepause;full-film creative/listeningjudgement pending."
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac/externalWork;peakRAM unmeasured",
+            "formats": "1280x720 and720x1280 H264/AAC30fps;3Dnative15fps;sourceVFRnormalised",
+            "timing": "Natural take/capture/renderlogs retained;active productionlabour not fully measured",
+            "cost": "No paidprovider/purchase/newmodel;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Live servicepaused;no ownturn/latency/hardware/device test.",
+            "Archive attribution is not blanket rights to source-game assets.",
+            "Nativecapturetruncation and3Dsamplecadence remain scoped case limits."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "PlayMyPS5",
+            "one console",
+            "shared controller",
+            "concept review"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "blender--borderlands-science-20261205",
+          "tasks": [
+            "3d",
+            "graphics"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "science-explainer",
+            "game-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "sequence-alignment-illustration",
+            "attributed-source-commentary"
+          ],
+          "version": "Blender5.3.0 / EEVEE16samples / native15fps",
+          "scope": "One191.833s EnglishYouTube research explainer;not a scientific replication or actualgameplay session.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/borderlands-science.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Official game controls and scores remain intact;authored labels and cover inspected atnative andsmall sizes."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Normal-playback source clips plus native15fps Blender tile movement and30fps original diagrams;no motion interpolation."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Authored sequence tiles retain labels/geometry through gap insertion;schematic microbes/tree are labelled illustrations."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "No story-body black frame;full decode andexact source bounds checked;native ending remains intact."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/borderlands-science.md",
+              "note": "Measured narration,chapter/shot EDL,exact source ranges andeditable Blender/graphic recipes retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Fullmasterdecode,framecount,aspect/BT709,endingpicture/audio andstandarddelivery;not audience orhumanlistening validation."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the YouTube publication URL on5December2026. Creative/listening andtool-quality judgements remain separate;publication is not a new adoption decision."
+          },
+          "resources": {
+            "hardware": "ExistingMac andexternalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativecover1280x720;Blender scene15fps",
+            "timing": "Voice generation andcapture timings retained;totalactive labour unmeasured;slow cold startup observed",
+            "cost": "No purchase,newmodel orpaidprovider job;localcompute unpriced"
+          },
+          "limitations": [
+            "Official excerpts are not our own gameplay.",
+            "Native15fps3D andVFRsource cadence remain distinct from30fps delivery.",
+            "ASR/level checks do not replacehuman listening."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Borderlands Science",
+            "citizen science",
+            "DNA",
+            "microbiome"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "blender--parity-capture-20261205",
+          "tasks": [
+            "3d",
+            "graphics"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "process-explainer",
+            "receipt-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "reference-comparison",
+            "control-safe-labels"
+          ],
+          "version": "Blender5.3.0 / EEVEE8samples / native12fps",
+          "scope": "One124.466s fullEnglish film;original synthetic calculator andreal illustrative footage. Reuses two accepted bounded methods.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/parity-capture.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Added labels above y536;actual native-control samples andnative/small cover inspected."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Actual demo interactions,brief realhardware/keyboard/paperwork,andone native12fps conceptualmodule swap;no interpolation."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Authored receipts and3Dgeometry retain identity;not agenerative stability benchmark."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Full decode/sourcebounds,wholeheadline,canonicalending andcontrols checked;no unintendedbody blackframe."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/parity-capture.md",
+              "note": "Inputs,reference,sourcecode,voice,shotEDL andeditable recipes retained;negativecontrols labelled."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full3734-frame decode,BT709,exactbrandpixels,brand-audio correlation,sourcebounds andstandarddeliverychecks."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Fullfilm creative/listening review pending;pilot acceptance isseparate."
+          },
+          "resources": {
+            "hardware": "Existing16GBMac andexternalWork;peakmemory unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT;nativebrowser cadence retained",
+            "timing": "Natural voice/EDL retained;totalmanual preparation time unknown",
+            "cost": "No newmodel/install/provider call/purchase;compute/labour unpriced"
+          },
+          "limitations": [
+            "Five synthetic cases do not prove all program behaviour.",
+            "Native browser capture roughly3fps and3D12fps areconformed to30fps,not native30fps.",
+            "Full-film creative/listening acceptance remains pending."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "legacy",
+            "rounding",
+            "baseline",
+            "parity",
+            "Radar04"
+          ],
+          "granularity": "specific_production_application"
         }
       ]
     },
@@ -24071,7 +26362,92 @@
             "source-first lesson"
           ],
           "granularity": "executed_case"
+        },
+        {
+          "id": "papermorph--photo-card-20261205",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [
+            "paper-greeting-card"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "photographic-cutout",
+            "layered-paper-animation",
+            "deterministic-seeking"
+          ],
+          "version": "f8b453fbeee73e9d8c8d365dd6a9be3169b0ab34 native JS/CSS",
+          "scope": "One8s nonverbal photographic greeting card in unmodified native engine,plus one decorative accent-colour revision. No book/PDF/SCORM or upstream automatic export workflow.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/papermorph-photo-card-2026-12-05.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Heading,date and cutout inspected at native output size.",
+              "source": "docs/experiments/papermorph-photo-card-2026-12-05.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native paper/photo layers settle and drift on an explicit clock.",
+              "source": "docs/experiments/papermorph-photo-card-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Four sampled resets exact;outside-accent revision pixels unchanged.",
+              "source": "docs/experiments/papermorph-photo-card-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Source photographic softness remains;flat plane is not new3D viewpoint.",
+              "source": "docs/experiments/papermorph-photo-card-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Local photo,dependency-complete native engine,explicit seek and colour revision checked.",
+              "source": "docs/experiments/papermorph-photo-card-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Native engine bytes unchanged;fresh full capture has no page/request errors;8s192frames;exact sampled resets and bounded accent revision passed."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner requested these trials;creative/listening acceptance not yet received."
+          },
+          "resources": {
+            "hardware": "Existing Apple Silicon Mac;external studio storage",
+            "formats": "1280x72024fpsH264;8s192frames;PNG controls",
+            "timing": "Capture/setup/peak memory and labour unmeasured;not a comparative speed result.",
+            "cost": "Provider0;local compute/labour unpriced"
+          },
+          "limitations": [
+            "One8s nonverbal photographic greeting card in unmodified native engine,plus one decorative accent-colour revision. No book/PDF/SCORM or upstream automatic export workflow.",
+            "Private fixture/media not distributed;technical observations do not establish owner preference."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "miniature",
+            "gingerbread",
+            "controlled revision"
+          ],
+          "granularity": "executed_case"
         }
+      ],
+      "inputs": [
+        "image"
       ]
     },
     "nemotron-labs-image": {
@@ -25650,6 +28026,92 @@
             "source boundaries"
           ],
           "granularity": "executed_case"
+        },
+        {
+          "id": "domain-modeling--parity-probes-20261205",
+          "tasks": [
+            "preproduction"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "process-explainer",
+            "receipt-comparison"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "controlled-negative-examples",
+            "voice-preservation"
+          ],
+          "version": "Domain Modeling d80fa0f4 / manual method",
+          "scope": "Two17.133/22s landscape pilots;five synthetic calculator cases andbounded media revision. Not Promptfoo orblindactor evaluation.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/deft-parity-domain-model-2026-12-05.md",
+            "docs/productions/parity-capture.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/deft-parity-domain-model-2026-12-05.md",
+              "note": "Definitions andpolicies separated;two totals andresult states inspected in native/encoded samples. Owner found lower service/hash lines occluded;fullfilm removes these andraises labels;pilot masters remain historical."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/deft-parity-domain-model-2026-12-05.md",
+              "note": "Not assessed for this textual/audio method."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/deft-parity-domain-model-2026-12-05.md",
+              "note": "Not assessed for this textual/audio method."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/deft-parity-domain-model-2026-12-05.md",
+              "note": "No blackframes;five bounded cases,source identity anddecoded audio checked."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/deft-parity-domain-model-2026-12-05.md",
+              "note": "Exact source/fixture/voice pins,editable recipe andexplicit pending owner review retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Local fixtures,fullmedia decode,aspect/BT709,pinned reference/voice andstandard delivery checks."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted both bounded pilots forreuse,with mandatory lower-label correction. Fullfilm review pending;not blanket adoption."
+          },
+          "resources": {
+            "hardware": "Existing16GBMac/externalWork;peakRAM/GPU unmeasured",
+            "formats": "1280x720 H264/AAC30fps;separateSRT",
+            "timing": "Natural voice andbounded command times retained;totalmanual preparation/review time unknown",
+            "cost": "No provider purchase/call,newmodel or install;localcompute/labour unpriced"
+          },
+          "limitations": [
+            "Five constructed cases do not prove general program correctness.",
+            "Manualmethod application isnot a blind benchmark.",
+            "Internal assertion capture isbounded to its owned export wrapper."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "legacy",
+            "rounding",
+            "baseline",
+            "parity",
+            "Radar04"
+          ],
+          "granularity": "specific_production_application"
         }
       ]
     },
@@ -26304,6 +28766,104 @@
             "manga archive",
             "image to video"
           ]
+        },
+        {
+          "id": "nereo--jun-actions-20261206",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "text",
+            "image"
+          ],
+          "styles": [
+            "cold-cinematic",
+            "manga-ink-cel"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "reference-image-generation",
+            "image-to-video",
+            "finger-flex",
+            "gaze-reaction",
+            "mechanical-hand-contact"
+          ],
+          "version": "Hosted6December2026;Seedream5.5/Seedance2.0Fast",
+          "scope": "One bounded two-scene/four-job manual acting suite;no automatic provider qualification.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/nereo-jun-actions-2026-12-06.md",
+            "docs/productions/zero-census-episode02-trailer.md"
+          ],
+          "examples": [
+            {
+              "path": "docs/experiments/nereo-jun-actions-2026-12-06.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Face and acting hands visible;input manga crown cropped. Review copy keeps lower194px clear. FulltrailerV1tiny/mixed-aspectpresentation rejected6Dec;V2fullcover/parallel-source correction delivered,pending. Thisisassemblyscope,not rejectionofacceptedrawclips.",
+              "source": "docs/experiments/nereo-jun-actions-2026-12-06.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Finger flex/gaze shift and finger-pad contact/withdrawal observed in16samples each.",
+              "source": "docs/experiments/nereo-jun-actions-2026-12-06.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Broad cinematic face/clothing and manga ink/cel/joints stable in sampled frames;not full temporal certification.",
+              "source": "docs/experiments/nereo-jun-actions-2026-12-06.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Mouth opens despite closed-mouth request;late manga wide-eye reaction,vest lettering,watermark and slight camera/background drift remain.",
+              "source": "docs/experiments/nereo-jun-actions-2026-12-06.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Actual hand actions,but fingertip versus requested palm contact and no-speech constraints only partially followed.",
+              "source": "docs/experiments/nereo-jun-actions-2026-12-06.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Two1424x800PNG;two864x496H264/24fps145frames6.041667s,silent;full strict decode and16temporal samples each."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted both exact G1/G2 clips for the trailer and full Episode II on6December2026. Trailer composition V1 was rejected; V2 and its portrait cover were delivered, the corrected portrait cover explicitly accepted, and publication links supplied. Separate full-trailer listening appraisal is unrecorded; prompt-adherence limitations remain."
+          },
+          "resources": {
+            "hardware": "Hosted service;existing Mac/browser/Work for export and QA",
+            "formats": "PNG andH264MP4;uncropped1280x720review canvas",
+            "timing": "Native job timestamps retained;operator effort unmeasured",
+            "cost": "Four native debits reconciled privately;existing-credit only,no purchase"
+          },
+          "limitations": [
+            "480-class resolution",
+            "Partial closed-mouth/restrained reaction/palm-contact compliance",
+            "Sampled anatomy only;no cross-scene identity benchmark",
+            "No audio/lipsync/portrait/fullfilm test"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun",
+            "character action",
+            "mechanical hand",
+            "manga animation",
+            "Nereo"
+          ]
         }
       ],
       "inputs": [
@@ -26322,7 +28882,91 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "9e046dea4be955451357c1b95c8b3445112db16b26c4a17df13bba2dc468d76c",
-      "applications": []
+      "applications": [
+        {
+          "id": "forma-rust--miniature-prop-20261205",
+          "tasks": [
+            "3d",
+            "graphics"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "stylised-miniature"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "polyhedral-modelling",
+            "named-glb-export",
+            "controlled-parameter-edit"
+          ],
+          "version": "forma-3d0.4.5 WASM / Node22.14.0",
+          "scope": "One authored54-part miniature,strict GLB baseline/revision and8s independent Three.js camera orbit. Illustration dimensions,not photo reconstruction or physical measurement.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/forma-miniature-prop-2026-12-05.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Complete miniature and plate visible in corrected encoded samples.",
+              "source": "docs/experiments/forma-miniature-prop-2026-12-05.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Independent viewer orbit;Forma authored static geometry.",
+              "source": "docs/experiments/forma-miniature-prop-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "50unrelated mesh buffers match;sampled resets exact.",
+              "source": "docs/experiments/forma-miniature-prop-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Simplified authored geometry/materials;not a scan;buried ornament and clipped plate corrected.",
+              "source": "docs/experiments/forma-miniature-prop-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Door revision,strict export,metre-scale independent GLB reopening checked.",
+              "source": "docs/experiments/forma-miniature-prop-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Strict checks and independent GLB comparison passed;54parts,50unchanged unrelated meshes;8s192frames and sampled seek resets."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner requested these trials;creative/listening acceptance not yet received."
+          },
+          "resources": {
+            "hardware": "Existing Apple Silicon Mac;external studio storage",
+            "formats": "1280x72024fpsH264;8s192frames;PNG controls;GLB",
+            "timing": "Native tool elapsed fields294.7/1026.15ms only;not whole workflow or a benchmark;memory/labour unmeasured.",
+            "cost": "Provider0;local compute/labour unpriced"
+          },
+          "limitations": [
+            "One authored54-part miniature,strict GLB baseline/revision and8s independent Three.js camera orbit. Illustration dimensions,not photo reconstruction or physical measurement.",
+            "Private fixture/media not distributed;technical observations do not establish owner preference."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "miniature",
+            "gingerbread",
+            "controlled revision"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
     },
     "glownet-netflix": {
       "tasks": [
@@ -26349,7 +28993,93 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "466c1f520bb6ef567fadb4dc9ebd4c065a8369b2de203d32b408201c62005901",
-      "applications": []
+      "applications": [
+        {
+          "id": "arkivism--arkivism-source-search-20261205",
+          "tasks": [
+            "video",
+            "analysis"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "archival"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-search",
+            "provenance-check"
+          ],
+          "version": "Browser-native search/Video filter,5December2026",
+          "scope": "Five actual video queries;three decoded archival shot downloads and original metadata checked. Useful near-match streetcar/night-city/panel candidates;one unavailable card,no exact prosthetic/bicycle gyro source. Territory/derivative limits retained.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/arkivism-source-search-2026-12-05.md",
+            "docs/productions/horizon-crop.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Three archival samples and original links inspected;historic resolution.",
+              "source": "docs/experiments/arkivism-source-search-2026-12-05.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Camera/hand movement inspected in decoded contacts.",
+              "source": "docs/experiments/arkivism-source-search-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Not a generative-drawing test.",
+              "source": "docs/experiments/arkivism-source-search-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Semantic near-matches,dated footage and one unavailable card.",
+              "source": "docs/experiments/arkivism-source-search-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native video filter/source links work;exact prosthetic/bicycle/gyro queries unresolved.",
+              "source": "docs/experiments/arkivism-source-search-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Five actual video queries;three decoded archival shot downloads and original metadata checked. Useful near-match streetcar/night-city/panel candidates;one unavailable card,no exact prosthetic/bicycle gyro source. Territory/derivative limits retained."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner reviews exact silent pilots;no creative acceptance yet.",
+            "source": "docs/experiments/arkivism-source-search-2026-12-05.md"
+          },
+          "resources": {
+            "hardware": "Existing AppleSiliconMac;external studio;CPU/browser/native runtime",
+            "formats": "Small archivalMP4",
+            "timing": "Search time,peak memory and labour unmeasured",
+            "cost": "No paid call;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Five actual video queries;three decoded archival shot downloads and original metadata checked. Useful near-match streetcar/night-city/panel candidates;one unavailable card,no exact prosthetic/bicycle gyro source. Territory/derivative limits retained.",
+            "Owner creative review pending;one bounded case,no provider or numerical ranking promotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "horizon",
+            "crop",
+            "camera",
+            "ZERO archive"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "google-pillowfort": {
       "tasks": [
@@ -26391,6 +29121,144 @@
       "rights_class": "conditional",
       "licence_note_sha256": "f443ddda88801b92ed19473cb94d3cfe634c502ebca056392ff6de951de1171f",
       "applications": []
+    },
+    "mimvox": {
+      "tasks": [
+        "narration",
+        "audio",
+        "localization"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "6cd726a9d16a2b091df11691ce179af765750f7ddfa7ac6964e091694a9082e2",
+      "applications": []
+    },
+    "claude-wrapped-2026": {
+      "tasks": [
+        "analysis",
+        "production-tracking",
+        "creative-reference"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "f85de02bc5b284ce71c79b4c8d8e0bce587cf7b656a7106c828c18a35fafaf12",
+      "applications": []
+    },
+    "brik": {
+      "tasks": [
+        "image",
+        "video",
+        "graphics",
+        "editing"
+      ],
+      "inputs": [
+        "image",
+        "video",
+        "text"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "a00066f8aace9eaf33b51806891b0be93e657d4e9340642ad0960b834ef42918",
+      "applications": [
+        {
+          "id": "brik--zero-media-suite",
+          "tasks": [
+            "image",
+            "video",
+            "graphics",
+            "editing"
+          ],
+          "inputs": [
+            "image",
+            "video",
+            "text"
+          ],
+          "styles": [
+            "science-fiction",
+            "manga",
+            "restrained-screen-treatment"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "media-filter",
+            "relighting",
+            "video-enhance",
+            "native-export"
+          ],
+          "version": "HostedUI observed5December2026;ClaudeSonnet5.5selector;noexposedbuildpin",
+          "scope": "One boundedZEROimage/video/custom-tool suite;usefulconditionalfilterandpreset,retainedfailures.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/brik-zero-media-2026-12-05.md",
+            "docs/productions/brik-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Controllerlabels andnativeoutput readable atinspectedscale.",
+              "source": "docs/experiments/brik-zero-media-2026-12-05.md"
+            },
+            "motion": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Existinghead/gazeactionretained;Freecanvascapturecadencevaries;notnewacting.",
+              "source": "docs/experiments/brik-zero-media-2026-12-05.md"
+            },
+            "drawing_stability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Filterpreservesgeometry;Relightinventedarchitecture.",
+              "source": "docs/experiments/brik-zero-media-2026-12-05.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "LargeFreewatermark,formatmismatch andunchangedSpeeddownload.",
+              "source": "docs/experiments/brik-zero-media-2026-12-05.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Image/videoinputs,bypass,PNG/MP4 andsavedpreset0.2restorechecked;Speedfailed.",
+              "source": "docs/experiments/brik-zero-media-2026-12-05.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "NativePNG/MP4decode,dimensions,duration,sourcehashes,presetreopen;failedRelightcontinuity/enhanceformat/Speeddownload."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the YouTube publication URL on5December2026. Creative/listening andtool-quality judgements remain separate;publication is not a new adoption decision."
+          },
+          "resources": {
+            "hardware": "ExistingMac/EgoLite;Workstorage;RAM/GPUpeakunmeasured",
+            "time": "Per-operationwallclockandactiveeffortunmeasured",
+            "cost": "Observedaccountdelta14existingcredits;nosubscription/purchase;per-actiondebitsunknown"
+          },
+          "limitations": [
+            "Freewatermark;premiumrender/HTML/embeduntested.",
+            "No precise-locationcontinuityfromRelight.",
+            "EnhanceformatandSpeeddownloadfailednamedchecks.",
+            "Currentwebbuildunversioned;noqualityorspeedbenchmark."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZERO",
+            "media effects",
+            "scanlines",
+            "image video controllers"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     }
   },
   "application_contract": {
