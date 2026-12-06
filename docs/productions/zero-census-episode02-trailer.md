@@ -38,3 +38,14 @@ Both current masters are decoded and sampled independently;24fps frame totals re
 ## Owner-reported publication — 6 December 2026
 
 The owner supplied the [YouTube trailer](https://youtu.be/7yDxmI2SdJM) and [TikTok trailer](https://vt.tiktok.com/ZSs7NsN7t/). These links update the earlier publication-pending state. Independent public access and uploaded-file identity were not established: both platform fetches were unavailable. Metrics and a separate listening appraisal remain unchecked. The corrected 1080×1920 TikTok cover was explicitly accepted after moving text clear of both faces. This remains one trailer case with two platform variants; full Episode II production is separate.
+
+## Final acceptance and recovery — 6 December 2026
+
+During release preparation the owner explicitly confirmed both V2 platform
+finals and adopted publication-as-acceptance for identified delivered results.
+Creative/listening acceptance is recorded as owner_report; original V1
+rejections remain historical. The changed package manifest and its
+receipt were reconciled against actual files; media hashes remain unchanged.
+The existing selected-delivery route now binds the accepted V2 pair. Fresh-process
+reopening from the extracted candidate checks the page and all advertised files.
+Both V1 review waits remain historical, with their rejection receipts intact.

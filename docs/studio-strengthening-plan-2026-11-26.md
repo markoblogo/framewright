@@ -1,5 +1,10 @@
 # Studio strengthening — five moves
 
+**Strategy update, 6 December 2026:** this is a dated plan. The
+[current next-release goal](roadmap.md#next-release-goal) supersedes its tentative
+version mapping and parallel M6/REL-D direction. External transfer is not an
+active goal or release gate. Retain the completed checks as bounded evidence.
+
 Owner requested prioritisation and a multi-step plan on 26 November 2026. This selects planning and ordering; it does not start deletion, model installation, paid calls, new films, account actions, commits, merging or a release. Existing owner production requests retain their scope. Use the existing journal, delivery, arsenal and queue; no second project database or scheduler.
 
 ## Direction and baseline

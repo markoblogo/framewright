@@ -1147,6 +1147,85 @@
             "zoom"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "framelens-ai--folies-douces-20261206",
+          "tasks": [
+            "analysis"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "bounded-local-analysis"
+          ],
+          "version": "cf9dc8c0a46aea49940dd3ff34520ddd0371fcac",
+          "scope": "Two real handheld 8s extracts; native motion labels mixed/uncertain. Manual editing remains.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/folies-douces-framelens-2026-12-06.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-framelens-2026-12-06.md",
+              "note": "Two real handheld 8s extracts; native motion labels mixed/uncertain. Manual editing remains."
+            },
+            "motion": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-framelens-2026-12-06.md",
+              "note": "Two real handheld 8s extracts; native motion labels mixed/uncertain. Manual editing remains."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "source": "docs/experiments/folies-douces-framelens-2026-12-06.md",
+              "note": "Not independently assessed for this application."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-framelens-2026-12-06.md",
+              "note": "Two real handheld 8s extracts; native motion labels mixed/uncertain. Manual editing remains."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-framelens-2026-12-06.md",
+              "note": "Two real handheld 8s extracts; native motion labels mixed/uncertain. Manual editing remains."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Native execution/export completed; semantics or listening limits remain explicit."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No separate owner appraisal of this tool application yet.",
+            "source": "docs/experiments/folies-douces-framelens-2026-12-06.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS; existing local runtimes",
+            "formats": "960x540/24fps extracts",
+            "timing": "Retained private receipts; not a controlled benchmark.",
+            "cost": "No paid provider call; local compute/labour unpriced."
+          },
+          "limitations": [
+            "Two real handheld 8s extracts; native motion labels mixed/uncertain. Manual editing remains.",
+            "No broad default/ranking or production-provider promotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "gallery",
+            "French",
+            "handheld"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -5086,6 +5165,87 @@
             "Radar04"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "id": "kokoro--folies-douces-20261206",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "french-narration",
+            "paragraph-export"
+          ],
+          "version": "Retained local model files; exact run receipts private",
+          "scope": "Same local French ff_siwis route:earlier probes/full narration plus4.599sshortGhiblisentence forV4. Five originalstems reused;ownerlisteningverdict pending.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+            "docs/productions/folies-douces.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Local French ff_siwis probes and eight-paragraph narration export; owner listening pending."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Not independently assessed for this application."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Not independently assessed for this application."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Local French ff_siwis probes and eight-paragraph narration export; owner listening pending."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Local French ff_siwis probes and eight-paragraph narration export; owner listening pending."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Native execution/export completed; semantics or listening limits remain explicit."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No separate owner appraisal of this tool application yet.",
+            "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS; existing local runtimes",
+            "formats": "24kHz source WAV; final48kHzstereoAAC",
+            "timing": "Retained private receipts; not a controlled benchmark.",
+            "cost": "No paid provider call; local compute/labour unpriced."
+          },
+          "limitations": [
+            "Local French ff_siwis probes and eight-paragraph narration export; owner listening pending.",
+            "No broad default/ranking or production-provider promotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "gallery",
+            "French",
+            "handheld"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -12258,6 +12418,95 @@
             "Radar04"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "id": "ffmpeg--folies-douces-stabilisation",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "live-action"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "planar-stabilisation",
+            "rigid-stabilisation",
+            "colour-matching",
+            "audio-preservation"
+          ],
+          "version": "FFmpeg8.x/OpenCV4.14 local custom tracking/warps;libvidstab1.1.1 retained V2baseline",
+          "scope": "Same galleryfilm,V4short68.4s. CustomOpenCV motion correction/real-frame detail andFFmpeg decode/encode/mix;not nativeFFmpeg planar tracking.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/folies-douces.md",
+            "docs/experiments/gyroflow-gallery-optical-2026-12-06.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Existing French title PNGs and separateSRT retained;encoded samples inspected.",
+              "source": "docs/productions/folies-douces.md"
+            },
+            "motion": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "V3shop/pace returned byowner. V4quietshortvideowindows retracked;one declared2.8sreal-source-frame push. Local diagnostics improve;ownerV4naturalnesspending.",
+              "source": "docs/productions/folies-douces.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Real source footage,not generated drawing. Geometry bounds/Jacobians checked separately.",
+              "source": "docs/productions/folies-douces.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Unsafe tableplane excluded;long shopwalk/plushaction andblurredtoyshot tailremoved. One realframe detail,not generated footage. Sourceblur/parallax limits remain.",
+              "source": "docs/productions/folies-douces.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Versioned68.4scutmap,retainedsamplingphase/per-shotmatrices,exactsource-frame timestamp andvoice-source hashes. Audio remix/SRT updated;oldmasters/manifests retained.",
+              "source": "docs/productions/folies-douces.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "2052frames/68.4s/all21bounds+Jacobians/full decode;five retainedvoice-stem hashes,shortenedGhiblisamevoice,newSRT/loudness/deliverychecks."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied V4YouTubepublicationlink _7LQKnUuX0c afterdelivery. No separate detailed naturalness/listening verdict. Earlier Baccepted at two planar probes;no generalqualitypromotion.",
+            "source": "docs/productions/folies-douces.md"
+          },
+          "resources": {
+            "hardware": "OwnerMac CPU/OpenCV;externalWorkstudio",
+            "formats": "1280x720/30fpsH264,68.4sAAC,versionedFrenchSRT",
+            "timing": "Per-shot logs retained;active labour and peakmemoryUNKNOWN",
+            "cost": "No paid calls;localcomputeunpriced"
+          },
+          "limitations": [
+            "Not a universal camera/lens/rolling-shutter qualification.",
+            "Depth and motionblur require per-shot treatment.",
+            "Full-film naturalness awaits ownerreview."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "gallery",
+            "handheld",
+            "Motorola g15",
+            "planar stabilization",
+            "French promo"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -15793,6 +16042,85 @@
             "teaching"
           ],
           "granularity": "executed_case"
+        },
+        {
+          "id": "whisper--folies-douces-20261206",
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "bounded-local-analysis"
+          ],
+          "version": "Retained local model files; exact run receipts private",
+          "scope": "Local Small French transcription of one synthetic probe; proper-name mismatch retained.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/folies-douces-french-voice-2026-12-06.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Local Small French transcription of one synthetic probe; proper-name mismatch retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Not independently assessed for this application."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Not independently assessed for this application."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Local Small French transcription of one synthetic probe; proper-name mismatch retained."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+              "note": "Local Small French transcription of one synthetic probe; proper-name mismatch retained."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Native execution/export completed; semantics or listening limits remain explicit."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No separate owner appraisal of this tool application yet.",
+            "source": "docs/experiments/folies-douces-french-voice-2026-12-06.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS; existing local runtimes",
+            "formats": "24kHz source WAV; final48kHzstereoAAC",
+            "timing": "Retained private receipts; not a controlled benchmark.",
+            "cost": "No paid provider call; local compute/labour unpriced."
+          },
+          "limitations": [
+            "Local Small French transcription of one synthetic probe; proper-name mismatch retained.",
+            "No broad default/ranking or production-provider promotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "gallery",
+            "French",
+            "handheld"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -17705,6 +18033,93 @@
             "Radar04"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "id": "blender--cardboard-shadow-20261206",
+          "tasks": [
+            "3d",
+            "video",
+            "graphics"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "miniature-diorama"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "moving-light-shadow",
+            "parameter-isolation",
+            "native-ray-tracing"
+          ],
+          "version": "Blender5.3.0 arm64/Eevee32samples;Cycles attempts incomplete",
+          "evidence": "tested",
+          "scope": "One authored8s opaque skyline/lamp-distance illustration. Native Eevee scene and consecutive frame export;no physical tracking.",
+          "sources": [
+            "docs/experiments/blender-cardboard-shadow-2026-12-06.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Skyline and its larger wall shadow remain readable in encoded samples.",
+              "source": "docs/experiments/blender-cardboard-shadow-2026-12-06.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Only lamp assembly distance changes with cosine easing. Explicit frame driver;camera and cardboard fixed.",
+              "source": "docs/experiments/blender-cardboard-shadow-2026-12-06.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Procedural geometry and camera fixed;not generative character continuity.",
+              "source": "docs/experiments/blender-cardboard-shadow-2026-12-06.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Small-sample pilot lighting;see retained encoded observations.",
+              "source": "docs/experiments/blender-cardboard-shadow-2026-12-06.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Shared geometry and trajectory retained;renderer light units differ,so no radiometric comparison.",
+              "source": "docs/experiments/blender-cardboard-shadow-2026-12-06.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "One authored8s opaque skyline/lamp-distance illustration. Native Eevee scene and consecutive frame export;no physical tracking. Full decode and standard delivery checked."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted both preparation pilots and authorised reuse. New full film remains pending;artifact findings and broad qualification limits unchanged.",
+            "source": "docs/experiments/blender-cardboard-shadow-2026-12-06.md"
+          },
+          "resources": {
+            "hardware": "Existing AppleM4/macOS/externalWork",
+            "time": "Retained logs only;CPU scout was stopped and Metal required lengthy initial preparation. Not a performance benchmark.",
+            "cost": "No paid calls/downloads;local compute and active effort unpriced."
+          },
+          "limitations": [
+            "Original3D illustration;no physical plate or camera tracking.",
+            "Different engine colour/light units;not a photometric benchmark.",
+            "No provider or ranking promotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "cardboard skyline",
+            "moving lamp",
+            "shadow",
+            "картон",
+            "тень"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -18339,6 +18754,89 @@
             "formats": "24 seconds, 48 kHz mono",
             "timing": "83 s CLI processing; 104.82 s whole Metal invocation",
             "cost": "No paid calls; local compute and labour unpriced"
+          },
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "inworld-voice-isolator--transcript-checks-20261206",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "noise-reduction",
+            "local-transcription",
+            "level-matched-comparison"
+          ],
+          "version": "Inworld1.0.0 offlinev1 cached MPS",
+          "scope": "One quiet10.347s owned location clip→offline isolation→same-model recognition.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/inworld-location-asr-2026-12-06.md",
+            "docs/productions/transcript-checks.md"
+          ],
+          "examples": [],
+          "limitations": [
+            "Owner listening pending; no general recognition or cleaning qualification.",
+            "Full2:56film technical/sample checks passed;owner full-film creative/listening review pending."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "SRT",
+            "transcript",
+            "semantic anchors",
+            "raw versus isolated"
+          ],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate quality verdict.",
+              "source": "docs/experiments/inworld-location-asr-2026-12-06.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate quality verdict.",
+              "source": "docs/experiments/inworld-location-asr-2026-12-06.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate quality verdict.",
+              "source": "docs/experiments/inworld-location-asr-2026-12-06.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate quality verdict.",
+              "source": "docs/experiments/inworld-location-asr-2026-12-06.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "retained_report",
+              "note": "Offline MPS audio and matched ASR exports completed;accuracy improvement and listening unknown.",
+              "source": "docs/experiments/inworld-location-asr-2026-12-06.md"
+            }
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted exact pilot for full-film reuse. No separate ASR,noise-quality or full-film listening rating.",
+            "source": "docs/productions/transcript-checks.md"
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Offline MPS audio and matched ASR exports completed;accuracy improvement and listening unknown."
+          },
+          "resources": {
+            "hardware": "Existing Apple Silicon Mac; external Work files",
+            "formats": "48kHz mono source/output for Inworld;24kHz synthetic fixture for MacWhisper;1280x72030fps review",
+            "timing": "See source case;comparative performance and peak RAM unmeasured.",
+            "cost": "No paid calls,new models or installs;local compute/labour unpriced."
           },
           "granularity": "specific_bounded_trial"
         }
@@ -27399,6 +27897,92 @@
             "GLB export"
           ],
           "granularity": "executed_case"
+        },
+        {
+          "id": "threert--cardboard-shadow-20261206",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "miniature-diorama"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "moving-light-shadow",
+            "parameter-isolation",
+            "native-ray-tracing"
+          ],
+          "version": "ThreeRT0.5.3;AppleM4;ScreenCaptureKit recording adapter",
+          "evidence": "tested",
+          "scope": "One authored8s opaque skyline/lamp-distance illustration. Continuous native window capture works;visible temporal artifacts remain.",
+          "sources": [
+            "docs/experiments/threert-cardboard-shadow-2026-12-06.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Skyline and its larger wall shadow remain readable in encoded samples.",
+              "source": "docs/experiments/threert-cardboard-shadow-2026-12-06.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Only lamp assembly distance changes with cosine easing. Actual continuous window capture,not settled poses.",
+              "source": "docs/experiments/threert-cardboard-shadow-2026-12-06.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Procedural geometry and camera fixed;not generative character continuity.",
+              "source": "docs/experiments/threert-cardboard-shadow-2026-12-06.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Visible native noise,bright specks and moving-edge smear remain.",
+              "source": "docs/experiments/threert-cardboard-shadow-2026-12-06.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Shared geometry and trajectory retained;renderer light units differ,so no radiometric comparison.",
+              "source": "docs/experiments/threert-cardboard-shadow-2026-12-06.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "One authored8s opaque skyline/lamp-distance illustration. Continuous native window capture works;visible temporal artifacts remain. Full decode and standard delivery checked."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted both preparation pilots and authorised reuse. New full film remains pending;artifact findings and broad qualification limits unchanged.",
+            "source": "docs/experiments/threert-cardboard-shadow-2026-12-06.md"
+          },
+          "resources": {
+            "hardware": "Existing AppleM4/macOS/externalWork",
+            "time": "Retained logs only;CPU scout was stopped and Metal required lengthy initial preparation. Not a performance benchmark.",
+            "cost": "No paid calls/downloads;local compute and active effort unpriced."
+          },
+          "limitations": [
+            "Original3D illustration;no physical plate or camera tracking.",
+            "Different engine colour/light units;not a photometric benchmark.",
+            "No provider or ranking promotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "cardboard skyline",
+            "moving lamp",
+            "shadow",
+            "картон",
+            "тень"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -28112,6 +28696,88 @@
             "Radar04"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "id": "domain-modeling--record-diff-20261206",
+          "tasks": [
+            "preproduction"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-bound-domain-map"
+          ],
+          "version": "d80fa0f4 / operator method",
+          "scope": "Seven fixed expectation scenarios and actual CSV→SQLite comparison pass;only S017 timestamp changed;duplicates/ambiguous dates unresolved. Exact pilot owner review pending;rankings unchanged.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/record-domain-model-2026-12-06.md",
+            "docs/productions/record-diff.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-domain-model-2026-12-06.md",
+              "note": "Selected native/encoded and reduced control-zone samples inspected;owner comprehension pending. Owner accepted the exact pilot forreuse;full-film review remains separate."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-domain-model-2026-12-06.md",
+              "note": "Textual method has no motion qualification."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-domain-model-2026-12-06.md",
+              "note": "Not assessed for a textual method."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-domain-model-2026-12-06.md",
+              "note": "Seven fixed expectations and actual CSV/SQLite equality pass;bounded constructed cases."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-domain-model-2026-12-06.md",
+              "note": "Stable IDs and explicit policy separate reorder/format changes from changed values."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Seven fixed expectation scenarios and actual CSV→SQLite comparison pass;only S017 timestamp changed;duplicates/ambiguous dates unresolved."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the exact pilot for full-film reuse; no quality score or general qualification. Full-film creative/acoustic listening review remains pending.",
+            "source": "docs/productions/record-diff.md"
+          },
+          "resources": {
+            "hardware": "Existing macOS AppleSilicon/external Work;peak memory unmeasured",
+            "formats": "CSV/SQLite/JSON/MD;17s H264/AAC1280x72030fps,separateSRT",
+            "timing": "Natural voice/render/native export timings retained;total labour unknown",
+            "cost": "Zero provider calls,purchases,new models/installs;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Constructed bounded case;no broad method/engine or audience qualification.",
+            "Owner creative and acoustic listening pending.",
+            "New2:11.9full-filmtechnical/samplecheckspassed;ownercreative/acousticlisteningpending."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "stable ID",
+            "record diff",
+            "ambiguity",
+            "Radar10"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -28502,6 +29168,94 @@
             "hard cut",
             "brightness",
             "editable signal graphic"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "drawio-design--record-diff-20261206",
+          "tasks": [
+            "graphics",
+            "preproduction"
+          ],
+          "inputs": [
+            "text",
+            "drawio"
+          ],
+          "styles": [
+            "technical-diagram"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "editable-diagram",
+            "staged-reveal"
+          ],
+          "version": "980162d60d5d87c0b67308e0fabfcd3ff7f24b1e;desktop32.8.0",
+          "scope": "New native connected record graph and duplicate variant;strict checker,XML links,geometry,PNG/SVG export and14sadapter pass. Exact pilot owner review pending;rankings unchanged.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/record-drawio-correspondence-2026-12-06.md",
+            "docs/productions/record-diff.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-drawio-correspondence-2026-12-06.md",
+              "note": "Selected native/encoded and reduced control-zone samples inspected;owner comprehension pending. Owner accepted the exact pilot forreuse;full-film review remains separate."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-drawio-correspondence-2026-12-06.md",
+              "note": "Native diagram with moving focus via separate Pillow/FFmpeg adapter;not native video export."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-drawio-correspondence-2026-12-06.md",
+              "note": "Connected editable vertices/edges and native SVG retained;no new edit/reopen equivalence claim."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-drawio-correspondence-2026-12-06.md",
+              "note": "Coincident strokes/header spacing corrected;selected native XML/geometry pass;no SVG embedded image/foreignObject."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/record-drawio-correspondence-2026-12-06.md",
+              "note": "Exact native cell IDs,explicit ports,two candidate leaders and editable source retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "New native connected record graph and duplicate variant;strict checker,XML links,geometry,PNG/SVG export and14sadapter pass."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the exact pilot for full-film reuse; no quality score or general qualification. Full-film creative/acoustic listening review remains pending.",
+            "source": "docs/productions/record-diff.md"
+          },
+          "resources": {
+            "hardware": "Existing macOS AppleSilicon/external Work;peak memory unmeasured",
+            "formats": "drawio/PNG/SVG;14s H264/AAC1280x72030fps,separateSRT",
+            "timing": "Natural voice/render/native export timings retained;total labour unknown",
+            "cost": "Zero provider calls,purchases,new models/installs;local compute/labour unpriced"
+          },
+          "limitations": [
+            "Constructed bounded case;no broad method/engine or audience qualification.",
+            "Owner creative and acoustic listening pending.",
+            "Custom correspondence primitives;not full physical ER schema,GUI/PDF or native video engine.",
+            "New2:11.9full-filmtechnical/samplecheckspassed;ownercreative/acousticlisteningpending."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "stable ID",
+            "record diff",
+            "ambiguity",
+            "Radar10"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -29255,6 +30009,762 @@
             "media effects",
             "scanlines",
             "image video controllers"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "macwhisper": {
+      "tasks": [
+        "transcription"
+      ],
+      "inputs": [
+        "audio",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "458834120ef9c324311f32032ce7f93cdb2f4357cdfc715dc4d3219080545750",
+      "applications": [
+        {
+          "id": "macwhisper--transcript-checks-20261206",
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-transcription",
+            "srt-export",
+            "semantic-anchor-check"
+          ],
+          "version": "MacWhisper16.1/Small WhisperKit",
+          "scope": "One17.551s synthetic English fixture→six actual MacWhisper SRT cues.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/macwhisper-srt-2026-12-06.md",
+            "docs/productions/transcript-checks.md"
+          ],
+          "examples": [],
+          "limitations": [
+            "Owner listening pending; no general recognition or cleaning qualification.",
+            "Full2:56film technical/sample checks passed;owner full-film creative/listening review pending."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "SRT",
+            "transcript",
+            "semantic anchors",
+            "raw versus isolated"
+          ],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate quality verdict.",
+              "source": "docs/experiments/macwhisper-srt-2026-12-06.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate quality verdict.",
+              "source": "docs/experiments/macwhisper-srt-2026-12-06.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate quality verdict.",
+              "source": "docs/experiments/macwhisper-srt-2026-12-06.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate quality verdict.",
+              "source": "docs/experiments/macwhisper-srt-2026-12-06.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "retained_report",
+              "note": "Native appSmallWhisperKit recognised/exported;6/6meaning anchors. Cue boundary accuracy not verified.",
+              "source": "docs/experiments/macwhisper-srt-2026-12-06.md"
+            }
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted exact pilot for full-film reuse. No separate ASR,noise-quality or full-film listening rating.",
+            "source": "docs/productions/transcript-checks.md"
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Native appSmallWhisperKit recognised/exported;6/6meaning anchors. Cue boundary accuracy not verified."
+          },
+          "resources": {
+            "hardware": "Existing Apple Silicon Mac; external Work files",
+            "formats": "48kHz mono source/output for Inworld;24kHz synthetic fixture for MacWhisper;1280x72030fps review",
+            "timing": "See source case;comparative performance and peak RAM unmeasured.",
+            "cost": "No paid calls,new models or installs;local compute/labour unpriced."
+          },
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "mcpfs": {
+      "tasks": [
+        "preproduction"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "d915a0e4e4820084b054db2795eccc0e291d82969a74d30490836817c72faf23",
+      "applications": []
+    },
+    "fframes": {
+      "tasks": [
+        "graphics",
+        "montage"
+      ],
+      "inputs": [
+        "text",
+        "svg",
+        "video",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "55343cf29f857518f7f6a63fa2b7db96de2581cdbc1b9baa4bc698285943c491",
+      "applications": []
+    },
+    "threejs-game-skills": {
+      "tasks": [
+        "3d",
+        "preproduction"
+      ],
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "3644586d057b7660da3685d4065e9f2924ae54d3c1a804fb4b86408953072885",
+      "applications": []
+    },
+    "recreate-aaa": {
+      "tasks": [
+        "3d",
+        "preproduction"
+      ],
+      "inputs": [
+        "video",
+        "text"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "a8607bc4e59f788a426627c0427c738f4cc8e32c751b110b6dc9387d8e026019",
+      "applications": []
+    },
+    "reference-to-game": {
+      "tasks": [
+        "3d",
+        "preproduction"
+      ],
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "68cf00a554528c5dd48bbed42f8b2609e63bcb993f74cb4d19280406749558be",
+      "applications": []
+    },
+    "papercraft": {
+      "tasks": [
+        "graphics",
+        "3d"
+      ],
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "155a2321ecdaaba6a2a57ac8d413e27caf088993dc239da11acf446356b722b8",
+      "applications": []
+    },
+    "lowpoly-photo-collage": {
+      "tasks": [
+        "graphics",
+        "3d"
+      ],
+      "inputs": [
+        "image",
+        "text"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "634d021e91d9d148cbbeec81bc55b3e617e01b55b59c2461edfba2a7e7a72cff",
+      "applications": []
+    },
+    "paper-vinyl": {
+      "tasks": [
+        "graphics",
+        "3d",
+        "montage"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "image"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "0cd0750482ee295e1b452534626ecc5466f8ebf53539a4e64835e832512c6734",
+      "applications": []
+    },
+    "make-the-film": {
+      "tasks": [
+        "preproduction",
+        "script"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "95e4b0f206e56b68ef1e8c01b1a5cfaf6b27000aacf122317c5b5d3f4bc51e43",
+      "applications": []
+    },
+    "lumreels": {
+      "tasks": [
+        "graphics",
+        "montage"
+      ],
+      "inputs": [
+        "text",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "f0f3bdf9532125097d9fe8a87bea0b8dc786b6cbea209adc8875017732368e9f",
+      "applications": []
+    },
+    "html-video": {
+      "tasks": [
+        "graphics",
+        "montage",
+        "preproduction"
+      ],
+      "inputs": [
+        "text",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "c85d11ae00e14d8a33cc643684c15c6ec6cf83184f14a3f00efc4d91155b766a",
+      "applications": []
+    },
+    "video-shotcraft": {
+      "tasks": [
+        "graphics",
+        "editing",
+        "preproduction"
+      ],
+      "inputs": [
+        "text",
+        "video",
+        "image"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "5604e930c9d4f962c91f1bcb8c35c20716f8951513d0037f8e608caa52282503",
+      "applications": []
+    },
+    "ffmpeg-skill": {
+      "tasks": [
+        "editing",
+        "audio",
+        "montage"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7f1f4bf445d948fcc880a252b44f0247db5c85fb10db4ea76e6fc331b1fd2e4e",
+      "applications": []
+    },
+    "video-use": {
+      "tasks": [
+        "editing",
+        "montage",
+        "preproduction"
+      ],
+      "inputs": [
+        "video",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "b0a6f7d4f13d91b8a0186118f929397ee4da7af1555d632c1e74cbbdaabb789b",
+      "applications": []
+    },
+    "earshot": {
+      "tasks": [
+        "audio"
+      ],
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "e730f3c5d65b1e372cecd03aa65c68435057855fb29fc90419a49a18a50594ee",
+      "applications": []
+    },
+    "lumina-sfx": {
+      "tasks": [
+        "audio"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "a1a7a8f9d3ca11cc7edd99e10ef57f58307317abb84feb179471d99517d0ea71",
+      "applications": []
+    },
+    "freedj-3000": {
+      "tasks": [
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "eb7b4fc989a0c87951dbdb7dfd63568d0240e3ef4ccf64806cfde0e54b141f32",
+      "applications": [
+        {
+          "id": "freedj-3000--browser-music-20261206",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "cue-loop-edit",
+            "tempo-adjustment",
+            "slip-reverse"
+          ],
+          "version": "253690eddbe78b878867563a8b3899406fb18ad6",
+          "scope": "One browser deck on two owned tracks; native control/output observations, separate recorder and external crossfade.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/freedj-browser-music-2026-12-06.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/freedj-browser-music-2026-12-06.md",
+              "note": "Native loop length, counter and tempo states inspected in enlarged screen details."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/freedj-browser-music-2026-12-06.md",
+              "note": "Actual counters, controls and waveforms; screenshot capture smoothness limited."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/freedj-browser-music-2026-12-06.md",
+              "note": "Native layout stable after removing the failed metric override."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/freedj-browser-music-2026-12-06.md",
+              "note": "Failed canvas capture and raw Opus warning retained; selected derivatives checked separately."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/freedj-browser-music-2026-12-06.md",
+              "note": "Physical PLAY/CUE, hot cue, tempo, loop, SLIP, jog/reverse and skin switch observed."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Selected native controls and saved audio work. Native recording export not found; hardware, stems and native multi-deck mixing untested. Final media checks retained privately."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied review publication https://youtu.be/Hxs8Z5CtWts. No separate acoustic preference or creative verdict on the loop edit/external mix. Publication is not broader tool qualification.",
+            "source": "docs/experiments/freedj-browser-music-2026-12-06.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS browser; AudioWorklet 44.1 kHz",
+            "formats": "Native screenshots about 4.5–4.9 fps; Opus capture; derived 48 kHz stereo WAV/AAC",
+            "timing": "Not a performance benchmark; active labour UNKNOWN.",
+            "cost": "No paid provider call; local compute unpriced."
+          },
+          "limitations": [
+            "Single-deck test; external recording and mixing are not native capabilities.",
+            "No physical network, stems, mobile or broad audio quality qualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "DJ",
+            "loop",
+            "SLIP",
+            "cue",
+            "music for video"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "remiqora": {
+      "tasks": [
+        "audio"
+      ],
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "4eb8b5067bce99632872802eba7590eaadc1e79e6ff393bc1182f4a04c0147f1",
+      "applications": []
+    },
+    "stemdeck": {
+      "tasks": [
+        "audio",
+        "editing"
+      ],
+      "inputs": [
+        "audio",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "52a3cf1a79a9054d2a69ce711ff49d9933b306cdea69d7750a3b3533b1b1b464",
+      "applications": []
+    },
+    "sonicator": {
+      "tasks": [
+        "audio",
+        "preproduction"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "6bbc6d57bd65873b24280dd1070d262876dceab470f0b4da47b39c0a3e5fad86",
+      "applications": []
+    },
+    "voicestudio": {
+      "tasks": [
+        "narration",
+        "audio",
+        "localization",
+        "transcription"
+      ],
+      "inputs": [
+        "text",
+        "audio",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "71972b39012ff6e8597e863a22c84e4724dfd3f994dd6e69c26dd30c2026d6e4",
+      "applications": []
+    },
+    "game-anything": {
+      "tasks": [
+        "video",
+        "software",
+        "preproduction"
+      ],
+      "inputs": [
+        "text",
+        "code"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "95a03fd46617461c72c5b1f3079c283d3a9753a7feda40b16e17d38098a56e3b",
+      "applications": [
+        {
+          "id": "game-anything--zero-checkpoint-20261206",
+          "tasks": [
+            "video",
+            "software",
+            "preproduction"
+          ],
+          "inputs": [
+            "text",
+            "code"
+          ],
+          "styles": [
+            "cyberpunk",
+            "low-poly"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "interactive-scene",
+            "game-to-video"
+          ],
+          "version": "5385cdc91bf689bab9e91b7a0bc9b7df40207bcd",
+          "scope": "One original localZEROscene andAPI capture;trustedautomaticrecording limited.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/game-anything-zero-2026-12-06.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Selected native opening andclean frame inspected;owner comprehension pending."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Object rotation,walk,transfer andgate present;native API capture."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Real3Dscene;normalcamera fixed forbuttons;no realistic acting claim."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Trusted recording timeout retained;native540pcapture is not720pdetail."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Pure original rules onnativekernel;eightseed checks,reset andsnapshot replay."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Four native validation checks andeightseed rule paths pass;trustedrecording timeout. Owner creative/listening review pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied review publication https://youtu.be/NDzErdaTtZo. No separate play, creative or listening verdict on the game or insert; no broader tool qualification.",
+            "source": "docs/experiments/game-anything-zero-2026-12-06.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS,Chrome,Node22.14.0",
+            "formats": "HTML/JS;native960x54025fps;review1280x720",
+            "timing": "Not a benchmark;operator labour UNKNOWN.",
+            "cost": "No paidprovider calls;localcompute unpriced."
+          },
+          "limitations": [
+            "One narrowprototype;no broadproduction/learning/agentqualification.",
+            "AGX is a gallery;no unpublishedZEROupload."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZERO",
+            "memory checkpoint",
+            "game-to-video"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "agx": {
+      "tasks": [
+        "video",
+        "software",
+        "preproduction"
+      ],
+      "inputs": [
+        "text",
+        "code"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "f23baaede84d637533f32cbce0cfab8c3c043b067469059cb77328b0bb80e302",
+      "applications": [
+        {
+          "id": "agx--zero-checkpoint-20261206",
+          "tasks": [
+            "video",
+            "software",
+            "preproduction"
+          ],
+          "inputs": [
+            "text",
+            "code"
+          ],
+          "styles": [
+            "cyberpunk",
+            "low-poly"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "interactive-scene",
+            "game-to-video"
+          ],
+          "version": "web2026-12-06",
+          "scope": "Hostedgallery andoneinitialbridgecrossing;32timestampedbrowserframes.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/game-anything-zero-2026-12-06.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Selected native opening andclean frame inspected;owner comprehension pending."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Object rotation,walk,transfer andgate present;native API capture."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Real3Dscene;normalcamera fixed forbuttons;no realistic acting claim."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Trusted recording timeout retained;native540pcapture is not720pdetail."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/game-anything-zero-2026-12-06.md",
+              "note": "Pure original rules onnativekernel;eightseed checks,reset andsnapshot replay."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Four native validation checks andeightseed rule paths pass;trustedrecording timeout. Owner creative/listening review pending."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied review publication https://youtu.be/NDzErdaTtZo. No separate play, creative or listening verdict on the game or insert; no broader tool qualification.",
+            "source": "docs/experiments/game-anything-zero-2026-12-06.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS,Chrome,Node22.14.0",
+            "formats": "HTML/JS;native960x54025fps;review1280x720",
+            "timing": "Not a benchmark;operator labour UNKNOWN.",
+            "cost": "No paidprovider calls;localcompute unpriced."
+          },
+          "limitations": [
+            "One narrowprototype;no broadproduction/learning/agentqualification.",
+            "AGX is a gallery;no unpublishedZEROupload."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZERO",
+            "memory checkpoint",
+            "game-to-video"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "gyroflow": {
+      "tasks": [
+        "editing",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "3056519c594ec0b9f1adb2db105b9f2c4c18a9d8a1326a502042266d34114745",
+      "applications": [
+        {
+          "id": "gyroflow--g15-gallery-optical",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "optical-stabilisation",
+            "fixed-crop",
+            "handheld-video"
+          ],
+          "version": "1.7.1 signedmacOSuniversal;nativeKLTper-frameMetal",
+          "scope": "Two original-timebase gallery windows;uncalibrated lens/readout,diagnostic only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/gyroflow-gallery-optical-2026-12-06.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Encoded comparison labels and selected frames inspected;full-size candidates retained.",
+              "source": "docs/experiments/gyroflow-gallery-optical-2026-12-06.md"
+            },
+            "motion": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Native optical analysis/export succeeds;scale diagnostic does not improve over local planar baseline;naturalness not accepted.",
+              "source": "docs/experiments/gyroflow-gallery-optical-2026-12-06.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No drawing generated;not a generative-image test.",
+              "source": "docs/experiments/gyroflow-gallery-optical-2026-12-06.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "No measured lens profile or sensor readout;source blur remains;uncalibrated diagnostic only.",
+              "source": "docs/experiments/gyroflow-gallery-optical-2026-12-06.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Pinned official build,CLI parameters,fixedFOV and saved native projects retained.",
+              "source": "docs/experiments/gyroflow-gallery-optical-2026-12-06.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Native optical analysis and export passed;matchinglens/calibratedquality and owner acceptance unresolved."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "New gallery comparisons await owner moving-image review.",
+            "source": "docs/experiments/gyroflow-gallery-optical-2026-12-06.md"
+          },
+          "resources": {
+            "hardware": "OwnerMac M4/Metal;externalWorkstudio",
+            "formats": "Native1920x1080inputs;1280x720H264outputs;comparison1920x1080/30fps",
+            "timing": "Nativeexport/analysis24.7s and21.4s;not a benchmark;startup/labour/peakmemoryUNKNOWN",
+            "cost": "No paid calls;localcomputeunpriced"
+          },
+          "limitations": [
+            "No exactg15lensprofile;exportedcalibrationempty.",
+            "No validreadout/per-rowqualification.",
+            "No generaldeblur,parallaxorproductionqualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Gyroflow",
+            "Motorola g15",
+            "handheld",
+            "optical stabilization",
+            "rolling shutter"
           ],
           "granularity": "specific_bounded_trial"
         }

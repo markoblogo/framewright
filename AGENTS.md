@@ -4,12 +4,14 @@
 - For technical milestones or new tools, consult docs/roadmap.md. For owner day priorities, use the existing private studio plan; do not infer them from dated public roadmap history. Link to an existing task and preserve active scope and owner pauses.
 - On resuming an existing production, run `project.py brief PROJECT.json`; preserve explicit waits and distinguish its proposed next step from execution authority.
 - This is a methods/skills library, not a renderer or automatic publishing service.
+- Owner strategy, 6 December 2026: improve the owner's working studio first; repository visibility and MIT stay unchanged. Use docs/roadmap.md#next-release-goal for current release criteria. External-user onboarding, another computer and independent-operator transfer are demand-led options, not active goals or release gates; do not revive historical M6/REL-D requirements.
 - Before proposing or reviewing video, read only applicable rules in docs/video-taste.md; apply them in the existing brief/handoff and capture reusable owner corrections using skills/video-production-router/references/video-taste.md.
 - Honour explicit tool choices. Prefer tested scope over tool novelty.
 - Use the owner-adopted [small warm-up format](docs/studio-strengthening-plan-2026-11-26.md#agreed-working-format--small-warm-ups): one useful short probe between productions; several necessary probes may prepare a selected review. Reuse existing queue/material/stack, avoid heavy setup and paid calls, record outcomes, and do not repeat already-answered tests.
 - Every production,including games/worlds,is a potential queue-test opportunity:perform the [queue opportunity check](docs/experiment-queue.md#production-opportunity-check),select useful bounded questions,record actual outcomes and reuse;never count discovery or an unused effect as a completed test.
 - Start new videos and pilots in landscape YouTube format by default. Follow the owner’s explicit final-format instruction and wait for owner selection before adding an optional TikTok adaptation. See docs/start-here.md.
 - Keep failures, human preference, technical QA and publication separate.
+- Owner rule, 6 December 2026: owner-reported publication accepts the identified delivered version. Record revision-bound creative/listening acceptance as owner_report without asking again; preserve rejections of older revisions and do not infer technical QA, remote-byte identity, metrics or broader tool qualification. Resolve version ambiguity before selecting a final.
 - Do not label structural checks as model evaluation or successful rendering as audience validation.
 - Do not commit media, caches, models, credentials or copied upstream code/skills.
 - Follow docs/storage-policy.md: keep studio files on the external disk, retain accepted finals/recipes instead of all drafts, and sanitize after production or before large downloads. Internal storage is temporary scratch only.

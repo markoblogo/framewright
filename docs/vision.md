@@ -1,12 +1,14 @@
 # Framewright purpose and development path
 
-Updated 29 November 2026. [Public scope](public-scope.md) · [Start here](start-here.md).
+Updated 6 December 2026. [Public scope](public-scope.md) · [Start here](start-here.md).
 
 ## Goal and mission
 
-**Goal:** study combinations of video tools and techniques through experiments
-and real creative productions, retaining an arsenal that makes the next work
-better informed and easier to continue or correct.
+**Goal:** strengthen the owner's working production studio through real films and
+bounded experiments: reuse sources and proven methods, improve creative quality,
+reduce avoidable corrections and make projects easier to continue or correct.
+Choose generation for a demonstrated gap; use existing footage, animation, 3D
+and sound when they better serve the result and resource limits.
 
 **Mission:** expand human creative possibilities through AI-assisted production
 while preserving the author's intention, voice and judgement.
@@ -17,10 +19,13 @@ independent production practice, not a general video editor or hosted renderer.
 
 ## Public proposition and audiences
 
-The repository serves creators and agent-assisted developers who want to study,
-adapt or test production methods. Published films demonstrate the creative work;
-case records explain what was tried and what remains unproven. Private business
-operations are not part of this open proposition.
+The primary beneficiary is the owner's studio. The open MIT repository also lets
+creators and agent-assisted developers study, adapt or test the retained methods.
+Its visibility and licence remain unchanged. Public availability creates no goal
+to build a universal installer or qualify other users' environments. Published
+films and cases show results and limits; private business operations remain
+separate. External deployment is considered only for a concrete owner need or
+separately selected client engagement, not as a standing development programme.
 
 ## How the method develops
 
@@ -30,7 +35,7 @@ operations are not part of this open proposition.
 | Make coherent creative work | Reviewed motion, acting, contact, sound and continuity in real scenes |
 | Retain production knowledge | Sources, revisions, decisions and recipes that support the next project |
 | Improve everyday production | Comparable complete packages and fewer repeated corrections, when measured |
-| Transfer a method | Actual reopening or reuse with the tested environment and remaining limits stated |
+| Continue the studio's work | Reopen the selected project and apply a bounded correction on the supported studio setup, with remaining limits stated |
 
 Generation, code animation, 3D, screen recordings, footage, images and sound are
 chosen by the creative task. Interactive worlds and games can contribute sets,
@@ -39,7 +44,10 @@ qualified capability; a successful render is not audience validation.
 
 The ambition is creative freedom across styles and toolsets. Comprehensive tool
 coverage, effortless autonomy and universal scene quality are aspirations, not
-current capabilities. New releases should describe a demonstrated useful slice.
+current capabilities. New releases should describe a demonstrated useful
+improvement to the studio's work. Another operator, a clean machine, a first
+customer or a tool-count target is not a prerequisite. See the owner-adopted
+[next release goal](roadmap.md#next-release-goal).
 
 ## Current foundation
 

@@ -1,6 +1,6 @@
 # Production and research direction
 
-Updated 30 November 2026. [Start / continue / correct](start-here.md) ·
+Updated 6 December 2026. [Start / continue / correct](start-here.md) ·
 [Public scope](public-scope.md) · [Roadmap](roadmap.md).
 
 ## Current baseline
@@ -9,6 +9,22 @@ Updated 30 November 2026. [Start / continue / correct](start-here.md) ·
 [selected-delivery recovery and limits](release-notes-0.12.0.md). Subsequent method updates
 and production records do not create another release. Private daily priorities,
 commitments and account resources are maintained outside this public programme.
+
+The [v0.13.0 candidate](release-notes-0.13.0.md) is in preparation under the
+[new readiness criteria](release-readiness-0.13.0-2026-12-06.md); it is not published.
+
+## Owner-adopted direction — 6 December 2026
+
+Prioritise the owner's production studio: creative quality, reuse of available
+material and proven methods, fewer repeated corrections, reliable continuation
+and visible resource use. Keep the repository open under MIT. Another computer,
+external users and independent-operator handoff are not active goals or release
+conditions. Demand-led deployment can be selected separately when needed.
+
+The [next release goal](roadmap.md#next-release-goal) replaces earlier tentative
+version/transfer mappings. It requires a useful production improvement verified
+on a real case, not completion of every production or the experiment queue.
+This strategy selects no new film, paid test or software publication.
 
 ## Selected production learning
 

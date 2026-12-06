@@ -12,6 +12,12 @@ Framewright is an independent creative studio and production lab by
 experiments while investigating how **AI tools, visual styles and production
 techniques work together**.
 
+Development prioritises the owner's working studio: better reuse, fewer repeated
+corrections and reliable continuation of real productions. The repository remains
+open under MIT; external-user deployment is not a release requirement.
+[Current strategy and next release goal](docs/roadmap.md#next-release-goal).
+[Prepared v0.13.0 candidate](docs/release-notes-0.13.0.md) — not yet published.
+
 The research unit is a real production: a creative result, the combination of
 tools and techniques behind it, and the revisions that made it work. Findings,
 failures and useful corrections are retained as recipes and checks for later

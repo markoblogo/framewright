@@ -1,5 +1,9 @@
 # Release direction — 13 November 2026
 
+**Strategy update, 6 December 2026:** the parallel REL-D capability-release
+proposal below is superseded. External-user deployment is a demand-led option,
+not an active goal or release gate; use the [current criteria](roadmap.md#next-release-goal).
+
 Historical planning record. The scoped 0.9.0 release was subsequently published and
 [verified on 14 November](release-notes-0.9.0.md#publication-status). Use
 [current work](next-cycle.md) and the [next release goal](roadmap.md#next-release-goal)

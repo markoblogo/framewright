@@ -1,11 +1,15 @@
 # Public methods, private studio
 
-Owner direction, 29 November 2026.
+Owner direction, 29 November 2026; strategy clarified 6 December 2026.
 
 Framewright's open project studies video-production tools and techniques, runs
 bounded experiments and creates work with the resulting experimental arsenal.
 Its reusable output is source-linked methods, agent skills, recipes, checks and
 honest production cases. It is not a public agency-management product.
+
+The owner's working studio is the primary development beneficiary. The repository
+remains open under MIT. Publishing methods does not make external-user deployment
+a project goal or release gate; see the [current strategy](roadmap.md#next-release-goal).
 
 ## What belongs in the open repository
 
