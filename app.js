@@ -46,8 +46,8 @@ if(podcastPlay&&podcastDialog){
  podcastPlay.addEventListener('click',event=>{
   if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
   event.preventDefault();if(player?.pauseVideo)player.pauseVideo();
-  const frame=document.createElement('iframe');frame.title='Beyond the Render Episode I — AI Filmmaking: Two Trailers, Two Workflows';
-  frame.src='https://www.youtube-nocookie.com/embed/20s-xWA4tag?autoplay=1&rel=0&playsinline=1';
+  const frame=document.createElement('iframe');frame.title='Beyond the Render Episode II — Real Footage, Real Decisions';
+  frame.src='https://www.youtube-nocookie.com/embed/OGhqLts5ZBM?autoplay=1&rel=0&playsinline=1';
   frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
   document.getElementById('podcast-player').replaceChildren(frame);podcastDialog.showModal();document.getElementById('podcast-close').focus();
  });
