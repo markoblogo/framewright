@@ -1,0 +1,18 @@
+/* scroll-video.css — estrutura mínima. O visual fica com a página. */
+.sv { position: relative; height: var(--sv-length, 500vh); }
+.sv-sticky {
+  position: sticky; top: 0; height: 100vh; height: 100lvh;
+  overflow: hidden; isolation: isolate;
+}
+.sv-media {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  display: block; z-index: -1; object-fit: cover;
+  opacity: 0; transition: opacity .6s ease;
+  pointer-events: none;
+}
+.sv.is-ready .sv-media { opacity: 1; }
+.sv-step {
+  opacity: 0; pointer-events: none;
+  transition: opacity .5s ease, transform .7s cubic-bezier(.2,.7,.2,1);
+}
+.sv-step.is-active { opacity: 1; pointer-events: auto; }
