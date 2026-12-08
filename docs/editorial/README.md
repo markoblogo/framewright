@@ -1,6 +1,8 @@
 # Framewright Studio Notes — production essays and source records
 
-Latest published weekly edition: [10 — A Studio That Keeps Learning](2026-11-30-framewright-studio-notes-10.md). [Published article](https://abvx.xyz/writing/framewright-studio-that-keeps-learning-weekly-10), owner URL received30November2026; canonical/title/OG metadata checked. Covers the course package, local/hybrid trailer reuse, browser-world reviews, podcasts and bounded tests.
+Latest published weekly edition: [11 — Real Footage, Real Decisions](2026-12-07-framewright-studio-notes-11.md). [Published article](https://abvx.xyz/writing/framewright-real-footage-real-decisions-weekly-11), owner URL received7December2026. Prepared text/cover hashes preserved;independent visibility and remote text identity not verified.
+
+Previous published weekly edition: [10 — A Studio That Keeps Learning](2026-11-30-framewright-studio-notes-10.md). [Published article](https://abvx.xyz/writing/framewright-studio-that-keeps-learning-weekly-10), owner URL received30November2026; canonical/title/OG metadata checked. Covers the course package, local/hybrid trailer reuse, browser-world reviews, podcasts and bounded tests.
 
 Latest published special edition: [09 — Two Podcasts, One Studio](2026-11-30-framewright-studio-notes-09.md).
 [Published article](https://abvx.xyz/writing/framewright-two-podcasts-beyond-the-render-run-signal)

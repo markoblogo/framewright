@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -349,7 +349,8 @@
         "docs/experiments/deft-parity-domain-model-2026-12-05.md",
         "docs/experiments/eval-parity-production-2026-12-05.md",
         "docs/productions/parity-capture.md",
-        "docs/productions/folies-douces.md"
+        "docs/productions/folies-douces.md",
+        "docs/experiments/lightbeam-light-map-masks-20261208.md"
       ],
       "followup_reviews": [
         {
@@ -547,6 +548,12 @@
           "basis": "production_reuse",
           "evidence": "docs/productions/source-context-review.md",
           "finding": "Owner-requested V2 adds a 2.5s spoken separator between A/B versions;protected picture/audio and shifted captions verified. Owner review pending;no new trial or rank change."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "production_lightbeam_probes",
+          "evidence": "docs/experiments/lightbeam-light-map-masks-20261208.md",
+          "outcome": "Matched8s source-space visibility-matte A/B;132fully open rawframes exact. Reused in91.833s review. Owner judgement pending;not automatic masking or relighting."
         }
       ],
       "followups": [
@@ -758,7 +765,8 @@
         "docs/experiments/biocompute-three-object-2026-12-03.md",
         "docs/productions/biocompute-3d-mind.md",
         "docs/experiments/golden-line-native-camera-2026-12-03.md",
-        "docs/experiments/erosion-native-exposure-2026-12-04.md"
+        "docs/experiments/erosion-native-exposure-2026-12-04.md",
+        "docs/experiments/scroll-video-framewright-2026-12-07.md"
       ],
       "followup_reviews": [
         {
@@ -1151,6 +1159,12 @@
           "basis": "production_reuse",
           "evidence": "docs/productions/source-context-review.md",
           "finding": "Owner-requested V2 adds a 2.5s spoken separator between A/B versions;protected picture/audio and shifted captions verified. Owner review pending;no new trial or rank change."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "beyond_the_render_episode_02",
+          "evidence": "docs/productions/beyond-the-render-episode-02.md",
+          "outcome": "Existing local voices reused for477.333s English programme. Decode/timing/continuous ASR checks and sampled visual review completed;owner listening/creative pending. No new model or general voice qualification."
         }
       ],
       "followups": [
@@ -1756,7 +1770,8 @@
         "docs/productions/horizon-crop.md",
         "docs/productions/playmyps5-concept-review.md",
         "docs/productions/borderlands-science.md",
-        "docs/productions/parity-capture.md"
+        "docs/productions/parity-capture.md",
+        "docs/experiments/scroll-video-framewright-2026-12-07.md"
       ],
       "followup_reviews": [
         {
@@ -1936,7 +1951,8 @@
         "docs/productions/microcontroland.md",
         "docs/experiments/erosion-motioncanvas-light-2026-12-04.md",
         "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md",
-        "docs/productions/clipstral.md"
+        "docs/productions/clipstral.md",
+        "docs/experiments/lightbeam-light-map-masks-20261208.md"
       ],
       "followup_reviews": [
         {
@@ -1980,6 +1996,12 @@
           "kind": "clipstral_accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/clipstral.md",
           "outcome": "Owner accepts both exact pilots;complete English film built with actual recorded results,moving footage and separate sound/caption QA. Full-film owner review pending;rankings reviewed unchanged."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "production_lightbeam_probes",
+          "evidence": "docs/experiments/lightbeam-light-map-masks-20261208.md",
+          "outcome": "192nativeframes;directSVGeven-odd import failed,corrected Chromium raster/nativeImg source shape IoU0.999169. Owner preference pending;no nativeSVG qualification."
         }
       ]
     },
@@ -2055,6 +2077,12 @@
           "kind": "mn7r_production_trial",
           "evidence": "docs/experiments/mn7r-promo.md",
           "outcome": "Owner-authorised local English Base0.6B MLX clone on M4/16GB; short probe owner-accepted, longer main/Reels narration rendered and measured. Full master listening pending. Private6.86s reference never uploaded; other voices/languages untested."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "beyond_the_render_episode_02",
+          "evidence": "docs/productions/beyond-the-render-episode-02.md",
+          "outcome": "Existing local voices reused for477.333s English programme. Decode/timing/continuous ASR checks and sampled visual review completed;owner listening/creative pending. No new model or general voice qualification."
         }
       ]
     },
@@ -7735,17 +7763,17 @@
       "id": "papercraft",
       "name": "Papercraft",
       "url": "https://github.com/xikhar/papercraft",
-      "reviewed": "2026-12-06",
-      "review_basis": "Pinned primary README,metadata,licence/manifests and selected linked instructions;documentation only. No installation,execution,model download,account grant or paid call.",
+      "reviewed": "2026-12-07",
+      "review_basis": "Pinnedsource review plusboundednativeexecution;initialfailuresandcorrectionsretained.",
       "upstream_revision": "30e9aaff8aa244e2237f3ea8921952dcd2e8cda8",
-      "disposition": "conditional",
-      "scope_and_findings": "Pop-up мир из картонных деталей, сгибов и бумажных слоёв, с движением, светом, макро-камерой и процедурным бумажным звуком. Короткая бумажная архитектурная перебивка города для Зиро.",
+      "disposition": "partial",
+      "scope_and_findings": "One authoredfoldedisland,nativeexportanddeterministicseek;ownervisualpending.",
       "licence_note": "MIT skill; референсы, изображения и vendored части имеют отдельные условия.",
-      "next_trial_or_retest_condition": "6–8 секунд: три здания раскрываются по очереди, затем камера меняет угол; проверить пересечения, тени и повтор кадра.",
+      "next_trial_or_retest_condition": "Ownerreviewofretainedscope;newscene/soundrequireseparateadmission. Nounchangedautomaticretry.",
       "stack_admission": {
-        "basis": "documentation_only",
+        "basis": "bounded_execution",
         "current_host": "Existing AppleSilicon/macOS studio;this source review does not install or qualify a runtime.",
-        "current_status": "Локальные Three.js/Chromium, Python/Pillow/Playwright; FFmpeg для видео. Не модель генерации и не автоматически подготовленный фильм.",
+        "current_status": "One authoredfoldedisland,nativeexportanddeterministicseek;ownervisualpending.",
         "alternative_targets": [
           "Only a documented compatible host/account after scoped admission"
         ],
@@ -7753,7 +7781,8 @@
         "recheck_trigger": "6–8 секунд: три здания раскрываются по очереди, затем камера меняет угол; проверить пересечения, тени и повтор кадра."
       },
       "evidence": [
-        "docs/research/tool-intake-2026-12-06.md"
+        "docs/research/tool-intake-2026-12-06.md",
+        "docs/experiments/papercraft-sentinel-2026-12-07.md"
       ]
     },
     {
@@ -7960,17 +7989,17 @@
       "id": "earshot",
       "name": "earshot",
       "url": "https://github.com/Leonxlnx/earshot",
-      "reviewed": "2026-12-06",
-      "review_basis": "Pinned primary README,metadata,licence/manifests and selected linked instructions;documentation only. No installation,execution,model download,account grant or paid call.",
+      "reviewed": "2026-12-07",
+      "review_basis": "Pinnedsource review plusboundednativeexecution;initialfailuresandcorrectionsretained.",
       "upstream_revision": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
-      "disposition": "conditional",
-      "scope_and_findings": "CPU-конструктор звука: основной каталог/синтез, локальные WAV и рецепты. Core make не требует аудиогенеративной модели. Шаги, ткань, интерфейсы и механика в Зиро без новой большой модели.",
+      "disposition": "partial",
+      "scope_and_findings": "Coremakeexport,explicitpaper/tapIDs,stereo/mono/tailandsync;freetextsemanticmissesandnonidenticalmonoretained. Ownerlisteningpending.",
       "licence_note": "MIT code; автор разрешает коммерческое использование rendered core audio, источники CC0/public domain с credits. Собственный fitted input сохраняет свои права; CLAP/AST по отдельным лицензиям.",
-      "next_trial_or_retest_condition": "На одном своём кадре: три различимых события, точный sync и хвост, WAV/stereo/mono, без optional listen/LLM downloads. Сравнить с текущим процедурным SFX.",
+      "next_trial_or_retest_condition": "Ownerreviewofretainedscope;newscene/soundrequireseparateadmission. Nounchangedautomaticretry.",
       "stack_admission": {
-        "basis": "documentation_only",
+        "basis": "bounded_execution",
         "current_host": "Existing AppleSilicon/macOS studio;this source review does not install or qualify a runtime.",
-        "current_status": "Python 3.10+, numpy/scipy/soundfile/soxr/numba; автор оценивает base около 350 MB. listen/build/внешняя critique могут добавить записи, модели или API; не переносить no-model на все команды.",
+        "current_status": "Coremakeexport,explicitpaper/tapIDs,stereo/mono/tailandsync;freetextsemanticmissesandnonidenticalmonoretained. Ownerlisteningpending.",
         "alternative_targets": [
           "Only a documented compatible host/account after scoped admission"
         ],
@@ -7978,7 +8007,8 @@
         "recheck_trigger": "На одном своём кадре: три различимых события, точный sync и хвост, WAV/stereo/mono, без optional listen/LLM downloads. Сравнить с текущим процедурным SFX."
       },
       "evidence": [
-        "docs/research/tool-intake-2026-12-06.md"
+        "docs/research/tool-intake-2026-12-06.md",
+        "docs/experiments/earshot-sentinel-2026-12-07.md"
       ]
     },
     {
@@ -8195,6 +8225,55 @@
       "next_trial_or_retest_condition": "Create/verify matching g15 video lens calibration,then test another scene/readout handling and naturalness. No unchanged retry or production promotion.",
       "evidence": [
         "docs/experiments/gyroflow-gallery-optical-2026-12-06.md"
+      ]
+    },
+    {
+      "id": "scroll-video",
+      "name": "scroll-video",
+      "url": "https://github.com/matheusmongarde/scroll-video",
+      "reviewed": "2026-12-07",
+      "review_basis": "Pinned source review, executed Framewright landing case, public deployment and owner acceptance of final V3.",
+      "upstream_revision": "597c27b9ff092821e2060d7329cb7115f643dc2f",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Working arsenal tool for scroll-controlled web presentations with owned pre-rendered video. Final landing V3 accepted: scene is after all ordinary content, directly before footer; cyclic wheel/swipe, wrapping arrows, keyboard, exit and static fallbacks retained. Desktop/mobile-emulated Ego Chromium checked. Safari and physical phone untested.",
+      "licence_note": "MIT code;demo videos/photos follow separate Pexels terms;owner media rights remain separate. No blanket licence for Camera Moves assets.",
+      "next_trial_or_retest_condition": "Reuse the accepted recipe. Retest only when source/browser/media/alpha requirements change; verify Safari or physical-device behaviour when targeted. Keep cyclic scenes at the page end or provide an independently reviewed escape to avoid trapping ordinary browsing.",
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "Existing AppleSilicon/macOS studio;no install performed.",
+        "current_status": "Working scoped arsenal entry: retained pinned MIT engine, existing FFmpeg and owned video assets; live landing V3 accepted by owner on7December2026. No global installation needed.",
+        "alternative_targets": [
+          "Documentedcompatiblebrowser/hostafterboundedtest"
+        ],
+        "requirements_and_unknowns": "FullMP4memoryload,author0–7msclaimunreplicated,mobilecropandone-timevariantselection,Safari/alphaboundaryqualityunverified.",
+        "recheck_trigger": "Chosenownedclip,targetbrowser,sourceversionoralphaoutput."
+      },
+      "evidence": [
+        "docs/research/camera-moves-scroll-video-2026-12-07.md",
+        "docs/experiments/scroll-video-framewright-2026-12-07.md"
+      ]
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt",
+      "url": "https://github.com/FrigadeHQ/yogurt",
+      "reviewed": "2026-12-07",
+      "review_basis": "Signed official app;native MP3 import,disconnected ASR,actual Markdown and retained failures.",
+      "upstream_revision": "v0.3.112",
+      "disposition": "not_adopted",
+      "scope_and_findings": "One46.8s Russian PLAUD sample transcribed with Wi-Fi off in19.190s;short phrases differ;Markdown after reconnect passed;summary stalled,Ask unverified.",
+      "licence_note": "Official Yogurt source is published under MIT; bundled dependencies and downloaded model licences are separate. No blanket commercial input/voice-rights claim.",
+      "next_trial_or_retest_condition": "Closed by owner7December2026;experiment andV1 video unsuccessful. No further work without new explicit owner request.",
+      "evidence": [
+        "docs/experiments/yogurt-offline-2026-12-07.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-07",
+          "kind": "owner_rejection_and_closure",
+          "evidence": "docs/experiments/yogurt-offline-2026-12-07.md",
+          "outcome": "Experiment and video rejected;topic closed. Partial technical receipts preserved."
+        }
       ]
     }
   ]

@@ -1,5 +1,7 @@
 # Tool review and test inventory
 
+[Camera Moves / scroll-video](research/camera-moves-scroll-video-2026-12-07.md):visual vocabularycompanion andone newscroll-presentation sourcecard. Read-onlyreview;no executedtrial,install orrankchange.
+
 [Game-Anything / AGX](experiments/game-anything-zero-2026-12-06.md):original ZERO memory checkpoint,native launch/input/reset andAPI video capture. Trusted automatic recording remains partial;owner visual/play review pending. One bounded case,including retries;no provider promotion.
 
 [Подборка 6 декабря](research/tool-intake-2026-12-06.md): 31 уникальный URL, 26 репозиториев и два метода; 21 новая исследовательская карточка и пять существующих субъектов. SFX, бумажные миниатюры, Rust-video, монтаж, game skills и MCP; только чтение источников, без новых испытаний и production-допуска.

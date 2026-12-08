@@ -22,10 +22,14 @@ and visible resource use. Keep the repository open under MIT. Another computer,
 external users and independent-operator handoff are not active goals or release
 conditions. Demand-led deployment can be selected separately when needed.
 
-The [next release goal](roadmap.md#next-release-goal) replaces earlier tentative
-version/transfer mappings. It requires a useful production improvement verified
-on a real case, not completion of every production or the experiment queue.
-This strategy selects no new film, paid test or software publication.
+After v0.13.0, the owner adopted the [next release goal](roadmap.md#next-release-goal):
+prevent known production mistakes before the first owner review. On the next
+suitable ordinary videos, choose relevant past feedback before editing, record
+actual pre-review checks and distinguish recurring known issues from new ones.
+Keep evidence in the existing brief/journal/case; no separate project or film
+count is required. Propose a release when a useful preventive change is proven,
+accepted, reusable and checked. Version/date and publication remain unselected;
+no new film, paid job or schedule is activated.
 
 ## Selected production learning
 

@@ -438,3 +438,11 @@ Two bounded extensions executed: [Blender lamp-distance control](experiments/ble
 ## Folies Douces production follow-ups — 6 December 2026
 
 [REVERSE-VIDEO-02 real handheld extracts](experiments/folies-douces-framelens-2026-12-06.md):FrameLens uncertain in both;manual selection retained. [French VOICE-EXPORT-01 application](experiments/folies-douces-french-voice-2026-12-06.md):local export plus SmallASR diagnostic,proper-name mismatch/listening limit retained. Two bounded cases,no new active family or ranking change.
+
+7December2026: owner-selected [Papercraft island](experiments/papercraft-sentinel-2026-12-07.md) and[Earshot paper/tap cues](experiments/earshot-sentinel-2026-12-07.md) executed as two bounded extensions of existing paper/popup andSFXquestions. Native export/seek andsoundformat/sync checks retained;ownerpicture/listeningpending. The proposed city,step/cloth/mechanism andLuminaSFXcomparison remain unrun. No new lifecycle family,automatic rank/provider promotion orreopening ofclosedVATwork. Editorial-graphics andnarration profiles reviewed;orders unchanged.
+
+7December2026 [Camera Moves / scroll-video intake](research/camera-moves-scroll-video-2026-12-07.md):optional PARAM-SHOT-01 vocabulary/camera verification andMOTION-COMPONENT-01 scroll-presentation probe onanowned8–12sclip. Neitherselectedorexecuted;no newlifecyclefamily,activeallocation,rankchange orstandarddeliveryreplacement.
+
+7December2026: owner-selected [Framewright scroll landing](experiments/scroll-video-framewright-2026-12-07.md) executed as one MOTION-COMPONENT-01 extension withnativeassets/GOP8export anddesktop/mobileChromecontrols/fallbacks. FinalV3owneraccepted andadmittedasworkingwebpresentationtool;publishedsceneimmediatelybeforefooter. Safari/physicalphoneunrun;retargetedtests only,no newfilm/newfamily. Existingfilm-rankingprofilesreviewed: no matchingwebpresentationprofile,no orderchange.
+
+8December2026 Light Beam production follow-up:one[two-probe suite](experiments/lightbeam-light-map-masks-20261208.md)extends MOTION-COMPONENT-01 and R06-MASK-01. Native SVG even-odd failed;correct source raster/nativeImg route repaired it. Matte full-reveal132rawframes exact. Both remain reserve/partial with owner preference pending;no new family,closure or automatic rank promotion.
