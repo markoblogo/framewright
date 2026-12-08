@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -1304,6 +1304,48 @@
       "source": "docs/productions/folies-douces.md",
       "basis": "registered_finished_export",
       "index_note": "OneFrenchgalleryfilm,V4short68.4s;owner-reportedYouTubepublication _7LQKnUuX0c. Matchingtitle/channel verified viafreeoEmbed;visibility anduploaded-byteidentity notverified. Revisions notnewfilms."
+    },
+    {
+      "id": "virtual-apocalypse-review",
+      "source": "docs/productions/virtual-apocalypse-review.md",
+      "basis": "registered_finished_export",
+      "index_note": "One127.1sEnglishYouTube review. Owner-reported publication and V1 acceptance7December2026: https://youtu.be/uQmAo6grUCk. Official oEmbed title/channel match;remote bytes,visibility and metrics unverified. Ark/station launches unverified;one film,no new trial."
+    },
+    {
+      "id": "north-sentinel-satellite-story",
+      "source": "docs/productions/north-sentinel-satellite-story.md",
+      "basis": "registered_finished_export",
+      "index_note": "One128.8sEnglishYouTubefilm. V1openingreturned;V2replaces3.3s,restframes/AACunchanged. Owner-reportedpublicationacceptsV2on7December2026: https://youtu.be/miuJodOpbVw. OfficialoEmbedtitle/channelmatch;remoteuploadedbytes/visibility/metricsunverified. Samefilmcase."
+    },
+    {
+      "id": "plaud-real-use-review",
+      "source": "docs/productions/plaud-cardputer-reviews.md",
+      "basis": "registered_finished_export",
+      "index_note": "One PLAUD story, EN/FR variants count once. English V3 and male-French V4 owner-accepted and owner-reported published: https://youtu.be/ab2zHdoixOY and https://youtu.be/1LOHq6YevHU. French includes the corrected whole-device joint crop; no remote-byte or metrics claim."
+    },
+    {
+      "id": "cardputer-real-use-review",
+      "source": "docs/productions/plaud-cardputer-reviews.md",
+      "basis": "registered_finished_export",
+      "index_note": "One Cardputer story. V4 owner-accepted and owner-reported published: https://youtu.be/NOyXEh2oWAc. Same audio/early chapters, paired-device/joint/diagram ending and corrected whole-device crop. Earlier revisions remain historical."
+    },
+    {
+      "id": "beyond-the-render-ep002-20261207",
+      "source": "docs/productions/beyond-the-render-episode-02.md",
+      "basis": "documented_completed_film",
+      "index_note": "One477.333s English two-voice podcast video. Owner-reported YouTube publication8Dec2026 https://youtu.be/OGhqLts5ZBM accepts identified delivered video. Decode/timing/bounded visual and speech checks retained;remote-byte identity,public access and metrics not independently checked. Separate MP3 unreviewed;Owner also supplied Substack publication https://abvx.substack.com/p/real-footage-real-decisions-beyond;access tier,playback and remote-byte identity not independently checked. Not a new tool trial."
+    },
+    {
+      "id": "agi-water-robot-short-20261208",
+      "source": "docs/productions/agi-water-robot-short.md",
+      "basis": "documented_completed_film",
+      "index_note": "One12s shared English1080x1920 robot-running meme for Shorts/TikTok. Owner-reported publications8Dec2026 accept identified delivered v1: https://youtube.com/shorts/CAW_XB1zwmw?feature=share and https://vt.tiktok.com/ZSsw3QyVX/. Decode/aspect/audio/package QA retained;visibility,remote-byte identity and metrics independently unverified. One film,no new trial."
+    },
+    {
+      "id": "light-beam-review-20261208",
+      "source": "docs/productions/light-beam.md",
+      "basis": "documented_completed_film",
+      "index_note": "One91.833s English YouTube art review. Owner-reported publication8Dec2026 https://youtu.be/wnvDzrXiSus accepts delivered v1 creative/listening. Full decode,aspect,audio and bounded visual checks retained;visibility,remote identity and metrics independently unverified. Standalone probe preference remains pending;one film."
     }
   ],
   "trials": [
@@ -2496,6 +2538,36 @@
       "source": "docs/experiments/gyroflow-gallery-optical-2026-12-06.md",
       "basis": "registered_executed_trial",
       "index_note": "One native optical-stabilisation trial,two gallery windows;uncalibratedlens,qualitypending. Comparison/retry arms not additionalcases."
+    },
+    {
+      "id": "papercraft-sentinel-20261207",
+      "source": "docs/experiments/papercraft-sentinel-2026-12-07.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One nativepaper-islandcase,seek/export/materialrevisionandproductionreuse;ownerpending."
+    },
+    {
+      "id": "earshot-sentinel-20261207",
+      "source": "docs/experiments/earshot-sentinel-2026-12-07.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One CPUcoreSFXcase,promptselectionlimits,explicitIDs,stereo/mono/tailandsync;ownerlisteningpending."
+    },
+    {
+      "id": "scroll-video-framewright-20261207",
+      "source": "docs/experiments/scroll-video-framewright-2026-12-07.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One local landing scroll-video suite:ownsilver3Dassets,nativeexport,desktop/mobileforward/reverse,button/reload/reduced/errorchecks. Ownerartdirectionaccepted;wholepagepending. No live deployment,newfilm orbrowser-widequalification."
+    },
+    {
+      "id": "yogurt-offline-20261207",
+      "source": "docs/experiments/yogurt-offline-2026-12-07.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One executed partial ASR/export case. Owner judged experiment and video unsuccessful and closed topic. No adoption or publication;retries same case."
+    },
+    {
+      "id": "lightbeam-light-map-masks-20261208",
+      "source": "docs/experiments/lightbeam-light-map-masks-20261208.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One two-probe production suite extending MOTION-COMPONENT-01/R06-MASK-01:192nativeframes,SVG even-odd import failed then corrected via Chromium raster+nativeImg;mask A/B132fully visible raw frames exact. Owner judgement pending."
     }
   ]
 }

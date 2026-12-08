@@ -202,3 +202,28 @@ Published GitHub Pages commit `307a41f14958f94b21496780fc1dbcbb73b590a4`,run4648
 ### Updating the compact section
 
 For a new note,update the leading `.hub-notes` entry and its cover/date/description,refresh the two recent links,and add the article once to `#notes-archive` with its actual title,URL and description. Update the archive summary count. Preserve previous archive destinations;do not recreate the former three-card grid. Update podcast metadata/cover/links at the existing IDs and episode URL in its click handler;retain the complete YouTube series link and actual Substack access label. Archive selected production cases without removing their source links. Version HTML asset references after CSS/JS changes,and test carousel selection,dialog cleanup and narrow mobile fit before publishing.
+
+
+## Local scroll-process candidate —7December2026
+
+[Executed local trial](experiments/scroll-video-framewright-2026-12-07.md) replaces theprocessGIF onanisolatedfullcopy,using ownwhite/silver3Dassets andpinnedMITscroll-video. Fourstagecopy/buttons,desktop/mobilemotion andstaticreduced/errorfallbacks checked. Theowneracceptedthesilverartdirection andrequestedasmaller/lowercameraengraving,whichwasapplied. Whole-pageacceptance anddeployment remain separate. Canonicaleditable/deployedfileswere notchanged;existingREADMEGIFstillretained. No release ordeployment inferred.
+
+
+## Cyclic silver process —7 December2026
+
+Owner accepted V2 and authorised publication. The process GIF is replaced by the locally tested four-stage silver scene, with a larger exploration cue, bidirectional cyclic scene scroll/swipe, wrapping previous/next controls, keyboard navigation and a Continue down exit. Normal page scrolling remains available outside the scene. The README GIF is unchanged.
+
+GitHub Pages commit `41a67a99d7d9e45379ca76b1a7485615f58c8242` built successfully; all14 changed public files match the retained deployment bytes. The existing public Sites mirror is version18, source `8c124df49cb2b243a341d832f3a6b23d072bc274`, deployment `appgdep_6b16af7a1d9081919f8ed807c416be49` succeeded. Audience unchanged; no software release. [Single executed case and limits](experiments/scroll-video-framewright-2026-12-07.md).
+
+
+**Placement correction,7December2026:** owner reported scene wheel capture obstructing ordinary browsing and requested the interactive block at the very end. The process section now follows partners,FAQ and contact,immediately before the footer. Its animation and cyclic controls are unchanged;caption spacing prevents footer overlap. Desktop1440/mobile390 checks confirm ordinary scroll before the block,no horizontal overflow and footer visibility through Continue down. This is the same landing case,not a new trial or software release.
+
+
+**Final acceptance,7December2026:** owner accepted the published V3 landing with the interactive process immediately before the footer and requested keeping this layout. Scroll-video is admitted to the working arsenal at its tested web-presentation scope;no further redesign or deployment is requested.
+
+
+## Studio Notes 11 and Beyond the Render II —8 December2026
+
+Owner requested the latest blog article and YouTube podcast on the existing landing. Studio Notes11,Real Footage,Real Decisions,now leads the compact note section with its published cover and date. All10older blog destinations remain in the native archive,now11entries. The podcast card,localcover,7:57duration,date,accessiblelabels andclick-createdYouTubeiframe now identify EpisodeII (`OGhqLts5ZBM`);the existing Substack link points to its matching owner-reported post,without inferring its access tier. Layout,CSS and the accepted footer process scene remain unchanged.
+
+Desktop1280/mobile390 checks passed:decodedcovers,nohorizontaloverflow,andcorrectpodcastdialogopen/closecleanup. GitHubPagescommit `0f1aebff7cef542c9918f24347b75c07e703eb3e`;anonymouspublicHTML,JS andnewcover match the checked files. Existing public Sites mirror version20,deployment `appgdep_6b1741f2974c8191856acba6df0b2e60`,succeeded with audience unchanged. Private receipts:records/landing-weekly11-podcast02-20261208/. No software release.

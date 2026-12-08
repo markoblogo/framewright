@@ -60,3 +60,8 @@ truck, duration 3s, траектория/кадрирование; не обещ
 [Adobe: dolly zoom](https://www.adobe.com/creativecloud/video/production/cinematography/camera-shots-and-angles/dolly-zoom-shot.html),
 [Adobe: J/L cuts](https://helpx.adobe.com/in/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html).
 [Машинный словарь](video-terms.json).
+
+
+## Визуальный справочник Camera Moves
+
+[Живой словарь](https://lab.pimenov.ai/camera-moves/) содержит другой, частично пересекающийся набор 24 приёмов: схема камеры/кадр, ракурсы, крупности и монтаж, английские термины и сборщик промпта. Не сопоставлять номера один к одному с нашим списком. [Разбор 7 декабря](../../../docs/research/camera-moves-scroll-video-2026-12-07.md): это методический источник, не проверка поддержки приёмов провайдерами.

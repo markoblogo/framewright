@@ -77,3 +77,8 @@ BOOK-01 прежний: редакционное прочтение и чита�
 ## Недельная проверка, 30 ноября 2026
 
 [Studio Notes 10](editorial/2026-11-30-framewright-studio-notes-10.md) и [пополнение](book/updates-2026-11-30.md) дают новые примеры для P05/C07/C08/C09/C10: читаемость курса/промо, звуковые события и структура полного подкаста. Самостоятельное ученическое/читательское повторение, сопоставимое измерение правок, редакционное прочтение и конкретные illustration/quotation права остаются открыты. BOOK-01 прежний: `outline_and_case_docs_prepared; reader_reproduction_and_editorial_review_pending`. Новых manuscript chapters и reader reproductions нет; порог sample-chapter proposal не изменился.
+
+
+## Недельная проверка,7декабря2026
+
+[Studio Notes11](editorial/2026-12-07-framewright-studio-notes-11.md) и [учебные заметки](book/updates-2026-12-07.md) добавляют примеры обработки реальной съёмки,композиции и проверки до первого просмотра. Самостоятельное читательское повторение,редакционное прочтение,сопоставимое измерение правок и права на конкретные книжные иллюстрации остаются открыты. BOOK-01: outline_and_case_docs_prepared; reader_reproduction_and_editorial_review_pending. Новый порог готовности не объявлен,рукопись/главы не создавались.

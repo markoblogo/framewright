@@ -71,69 +71,77 @@ v0.12.0 remains the latest published experimental prerelease. The current consol
 
 ## Next release goal
 
-Owner selected the [v0.13.0 scope](release-notes-0.13.0.md) and authorised its
-merge/publication on 6 December. [Readiness checks](release-readiness-0.13.0-2026-12-06.md)
-and the actual GitHub release remain distinct. The goals below govern this
-increment and guide the next owner-selected production improvement; publication
-does not automatically select a new version, production or release scope.
+Owner-adopted after publication of v0.13.0, 6 December 2026.
 
-### Owner-adopted strategy — 6 December 2026
+**Goal: prevent already-known production mistakes before the owner's first
+review, reducing repeated corrections on the next real films.** Record whether
+previous feedback actually changed the first cut, not only whether an eventual
+revision fixed the problem. This is a bounded production improvement, not a
+promise that every first cut will be error-free.
 
-Framewright develops first as the owner's working production studio. Keep the
-repository public and MIT-licensed. Prioritise useful improvements to real work;
-there is no active goal to distribute the project to external users. Another
-computer, an independent operator, a universal installer or a first customer is
-not a release prerequisite. Earlier M6/REL-D mappings below are historical,
-demand-led options, not a parallel obligation or a new release target. A future
-need on another stack or a selected client engagement gets its own scoped test.
+Baseline: [published v0.13.0](https://github.com/markoblogo/framewright/releases/tag/v0.13.0).
+Its [release scope](release-notes-0.13.0.md),
+[readiness evidence](release-readiness-0.13.0-2026-12-06.md) and
+[original planning](https://github.com/markoblogo/framewright/blob/v0.13.0/docs/roadmap.md#next-release-goal)
+remain the historical record; completing that release does not complete this new goal.
 
-### Selected scope — reliable reuse and correction in the studio
+### Apply during ordinary production
 
-The next release should make the next real production easier to complete and
-correct while retaining the owner's creative judgement. Its priorities are:
+1. **Before editing:** in the existing brief/journal, select applicable earlier
+   owner corrections and a comparable prior production or retained baseline.
+   Use existing video-taste rules. Typical checks cover subject-safe framing,
+   text clear of player controls and source lettering, varied footage, long
+   static holds or sound. Do not force irrelevant checks onto every film.
+2. **Before the first owner review:** inspect the relevant actual encoded shots
+   and requested formats. Record the check, observation, issue caught and action
+   taken before full export/review. Use the existing pilot or short excerpt when
+   needed; do not create a separate production or approval cycle for this goal.
+3. **After the first review:** record which selected known issues recurred,
+   which did not, and which comments concern new issues. Retain the accepted
+   result and a reusable procedure/recipe/rule change in the existing route.
+   Owner publication accepts the identified final under the standing rule, but
+   does not establish that its first cut avoided repeated mistakes.
 
-1. **Reuse material and methods.** Find suitable retained footage, references,
-   voices, music and accepted recipes through the existing catalogue. Explain
-   actual gaps before generating; record what was reused and what was created.
-2. **Carry corrections forward.** Apply relevant owner feedback before the full
-   export: framing, readable and safely placed text, varied moving imagery,
-   character continuity, sound or source-specific stabilisation as applicable.
-   Qualify each method only for the case where it was actually reviewed.
-3. **Continue and correct reliably.** Recover the selected version, inputs,
-   decisions, remaining waits and review package after a session break on the
-   supported studio setup. Make a bounded correction without losing accepted work.
-4. **Account for effort and resources.** In existing records, separate observed
-   credits, processing/wait time, active human work and revision rounds. Leave
-   missing observations unknown; generation savings are not total production
-   savings. No universal savings multiplier is a release claim.
+Keep this small record in the existing project/case, not a new register:
 
-### Readiness and acceptance
+| Record | What to retain |
+| --- | --- |
+| Selected lesson | Earlier case/rule and why it applies; chosen before editing |
+| Pre-review check | Exact scene/range or output checked, observation and corrective action |
+| First-review outcome | Selected issue prevented/absent/recurred, new issues separately, or unknown |
+| Reusable change | What the existing brief/check/recipe now does differently |
+| Effort, when observed | Revision rounds, active work or credits; missing data stays unknown |
 
-Use one owner-selected real production with a retained predecessor or reusable
-baseline; existing case evidence may supply that baseline. Do not start a film
-merely to satisfy this page. In the existing project/case records retain:
+Apply this on the next suitable owner-selected real videos as they arise.
+Do not start a film, generation job, separate benchmark project, database or
+scheduler to collect release evidence. No fixed film/test count is required.
+Use existing valid technical/recovery evidence and record inapplicability.
+An observation under this goal is not automatically another film or queue trial.
 
-- A concrete before/after: at least one previous method or owner correction
-  actually reused, the resulting change, its limits and what still needed repair.
-  A source list, another render or a larger catalogue alone is insufficient.
-- An accepted final or bounded corrected excerpt, with the applicable creative,
-  listening and technical checks kept distinct. On the same studio setup,
-  verify fresh-session recovery and the selected correction/reopen path using
-  retained inputs; reuse current valid evidence instead of repeating tests.
-- One reusable recipe/rule/tooling change carried into the existing route,
-  source-linked documentation, available resource observations and the relevant
-  validation/compatibility checks against the latest published baseline.
+### Signal to propose a release
 
-Report each criterion as verified, partial or not tested. Missing savings data
-must not become an efficiency claim. Unfinished evidence stays unfinished; a
-narrower release scope requires a separate owner decision. Not every priority
-requires new code, and no new dashboard, database or benchmark suite is implied.
+A normal production with a suitable retained comparison demonstrates a useful
+change: an already-known problem was caught before full export/first review, or
+its recurrence was avoided compared with the earlier case. The result is
+accepted, the reusable change is retained and the relevant technical and
+compatibility checks pass. Present that evidence and the remaining limits to
+the owner; do not infer savings or lack of recurrence from a publication alone.
+If a selected problem recurs, retain the failure and do not claim it prevented.
+Missing observations remain unknown, not a pass. General labour/cost savings
+need their own measurements and are not an extra prerequisite for a narrower claim.
 
-Readiness triggers an owner review of scope and limitations, not publication.
-A version/date, tag, release, push or merge requires its own authorisation.
-Accumulated productions, a queue count and every unrelated pending task are not
-additional release gates. This decision revises strategy and goals; it does not
-claim the next release ready or authorise its implementation/publication.
+Readiness triggers an owner release proposal, not automatic publication. No
+version/date is assigned. Accumulated films, tool counts, external-user transfer,
+another computer or completion of unrelated work are not release gates.
+
+### Standing studio strategy
+
+Develop the owner's working studio first; keep the repository public under MIT.
+Reuse sources/proven methods, preserve creative judgement and keep projects
+recoverable. External deployment remains demand-led and separately selected.
+Existing production priorities, pauses, permissions and resource limits stand.
+The goal authorises this lightweight learning/check step in normal work, not new
+production, spending, a push, merge, tag or release.
 
 ## Historical release planning — superseded where it conflicts with 6 December
 

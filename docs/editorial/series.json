@@ -7,7 +7,7 @@
     "weekday": "Monday",
     "time": "10:00",
     "timezone": "Europe/Paris",
-    "next_planned_date": "2026-12-07",
+    "next_planned_date": "2026-12-14",
     "scheduler": "Codex thread heartbeat"
   },
   "publication_policy": "draft_only_owner_publishes",
@@ -1098,6 +1098,109 @@
         }
       ],
       "public_source_receipt_sha256": "76175465f05f7fa1551233d22891b86ed49187eb4604dae115c3046b7c784cb9"
+    },
+    {
+      "id": "studio-notes-11",
+      "date": "2026-12-07",
+      "edition": "weekly",
+      "advances_weekly_baseline": true,
+      "post": "docs/editorial/2026-12-07-framewright-studio-notes-11.md",
+      "sources": "docs/editorial/2026-12-07-framewright-studio-notes-11-sources.json",
+      "sha256": "42ec62e5ce038c43c303375a82ac53deca565d2bd83d0c937147c99e5592cdd5",
+      "source_receipt_sha256": "69911aa2d36b017e3d09565b4b76bf7531ce4fb0ef79728f2612ccd44d36a32e",
+      "state": "published_owner_report",
+      "blog_url": "https://abvx.xyz/writing/framewright-real-footage-real-decisions-weekly-11",
+      "youtube_urls": [
+        "https://youtu.be/_7LQKnUuX0c",
+        "https://youtu.be/7yDxmI2SdJM",
+        "https://youtu.be/NOyXEh2oWAc"
+      ],
+      "covered_capabilities": [
+        "handheld-footage-finishing",
+        "source-specific-stabilisation",
+        "aspect-ratio-composition",
+        "selective-generation",
+        "real-use-device-storytelling",
+        "correction-before-review",
+        "web-scroll-video"
+      ],
+      "source_sha256": {
+        "docs/productions/folies-douces.md": "f1dfecfdbc322daaea310677a6f9ad6bc3478e1debec8293a6bdd22580e2a38a",
+        "docs/productions/zero-census-episode02-trailer.md": "56831c8018a8e2c13021e84b47c597577497dd63856f81f910c0a5f2a188b01e",
+        "docs/experiments/nereo-jun-actions-2026-12-06.md": "ad783aac56ba87eb41cd4018a318beb2ca4ee6aa29b1e1237a774e7deb0d588e",
+        "docs/productions/plaud-cardputer-reviews.md": "81088a64e71e331fc800ffd05f10ca633c5f8878c20d5e1823153230da98fe85",
+        "docs/experiments/scroll-video-framewright-2026-12-07.md": "4e0d854ec8f3d26d4fb8976a929b212138a4cfe40965b45a7d738a068ecbc8cd",
+        "docs/experiments/yogurt-offline-2026-12-07.md": "c00fad6b44e13df8eb05ce11d0a2cebf798c65d6f78561d38a7a74501ef9c45f",
+        "docs/roadmap.md": "d2e87b1340cda8ababac598d3987e13a76b56b5044dea725f902b27c78d085ce",
+        "docs/release-notes-0.13.0.md": "2a96c4961fd3cdbd2b1be049bc12fee1c203a136e2090e9008da855c8761968b"
+      },
+      "cover": {
+        "file": "productions/studio-notes-11/studio-notes-11-cover.png",
+        "sha256": "d28f8174ff40604d127077e71d2a642c20481184a18d1eff2aebaf7af58f12a5",
+        "bytes": 1955426,
+        "width": 1672,
+        "height": 941,
+        "format": "PNG",
+        "headline": "REAL FOOTAGE. REAL DECISIONS.",
+        "series_issue_label": "FRAMEWRIGHT STUDIO NOTES 11",
+        "alt": "An original silver editing workbench connects a gallery-window frame, two differently shaped film frames and a compact recording-device scene. Charcoal, teal and warm amber accents surround the headline Real Footage. Real Decisions. and the label Framewright Studio Notes 11.",
+        "tool": "built-in image_gen",
+        "text_accuracy_review": "operator_pass_exact_headline_and_issue_label",
+        "full_size_visual_review": "operator_pass",
+        "reduced_480px_review": "operator_pass_readable",
+        "owner_approval": "pending",
+        "prompt_file": "productions/studio-notes-11/cover-prompt.txt",
+        "prompt_sha256": "d0eaa2c83b992619ae7c445062dc8bb5fbe4e9de779f06f69d588267685dab4d",
+        "resource_accounting": {
+          "generations": 1,
+          "paid_api_calls": 0,
+          "builtin_entitlement_cost": "not_displayed"
+        },
+        "illustration_status": "Original generated editorial metaphor;not documentary imagery or manufacturer CAD."
+      },
+      "book_source": {
+        "status": "candidate_material",
+        "intended_reuse": [
+          "source-specific-stabilisation",
+          "aspect-ratio-composition",
+          "real-action-selection",
+          "pre-review-corrections"
+        ],
+        "chapters": [
+          "C01",
+          "C02",
+          "C04",
+          "C08",
+          "C09",
+          "C10"
+        ],
+        "cases": [
+          "P05"
+        ],
+        "gaps": [
+          "G01",
+          "G03",
+          "G08",
+          "G09",
+          "G10"
+        ],
+        "chapter_approval": "not_given",
+        "new_reader_reproductions": 0,
+        "gap_status_changes": [],
+        "readiness_change": "No readiness gate closed;new source notes only."
+      },
+      "baseline_git_head": "221f30a6d8fffe80ffb3f9a91e7e61ed74279c5a",
+      "publication_observations": [
+        {
+          "type": "owner_provided_publication_url",
+          "received_date": "2026-12-07",
+          "provenance": "owner_provided_url",
+          "url": "https://abvx.xyz/writing/framewright-real-footage-real-decisions-weekly-11",
+          "independent_visibility": "web_fetch_unavailable",
+          "text_and_cover_identity": "not_independently_verified",
+          "metrics": "not_checked"
+        }
+      ]
     }
   ],
   "automation": {

@@ -74,6 +74,10 @@ Owner correction28November2026:[Zopia overview](productions/zopia-model-cost-rev
 
 Owner correction2December2026 — [cyborg flyV2](productions/cyborg-fly.md#owner-picture-correction--v2):in sourced comparison shots,check each panel across the whole selected range;source padding can turn one side black while the other continues. For this film,retain a visible failed attempt and independently retime it to the other panel,with the altered timing labelled. A crop can magnify a small native panel beyond useful detail;the owner chose either reduced display size or an upscale. V2uses half-size display for two soft crops. These are concrete continuity/detail checks underVT-SCENES/VT-FRAME,not a universal half-size rule or permission to disguise failed results.
 
+Owner correction7December2026 — [PLAUD/CardputerV2](productions/plaud-cardputer-reviews.md#v2--owner-picture-and-pacing-correction):in a hands-on personal-use review,remove dead time while searching for the button,repeated handling andunsuccessful mounting attempts when the demonstrated operation is subsequently successful. Show ring placement then the securely mounted result. This does not authorise hiding an actual failed function orpresenting an unverified result as working. Reframe distracting tabletop areas,enlarge the specific Companion field being explained,andreplace a shaky ending. The owner rejected V1as drawn-out,visually unengaging andmonotone;requested shorter narration,contrasting recreated-idea voice,more relevant3Dandclear file-workflow visualisation. Apply to these three revisions;do not make a universal3D/effect quota. Check selected source ranges andthe sequence of input/action/result,not just chapter-centre stills. LinksVT-FRAME,VT-VOICE andVT-MIX.
+
+Follow-up owner correction — [PLAUD/Cardputer V3](productions/plaud-cardputer-reviews.md#v3--restore-the-real-use-story): adding more 3D overcorrected the earlier flat edit. Preserve successful, meaningful real actions: putting on the cap, walking to the car and the mounted recorder on the road. Retain the improved rhythm. Keep explanatory labels outside bounded device geometry and verify every camera phase, not only a centre still. Use an actual device/interface reference for identifiable lettering and keys. A catalogue voice change does not establish improved narration; the owner preferred the earlier English voice. No universal illustration quota follows from this correction.
+
 ## VT-READ — inspect the delivered small-screen result
 
 **Rule:** make text and important construction lines readable over their actual
@@ -146,6 +150,9 @@ Owner correction1December2026 — [ZERO CENSUS gap-bridge review](experiments/ze
 
 ## VT-VOICE — natural performance, scoped voice choices
 
+Owner correction7December2026 — [PLAUD V4](productions/plaud-cardputer-reviews.md#v4--male-french-host-and-a-relevant-cardputer-ending): preserve the male host casting in this first-person review across English and French. An available female language-default voice does not fulfil that role. The accepted English voice is a scoped reference, not permission to clone the owner's real voice. Check both casting and the complete revised take.
+
+
 Owner5December2026 — [source-context V2](productions/source-context-review.md#owner-correction--spoken-comparison-bridge): a deliberate A/B repeat of the same opening words sounded like accidental duplication. The owner requested a short spoken introduction before the corrected version. In comparable narrated comparisons, make the version change audible as well as visible. This does not prohibit deliberate repeated quotations or establish approval of the revised mix.
 
 **Rule:** follow [voice selection](voice-selection.md): natural expressive narration
@@ -162,6 +169,8 @@ SSI worker follows. Character casting and Riko's rough delivery remain case choi
 Owner correction 25 November 2026: [Baked Brand Kit](productions/baked-brand-kit.md#owner-directed-v3-correction-and-publication-package) had an unnaturally accelerated voice passage. When fitting narration to an approved picture, check each natural take against its scene budget; shorten wording or adjust the visual timeline rather than forcing a long take into the slot by resampling. Inspect the complete encoded cadence, not just peak levels. The owner also requested the canonical FW ending specifically for this logo-related story, not mandatory branding on all films.
 
 Owner1December2026 — [ZERO CENSUS source-method tests](experiments/zero-census-source-methods-2026-12-01.md#scanner-acceptance-and-sound-effect-feedback):the scanner occlusion correction is accepted. Voice was okay;the sound effects distracted rather than helped. Preserve that distinction:visual-method acceptance does not approve the effects mix. In comparable short method probes,check that effects serve the demonstrated event instead of adding distraction;no specific loudness,timbre or timing diagnosis was supplied. This is not a rejection of the voice or of sound effects in general.
+
+Owner correction7December2026 — [Cardputer V4](productions/plaud-cardputer-reviews.md#v4--male-french-host-and-a-relevant-cardputer-ending): keep the ending relevant to its subject. Here the owner wanted the paired devices, joint capture and workflow instead of phone handling. Verify full device bodies after enlarging imported 3D/interface captures; a separate authored diagram's frame-bounds check does not cover them.
 
 ## VT-COVER — keep publication art connected to the film
 
@@ -278,3 +287,6 @@ Owner correction2December2026 — [Marble](productions/marble-portability.md#own
 Owner reiterated 3 December 2026 in [the biocompute correction](productions/biocompute-3d-mind.md#opening-and-canonical-ending-correction--3-december-2026): use the existing branded ending with logo and sound. This repeats [the canonical FW identity rule](productions/fw-identity.md#owner-correction--17november2026); it does not make an ident mandatory in every film. Do not invent a replacement wordmark/text card.
 
 **Check:** resolve the retained, aspect-matched accepted master before assembly; verify its artwork and original sound in the actual final export. Inspect the opening at frame zero as well as later samples so a publisher’s technical title plate cannot slip through a source excerpt. The prior biocompute contact sheet missed that initial source card; this was a missed application of existing brand policy, not a new preferred logo.
+
+
+Owner correction7December2026 — [North Sentinel V2](productions/north-sentinel-satellite-story.md#v2--owner-correction7december2026):a generic laboratory insert did not explain its relationship to the story;its sourcecaption remained beneath addedtype while theperson was stretched. Check relevance,originalaspect andembeddedsource typography together in the encodedopening. A translucent backing does not remove existingtext. V2uses an authored globe/network matched to narration;this reinforcesVT-READ/VT-FRAME rather than banning relevantstock.

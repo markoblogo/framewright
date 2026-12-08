@@ -3655,49 +3655,50 @@
           "scope": "Eight new af_heart questions plus two accepted opening questions in the full two-role episode. Owner accepted the complete revised Episode I with voices and music; this exact episode only.",
           "evidence": "tested",
           "sources": [
-            "docs/productions/beyond-the-render-episode-01.md"
+            "docs/productions/beyond-the-render-episode-01.md",
+            "docs/productions/beyond-the-render-episode-02.md"
           ],
           "examples": [],
           "quality": {
             "readability": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             },
             "motion": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             },
             "drawing_stability": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             },
             "artifacts": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             },
             "controllability": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             }
           },
           "technical": {
             "status": "recorded_execution",
-            "scope": "Full media/decode/audio/caption/text checks at this exact episode version;see retained case."
+            "scope": "Episode I retained checks;Episode II full decode,measured timing,continuous offline speech check and sampled encoded visual checks;see both case sources."
           },
           "owner_evaluation": {
             "status": "accepted",
-            "scope": "Owner explicitly accepted the complete revised Episode I,two voices,music and bookends.This exact English episode only;no public audience result or universal long-form/default qualification.",
-            "source": "docs/productions/beyond-the-render-episode-01.md"
+            "scope": "Owner accepted Episode I and reported YouTube publication of identified477.333s Episode II on8December2026. Exact English video versions only;separate MP3,public metrics and universal/default qualification not inferred.",
+            "source": "docs/productions/beyond-the-render-episode-02.md"
           },
           "resources": {
             "hardware": "Existing16GBMac;nativebatch2;no new model",
@@ -3712,7 +3713,7 @@
           "alternatives": [],
           "search_terms": [],
           "granularity": "application",
-          "scope_note": "Owner-accepted full Episode I,including five new local own-voice bookend takes;native batch2and retained female questions.No new model or default promotion."
+          "scope_note": "Episode I acceptance retained. Identified Episode II video also owner-report accepted by publication8Dec2026;technical checks remain separately scoped. No global/default voice qualification."
         },
         {
           "id": "kokoro--warehouse-robot-review",
@@ -5246,6 +5247,174 @@
             "handheld"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "kokoro--virtual-apocalypse-20261207",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "webgl-planetary-sandbox-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "actual-gameplay",
+            "timestamped-viewport-capture",
+            "explicit-time-compression"
+          ],
+          "version": "Kokoro v1 ONNX / am_michael1.04",
+          "scope": "One127.1sEnglishYouTube first look;contribution and limits in retained source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/virtual-apocalypse-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact English narration script,separate anchored SRT.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Narration application;not a visual test.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Narration application;not a visual test.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "SmallASR286/296script anchors;physical listening pending.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "am_michael1.04,natural durations,ASR-aligned editing;no speech stretching.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full decode,encoded samples,frame/aspect checks;canonical ending pixel/audio comparison;−15.94LUFS/−1.32dBTP;not physical listening."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner-reported V1 publication7December2026 accepts this exact delivered film;not broader tool or voice qualification."
+          },
+          "resources": {
+            "hardware": "Existing local Mac and external studio;peak memory unmeasured",
+            "formats": "1280x720,30fpsH264/AAC;capture source rates variable",
+            "timing": "Natural take/capture times retained;active production labour unmeasured",
+            "cost": "No paid call,purchase or model download;local compute/labour unpriced"
+          },
+          "limitations": [
+            "One desktop session;not a scientific,phone or game-performance benchmark.",
+            "Capture fallback and low-rate sequences scoped in source.",
+            "Ark/station launches unverified;publication accepts this film only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Virtual Apocalypse",
+            "planetary sandbox",
+            "English browser review"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "kokoro--plaud-cardputer-20261207",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "real-device-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "first-person-synthetic-narration",
+            "bilingual-timing"
+          ],
+          "version": "Kokoro v1 ONNX am_michael EN accepted for this story; ff_siwis FR casting returned; FR V4 uses Qwen male conditioning",
+          "scope": "Same two accepted published stories:PLAUD EN V3/FR V4 andCardputer EN V4. Publication is owner-reported acceptance;earlier failed edits retained.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/plaud-cardputer-reviews.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact EN/FR scripts andseparate weighted-timingSRT retained,not forced alignment.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Rigid fixed-crop route andnatural-speed excerpt policy retained;continuous subjective motion/listening needs ownerreview.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Real source footage andnative UI;no generative drawing.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Owner preferred V1 English voice to V2 bm_george. V3 restores it and removes cross-language English-speaker French quote. Levels/script checks do not approve pronunciation or naturalness.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Revision-specific recipes, source exclusion matrix, measured voices, exact timelines and new pending review tasks retained. Prior creative failures remain visible.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "V3 full export/package and encoded source/layout receipts retained. Every diagram frame remains in bounds; sampled action/colour/UI checks are separate from sustained listening/motion acceptance."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication accepts exact final PLAUD EN V3,PLAUD FR V4 andCardputer EN V4. French male casting and corrected Cardputer ending/joint framing accepted for these films. Prior rejections remain scoped history; no global voice/3D quality or audience validation inferred.",
+            "source": "docs/productions/plaud-cardputer-reviews.md"
+          },
+          "resources": {
+            "hardware": "Existing ownerMac/externalstudio",
+            "formats": "1280x720H264/AAC,separateSRT",
+            "timing": "Measured voice/timelines retained;active labour andpeakmemoryUNKNOWN",
+            "cost": "No newpaidcalls,installor modeldownload;localcompute/labourunpriced"
+          },
+          "limitations": [
+            "Uncontrolled camera comparison,not a sensor benchmark.",
+            "Continuous motion andspeech naturalness pending ownerreview.",
+            "Manual transcript import doesnot establish wireless recorder control."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Plaud",
+            "Cardputer",
+            "MotorolaG15",
+            "RedmiPadPro",
+            "bilingualreview"
+          ],
+          "granularity": "specific_production_application"
         }
       ]
     },
@@ -12507,6 +12676,356 @@
             "French promo"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--virtual-apocalypse-20261207",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "webgl-planetary-sandbox-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "actual-gameplay",
+            "timestamped-viewport-capture",
+            "explicit-time-compression"
+          ],
+          "version": "Retained FFmpeg8/Pillow localrecipe",
+          "scope": "One127.1sEnglishYouTube first look;contribution and limits in retained source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/virtual-apocalypse-review.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Full UI and deliberate globe crops sampled;desktop bar excluded;YouTubeSRT separate;labels above player zone.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Actual timestamped viewport samples;slow cascade ranges explicitly time-compressed;one brief UI recap and3.9s source quote;low capture rates remain an owner-review limitation.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Original game images;no generated replacement imagery or scientific accuracy validation.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Black-WebGL preflight and detached-video timeout excluded;direct capture inconsistent;complete-viewport fallback retained.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Normal tool clicks only;named actions aligned to ASR anchors;no debug/state edits;separate claims for unverified launches.",
+              "source": "docs/productions/virtual-apocalypse-review.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full decode,encoded samples,frame/aspect checks;canonical ending pixel/audio comparison;−15.94LUFS/−1.32dBTP;not physical listening."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner-reported V1 publication7December2026 accepts this exact delivered film;not broader tool or voice qualification."
+          },
+          "resources": {
+            "hardware": "Existing local Mac and external studio;peak memory unmeasured",
+            "formats": "1280x720,30fpsH264/AAC;capture source rates variable",
+            "timing": "Natural take/capture times retained;active production labour unmeasured",
+            "cost": "No paid call,purchase or model download;local compute/labour unpriced"
+          },
+          "limitations": [
+            "One desktop session;not a scientific,phone or game-performance benchmark.",
+            "Capture fallback and low-rate sequences scoped in source.",
+            "Ark/station launches unverified;publication accepts this film only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Virtual Apocalypse",
+            "planetary sandbox",
+            "English browser review"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ffmpeg--plaud-cardputer-20261207",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "audio",
+            "text"
+          ],
+          "styles": [
+            "real-device-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "rigid-stabilisation",
+            "colour-matching",
+            "labelled-interface-inserts"
+          ],
+          "version": "FFmpeg8.x/OpenCV4.14, fixed rigid/native-HD crops, Three.js rendered inserts",
+          "scope": "Same two accepted published stories:PLAUD EN V3/FR V4 andCardputer EN V4. Publication is owner-reported acceptance;earlier failed edits retained.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/plaud-cardputer-reviews.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "V3 restores cap-on/car/road action, excludes searches/failed mounting, enlarges UI and keeps diagram labels above controls. Covers use real footage.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "V2 pacing improved per owner; V3 retains shorter action-led cuts and fixed rigid stabilisation. Sustained motion remains owner review; no mesh/adaptive scale.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Real source footage andnative UI;no generative drawing.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Existing blur/parallax/small-screen limits preserved;no assumption that optical correction restores detail.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Revision-specific recipes, source exclusion matrix, measured voices, exact timelines and new pending review tasks retained. Prior creative failures remain visible.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "V3 full export/package and encoded source/layout receipts retained. Every diagram frame remains in bounds; sampled action/colour/UI checks are separate from sustained listening/motion acceptance."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication accepts exact final PLAUD EN V3,PLAUD FR V4 andCardputer EN V4. French male casting and corrected Cardputer ending/joint framing accepted for these films. Prior rejections remain scoped history; no global voice/3D quality or audience validation inferred.",
+            "source": "docs/productions/plaud-cardputer-reviews.md"
+          },
+          "resources": {
+            "hardware": "Existing ownerMac/externalstudio",
+            "formats": "1280x720H264/AAC,separateSRT",
+            "timing": "Measured voice/timelines retained;active labour andpeakmemoryUNKNOWN",
+            "cost": "No newpaidcalls,installor modeldownload;localcompute/labourunpriced"
+          },
+          "limitations": [
+            "Uncontrolled camera comparison,not a sensor benchmark.",
+            "Continuous motion andspeech naturalness pending ownerreview.",
+            "Manual transcript import doesnot establish wireless recorder control."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Plaud",
+            "Cardputer",
+            "MotorolaG15",
+            "RedmiPadPro",
+            "bilingualreview"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "ffmpeg--agi-water-short",
+          "tasks": [
+            "video",
+            "editing",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "audio"
+          ],
+          "styles": [
+            "deadpan-comedy"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "manual-reframing",
+            "timed-audio-cues",
+            "encoded-frame-inspection"
+          ],
+          "version": "FFmpeg 8.0.1",
+          "evidence": "tested",
+          "scope": "One12s owner-supplied robot meme recut with shared portrait master;owner-reported Shorts/TikTok publications8December2026 accept delivered v1. Not an automatic tracking or robotics test.",
+          "sources": [
+            "docs/productions/agi-water-robot-short.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Separate English header and cover inspected at native and270x480;16 encoded video samples.",
+              "source": "docs/productions/agi-water-robot-short.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native1x source motion;source blur retained,manual per-shot crops and source-time loop join.",
+              "source": "docs/productions/agi-water-robot-short.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No generated drawing or model stability test.",
+              "source": "docs/productions/agi-water-robot-short.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Initial partial source caption,too-close frontal crop and source chromatic frame removed from chosen intervals;native motion blur remains.",
+              "source": "docs/productions/agi-water-robot-short.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Exact frame counts,source EDL,proportional crop,title change and original score controlled locally.",
+              "source": "docs/productions/agi-water-robot-short.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "360frames/12s1080x1920H264/AAC,full decode,aspect/hashes and current HTTP/range checks;shared player proof reused."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner supplied both publication links8December2026;revision-bound creative/listening acceptance under studio rule. Remote identity and audience result unverified.",
+            "source": "docs/productions/agi-water-robot-short.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": "1080x1920 30fps H264/AAC;48kHz stereo",
+            "timing": "Not measured",
+            "cost": "No paid service;local compute unpriced"
+          },
+          "limitations": [
+            "Owner-supplied footage;independent reuse permission unverified.",
+            "Source blur retained;sampled visual inspection is not full owner viewing or independent listening."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "robot meme",
+            "AGI",
+            "manual portrait crop",
+            "source typography",
+            "speedrun"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "image",
+            "video"
+          ],
+          "styles": [
+            "gallery-editorial"
+          ],
+          "style_basis": "executed_case",
+          "evidence": "tested",
+          "examples": [],
+          "alternatives": [],
+          "granularity": "executed_case",
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported main review publication8December2026 accepts delivered v1 and its corrected map/reveal use. Standalone probe preference,remote identity and audience response unverified. Direct SVG-import failure remains.",
+            "source": "docs/productions/light-beam.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64;existing external Work runtime",
+            "formats": "1280x720 24fps H264/AAC;native PNG sequence",
+            "timing": "Not measured",
+            "cost": "No paid service;local compute/labour unpriced"
+          },
+          "id": "ffmpeg--lightbeam-review",
+          "techniques": [
+            "manual-reframing",
+            "source-space-mask",
+            "encoded-frame-inspection"
+          ],
+          "version": "FFmpeg8.0.1;localPillow/OpenCV",
+          "scope": "One91.833s art review and8s matched visibility-matte A/B;source photographs and colour preserved,main film accepted by owner publication;standalone A/B preference pending.",
+          "sources": [
+            "docs/productions/light-beam.md",
+            "docs/experiments/lightbeam-light-map-masks-20261208.md"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Upper/separate labels,33encoded samples,source-frame cover native and320x180.",
+              "source": "docs/productions/light-beam.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Directed proportional photo crops,native source capture and source-space reveal.",
+              "source": "docs/productions/light-beam.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No generated drawing or depth animation.",
+              "source": "docs/productions/light-beam.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Dark source transition and undersized comparison corrected before handoff;no independent continuous listening.",
+              "source": "docs/productions/light-beam.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "2204frames,voice-derived EDL and132fully visible rawA/Bframes exact.",
+              "source": "docs/experiments/lightbeam-light-map-masks-20261208.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full decode/aspect/file checks;2204masterframes and192matteframes. -15.9LUFS/-2.9dBTP. Shared player proof/current asset checks separate."
+          },
+          "limitations": [
+            "Schematic matte is not exact segmentation or physical light simulation.",
+            "Main-film creative/listening acceptance derives from owner publication;standalone probe preference and independent reuse permission remain unverified."
+          ],
+          "search_terms": [
+            "photography review",
+            "light and shadow",
+            "photo detail",
+            "source-space matte"
+          ]
         }
       ]
     },
@@ -14040,6 +14559,179 @@
           ],
           "granularity": "executed_case",
           "scope_note": "One production application;variants/retries not extra cases."
+        },
+        {
+          "id": "three-scene--landing-scroll-20261207",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "silver-industrial-objects"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-travel",
+            "pbr-lighting",
+            "procedural-geometry"
+          ],
+          "version": "0.185.1;r185GLTFLoader",
+          "scope": "Own4moduleasset/capturechaininsideone8slandingtrial",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/scroll-video-framewright-2026-12-07.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Fullactiveobjects andseparateHTMLtitlesinspected at1440/390views.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Camera travelsbetweenstations;pages,editjog/playhead andrecipefoliohaveactualmotion.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Knownsourcegeometry andcapturedsourceframes retained.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Firstyellowprimitiveartwasrejected;newsilvercameraaccepted asstyle.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Authoredabsolute8sclock,twonativecanvasesandGOP8capturesretained.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Own4moduleasset/capturechaininsideone8slandingtrial"
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owneracceptedwhite/silvercameraartdirection;labelrevisionapplied. Wholelandingreviewpending.",
+            "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS;externalWork",
+            "formats": "8s24fpsH264,960x600and720x640;silent",
+            "timing": "Totalsetup/labour/peakmemoryunmeasured;notseekbenchmark",
+            "cost": "No incrementalproviderspend;computeunpriced"
+          },
+          "limitations": [
+            "Own4moduleasset/capturechaininsideone8slandingtrial",
+            "No automaticprovider/rankpromotion;Safari/realphoneuntested."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Framewright",
+            "silver process",
+            "scroll video"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "three-scene--plaud-cardputer-v2",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "silver-device-workflow"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "authored-device-models",
+            "fixed-overall-camera",
+            "file-route-particles",
+            "external-2d-labels",
+            "actual-viewer-front-texture"
+          ],
+          "version": "Three.js0.185.1, retained Chrome/Playwright canvas capture",
+          "scope": "Same two accepted published stories:PLAUD EN V3/FR V4 andCardputer EN V4. Publication is owner-reported acceptance;earlier failed edits retained.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/plaud-cardputer-reviews.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Owner returned V2 clipped/colliding text and inaccurate model labels. V3 uses external fixed labels, all-300-frame device bounds and encoded phase checks; no invented Cardputer key labels.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Absolute-time camera/particle travel and device motion captured to H264; no continuous human naturalness verdict.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Owned geometry/materials, fixed topology and proportional textures. Models are illustrative approximations.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "V3 authored workflow keeps all devices/labels in bounds. Later owner feedback found clipping in a separately imported joint firmware/virtual-recorder view; the V4 editorial fit corrects it. Approximate geometry and human visual quality remain scoped.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Revision-specific recipes, source exclusion matrix, measured voices, exact timelines and new pending review tasks retained. Prior creative failures remain visible.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "V3 full export/package and encoded source/layout receipts retained. Every diagram frame remains in bounds; sampled action/colour/UI checks are separate from sustained listening/motion acceptance."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication accepts exact final PLAUD EN V3,PLAUD FR V4 andCardputer EN V4. French male casting and corrected Cardputer ending/joint framing accepted for these films. Prior rejections remain scoped history; no global voice/3D quality or audience validation inferred.",
+            "source": "docs/productions/plaud-cardputer-reviews.md"
+          },
+          "resources": {
+            "hardware": "Existing owner Mac, headless Chrome/SwiftShader, external studio",
+            "formats": "1280x720/30 H264, source JS and PNG QA",
+            "timing": "Per-mode render logs retained; active labour/peak memory UNKNOWN",
+            "cost": "No new install/model/paid call; local compute/labour unpriced"
+          },
+          "limitations": [
+            "Illustrative geometry, not exact manufacturer CAD.",
+            "Manual-file route, not a wireless-control demonstration.",
+            "Owner motion/creative acceptance pending."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Plaud",
+            "Cardputer",
+            "silver workflow",
+            "phone Mac",
+            "device illustration"
+          ],
+          "granularity": "specific_production_application"
         }
       ]
     },
@@ -18120,6 +18812,88 @@
             "тень"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--landing-scroll-20261207",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "silver-industrial-camera"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "beveled-geometry",
+            "glb-export"
+          ],
+          "version": "5.3.0macOSarm64;02f0899d78e3",
+          "scope": "Cameraasset/exportonly;Cycles/EEVEEpreviewdidnotcomplete",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/scroll-video-framewright-2026-12-07.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Cameraengravingreduced0.82/lowered0.05afterownerrequest.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Staticgeometryexportonly;animation/renderingdoneelsewhere.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "NativeblendandGLBpreserved;normalsrefinedonimport.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Cycles/EEVEEpreviewattemptsstopped;notqualifiedrenderpaths.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Editablegeometry,materials andnativeGLBexport retained.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Cameraasset/exportonly;Cycles/EEVEEpreviewdidnotcomplete"
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owneracceptedwhite/silvercameraartdirection;labelrevisionapplied. Wholelandingreviewpending.",
+            "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS;externalWork",
+            "formats": "Nativeblend/3.62MBGLB",
+            "timing": "Totalsetup/labour/peakmemoryunmeasured;notseekbenchmark",
+            "cost": "No incrementalproviderspend;computeunpriced"
+          },
+          "limitations": [
+            "Cameraasset/exportonly;Cycles/EEVEEpreviewdidnotcomplete",
+            "No automaticprovider/rankpromotion;Safari/realphoneuntested."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Framewright",
+            "silver process",
+            "scroll video"
+          ],
+          "granularity": "executed_case"
         }
       ]
     },
@@ -18583,6 +19357,91 @@
           ],
           "granularity": "executed_case",
           "scope_note": "One case per native trial;readiness retries and viewing copies not extra trials."
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "image",
+            "video"
+          ],
+          "styles": [
+            "gallery-editorial"
+          ],
+          "style_basis": "executed_case",
+          "evidence": "tested",
+          "examples": [],
+          "alternatives": [],
+          "granularity": "executed_case",
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported main review publication8December2026 accepts delivered v1 and its corrected map/reveal use. Standalone probe preference,remote identity and audience response unverified. Direct SVG-import failure remains.",
+            "source": "docs/productions/light-beam.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64;existing external Work runtime",
+            "formats": "1280x720 24fps H264/AAC;native PNG sequence",
+            "timing": "Not measured",
+            "cost": "No paid service;local compute/labour unpriced"
+          },
+          "id": "motion-canvas--lightbeam-map",
+          "techniques": [
+            "source-icon-enlargement",
+            "photo-diagram-comparison"
+          ],
+          "version": "Motion Canvas3.17.2",
+          "scope": "One8s native composition with original SVG rasterised by Chromium;directSVG even-odd import failed.192frames;owner preference pending.",
+          "sources": [
+            "docs/experiments/lightbeam-light-map-masks-20261208.md",
+            "docs/productions/light-beam.md"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Icon grows beside photograph;title and comparison remain separated.",
+              "source": "docs/experiments/lightbeam-light-map-masks-20261208.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native Img scale,Line entry and photo opacity/scale.",
+              "source": "docs/experiments/lightbeam-light-map-masks-20261208.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Corrected source image shape inspected;no generated drawing test.",
+              "source": "docs/experiments/lightbeam-light-map-masks-20261208.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Direct native SVG produced solid white rectangle;failed frame retained. Chromium SVG raster/nativeImg fixes bounded case.",
+              "source": "docs/experiments/lightbeam-light-map-masks-20261208.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "192native frames;corrected shape IoU0.999169 versus original browser raster at selected frame.",
+              "source": "docs/experiments/lightbeam-light-map-masks-20261208.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Native192PNG export and encoded8s full decode;bounded source geometry check. Does not pass direct nativeSVG import."
+          },
+          "limitations": [
+            "Direct SVG even-odd path import failed;corrected raster-based route only.",
+            "No physical lighting-layout reconstruction or generalSVG-support qualification."
+          ],
+          "search_terms": [
+            "source SVG",
+            "composition icon",
+            "photography",
+            "native raster enlargement"
+          ]
         }
       ]
     },
@@ -19035,49 +19894,50 @@
           "scope": "32 body takes plus one short closing retake extend the accepted opening. Owner accepted the complete revised Episode I; continuous speech check and isolated closing-word check retained. This exact episode only.",
           "evidence": "tested",
           "sources": [
-            "docs/productions/beyond-the-render-episode-01.md"
+            "docs/productions/beyond-the-render-episode-01.md",
+            "docs/productions/beyond-the-render-episode-02.md"
           ],
           "examples": [],
           "quality": {
             "readability": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             },
             "motion": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             },
             "drawing_stability": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             },
             "artifacts": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             },
             "controllability": {
               "status": "not_assessed",
               "provenance": "not_assessed",
-              "note": "See the five operator observations and separate technical/listening limits in the case;no extracted global quality rating.",
+              "note": "See five case observations. Identified Episode I/II videos owner-accepted;no extracted global rating or independent audience validation.",
               "source": "docs/productions/beyond-the-render-episode-01.md"
             }
           },
           "technical": {
             "status": "recorded_execution",
-            "scope": "Full media/decode/audio/caption/text checks at this exact episode version;see retained case."
+            "scope": "Episode I retained checks;Episode II full decode,measured timing,continuous offline speech check and sampled encoded visual checks;see both case sources."
           },
           "owner_evaluation": {
             "status": "accepted",
-            "scope": "Owner explicitly accepted the complete revised Episode I,two voices,music and bookends.This exact English episode only;no public audience result or universal long-form/default qualification.",
-            "source": "docs/productions/beyond-the-render-episode-01.md"
+            "scope": "Owner accepted Episode I and reported YouTube publication of identified477.333s Episode II on8December2026. Exact English video versions only;separate MP3,public metrics and universal/default qualification not inferred.",
+            "source": "docs/productions/beyond-the-render-episode-02.md"
           },
           "resources": {
             "hardware": "Existing16GBMac;nativebatch2;no new model",
@@ -19092,7 +19952,93 @@
           "alternatives": [],
           "search_terms": [],
           "granularity": "application",
-          "scope_note": "Owner-accepted full Episode I,including five new local own-voice bookend takes;native batch2and retained female questions.No new model or default promotion."
+          "scope_note": "Episode I acceptance retained. Identified Episode II video also owner-report accepted by publication8Dec2026;technical checks remain separately scoped. No global/default voice qualification."
+        },
+        {
+          "id": "qwen3-tts--plaud-fr-male",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text",
+            "audio"
+          ],
+          "styles": [
+            "first-person-device-review"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "synthetic-speaker-conditioning",
+            "cross-language-casting",
+            "scene-budgeted-narration"
+          ],
+          "version": "MLX Audio0.6.4; Base0.6Bbf16 snapshot1eccf1cb2519b5a4e8a95b5f0544f3303568164f",
+          "scope": "Owner-accepted French masculine narration for PLAUD V4,conditioned only on a synthetic English male reference. Publication owner-reported;no real-person reference or upload.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/plaud-cardputer-reviews.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Planned French text, scene budgets and offline text recovery retained; separate from human listening.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "No visual motion generated by this speech route.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "No picture generated.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "operator_observation",
+              "note": "Owner publication accepts the final French male performance at this production scope. Offline ASR phonetic/function-word ambiguities remain diagnostic history,not an independent naturalness measurement.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Retained male synthetic reference, exact script, model snapshot, measured stems, concise takes and silence-only fit; no word acceleration.",
+              "source": "docs/productions/plaud-cardputer-reviews.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "French local generation, natural-rate budget fit, encoded package/text checks retained. No full language-wide qualification."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication accepts exact final PLAUD EN V3,PLAUD FR V4 andCardputer EN V4. French male casting and corrected Cardputer ending/joint framing accepted for these films. Prior rejections remain scoped history; no global voice/3D quality or audience validation inferred.",
+            "source": "docs/productions/plaud-cardputer-reviews.md"
+          },
+          "resources": {
+            "hardware": "Existing M4/16GB Mac and external studio; retained local weights/runtime",
+            "formats": "24kHz WAV stems,48kHz AAC master,1280x720 H264 retained picture",
+            "timing": "Initial cold model load314.1s; per-take records retained, no controlled speed benchmark",
+            "cost": "No new download/install/paid call; local compute/labour unpriced"
+          },
+          "limitations": [
+            "Synthetic conditioning, not an owner voice clone.",
+            "Shortening quiet pauses is separate from speech acceleration.",
+            "Acceptance is scoped to the retained PLAUD French V4,not all voices or long-form French scripts."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Plaud",
+            "French",
+            "male narrator",
+            "synthetic reference"
+          ],
+          "granularity": "specific_production_application"
         }
       ]
     },
@@ -30188,7 +31134,94 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "155a2321ecdaaba6a2a57ac8d413e27caf088993dc239da11acf446356b722b8",
-      "applications": []
+      "applications": [
+        {
+          "id": "papercraft--sentinel-20261207",
+          "tasks": [
+            "graphics",
+            "3d"
+          ],
+          "inputs": [
+            "image",
+            "text"
+          ],
+          "styles": [
+            "paper-diorama",
+            "editorial-illustration"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "hinged-reveal",
+            "camera-orbit",
+            "deterministic-seeking"
+          ],
+          "version": "30e9aaff;Three.jsr187",
+          "scope": "One native folded island diagram,not terrain orautomatic production",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/papercraft-sentinel-2026-12-07.md",
+            "docs/productions/north-sentinel-satellite-story.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Whole island andeditorial labels visible in sampled720pframes.",
+              "source": "docs/experiments/papercraft-sentinel-2026-12-07.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Hinged forest reveal plus orbit/crane;first warm/framing view revised.",
+              "source": "docs/experiments/papercraft-sentinel-2026-12-07.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Repeated2.5sseek hashes match.",
+              "source": "docs/experiments/papercraft-sentinel-2026-12-07.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Authored illustrative geometry;no geographic tree/collision validation.",
+              "source": "docs/experiments/papercraft-sentinel-2026-12-07.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native clock,seed andexternalcapture recipe retained.",
+              "source": "docs/experiments/papercraft-sentinel-2026-12-07.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Retained bounded export/seek checks"
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Retained insert/mix asused in exact V2;owner-reportedpublication https://youtu.be/miuJodOpbVw. Not standaloneperceptual benchmark orautomaticprovideradoption.",
+            "source": "docs/productions/north-sentinel-satellite-story.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS;externalWork",
+            "formats": "720pH264",
+            "timing": "Totalsetup/labourunmeasured",
+            "cost": "No incrementalproviderspend;compute/labourunpriced"
+          },
+          "limitations": [
+            "One native folded island diagram,not terrain orautomatic production",
+            "No quality/speed advantage orautomatic providerpromotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "north sentinel",
+            "paper island"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
     },
     "lowpoly-photo-collage": {
       "tasks": [
@@ -30310,7 +31343,90 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "e730f3c5d65b1e372cecd03aa65c68435057855fb29fc90419a49a18a50594ee",
-      "applications": []
+      "applications": [
+        {
+          "id": "earshot--sentinel-20261207",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "procedural-editorial-sfx"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "peak-aligned-cues",
+            "core-synthesis"
+          ],
+          "version": "7a7f7c5c;coremake1.0.0",
+          "scope": "Paper/card andtap/softWAV with8sfixture;not semantic automatic foley",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/earshot-sentinel-2026-12-07.md",
+            "docs/productions/north-sentinel-satellite-story.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Auditorymeaning/naturalness pendingownerlistening.",
+              "source": "docs/experiments/earshot-sentinel-2026-12-07.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Event peaks aligned at1/4/6sinfixture;fullfilm clockretained.",
+              "source": "docs/experiments/earshot-sentinel-2026-12-07.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Seededexportsretained;native stereo/mono notsample-identical.",
+              "source": "docs/experiments/earshot-sentinel-2026-12-07.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Twofreetextselections mismatchedintent;explicitIDs used.",
+              "source": "docs/experiments/earshot-sentinel-2026-12-07.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native24bitstereo/mono,WAV/JSONandtimingretained.",
+              "source": "docs/experiments/earshot-sentinel-2026-12-07.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "WAVexport,tail/mono measurements,eventpeakplacement;not listening"
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Retained insert/mix asused in exact V2;owner-reportedpublication https://youtu.be/miuJodOpbVw. Not standaloneperceptual benchmark orautomaticprovideradoption.",
+            "source": "docs/productions/north-sentinel-satellite-story.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS;externalWork",
+            "formats": "48kHz24bitWAV;AACreview",
+            "timing": "Totalsetup/labourunmeasured",
+            "cost": "No incrementalproviderspend;compute/labourunpriced"
+          },
+          "limitations": [
+            "Paper/card andtap/softWAV with8sfixture;not semantic automatic foley",
+            "No quality/speed advantage orautomatic providerpromotion."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "north sentinel",
+            "paper tap sound"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
     },
     "lumina-sfx": {
       "tasks": [
@@ -30766,6 +31882,207 @@
             "optical stabilization",
             "rolling shutter"
           ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "scroll-video": {
+      "tasks": [
+        "interface",
+        "video",
+        "editing"
+      ],
+      "inputs": [
+        "video",
+        "image",
+        "web-build"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "d677bbd5f6e657a59e494046e7fb0c8f5dab80afc2a0ed54e277295f318259be",
+      "applications": [
+        {
+          "id": "scroll-video--landing-scroll-20261207",
+          "tasks": [
+            "interface",
+            "video"
+          ],
+          "inputs": [
+            "video",
+            "image"
+          ],
+          "styles": [
+            "silver-process-showcase",
+            "scroll-storytelling"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "scroll-scrubbing",
+            "decoded-frame-labels",
+            "responsive-video",
+            "cyclic-scene-navigation",
+            "bounded-wheel-capture"
+          ],
+          "version": "597c27b9ff092821e2060d7329cb7115f643dc2f",
+          "scope": "Owner-accepted published Framewright web process block V3, positioned immediately before footer.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/scroll-video-framewright-2026-12-07.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Desktop/mobilecopy andstagebuttons match14observedforward/reversestates.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "ActualGOP8video scrubsbothdirections;sourcegeometry/actionbelongs toourrender.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Ownpre-renderedvideoandHTMLlabels;no identityinference.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Mobileone-timevariantselection;shortlandscape/staticfallback;Safari/physicalphoneuntested.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Cyclic controls checked. Owner reported central placement interrupted browsing; final accepted V3 moves scene after all ordinary content, immediately before footer, with explicit exit.",
+              "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Desktop1440/mobile390 Ego Chromium, cyclic inputs, page order, ordinary scrolling before scene, footer exit, static fallbacks and published file verification."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner explicitly accepted final V3 and admitted scroll-video as a working arsenal tool on7December2026; retain the published landing in this form.",
+            "source": "docs/experiments/scroll-video-framewright-2026-12-07.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon/macOS;externalWork",
+            "formats": "8s24fpsH264,960x600and720x640;silent",
+            "timing": "Totalsetup/labour/peakmemoryunmeasured;notseekbenchmark",
+            "cost": "No incrementalproviderspend;computeunpriced"
+          },
+          "limitations": [
+            "Scoped to tested web presentations with retained owned video; not a whole-page movie renderer.",
+            "Safari, physical phone, alpha edge quality and upstream seek-speed claim remain unverified.",
+            "Cyclic wheel/touch capture can interrupt page browsing; retain final footer placement or review an explicit non-trapping interaction."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Framewright",
+            "silver process",
+            "scroll video"
+          ],
+          "granularity": "executed_case"
+        }
+      ]
+    },
+    "yogurt": {
+      "tasks": [
+        "transcription",
+        "analysis"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "52150e8a1d393d312f3b9665a6483ff5317bb0771b87f5f9b065d68185d55929",
+      "applications": [
+        {
+          "id": "yogurt--offline-plaud-20261207",
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-transcription",
+            "offline-inference",
+            "markdown-export"
+          ],
+          "version": "Yogurt0.3.112 / native Parakeet + Whisper fallback",
+          "scope": "One46.8s real Russian PLAUD sample;offline ASR verified,summary unresolved.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/yogurt-offline-2026-12-07.md"
+          ],
+          "examples": [],
+          "limitations": [
+            "No general ASR accuracy or privacy audit.",
+            "Summary and Ask unverified;export performed after reconnecting.",
+            "Owner rejected experiment and probe;not adopted. Do not retry without a new owner request."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "offline",
+            "local recorder",
+            "PLAUD",
+            "Russian"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Native Russian transcript readable in retained close crop.",
+              "source": "docs/experiments/yogurt-offline-2026-12-07.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Actual normal-speed native processing capture;no generated movement.",
+              "source": "docs/experiments/yogurt-offline-2026-12-07.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Not a drawing engine.",
+              "source": "docs/experiments/yogurt-offline-2026-12-07.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Short utterances differ;English-only setup produced mixed-language output.",
+              "source": "docs/experiments/yogurt-offline-2026-12-07.md"
+            },
+            "controllability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Language selection and Markdown work;summary stayed loading,Ask unverified.",
+              "source": "docs/experiments/yogurt-offline-2026-12-07.md"
+            }
+          },
+          "owner_evaluation": {
+            "status": "rejected",
+            "scope": "Owner judged experiment and45sV1 video unsuccessful and closed topic7December2026. No further work.",
+            "source": "docs/experiments/yogurt-offline-2026-12-07.md"
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Offline ASR and native Markdown pass;summary stalled."
+          },
+          "resources": {
+            "hardware": "AppleM4,16GB memory;external Work storage",
+            "formats": "MP3 16kHz mono46.8s;45s1280x72030fps probe",
+            "timing": "19.190s ASR single run;not controlled benchmark",
+            "cost": "No purchases or paid API calls;local compute/labour unpriced."
+          },
           "granularity": "specific_bounded_trial"
         }
       ]

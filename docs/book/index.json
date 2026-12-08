@@ -1,6 +1,6 @@
 {
   "schema": "framewright-book-materials-v1",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "language_of_working_docs": "ru",
   "book_language": "not_decided",
   "scope": "Video-production methods with Framewright and without it; parallel routes, same outcome criteria",
@@ -572,6 +572,48 @@
         "provenance": "owner_provided_url",
         "state": "published_owner_report",
         "chapter_approval": "not_given"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "file": "docs/book/updates-2026-12-07.md",
+      "editorial_issue": "studio-notes-11",
+      "chapters": [
+        "C01",
+        "C02",
+        "C04",
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "cases": [
+        "P05"
+      ],
+      "gaps": [
+        "G01",
+        "G03",
+        "G08",
+        "G09",
+        "G10"
+      ],
+      "source_sha256": {
+        "docs/productions/folies-douces.md": "f1dfecfdbc322daaea310677a6f9ad6bc3478e1debec8293a6bdd22580e2a38a",
+        "docs/productions/zero-census-episode02-trailer.md": "56831c8018a8e2c13021e84b47c597577497dd63856f81f910c0a5f2a188b01e",
+        "docs/experiments/nereo-jun-actions-2026-12-06.md": "ad783aac56ba87eb41cd4018a318beb2ca4ee6aa29b1e1237a774e7deb0d588e",
+        "docs/productions/plaud-cardputer-reviews.md": "81088a64e71e331fc800ffd05f10ca633c5f8878c20d5e1823153230da98fe85",
+        "docs/experiments/scroll-video-framewright-2026-12-07.md": "4e0d854ec8f3d26d4fb8976a929b212138a4cfe40965b45a7d738a068ecbc8cd",
+        "docs/experiments/yogurt-offline-2026-12-07.md": "c00fad6b44e13df8eb05ce11d0a2cebf798c65d6f78561d38a7a74501ef9c45f",
+        "docs/roadmap.md": "d2e87b1340cda8ababac598d3987e13a76b56b5044dea725f902b27c78d085ce",
+        "docs/release-notes-0.13.0.md": "2a96c4961fd3cdbd2b1be049bc12fee1c203a136e2090e9008da855c8761968b"
+      },
+      "book_source_article": "docs/editorial/2026-12-07-framewright-studio-notes-11.md",
+      "new_reader_reproductions": 0,
+      "gap_status_changes": [],
+      "chapter_status": "working_notes_only",
+      "rights": "specific_book_illustrations_not_cleared",
+      "book_readiness_threshold_changed": false,
+      "working_material_sha256": {
+        "docs/book/updates-2026-12-07.md": "4885b01930387937a63178b62363d84266df47d029f31bbc89772589fb9a5502"
       }
     }
   ],
