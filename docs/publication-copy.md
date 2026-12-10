@@ -29,11 +29,8 @@ For account audits and publishing tools, see the [publishing and audit research]
 
 ## YouTube
 
-- **Horizontal video titles** (`publication.titles`). For each new landscape YouTube package, provide exactly two titles in this order.
-  **Title A (SEO-focused)** names the topic, tool or task in natural search language.
-  **Title B (CTR-focused)** leads with the result, tension or question the video delivers.
-  Both titles must match the cover, opening and evidence in the finished film.
-- **Description** (`publication.description`). Open with the viewer’s question
+- **Horizontal video title** (`publication.titles`). Owner rule,9December2026: provide exactly **one** title for each new landscape YouTube package. Name the topic,tool or task naturally and express the concrete question or payoff delivered by the film. Match the cover,opening and retained evidence. Do not add an A/B alternative unless explicitly requested. The owner reports prior title A/B experiments did not show effectiveness; this is a preference,not an independent analytics finding. Preserve previously accepted packages.
+- **Description** (`publication.description`). Owner clarification,9December2026: the limit is **5,000 characters**, including spaces,punctuation and line breaks. Use the space when it adds useful context,sources or credits;do not pad to the limit. Open with the viewer’s question
   or payoff and one or two natural topic phrases. The opening must make sense
   on mobile before “Show more.” Give the rest of the description a job. For a
   demo or explainer, explain what the example shows, how it was tested, what
@@ -44,7 +41,7 @@ For account audits and publishing tools, see the [publishing and audit research]
   Shorts description and comment URLs are non-clickable. Use YouTube’s Related
   Video field where available. [Description tips](https://support.google.com/youtube/answer/12948449)
   · [Link behaviour](https://support.google.com/youtube/answer/13748639)
-- **Tags** (`publication.tags`). Include the precise problem or topic, useful
+- **Tags** (`publication.tags`). Owner clarification,9December2026: use as many relevant tags as useful within **500 characters**, counting spaces,punctuation and separators in the actual pasted field. Do not impose a ten-tag cap or fill the limit with duplicates. Include the precise problem or topic, useful
   aliases or spelling variants, and the actual tool, method or entity if it
   helps identify the video. Drop generic terms and duplicates that add no
   meaning. YouTube describes tags as a minor discovery factor and gives more
@@ -55,7 +52,7 @@ For account audits and publishing tools, see the [publishing and audit research]
 
 ### YouTube Shorts — owner rule,29November2026
 
-Use `format: "shorts"` and exactly **one** title in `publication.titles`;do not supply an A/B alternative. Append **3–4specific topical hashtags directly after the title wording**,within YouTube’s total100character title limit. Then supply a separate useful description and separate Studio Tags field. Keep those fields distinct from TikTok caption/first comment. The horizontal two-title rule above remains unchanged;do not rewrite previously accepted packages automatically.
+Use `format: "shorts"` and exactly **one** title in `publication.titles`;do not supply an A/B alternative. Append **3–4specific topical hashtags directly after the title wording**,within YouTube’s total100character title limit. Then supply a separate useful description and separate Studio Tags field. Keep those fields distinct from TikTok caption/first comment. The single-title landscape rule above also applies;do not rewrite previously accepted packages automatically.
 
 ### Standard description footer
 
@@ -78,9 +75,8 @@ YouTube Studio Tags field. [YouTube hashtag guidance](https://support.google.com
    the copy. Record queries, date, language/market, what changed and any useful
    data unavailable. When search is incidental, record the viewer payoff and
    the primary discovery route.
-2. Read each title with the cover and first lines. Check the first
-   lines without the expanded description. Different title angles should make
-   distinct promises the opening and finished film can keep.
+2. Read the selected title with the cover and first lines. Check the first
+   lines without the expanded description. The title promise must be delivered by the opening and finished film.
 3. Read the body for a detail useful enough to stand on its own. Check that
    the description says what was actually demonstrated, links and timing
    are verified, and tags cover relevant wording without repetition. Use

@@ -1,5 +1,15 @@
 # Experiment queue — reconciled 26 November; intake updated 3 December 2026
 
+[Playbanana3 shallow feed probe](experiments/playbanana-depth-feed-2026-12-09.md):one own-graphic PREVIS-01/GLB-NAMED-01 case;prepared-background shallow insert usable,default disocclusion failure and structural Blender reopen retained. Wider orbit,metric scale,normal/relight and general scene reconstruction remain open. No rank promotion.
+
+
+[Google subscription action/edit suite](experiments/google-video-routes-2026-12-09.md) provides bounded OMNI-EDIT-01 evidence. No global V2V-PRESERVE-01 closure;exact motion/sound preservation and complete continuity remain open.
+
+[9 December second intake](research/tool-intake-2026-12-09-b.md):four discovery cards mapped to existing picture,music and version-preservation questions. [Notebook suite](experiments/notebook-visual-continuity-2026-12-09.md) selected as a bounded tool test with fictional material;not a film resumption. Comic/Cinematic unavailable in tested UI. Existing family counts/ranks and closed scopes remain unchanged.
+
+8 December 2026: owner-selected trim probes executed from the [Mac free-tool intake](research/mac-native-free-production-2026-10-27.md). [Shotcut](experiments/shotcut-native-trim-2026-12-08.md) exact export passes this fixture; [Shutter](experiments/shutter-native-trim-2026-12-08.md) range-setting now established; measured stream-copy boundaries differ from the exact90picture target. Broader editor/save-reopen and subtitle probes stay queued. No provider/rank promotion.
+
+
 [Nereo character actions](experiments/nereo-jun-actions-2026-12-06.md): one new bounded two-scene suite with unused reference material; cinematic finger/gaze and manga mechanical-hand motion. Partial prompt adherence retained; the owner accepted both exact clips for the trailer and full Episode II. One suite; no new queue family or provider qualification.
 
 [Source-context full film](productions/source-context-review.md): two accepted pilots reused in a complete English YouTube film with real footage, original score and canonical ending. Owner-reported publication is recorded in the linked case; separate creative/listening appraisal is unrecorded. No additional trials or ranking promotion.
@@ -45,6 +55,9 @@ Use the existing family IDs,source/baseline and one bounded pass question;check 
 At an ordinary queue review compare newly admitted bounded families with completed bounded scopes over the same period;links and model variants are not comparable counts. Owner's ambition is to resolve questions faster than intake grows;this is a planning target,not a guaranteed rate or new background schedule. Consolidate duplicates before adding families. Existing production priorities and pauses remain intact.
 
 Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-01 to screen/foreground occlusion. At that preparation checkpoint both were planned,not conducted;see the later Episode I result below for the executed R06/MANGA suite. DIMENSIONAL-DRAWING-MOTION-01 is an optional access/20minute reserve. Queue states/counts remain unchanged until actual execution/selection is recorded.
+
+
+[Three.js cinematic source review](research/threejs-cinematic-zero-2026-12-10.md):reference-led city/road and ampoule candidates for existing PARAM-SHOT-01/PREVIS-01. Public demo inspected;no ownscene/export trial,installation,activeallocation or ZEROresumption. Queue lifecycle/counts unchanged.
 
 ## New source intake — 26 November2026
 
@@ -128,7 +141,7 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | OPENCINEMA-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L230](history/experiment-queue-through-2026-11-26.md) |
 | OPENFILM-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L230](history/experiment-queue-through-2026-11-26.md) |
 | OPENMOTION-REFERENCE-01 | closed | partial | Manual/source-assisted10s reference reconstruction,independent source reopen and native A/B label/colour revision exports completed;native font differs,owner review pending. | [trial](experiments/openmotion-reference-edit-2026-11-27.md) |
-| P5-RADIAL-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L344](history/experiment-queue-through-2026-11-26.md) |
+| P5-RADIAL-01 | reserve | partial | [Second-production timing control](experiments/p5-stereo-timing-2026-12-09.md):two7s nativep5clips,3/3pixel repeats,opposite onset order and0outside-ROIchanges pass. Owner comprehension pending;not biology or broadp5qualification. | [original](experiments/kazan-rooftop.md) |
 | PANORAMA-PLATES-01 | reserve | partial | Synthetic owned10swide/portrait360turn,cap/seam/decode executed;mirrored lettering fixed and failure retained. Real photographic plate/stitching/HDR remains;no parallax or paid HY-World call. | [trial](experiments/panorama-synthetic-plates-2026-12-02.md);[archive](history/experiment-queue-through-2026-11-26.md) |
 | PARAM-SHOT-01 | reserve | partial | NativeBlenderROAMpause and InfraShieldcamera-height cases executed2Dec:actor invariance/seek/export;new height case head visibility3.708→1.542s and full bounds. Owner comprehension,physics and generalisation remain. | [pause](experiments/roam-native-pause-2026-12-02.md);[height](experiments/infrashield-camera-height-2026-12-02.md) |
 | PIXELFX-01 | closed | conducted | Native collect-burst8s two palettes passed bounded raster/composition/decode checks;owner preference pending;full library/CLI unqualified. | [trial](experiments/pixelfx-lighthouse-palettes-2026-11-27.md) |
@@ -225,7 +238,7 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | IMG26-01 | blocked | not_recorded | Specific model/backend is not selectable in generic imagegen; no verified2.6 claim. Associated Quixote branch frozen. | [archive L82](history/experiment-queue-through-2026-11-26.md) |
 | KORG Kaossilator export | hold | partial | Owner-deferred response/own-loop/reliable-export task; no new app installation. | [case](experiments/android-companions-2026-11-13.md) |
 | PETER-MOTION-AB-01 | hold | rejected | Owner rejected acting output and stopped Quixote branch; preserve failed evidence, no automatic retry. | [archive L1413](history/experiment-queue-through-2026-11-26.md) |
-| SAND3D-01 | reserve | partial | Executed owner-selected Microcontroland schematic:7boards,120markers,35mmpaper joint,GLB cold import,two camera views and8snative render. Owner accepted retained schematic for film reuse;no Quixote resumption,physics or speed comparison. | [trial](experiments/sand3d-microcontroland-map-2026-12-03.md) |
+| SAND3D-01 | reserve | partial | Executed owner-selected Microcontroland schematic:7boards,120markers,35mmpaper joint,GLB cold import,two camera views and8snative render. Owner accepted retained schematic for film reuse;no Quixote resumption,physics or speed comparison. Native waves phase/cold-mesh follow-up on9December: finite bounds,repeat and cold reopen passed;owner not recorded,no fluid-physics qualification. | [trial](experiments/sand3d-microcontroland-map-2026-12-03.md) · [wave follow-up](experiments/sand3d-reef-wave-phase-2026-12-09.md) |
 | YT-RADAR-01 | hold | not_recorded | Production programme reference retained; current20-topic slate closed16published/4withdrawn; paused through29November. | [archive L1279](history/experiment-queue-through-2026-11-26.md) |
 | YT-RADAR-EXCHANGE-01 | hold | not_recorded | Current batch report sent; prospective analytics loop remains separate. Radar production pause retained. | [archive L1295](history/experiment-queue-through-2026-11-26.md) |
 | ZOPIA-01 | reserve | partial | Manual reference-led scope completed:five-job model/cost/manual3D audit,accepted Jun/scene looks,then the accepted and owner-reported published150s ZERO CENSUS trailer and separate making-of. Earlier window/explosion approval waits and full-film hold are superseded. Native script/storyboard/timeline/final-export automation remains untested and unselected;retain that separate question in reserve,not as an active production wait. | [completed trailer](productions/zero-census-trailer.md) · [pilot and full-production evidence](experiments/zopia-jun-pilot-2026-11-28.md) · [native workflow questions](research/zopia-practical-audit-2026-11-28.md) |
@@ -446,3 +459,33 @@ Two bounded extensions executed: [Blender lamp-distance control](experiments/ble
 7December2026: owner-selected [Framewright scroll landing](experiments/scroll-video-framewright-2026-12-07.md) executed as one MOTION-COMPONENT-01 extension withnativeassets/GOP8export anddesktop/mobileChromecontrols/fallbacks. FinalV3owneraccepted andadmittedasworkingwebpresentationtool;publishedsceneimmediatelybeforefooter. Safari/physicalphoneunrun;retargetedtests only,no newfilm/newfamily. Existingfilm-rankingprofilesreviewed: no matchingwebpresentationprofile,no orderchange.
 
 8December2026 Light Beam production follow-up:one[two-probe suite](experiments/lightbeam-light-map-masks-20261208.md)extends MOTION-COMPONENT-01 and R06-MASK-01. Native SVG even-odd failed;correct source raster/nativeImg route repaired it. Matte full-reveal132rawframes exact. Both remain reserve/partial with owner preference pending;no new family,closure or automatic rank promotion.
+
+
+8December2026 Radar cut-audit preparation: [auto-editor/Kdenlive follow-up](experiments/auto-editor-cut-audit-2026-12-08.md) executes native project/MP4 export but GUI correction remains blocked;[OpenMotion panel UI](experiments/openmotion-panel-ui-2026-12-08.md) executes on retained local version with current cloud route unexecuted;[MakeMyClip](experiments/makemyclip-cut-audit-2026-12-08.md) is a new bounded topical candidate with native silence export and missed retake. Three cases including retries,not three family closures. MOTION-COMPONENT-01 andexistingauto-editor scope remain partial;no lifecycle/count/rank promotion or paused-project resumption. Pilot owner review pending.
+
+Cut-audit full-v2 publication8December2026:owner suppliedhttps://youtu.be/pxvPatcIsg8;delivered107.25s film accepted underpublicationpolicy. Same3nativecases,no newfamily closures/rankpromotion;KdenliveGUI/cloudOpenMotion andfixture-retake limits remain. Priority2caption-reading-load concept withMacWhisper andSubtitleEdit is proposed only;pausedcourse unchanged.
+
+8December2026 caption-reading-load follow-up:[MacWhisper native42/24layout](experiments/macwhisper-caption-load-2026-12-08.md) and[SubtitleEdit ARM nativeCPS/save/reopen](experiments/subtitle-edit-caption-load-2026-12-08.md) executed as2boundedcases underexistingMACWHISPER-SRT-01/SubtitleEditcandidate.30spilotreadyforownerreview;newquestion,notrecounted6meaninganchors. Pausedcourse andfamilylifecycle unchanged;no new paidcall/model/provider/rankpromotion.
+
+Caption-reading-loadfullfilm8December2026:owneraccepted30spilot;[109.375sfullreview](productions/caption-reading-load.md) reusesMacWhisperlayout/SubtitleEditCPSnativecases. Newnativecapturesandassemblyarenotadditionaltests;fullreviewpending. Existingfamilylifecycle/pausedcourse unchanged.
+
+
+## Texture-role pilot — 8 December 2026
+
+Two bounded extensions executed: [native Blender source-role/GLB](experiments/blender-texture-role-2026-12-08.md) under existing OCIO colour handoff and [native ThreeRT opaque GLB](experiments/threert-texture-role-2026-12-08.md) under THREERT-01. Both reused in a28s pilot awaiting owner review. Source renders differ; exported GLBs are byte-identical. Native low-sample/temporal artifacts retained. Separate data-map scope and cross-engine calibrated display checks remain unrun. Two cases including retries; no lifecycle/ranking promotion, completed film or publication.
+
+9December2026 SOURCE-01 [PixelRAG capture-only follow-up](experiments/pixelrag-heypcb-capture-2026-12-09.md):explicitChrome captured3publicpages plus3owned controls;fresh-profile auth/language mismatch retained,labels/source IDs checked. Retrieval/index untested;family remainsreserve/partial. [HeyPCB native suite](experiments/heypcb-source-check-2026-12-09.md) is a separate new product case,not another queue-family closure.
+
+9December2026 REVERSE-VIDEO-02 [Quest Drop UI follow-up](experiments/framelens-quest-drop-2026-12-09.md):uncut8s UI one shot;one4s hardcut found plus extra7.833s boundary in streettail. Manual check retained,family partial,rankings unchanged. Product suite separate.
+
+9December2026 motion-input pilot:two bounded extensions executed—[MotionCanvas native Player forward/back state](experiments/motion-input-player-20261209.md) underMOTION-COMPONENT-01 and[CanvasUI native HTML pointer reveal](experiments/motion-input-canvas-ui-20261209.md) underCANVAS-UI-01. Exact45→80→45PNG return and reduced/plain nativeHTML equality pass at fixture scope;keyboard/reduced-motion controls observed. Owner preference pending;no newfamily,closure/rankpromotion,Wisp/runtimebenchmark orgeneralexportdeterminism.
+
+Motion-input full-film reuse9December2026:owneracceptsexact27.5spilot;117.7sfullreviewpreparedfromsameMotionCanvasPlayer/CanvasUInativeHTMLcases. Additionalbrowserrecordings/DPRcropcorrectionareproductionreuse,notnewtrials/familyclosures/rankpromotions. Fullreviewpending.
+
+9December2026 UniversalBrain production:one [KG-TO-3D-01 complete-box camera/fan-in follow-up](experiments/universal-brain-kg-camera-2026-12-09.md). Native6IDs/5links,8sexport and240plannedposeprojection pass;initialwrapper/poorazimuth corrected,coldreopen hung and remains blocked. Scoped use in the film;family stays reserve/partial,no lifecycle or rank change. One counted trial including retries.
+
+## 9 December source intake — research only
+
+[Seven-subject review](research/tool-intake-2026-12-09.md):VisualizeAaryan becomes an INSIGHT-ILLUSTRATION-01/MOTION-COMPONENT-01 candidate;NanoBanana3 RGBA/SVG and sprite questions extend IMAGE-SCULPT-01/MOTION-COMPONENT-01 after account/quote checks;fast-dpdfnet extends INWORLD-ISOLATE-01/EVAL-01 with single-streamMac and level-matched quality controls. PrevisWorld proposes independent own-scene PREVIS-01/PARAM-SHOT-01/EVAL-01 controls,not commercial reuse of its NC dataset;PolyGen3.0 extends existing Hunyuan hosted PREVIS-01/GLB-NAMED-01 questions. Plnty is a lower-priority EDITROOM-01/IMAGE-SCULPT-01 alternative requiring prospective showcase opt-out/endpoint checks before any upload. /animate-pptx remains unidentified,no substituted package. Five new discovery cards and one source follow-up;zero installs,inference,trials,new lifecycle rows,active allocations,ranking changes or resumed owner pauses.
+
+9December2026 Muse review:one [Visualize native delegation probe](experiments/muse-visualize-delegation-2026-12-09.md) extends INSIGHT-ILLUSTRATION-01/MOTION-COMPONENT-01. Model/offline controls and still QA pass at scope;native sparse capture excluded and browser-close issue retained. Separate authored film graphics do not qualify native export. One trial including retries,no new family,closure or ranking promotion;owner pending.

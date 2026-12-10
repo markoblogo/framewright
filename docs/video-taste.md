@@ -211,6 +211,8 @@ Story text, interface labels and designed titles are part of the picture.
 
 Owner correction4December2026 — [Clipstralv2](productions/clipstral.md#owner-correction--source-subtitles4december2026):unrelated Russian source-commentary captions were missed in an English review. Inspect burned-in source text across every reuse,including thumbnail grids and result cards. Use a clean source or valid presentation crop while preserving source credit and action;do not silently substitute a cleaned display view for the actual indexed/tested input. An intentional foreign-language query demonstrated by the story is a different case.
 
+Owner correction8December2026 — [caption reading full v2](productions/caption-reading-load.md#owner-correction--english-interface-labels-8-december-2026):check native interface headings as well as captions in English reviews. Verify the app's own visible language before capture;macOS language alone may not change it. The owner accepted English cover plates as the correction route here. Label translated UI overlays honestly and preserve native text,times and measured values;inspect label edges at maximum zoom.
+
 ## VT-ENDING — close standalone films
 
 **Rule:** give every film intended for standalone playback a deliberate
@@ -290,3 +292,12 @@ Owner reiterated 3 December 2026 in [the biocompute correction](productions/bioc
 
 
 Owner correction7December2026 — [North Sentinel V2](productions/north-sentinel-satellite-story.md#v2--owner-correction7december2026):a generic laboratory insert did not explain its relationship to the story;its sourcecaption remained beneath addedtype while theperson was stretched. Check relevance,originalaspect andembeddedsource typography together in the encodedopening. A translucent backing does not remove existingtext. V2uses an authored globe/network matched to narration;this reinforcesVT-READ/VT-FRAME rather than banning relevantstock.
+
+
+Owner8December2026 — texture-role full review:the full film was returned as presentation-like despite an accepted pilot and sampled frame checks. An8-second two-panel hold with slight rocking,held menus and the same background under changing text did not satisfy VT-SCENES/VT-MOTION. For similar Radar reviews,plan purposeful source/object action and actual operations through each full-film block;small camera oscillation,text changes and pixel-change counts alone do not pass. Inspect continuous encoded excerpts from every long block before first review;keep unavailable full motion perception explicit. [Case](productions/texture-role-pilot.md).
+
+### Radar ending — standing owner instruction8December2026
+
+Every Radar video includes the exact accepted landscape FW ending with its sound by default. Omit only when the owner explicitly requests it. This supersedes optional brand placement for Radar;other genres retain their existing scope. Check the actual final encoded ending and matching audio,not only the presence of a source file.
+
+Owner9December2026 — Quest Drop framing correction:tiny portrait UI islands on blurred filler,clipped native labels and repeated coffee/feet were rejected despite technical/text-bound QA. For similar web-app reviews,capture a wide enough source first;use large complete native target regions or deliberate UI+footage pairs. Inspect the actual source content at shot start/middle/end across the whole cut,not only the authored captions. Adding more repeats of two stock clips does not establish variety. Record recurrence and owner acceptance separately. [Case](productions/quest-drop-review.md#owner-correction--9-december-2026-full-v2).

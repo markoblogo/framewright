@@ -392,6 +392,40 @@ Encoded hard-cut analysis;does not choose a visual style or create footage.
 
 **Limits:** Existing encoded video required;not a picture renderer. Only retained authored hard-cut fixture and same-input helper replay tested;fades,complex footage and blind generalisation unqualified.
 
+## Shotcut
+
+**Role:** editing. **Inputs:** video.
+
+**Style directions:** .
+No visual-style qualification from an export boundary test.
+
+**Tested version/scope:** 26.11.15
+
+**Licence:** Official application used locally from its vendor/release source. Component and binary redistribution terms are not assessed; no binaries redistributed.
+
+| Feature | Evidence | Scope / source |
+| --- | --- | --- |
+| `video-export` | documented | Native export verified: 90 consecutive decoded frame IDs 75–164 at 720p30. Bundled MLT engine independently gives the same range. Native project open/save/export observed; GUI close/reopen not verified. The first hand-authored project lacked Shotcut background-track conventions and imported as 0–89; that recipe error was corrected and the failed output retained. Manual application evidence is in review-ledger/arsenal-facets; no renderer-method qualification is registered. [Source](https://github.com/mltframework/shotcut/releases/tag/v26.11.15) |
+
+**Limits:** One six-second controlled fixture only. No automatic provider or rank promotion. GUI close/reopen and later isolated revision remain unverified.
+
+## Shutter Encoder
+
+**Role:** editing. **Inputs:** video.
+
+**Style directions:** .
+No visual-style qualification from an export boundary test.
+
+**Tested version/scope:** 20.5
+
+**Licence:** Official application used locally from its vendor/release source. Component and binary redistribution terms are not assessed; no binaries redistributed.
+
+| Feature | Evidence | Scope / source |
+| --- | --- | --- |
+| `video-export` | documented | Native Cut without re-encoding range established at02:15 to05:15,30fps; UI90frames. Normal passthrough decode yields92pictures starting75 and reaching167 (166 absent). IgnoringtheMP4editlist exposes107pictures beginning60. Every output video-packet hash matches a source packet. This single fixture does not meet the exact75–164/90picture range; it does not establish a general application defect. [Source](https://www.shutterencoder.com/) |
+
+**Limits:** One six-second controlled fixture only. No automatic provider or rank promotion. Measured native stream-copy fixture did not meet exact90picture boundary; see scoped manual trial. Catalogue feature remains documented, no provider promotion.
+
 ## Source freshness
 
 Immutable repository README links retain the reviewed revision. Live documentation

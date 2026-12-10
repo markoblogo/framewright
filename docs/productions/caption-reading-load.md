@@ -1,0 +1,30 @@
+# Correct words,no time to read
+
+<!-- framewright-accounting: {"kind":"completed_film","case_id":"caption-reading-load-20261208"} -->
+
+8 December2026. One109.375s English1280×720/24fps YouTube review developed from the owner-accepted30s pilot. The owner selected the full film while retaining actual moving footage,native editor closeups and player-safe text. This is the same Radar caption-reading-load story and two already counted native cases:[MacWhisper layout](../experiments/macwhisper-caption-load-2026-12-08.md) and[Subtitle Edit on Mac](../experiments/subtitle-edit-caption-load-2026-12-08.md). The owner reported publication of the corrected v2 at [YouTube](https://youtu.be/YWNkvZDjX1A), accepting that delivered version for creative/listening under the studio publication rule. Remote uploaded-byte identity, visibility and audience metrics were not independently verified.
+
+The accepted opening is reused through9.125s. Four retained licensed illustrative live-footage sources show editing,keyboard work,documents and a developer at a workstation;they do not depict the native tests or imply endorsement. Actual new SubtitleEdit presentation captures show selecting the dense cue,native reflow,editing its wording,saving and native video/waveform playback. The v1 native UI uses crops/zooms and source-bound editorial cuts;v2 adds the explicitly labelled English interface-heading plates described below. No generated replacement interface. Low-cadence captures are an edited native sequence,not claimed as continuous24fps recording. Native MacWhisper SRT values are separately labelled as an animated replay.
+
+The five-utterance source and narration use the existing local Kokoro am_michael synthetic voice,not the owner's voice. Measured voice blocks drive the full timing. Original local electronic underscoring stays quiet under narration. The initial source diagnostic has no music. The final A/B repeats the identical2.5s source-video range,60frames per version,with no intentional audio or commentary. Only the displayed caption/label changes. The condensed version explicitly preserves the approval condition while being labelled non-verbatim.
+
+## Evidence and retained limits
+
+MacWhisper's42and24line-width exports retain identical words and cue times;the dense3.86s cue changes two lines to three. SubtitleEdit displays31.6CPS on the clearly labelled authored2.5s overload control. Reflow leaves31.6unchanged;condensation displays14.0. Native save/reopen and independentSRTcomparison preserve2.5s andfourothercues. The authored short interval is not a raw-ASR failure. Tool-specificCPS conventions and exact synthesis spans are not universal reading-speed or manually aligned word-accuracy benchmarks. Owner accepted the exact pilot for reuse;no broader tool adoption follows.
+
+## Pre-review corrections and checks
+
+The full action plan sustains live subject movement and meaningful source/UI changes throughout. Native actions are shown first in context,then as large table/text/CPS details. Required authored text is bounded above a conservative player-obstruction band starting aty566. Encoded samples cover all material scene states at full and reduced size,with controls visible/masked;native image proportions and cover identity are checked. QA found a wide table crop showing an empty area at the save beat;the final recipe replaces it with the saved caption/interval/CPS detail. macOS window-transition/deformed source captures are excluded.
+
+The full master has2625frames and fully decodes. Matched comparison windows retain60frames each;outside-caption background differences are measured as lossy encoding variation rather than falsely claimed pixel identity. Individual voice-level matching,finite/peak audio and near-silent A/B intervals are checked. Separate English narration/dialogue SRT timings are apportioned within measured blocks,not independently word-aligned. The cover reuses the accepted pilot's encoded5.7s frame;it is not a new native still. Standard package checks reuse existing player proof;picture readability is checked separately. No independent continuous-listening or audience validation is claimed.
+
+One film,two existing trial cases. Presentation captures,assembly,revisions andQA do not add tool tests or family closures. Related arsenal profiles reviewed without promotion. No upload,paid call,new model,course activation,PR or release. Masters,accepted pilot,exact source/voice/stock provenance,native results,capture frames/timing,recipe and delivery evidence remain on the canonical external studio.
+
+
+## Owner correction — English interface labels, 8 December 2026
+
+The owner found the full film otherwise satisfactory but requested replacement of Russian UI headings. Changing macOS language did not change this retained Subtitle Edit interface. The owner then chose English cover plates. V2 translates only interface headings over the retained captures; cue wording, native numbers and timing stay from the real case. Onscreen tags and package description identify the English label overlays. This is presentation localisation, not a native English-language recapture or a new test.
+
+The revision preserves 109.375s, scene order, live backgrounds, narration and music; the AAC audio stream is copied from v1. Label masks are checked against the original pixels, and encoded closeups are checked at maximal zoom and with the conservative player-control band. Left-edge label clipping found during QA was corrected before handoff. V2 was subsequently accepted through the owner-reported publication link above;v1 retains its requested correction, rather than inheriting v2 acceptance. The film and two-trial counts stay unchanged.
+
+For subsequent English screencasts, check the application's own displayed language before capture, then inspect table headings, tooltips, status panels and playback controls in every reused view. A system-language change alone is insufficient evidence. Use real English captures or explicitly labelled localisation; preserve the tested input and values.

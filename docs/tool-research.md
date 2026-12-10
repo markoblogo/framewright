@@ -1,5 +1,17 @@
 # Tool review and test inventory
 
+[Playbanana3 shallow feed probe](experiments/playbanana-depth-feed-2026-12-09.md):one own-graphic PREVIS-01/GLB-NAMED-01 case;prepared-background shallow insert usable,default disocclusion failure and structural Blender reopen retained. Wider orbit,metric scale,normal/relight and general scene reconstruction remain open. No rank promotion.
+
+
+[Google subscription video routes](experiments/google-video-routes-2026-12-09.md):one scoped generation/style-edit case;private shot evidence,limited owner approval and access limitations retained.
+
+[9 December second intake](research/tool-intake-2026-12-09-b.md):MagentaRealTime3,Playbanana3,v2 andGeminiNotebook;four canonical research cards. Notebook native suite is separately scoped;no weight downloads or new provider ranks.
+
+[Подборка 9 декабря](research/tool-intake-2026-12-09.md):13 URL и /animate-pptx без исходника;пять новых исследовательских карточек и PolyGen3.0 follow-up в Hunyuan hosted. Visualize,RGBA/SVG/спрайты,CPU speech enhancement,превиз и creative canvas;пробы привязаны к существующим семьям,исполнений и новых активных семей нет.
+
+[Native first-frame trials](experiments/shotcut-native-trim-2026-12-08.md): Shotcut GUI export verifies frames 75–164; [Shutter](experiments/shutter-native-trim-2026-12-08.md) native range is established; stream copy retains pre-roll and does not match the exact90picture target on thisfixture. Two bounded tool cases including retries; pilot pending review, no rank promotion.
+
+
 [Camera Moves / scroll-video](research/camera-moves-scroll-video-2026-12-07.md):visual vocabularycompanion andone newscroll-presentation sourcecard. Read-onlyreview;no executedtrial,install orrankchange.
 
 [Game-Anything / AGX](experiments/game-anything-zero-2026-12-06.md):original ZERO memory checkpoint,native launch/input/reset andAPI video capture. Trusted automatic recording remains partial;owner visual/play review pending. One bounded case,including retries;no provider promotion.
@@ -741,3 +753,20 @@ Three actual case-counted trials;variants/retries not extra entries. Existing239
 ## FreeDJ browser follow-up — 6 December 2026
 
 [Executed owned-music trial](experiments/freedj-browser-music-2026-12-06.md): native cue/tempo/loop/SLIP/reverse and CDJ/XDJ screens observed. Separate recorder and external mix; hardware/stems untested. Existing tool identity, no rank promotion.
+
+
+8December2026: [native MakeMyClip cut audit](experiments/makemyclip-cut-audit-2026-12-08.md) adds one canonical candidate card;local ASR/silence export work on one synthetic English take,retake classifier misses the restart. Existing [auto-editor/Kdenlive](experiments/auto-editor-cut-audit-2026-12-08.md) and [OpenMotion Studio UI](experiments/openmotion-panel-ui-2026-12-08.md) receive scoped follow-ups. No default provider or ranking change.
+
+8December2026:[SubtitleEdit macOSARM native reading-load/correction](experiments/subtitle-edit-caption-load-2026-12-08.md) records official5.5.0-rc1 execution,one countedcase withcontrol-channel failures separated. CanonicalIDsubtitle-edit,candidate;[MacWhisper layout extension](experiments/macwhisper-caption-load-2026-12-08.md) remains withinexistingtool. No sourcebinaryredistribution ordefaultprovideradmission.
+
+[Visualize delegation probe](experiments/muse-visualize-delegation-2026-12-09.md):one scoped model/offline-controls execution and native still review;capture/close limitations retained,not broad adoption.
+
+[Muse Charm full review](productions/muse-charm.md):completed source-led English film with supplied device/promotion footage,original explanation and FW ending. One existing Visualize trial;native sparse capture excluded,owner review pending. No extra trial or provider promotion.
+
+[Perfect full review](productions/perfect-personal-feed.md):one English232.9sfilm;source-led claims,real footage/photo and original3D. Owner review pending;one bounded Playbanana3 case separate. No rank promotion or service-performance claim.
+
+[Left to Solve remote trial](experiments/left-to-solve-remote-2026-12-09.md):one owner-selected case with two services;assignment/release and independent LeanWebhelper control only. No installation,PR,full solution or solver/provider qualification.
+
+[Left to Solve full review](productions/left-to-solve.md):one English186.1sfilm;project overview precedes bounded remote test,large native actions and original geometry. Owner review pending;one two-service trial separate,no provider promotion.
+
+Radar06cadencepilot:twoexecutedcorecases, [FrameLens](experiments/framelens-frame-cadence-2026-12-10.md) and [Shotcut](experiments/shotcut-frame-cadence-2026-12-10.md);no newfamily/rankpromotion. Pilotownerreviewpending.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -102,11 +102,11 @@
       "id": "framelens-ai",
       "name": "FrameLens AI",
       "url": "https://github.com/suqivision/framelens-ai",
-      "reviewed": "2026-12-05",
+      "reviewed": "2026-12-10",
       "review_basis": "Retained prospective native pilot,encoded checks and source-bound comparison;owner review pending.",
       "upstream_revision": "0.1.0.dev0 commit cf9dc8c0a46aea49940dd3ff34520ddd0371fcac;new isolated core runtime with one headlessOpenCV4.14wheel",
       "disposition": "tested_scoped",
-      "scope_and_findings": "Prior static/pan result and zoom miss retained. New12s clean/authored live-action control:exact hard edit144,no pulse false cuts,dissolve not reported. Native core only,not API/server or general accuracy.",
+      "scope_and_findings": "Prior static/pan result and zoom miss retained. New12s clean/authored live-action control:exact hard edit144,no pulse false cuts,dissolve not reported. Native core only,not API/server or general accuracy. UI follow-up:uncut8s one shot;declared4s cut found plus extra7.833s boundary in street tail. Sample-specific;manual selection retained. Three8sowncadencecontrols:clean30,held30,legitimate15/30VFR—alloneshot/staticcameraandnowarnings. Cameraanalysisnotcadencecertificate. Nativecoreonly;notGUI/generalaccuracy.",
       "licence_note": "Apache-2.0 upstream code; verify exact dependencies and asset/model terms before retained use.",
       "next_trial_or_retest_condition": "Current full-film review pending. Existing accepted pilot is reusable only at its retained scope;zoom/wider transitions or GUI/PDF/otherdiagramtypes remain separate untested work.",
       "evidence": [
@@ -116,7 +116,9 @@
         "docs/productions/flicker-vs-cut.md",
         "docs/experiments/horizon-framelens-2026-12-05.md",
         "docs/productions/horizon-crop.md",
-        "docs/experiments/folies-douces-framelens-2026-12-06.md"
+        "docs/experiments/folies-douces-framelens-2026-12-06.md",
+        "docs/experiments/framelens-quest-drop-2026-12-09.md",
+        "docs/experiments/framelens-frame-cadence-2026-12-10.md"
       ],
       "followups": [
         {
@@ -136,6 +138,12 @@
           "kind": "horizon_full_film_reuse",
           "evidence": "docs/productions/horizon-crop.md",
           "outcome": "Two exact pilots owneraccepted;122.533sEnglish film with realfootage,three retainedtrialresults,originalscore/canonicalending. Full-film review pending;limits/ranks unchanged."
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "bounded_cadence_control",
+          "evidence": "docs/experiments/framelens-frame-cadence-2026-12-10.md",
+          "outcome": "Three8sowncadencecontrols:clean30,held30,legitimate15/30VFR—alloneshot/staticcameraandnowarnings. Cameraanalysisnotcadencecertificate. Nativecoreonly;notGUI/generalaccuracy."
         }
       ],
       "application_followups": [
@@ -350,7 +358,8 @@
         "docs/experiments/eval-parity-production-2026-12-05.md",
         "docs/productions/parity-capture.md",
         "docs/productions/folies-douces.md",
-        "docs/experiments/lightbeam-light-map-masks-20261208.md"
+        "docs/experiments/lightbeam-light-map-masks-20261208.md",
+        "docs/productions/muse-charm.md"
       ],
       "followup_reviews": [
         {
@@ -554,6 +563,12 @@
           "kind": "production_lightbeam_probes",
           "evidence": "docs/experiments/lightbeam-light-map-masks-20261208.md",
           "outcome": "Matched8s source-space visibility-matte A/B;132fully open rawframes exact. Reused in91.833s review. Owner judgement pending;not automatic masking or relighting."
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "owner_reported_production_reuse",
+          "evidence": "docs/productions/muse-charm.md",
+          "outcome": "Owner link accepts exact209.967s MuseCharm full-v1 picture/listening. Source-safe framing and three motion repairs retained;no new trial,real-device test,nativeVisualize qualification or ranking promotion."
         }
       ],
       "followups": [
@@ -611,7 +626,7 @@
       "id": "auto-editor",
       "name": "auto-editor",
       "url": "https://github.com/WyattBlue/auto-editor",
-      "reviewed": "2026-10-15",
+      "reviewed": "2026-12-08",
       "review_basis": "current upstream README/metadata plus retained local evidence; not a fresh runtime test",
       "upstream_revision": "44bf4ec3dfffdd1bb5410b06dc9f0365d8f6bbbc",
       "disposition": "candidate",
@@ -619,7 +634,8 @@
       "licence_note": "Unlicense; packaged artefacts may differ",
       "next_trial_or_retest_condition": "Authorised60–90s spoken sample; label pauses first, protect phrase edges, check edit list and sync.",
       "evidence": [
-        "docs/tool-research.md"
+        "docs/tool-research.md",
+        "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
       ],
       "followup_reviews": [
         {
@@ -627,6 +643,24 @@
           "kind": "documentation_only",
           "evidence": "docs/personal-studio.md",
           "outcome": "Reuse recorded scope; new tasks/combinations untested; no install/upgrade/runtime promotion"
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "bounded_native_trial",
+          "evidence": "docs/experiments/auto-editor-cut-audit-2026-12-08.md",
+          "outcome": "Scoped execution recorded;owner pending. Preserve unresolved GUI/cloud/retake findings;no ranking or provider promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "full_film_reuse_and_owner_visual_correction",
+          "evidence": "docs/productions/ai-cut-audit.md",
+          "outcome": "Pilot presentation rejected;full-v2 native captures/footage/source animation and control-obstruction QA recorded. Full creative/listening pending;3existing cases unchanged,no promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "owner_reported_full_film_publication",
+          "evidence": "docs/productions/ai-cut-audit.md",
+          "outcome": "Owner link https://youtu.be/pxvPatcIsg8 accepts delivered full-v2 creative/listening as used. No independent remote identity/metrics or general tool adoption;native limits unchanged."
         }
       ]
     },
@@ -1880,6 +1914,30 @@
           "kind": "bounded_cardboard_shadow_trial",
           "evidence": "docs/experiments/blender-cardboard-shadow-2026-12-06.md",
           "outcome": "Eevee8s shadow control exported;Cycles CPU/Metal attempts incomplete;owner pending. Existing disposition/rankings unchanged."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "bounded_texture_role_trial",
+          "evidence": "docs/experiments/blender-texture-role-2026-12-08.md",
+          "outcome": "Same original PNG and scene; fixed camera/lights/Standard view/exposure/gamma. Only sRGB versus Non-Color image interpretation changes. Two native 16-sample denoised product renders differ. Both GLBs have the same full SHA-256, baseColorTexture material slot and embedded PNG. This is a bounded export observation, not a general glTF defect. Native orbit preview has visible low-sample grain. A slow denoised animation attempt was stopped; a 48-frame-per-branch 2-sample native orbit completed. No standalone OCIO/ACES/HDR qualification. The proposed separate data-map probe and Blender GLB reimport are not yet run; required before a broader full-film claim. Existing disposition/rankings unchanged; owner pilot review pending."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "texture_role_full_film_reuse",
+          "evidence": "docs/productions/texture-role-pilot.md",
+          "outcome": "Owner accepted28spilot and authorized fullfilm;107.5sreview delivered. Native reimport extension and higher-sample finishing within samecases. Fullcreative/listeningpending;native grain/temporal and data-map limits retained;rankings unchanged."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "texture_role_owner_motion_return",
+          "evidence": "docs/productions/texture-role-pilot.md",
+          "outcome": "Exact28spilot accepted;full-v1 rejected as presentation-like. Full-v2 replaces holds with native operations,authored state changes and stronger inspection. Viewing/listening pending;two existing cases only,no ranking promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "texture_role_owner_reported_publication",
+          "evidence": "docs/productions/texture-role-pilot.md",
+          "outcome": "Owner link https://youtu.be/GyFi7TRX2JM accepts full-v2 creative/listening. Full-v1 rejection preserved;one film/two cases;no broader adoption,ranks or independently verified remote identity/metrics."
         }
       ],
       "followups": [
@@ -1952,7 +2010,8 @@
         "docs/experiments/erosion-motioncanvas-light-2026-12-04.md",
         "docs/experiments/clipstral-motioncanvas-ranking-2026-12-04.md",
         "docs/productions/clipstral.md",
-        "docs/experiments/lightbeam-light-map-masks-20261208.md"
+        "docs/experiments/lightbeam-light-map-masks-20261208.md",
+        "docs/experiments/motion-input-player-20261209.md"
       ],
       "followup_reviews": [
         {
@@ -2002,6 +2061,13 @@
           "kind": "production_lightbeam_probes",
           "evidence": "docs/experiments/lightbeam-light-map-masks-20261208.md",
           "outcome": "192nativeframes;directSVGeven-odd import failed,corrected Chromium raster/nativeImg source shape IoU0.999169. Owner preference pending;no nativeSVG qualification."
+        },
+        {
+          "date": "2026-12-09",
+          "owner_decision": "accepted_exact_pilot;fullfilm_review_pending",
+          "kind": "native_motion_input_pilot_followup",
+          "evidence": "docs/experiments/motion-input-player-20261209.md",
+          "outcome": "Native Player forward/back PNG equality,keyboard and reduced-motion wrapper;controlledcapture,notnativeRendererexportorstate-machinequalification. Owneraccepts27.5spilot;117.7sfullfilmreusessamecase,notanewtrial."
         }
       ]
     },
@@ -3126,7 +3192,7 @@
       "id": "kdenlive",
       "name": "Kdenlive",
       "url": "https://kdenlive.org/",
-      "reviewed": "2026-10-28",
+      "reviewed": "2026-12-08",
       "review_basis": "Official native OTIO documentation and actual26.08.2 Mac arm64 native import/edit/re-export/MP4 render trial",
       "upstream_revision": "26.08.2-d4e87e4",
       "disposition": "supported_scoped",
@@ -3136,7 +3202,28 @@
       "evidence": [
         "docs/experiments/otio-mn7r-handoff.md",
         "experiments/2026-10-28/evidence/otio-kdenlive.json",
-        "skills/video-production-router/references/otio-export.md"
+        "skills/video-production-router/references/otio-export.md",
+        "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-08",
+          "kind": "bounded_native_trial",
+          "evidence": "docs/experiments/auto-editor-cut-audit-2026-12-08.md",
+          "outcome": "Scoped execution recorded;owner pending. Preserve unresolved GUI/cloud/retake findings;no ranking or provider promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "full_film_reuse_and_owner_visual_correction",
+          "evidence": "docs/productions/ai-cut-audit.md",
+          "outcome": "Pilot presentation rejected;full-v2 native captures/footage/source animation and control-obstruction QA recorded. Full creative/listening pending;3existing cases unchanged,no promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "owner_reported_full_film_publication",
+          "evidence": "docs/productions/ai-cut-audit.md",
+          "outcome": "Owner link https://youtu.be/pxvPatcIsg8 accepts delivered full-v2 creative/listening as used. No independent remote identity/metrics or general tool adoption;native limits unchanged."
+        }
       ]
     },
     {
@@ -3338,6 +3425,14 @@
       "evidence": [
         "docs/research/tool-intake-2026-11-06.md",
         "docs/experiment-queue.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-09",
+          "evidence": "docs/experiments/google-video-routes-2026-12-09.md",
+          "outcome": "Included subscription Gemini reference/video-style edit plus native Flow Omni1.2Flash Ingredients action suite. Partial scoped evidence;not API deployment,full preservation or provider promotion.",
+          "kind": "executed_trial"
+        }
       ]
     },
     {
@@ -3547,18 +3642,19 @@
       "id": "sand3d",
       "name": "sand3d",
       "url": "https://github.com/Sandflow-ai/sand3d",
-      "reviewed": "2026-12-03",
+      "reviewed": "2026-12-09",
       "review_basis": "Primary-source review and bounded native local pilot;owner creative/listening judgement pending.",
       "upstream_revision": "07f0e41d9c1cba1edd36e9cd4c76e27f11541e5d",
       "disposition": "tested_scoped",
-      "scope_and_findings": "Named seven-board schematic;8sBlender render,GLB cold import,120brain markers,35mmprismatic pose edit,two camera stills. Owner pending;not geography/physics/hardware fit.",
+      "scope_and_findings": "Named seven-board schematic;8sBlender render,GLB cold import,120brain markers,35mmprismatic pose edit,two camera stills. Owner pending;not geography/physics/hardware fit. Native waves phase/wavelength and cold mesh preservation follow-up; geometric surface only,owner not recorded.",
       "licence_note": "Apache-2.0 library; Blender/build/export/assets separate. Vendor token benchmark not measured studio savings.",
       "next_trial_or_retest_condition": "Owner review of retained Microcontroland pilot;extend only for a selected concrete production need.",
       "evidence": [
         "docs/research/tool-intake-2026-11-06.md",
         "docs/experiment-queue.md",
         "docs/experiments/sand3d-microcontroland-map-2026-12-03.md",
-        "docs/productions/microcontroland.md"
+        "docs/productions/microcontroland.md",
+        "docs/experiments/sand3d-reef-wave-phase-2026-12-09.md"
       ],
       "followup_reviews": [
         {
@@ -3572,6 +3668,12 @@
           "kind": "owner_accepted_probes_full_film_reuse",
           "evidence": "docs/productions/microcontroland.md",
           "outcome": "Both probes owner accepted and used in full review;full-film viewing/listening pending. No new counted trial."
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "native_wave_phase_cutaway",
+          "evidence": "docs/experiments/sand3d-reef-wave-phase-2026-12-09.md",
+          "outcome": "Finite phase/wavelength field, repeated frame and cold 13041-vertex reopen passed. Native540p24 insert reused in full science film; owner not recorded. Not fluid physics or ranking promotion."
         }
       ]
     },
@@ -4747,7 +4849,7 @@
       "id": "openmotion",
       "name": "OpenMotion",
       "url": "https://github.com/nexu-io/openmotion",
-      "reviewed": "2026-12-05",
+      "reviewed": "2026-12-08",
       "review_basis": "Pinned source review plus local native MCP authoring/import/revision and bounded export attempt;see case for terminal outcome",
       "upstream_revision": "fcbaa2b0296167b0f14f47aa6c414f5bdd41316f",
       "disposition": "supported_scoped",
@@ -4759,7 +4861,8 @@
         "docs/experiments/openmotion-reuse-2026-11-17.md",
         "docs/research/tool-intake-2026-12-05.md",
         "docs/experiments/openmotion-overlay-timing-2026-12-05.md",
-        "docs/productions/partial-render-review.md"
+        "docs/productions/partial-render-review.md",
+        "docs/experiments/openmotion-panel-ui-2026-12-08.md"
       ],
       "followup_reviews": [
         {
@@ -4786,6 +4889,24 @@
           "basis": "production_reuse",
           "evidence": "docs/productions/partial-render-review.md",
           "finding": "Two exact pilots owneraccepted;150.9sEnglish fullfilm built with realfootage/nativeUI,originalscore andcanonicalending;fullfilm ownerreview pending,no newtrial."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "bounded_native_trial",
+          "evidence": "docs/experiments/openmotion-panel-ui-2026-12-08.md",
+          "outcome": "Scoped execution recorded;owner pending. Preserve unresolved GUI/cloud/retake findings;no ranking or provider promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "full_film_reuse_and_owner_visual_correction",
+          "evidence": "docs/productions/ai-cut-audit.md",
+          "outcome": "Pilot presentation rejected;full-v2 native captures/footage/source animation and control-obstruction QA recorded. Full creative/listening pending;3existing cases unchanged,no promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "owner_reported_full_film_publication",
+          "evidence": "docs/productions/ai-cut-audit.md",
+          "outcome": "Owner link https://youtu.be/pxvPatcIsg8 accepts delivered full-v2 creative/listening as used. No independent remote identity/metrics or general tool adoption;native limits unchanged."
         }
       ]
     },
@@ -4818,9 +4939,18 @@
       "next_trial_or_retest_condition": "Newcomponent/nativeDOMcapture/browser/build needs exactsource/runtime/rights andboundedexportcheck;no whole-libraryqualification.",
       "evidence": [
         "docs/experiments/canvas-ui-captcha-pilot-2026-11-20.md",
-        "docs/research/tool-intake-2026-11-18.md"
+        "docs/research/tool-intake-2026-11-18.md",
+        "docs/experiments/motion-input-canvas-ui-20261209.md"
       ],
-      "followup_reviews": []
+      "followup_reviews": [
+        {
+          "date": "2026-12-09",
+          "owner_decision": "accepted_exact_pilot;fullfilm_review_pending",
+          "kind": "native_motion_input_pilot_followup",
+          "evidence": "docs/experiments/motion-input-canvas-ui-20261209.md",
+          "outcome": "Pinned004b833 nativeHTMLParticleReveal +realpointer capture;reduced/plain PNGs equal;priorGlassadapterlimits preserved. Owneraccepts27.5spilot;117.7sfullfilmreusessamecase,notanewtrial."
+        }
+      ]
     },
     {
       "id": "filmcraft",
@@ -5252,18 +5382,19 @@
       "id": "kg-to-3d",
       "name": "Knowledge Graph to 3D",
       "url": "https://github.com/AtelierPlatonAI/kg-to-3d",
-      "reviewed": "2026-12-03",
+      "reviewed": "2026-12-09",
       "review_basis": "Executed native layout/BlenderEevee stills and owner-selected8sscene;explicit runtime camera adapter. Independent of documentation-only intake.",
       "upstream_revision": "42408f31133238e75219146557c2b324603dc4e5",
       "disposition": "partial",
-      "scope_and_findings": "Bundled five-object fixture and own five-role MemLLM graph used actual native layout/builder;5IDs/5edges retained. Camera-fit/finaldolly adapter needed for16:9. GenericP&IDstyle,grain/selective labels remain;not chipCAD or full extraction pipeline. 8s240frame720p30nativeexport/3sampledgeometryresets pass,butencodedframingfails around3–4s. Technicalframingfailurepreserved;ownerlaterspecificallyauthorisedretainedfilmuse. Owner accepted retained appearance3December2026;reused in127.167sfullMemLLMreviewfilm.Fullfilmcreative/listeningpending.",
+      "scope_and_findings": "Bundled five-object fixture and own five-role MemLLM graph used actual native layout/builder;5IDs/5edges retained. Camera-fit/finaldolly adapter needed for16:9. GenericP&IDstyle,grain/selective labels remain;not chipCAD or full extraction pipeline. 8s240frame720p30nativeexport/3sampledgeometryresets pass,butencodedframingfails around3–4s. Technicalframingfailurepreserved;ownerlaterspecificallyauthorisedretainedfilmuse. Owner accepted retained appearance3December2026;reused in127.167sfullMemLLMreviewfilm.Fullfilmcreative/listeningpending. 9December follow-up:conceptual6IDs/5links,native8sexport and conservative full-box camera fit;initial wrapper/material failure corrected. Cold reopen hung and remains blocked. Scoped film insertion only;no broad qualification.",
       "licence_note": "MITcode;SILOFLfonts/Three.jsMIT;EPAhosteddrawingsretainauthorsrights.",
       "next_trial_or_retest_condition": "Existing retained scope accepted for MemLLM;full-film review pending.Different source/domain,physical geometry or arbitrary aspect require a separately selected bounded check.No automatic rerun or whole-pipeline qualification.",
       "evidence": [
         "docs/research/krea-meshy-process-3d-hymt3-2026-11-28.md",
         "docs/experiment-queue.md",
         "docs/experiments/memllm-kg-to-3d-2026-12-03.md",
-        "docs/productions/memllm.md"
+        "docs/productions/memllm.md",
+        "docs/experiments/universal-brain-kg-camera-2026-12-09.md"
       ]
     },
     {
@@ -6042,20 +6173,21 @@
       "id": "pixelrag",
       "name": "PixelRAG / pixelshot",
       "url": "https://github.com/StarTrail-org/PixelRAG",
-      "reviewed": "2026-12-02",
-      "review_basis": "Primary README/pinnedpyproject/paper/modelcard read;no install,inference,APIquery or upload.",
+      "reviewed": "2026-12-09",
+      "review_basis": "Primary-source review and bounded native capture-only execution; no retrieval/inference qualification.",
       "upstream_revision": "02f8a8e0e76823872c2cf26452061b35d22e0c77;pixelrag0.4.0;arXiv2606.28344v1",
-      "disposition": "candidate",
-      "scope_and_findings": "Visualdocument RAG:page/PDF/image tiles→visualembedding/index→VLMreader. Standalonecapture separated from ownindex and hostedWikipedia. MPSMac documented,not locallyqualified;large217GBprebuiltindex optional. Pythonmetadata>=3.12 overrides olderREADME3.10example. Not tested on actor/actionstock.",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Visualdocument RAG:page/PDF/image tiles→visualembedding/index→VLMreader. Standalonecapture separated from ownindex and hostedWikipedia. MPSMac documented,not locallyqualified;large217GBprebuiltindex optional. Pythonmetadata>=3.12 overrides olderREADME3.10example. Not tested on actor/actionstock. Capture-only follow-up:default Chrome produced no outputs;explicit Chrome captured3publicpages and3own tables. Signed-in context not inherited;labels/source IDs retained.",
       "licence_note": "Apache2.0source;chosenembedding/LoRA/reader and input/hosted-service terms separate. OwnindexexampleQwen3VL2B;do not transfer paper's fine-tuned scores to base model or our stock.",
-      "next_trial_or_retest_condition": "Optional SOURCE-01 capture-only3page table/chart vs retained capture,exactvalues/labels/URLs/bytes;no weights. Small retrieval stage separately admitted. Not selected for execution.",
+      "next_trial_or_retest_condition": "Owner review of retained capture-only material;visual retrieval/index stage requires separate model/storage admission.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-02-c.md"
+        "docs/research/tool-intake-2026-12-02-c.md",
+        "docs/experiments/pixelrag-heypcb-capture-2026-12-09.md"
       ],
       "stack_admission": {
         "basis": "documentation_only",
         "current_host": "AppleSiliconMac,externalWork;existingcapture/model routes retained.",
-        "current_status": "No pixelshot/pixelrag oncheckedPATH;offPATHavailability unproven. No installation.",
+        "current_status": "Isolated external pixelrag0.4.0/Python3.14 installed;native capture only. No global command/plugin or model/index admission.",
         "alternative_targets": [
           "NativeMacMPS ownindex",
           "LinuxCUDA",
@@ -6063,7 +6195,15 @@
         ],
         "requirements_and_unknowns": "CompatiblePython>=3.12;nativeChrome capture;optionalPDFpoppler;Torch/Transformers/FAISS+chosenweights for indexing. Own-corpusmemory/quality/timing not measured. HostedWiki is not ownmediaindex.",
         "recheck_trigger": "Owner selects boundedcapture or visualretrieval question with actualmodel/storage route."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-09",
+          "kind": "native_capture_only",
+          "evidence": "docs/experiments/pixelrag-heypcb-capture-2026-12-09.md",
+          "outcome": "ExplicitChrome capture works in bounded scope;fresh profile shows unauthenticated previews. No index/embedding/reader test."
+        }
+      ]
     },
     {
       "id": "cua-driver",
@@ -6151,6 +6291,30 @@
           "kind": "bounded_cardboard_shadow_trial",
           "evidence": "docs/experiments/threert-cardboard-shadow-2026-12-06.md",
           "outcome": "Continuous native capture/export adapter verified;temporal artifacts remain. Owner accepted this pilot. Existing reserve/rankings unchanged."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "bounded_texture_role_trial",
+          "evidence": "docs/experiments/threert-texture-role-2026-12-08.md",
+          "outcome": "Official installed GLTFModel path loads both retained Blender GLBs in the native client under the same light/camera. Byte-identical files show the same material; no independent Blender image-role flag in exported material. Native settled PNG and 300-frame/12.1768-second continuous window recording retained. VFR normalized by repeated frames, not optical flow. Native moving edges have temporal smear/noise; not a calibrated cross-engine colour or performance comparison. First background-window recording was black and excluded. ScreenCaptureKit capture is an external adapter, not native ThreeRT MP4 export. Existing disposition/rankings unchanged; owner pilot review pending."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "texture_role_full_film_reuse",
+          "evidence": "docs/productions/texture-role-pilot.md",
+          "outcome": "Owner accepted28spilot and authorized fullfilm;107.5sreview delivered. Native reimport extension and higher-sample finishing within samecases. Fullcreative/listeningpending;native grain/temporal and data-map limits retained;rankings unchanged."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "texture_role_owner_motion_return",
+          "evidence": "docs/productions/texture-role-pilot.md",
+          "outcome": "Exact28spilot accepted;full-v1 rejected as presentation-like. Full-v2 replaces holds with native operations,authored state changes and stronger inspection. Viewing/listening pending;two existing cases only,no ranking promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "texture_role_owner_reported_publication",
+          "evidence": "docs/productions/texture-role-pilot.md",
+          "outcome": "Owner link https://youtu.be/GyFi7TRX2JM accepts full-v2 creative/listening. Full-v1 rejection preserved;one film/two cases;no broader adoption,ranks or independently verified remote identity/metrics."
         }
       ]
     },
@@ -6364,9 +6528,12 @@
       "url": "https://www.tencentcloud.com/document/product/1300/86390",
       "source_urls": [
         "https://www.tencentcloud.com/document/product/1300/86390",
-        "https://3d.hunyuan.tencent.com/"
+        "https://3d.hunyuan.tencent.com/",
+        "https://3d.hunyuan.tencent.com/studio/creation/model/low",
+        "https://cloud.tencent.com/act/pro/hy3d#polygen",
+        "https://x.com/TencentHunyuan/status/2130603359417541069"
       ],
-      "reviewed": "2026-12-03",
+      "reviewed": "2026-12-09",
       "review_basis": "Current primary pages/README/licence/model metadata read;public-source fetches only. No runtime trial,model download,install,private upload,account grant or paid inference. Author claims are not our measurements.",
       "upstream_revision": "Public source snapshot2–3December2026;exact retained fetch hashes,not an installed release",
       "disposition": "conditional",
@@ -6374,7 +6541,8 @@
       "licence_note": "Облачные TokenHub terms/биллинг/права на output проверяются отдельно. Нельзя автоматически перенести ни Apache/MIT, ни запреты Community2.0 на этот hosted контракт без чтения выбранных условий.",
       "next_trial_or_retest_condition": "После проверки применимых условий: один свой простой prop → GLB, открыть в Blender; единицы/UV/оборотная сторона/holes/materials/file size. Не считать предмет готовой сценой.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-02-d.md"
+        "docs/research/tool-intake-2026-12-02-d.md",
+        "docs/research/tool-intake-2026-12-09.md"
       ],
       "stack_admission": {
         "basis": "documentation_only",
@@ -6385,7 +6553,16 @@
         ],
         "requirements_and_unknowns": "Данная ссылка ведёт к Hy3D3.6 TokenHub API, а не к OSS Hunyuan3D-2. Асинхронная image-to-3D задача, по умолчанию OBJ/GLB; дополнительные STL/USDZ/FBX зависят от параметров. Browser-shell3d.hunyuan не доказывает доступность экспорта аккаунту. Cloud account/API key/permission, job quota. Local Mac — клиент; текущая авторизация, бесплатные квоты и стоимость неизвестны.",
         "recheck_trigger": "После проверки применимых условий: один свой простой prop → GLB, открыть в Blender; единицы/UV/оборотная сторона/holes/materials/file size. Не считать предмет готовой сценой."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-09",
+          "kind": "documentation_only",
+          "evidence": "docs/research/tool-intake-2026-12-09.md",
+          "finding": "Public Tencent Cloud text confirms PolyGen Image/Mesh 3.0 and Flash Image/Mesh 3.0: image-to-low-poly and high-mesh retopology, distinct from Texture 3.6. Vendor claims 15 s, up to 60k faces and 4096-cubed spatial precision; not our measurements or a 4K texture claim. Studio returned a JS shell; X ACCESS_FAILED. PolyGen 3.0 weights licence, actual API version, account quota, price and export remain unestablished. Earlier 3.6/OSS qualifications unchanged.",
+          "probe": "Existing PREVIS-01 / GLB-NAMED-01: own high-poly thin-handle fixture at matched 3k/6k face budgets versus Blender Decimate; separate deformation, export and reopen control. Check selected hosted endpoint terms and quote first."
+        }
+      ]
     },
     {
       "id": "lemo-opuscar",
@@ -7631,6 +7808,24 @@
           "kind": "accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/transcript-checks.md",
           "outcome": "Exactpilot accepted forreuse;fullEnglishreviewwithrealfootage,score,canonicalendingexportedandchecked. Full-filmcreative/listeningpending;noaccuracy/default/rankingpromotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "native_caption_layout_followup",
+          "evidence": "docs/experiments/macwhisper-caption-load-2026-12-08.md",
+          "outcome": "Two native42/24layoutSRTexports:5identicaltext/timecues;dense2to3lines,no extra readingtime. Synthesis-boundarycomparisonnotwordalignment;ownerpending."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "accepted_pilot_full_film_reuse",
+          "evidence": "docs/productions/caption-reading-load.md",
+          "outcome": "Owner accepted30spilot;109.375sfullfilmreusesnativecaseswithnewpresentationcaptures. Finalcreative/listeningpending;limits/casecounts/rankingsunchanged."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "owner_reported_publication_acceptance",
+          "evidence": "docs/productions/caption-reading-load.md",
+          "outcome": "Owner supplied YWNkvZDjX1A after full-v2 delivery; latest retained film accepted including English UI label overlays. Same2nativecases;no independent remote byte/visibility/metrics verification or tool-rank promotion."
         }
       ]
     },
@@ -8274,6 +8469,519 @@
           "evidence": "docs/experiments/yogurt-offline-2026-12-07.md",
           "outcome": "Experiment and video rejected;topic closed. Partial technical receipts preserved."
         }
+      ]
+    },
+    {
+      "id": "makemyclip",
+      "name": "MakeMyClip Editor",
+      "url": "https://github.com/MakeMyClip/editor",
+      "reviewed": "2026-12-08",
+      "review_basis": "Pinned npm package,actual local native CLI/ASR/retake/silence/MP4 trial",
+      "upstream_revision": "npm0.7.0",
+      "disposition": "candidate",
+      "scope_and_findings": "One controlled synthetic English fixture. Native ASR and silence export work;retake detection returned no ranges despite the designed restart. No owner adoption or planner provider.",
+      "licence_note": "MIT editor source;system FFmpeg and whisper.cpp components retain separate licences;no binary redistribution.",
+      "next_trial_or_retest_condition": "Review native pilot and retain missed-restart result. Before reuse,check other speech/retake patterns and exact FFmpeg filters.",
+      "evidence": [
+        "docs/experiments/makemyclip-cut-audit-2026-12-08.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-08",
+          "kind": "bounded_native_trial",
+          "evidence": "docs/experiments/makemyclip-cut-audit-2026-12-08.md",
+          "outcome": "Scoped execution recorded;owner pending. Preserve unresolved GUI/cloud/retake findings;no ranking or provider promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "full_film_reuse_and_owner_visual_correction",
+          "evidence": "docs/productions/ai-cut-audit.md",
+          "outcome": "Pilot presentation rejected;full-v2 native captures/footage/source animation and control-obstruction QA recorded. Full creative/listening pending;3existing cases unchanged,no promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "owner_reported_full_film_publication",
+          "evidence": "docs/productions/ai-cut-audit.md",
+          "outcome": "Owner link https://youtu.be/pxvPatcIsg8 accepts delivered full-v2 creative/listening as used. No independent remote identity/metrics or general tool adoption;native limits unchanged."
+        }
+      ]
+    },
+    {
+      "id": "subtitle-edit",
+      "name": "Subtitle Edit",
+      "url": "https://github.com/SubtitleEdit/subtitleedit",
+      "reviewed": "2026-12-08",
+      "review_basis": "Official notarized macOSARM64 app,native reading-speed/reflow/edit/save/reopen and independentSRTcomparison",
+      "upstream_revision": "5.5.0-rc1 9344675",
+      "disposition": "candidate",
+      "scope_and_findings": "One fivecue control;nativeCPS31.6,reflowdoesnotreduceCPS,isolatedcondensation14.0;2.5sintervaland4othercuespreserved. Nativevideo playbackworks. Owner reviewpending.",
+      "licence_note": "MIT SubtitleEdit source;bundled FFmpeg/libmpv/.NET and third-party components retain separate licences;no binary redistribution.",
+      "next_trial_or_retest_condition": "Review30spilot;test realmultilingual/longer inputs only if selected. Keepcondensed/verbatim andhouse/nativeCPS definitionsdistinct.",
+      "evidence": [
+        "docs/experiments/subtitle-edit-caption-load-2026-12-08.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-08",
+          "kind": "accepted_pilot_full_film_reuse",
+          "evidence": "docs/productions/caption-reading-load.md",
+          "outcome": "Owner accepted30spilot;109.375sfullfilmreusesnativecaseswithnewpresentationcaptures. Finalcreative/listeningpending;limits/casecounts/rankingsunchanged."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "owner_requested_ui_localisation",
+          "evidence": "docs/productions/caption-reading-load.md",
+          "outcome": "Owner requested English UI headings;selected cover plates after macOS change did not change application language. V2 preserves native values and exact AAC;presentation correction only, owner review pending. No new test or rank promotion."
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "owner_reported_publication_acceptance",
+          "evidence": "docs/productions/caption-reading-load.md",
+          "outcome": "Owner supplied YWNkvZDjX1A after full-v2 delivery; latest retained film accepted including English UI label overlays. Same2nativecases;no independent remote byte/visibility/metrics verification or tool-rank promotion."
+        }
+      ]
+    },
+    {
+      "id": "shotcut",
+      "name": "Shotcut",
+      "url": "https://github.com/mltframework/shotcut/releases/tag/v26.11.15",
+      "reviewed": "2026-12-10",
+      "review_basis": "Owner-selected native Mac trial with retained encoded-frame evidence",
+      "upstream_revision": "26.11.15",
+      "disposition": "candidate",
+      "scope_and_findings": "Native export verified: 90 consecutive decoded frame IDs 75–164 at 720p30. Bundled MLT engine independently gives the same range. Native project open/save/export observed; GUI close/reopen not verified. The first hand-authored project lacked Shotcut background-track conventions and imported as 0–89; that recipe error was corrected and the failed output retained. NativebundledMLT30CFRexports:heldsource13pictureholdpreservedwithidenticalIDs;210uniqueVFRsamplesbecome240with30dups.RegularPTSnotmissing-motionreconstruction.GUIunverified.",
+      "licence_note": "Official application used locally from its vendor/release source. Component and binary redistribution terms are not assessed; no binaries redistributed.",
+      "next_trial_or_retest_condition": "Only after an owner-selected production need; establish exact trim state for Shutter, native close/reopen and a bounded revision for Shotcut. No automatic promotion.",
+      "evidence": [
+        "docs/experiments/shotcut-native-trim-2026-12-08.md",
+        "docs/experiments/shotcut-frame-cadence-2026-12-10.md"
+      ],
+      "followups": [
+        {
+          "date": "2026-12-10",
+          "kind": "bounded_cadence_control",
+          "evidence": "docs/experiments/shotcut-frame-cadence-2026-12-10.md",
+          "outcome": "NativebundledMLT30CFRexports:heldsource13pictureholdpreservedwithidenticalIDs;210uniqueVFRsamplesbecome240with30dups.RegularPTSnotmissing-motionreconstruction.GUIunverified."
+        }
+      ]
+    },
+    {
+      "id": "shutter-encoder",
+      "name": "Shutter Encoder",
+      "url": "https://www.shutterencoder.com/",
+      "reviewed": "2026-12-08",
+      "review_basis": "Owner-selected native Mac trial with retained encoded-frame evidence",
+      "upstream_revision": "20.5",
+      "disposition": "candidate",
+      "scope_and_findings": "Native Cut without re-encoding range established at02:15 to05:15,30fps; UI90frames. Normal passthrough decode yields92pictures starting75 and reaching167 (166 absent). IgnoringtheMP4editlist exposes107pictures beginning60. Every output video-packet hash matches a source packet. This single fixture does not meet the exact75–164/90picture range; it does not establish a general application defect.",
+      "licence_note": "Official application used locally from its vendor/release source. Component and binary redistribution terms are not assessed; no binaries redistributed.",
+      "next_trial_or_retest_condition": "Broader owner-selected editor/use-case need; exact-frame requirements need re-encoding or verified boundaries. GUI automation and a single H.264fixture are not general qualification.",
+      "evidence": [
+        "docs/experiments/shutter-native-trim-2026-12-08.md"
+      ]
+    },
+    {
+      "id": "heypcb",
+      "name": "HeyPCB / Circuit World",
+      "url": "https://heypcb.ai/explore",
+      "reviewed": "2026-12-09",
+      "review_basis": "Native authenticated two-sample suite plus primary source files and terms.",
+      "upstream_revision": "Hosted UI snapshot9December2026 / Inky1.0;server revision unknown",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "RealKiCad/download/view/oneAsk/nativeDRC suite. One correct bounded USB answer,one wrong-chip search match. No build/electrical/fullcorpus or routing qualification.",
+      "licence_note": "Proprietary hosted service/current terms;sample upstream repositories show MIT. Component/model/library/assets and fab use separate.",
+      "next_trial_or_retest_condition": "Owner review;choose a concrete editable-design/routing question before broader agent execution.",
+      "evidence": [
+        "docs/experiments/heypcb-source-check-2026-12-09.md",
+        "docs/productions/heypcb-review.md"
+      ]
+    },
+    {
+      "id": "quest-drop",
+      "name": "Quest Drop / Send Him GTA Missions",
+      "url": "https://dangertesting.com/apps/gta-6-missions",
+      "reviewed": "2026-12-09",
+      "review_basis": "Own normal-session two-objective suite,actual saved rename/reload and same-browser generated-link/player completion.",
+      "upstream_revision": "Hosted UI9December2026;server/code version unknown",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Created two objectives with public locations/categories/rewards;rename persisted;shared link opened player;completion2then5hearts. No independent recipient,realerrand/GPS or message-delivery verification.",
+      "licence_note": "Hosted proprietary/unknown source licence;review excerpts only. Native map data,creator content and stock retain separate terms;no application asset redistribution grant inferred.",
+      "next_trial_or_retest_condition": "Owner viewing/listening;independent recipient and real-world verification require a separately scoped question.",
+      "evidence": [
+        "docs/experiments/quest-drop-native-2026-12-09.md",
+        "docs/productions/quest-drop-review.md"
+      ]
+    },
+    {
+      "id": "p5-js",
+      "name": "p5.js",
+      "url": "https://p5js.org/",
+      "reviewed": "2026-12-09",
+      "review_basis": "Retained1.11.3 component plus fresh-page PNG repeats and two7s native-canvas control exports",
+      "upstream_revision": "p5.js1.11.3 retained from Kazan production",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "One synthetic stereo timing sketch;3/3fresh-page pixel repeats,opposite A/B peak orders,0changed pixels outside trace/conclusion ROI. Capture adapter,not nativep5video export. Prior accepted Kazan interlude remains a separate earlier context. Owner review of this follow-up pending.",
+      "licence_note": "LGPL-2.1 p5.js1.11.3. Own synthetic graphics;no research-data rights inferred. Retain library source/version/license with distribution.",
+      "next_trial_or_retest_condition": "Owner comprehension/creative decision for this retained chart;new unrelated p5features or platform need a new bounded question,not another run of this fixture.",
+      "evidence": [
+        "docs/experiments/p5-stereo-timing-2026-12-09.md",
+        "docs/experiments/kazan-rooftop.md"
+      ]
+    },
+    {
+      "id": "plnty",
+      "name": "Plnty · multimodal creative canvas",
+      "url": "https://plnty.app/",
+      "source_urls": [
+        "https://plnty.app/",
+        "https://plnty.app/pricing",
+        "https://plnty.app/legal/terms",
+        "https://plnty.app/legal/privacy"
+      ],
+      "upstream_revision": "Public homepage/pricing/terms snapshot9December2026;terms effective30September2026",
+      "disposition": "conditional",
+      "scope_and_findings": "Browser canvas for images/video/vectors/3D/audio,variations and feedback;MCP/CLI documented links,not connected. Prefer testing an exportable component over migrating studio. Browser-native tool free claim does not cover every generative operation. Free250credits once;Starter18USD/month or15USD/month billed annually on public page;no account entitlement confirmed.",
+      "licence_note": "Hosted service and per-model terms;user ownership qualified by third-party rights. Terms section5 permits promotional showcase unless opted out before content creation;opt-out is prospective. No-training does not exclude promotional use. Verify chosen endpoint/settings before uploading.",
+      "next_trial_or_retest_condition": "Existing EDITROOM-01/IMAGE-SCULPT-01:own public fixture,one bounded edit and protected-region comparison;then actual editable export/open outside service. Check current settings,format and operation quote first.",
+      "reviewed": "2026-12-09",
+      "review_basis": "Pinned/public primary-source review only;no install,model download,inference,listening,private upload,account grant or paid call. Author measurements are not local results.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-09.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing Apple Silicon/macOS studio; no environment or provider admission in this intake.",
+        "current_status": "Mac browser client;cloud account/model/credits and applicable endpoint terms required;actual export and quota UNKNOWN.",
+        "alternative_targets": [
+          "A selected compatible local, server or hosted route after access, terms and resource review."
+        ],
+        "requirements_and_unknowns": "Mac browser client;cloud account/model/credits and applicable endpoint terms required;actual export and quota UNKNOWN.",
+        "recheck_trigger": "Existing EDITROOM-01/IMAGE-SCULPT-01:own public fixture,one bounded edit and protected-region comparison;then actual editable export/open outside service. Check current settings,format and operation quote first."
+      }
+    },
+    {
+      "id": "fast-dpdfnet",
+      "name": "fast-dpdfnet · CPU speech enhancement",
+      "url": "https://github.com/suyash-singh101/fast-dpdfnet",
+      "source_urls": [
+        "https://github.com/suyash-singh101/fast-dpdfnet#-audio-samples",
+        "https://github.com/ceva-ip/DPDFNet"
+      ],
+      "upstream_revision": "04a2b380382b8fe338ec3422865d9d12ef8f437c",
+      "disposition": "candidate",
+      "scope_and_findings": "ONNX graph, chunk and batch optimisation of DPDFNet. Author measurements on one AMD EPYC-Rome x86-64 CPU thread: single-stream FP32 up to 3.1x; batch-8 FP32 up to 5.6x; INT8 up to 6.4x, with changed PESQ. These are not Mac results. A 40–100 ms chunk is not full end-to-end delay; examples were not listened to. Python >=3.10; NumPy and ONNX Runtime for inference; ONNX/Torch for conversion; optimize downloads a checkpoint. Supports 8/16 kHz WAV.",
+      "licence_note": "Wrapper code and inspected upstream root licence Apache-2.0. Selected checkpoint provenance and any additional model/dataset/voice rights remain separate;no audio-demo publication grant inferred.",
+      "next_trial_or_retest_condition": "INWORLD-ISOLATE-01 / EVAL-01: after resource and checkpoint checks, compare level-matched clean speech plus known noise with the retained baseline, FP32 and INT8; measure single-stream Mac time, RAM, chunk joins and latency. Do not substitute batch-8 x86 headline gains for single-film performance.",
+      "reviewed": "2026-12-09",
+      "review_basis": "Pinned/public primary-source review only;no install,model download,inference,listening,private upload,account grant or paid call. Author measurements are not local results.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-09.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing Apple Silicon/macOS studio; no environment or provider admission in this intake.",
+        "current_status": "CPU/ONNX candidate for compatible Python. Apple Silicon speed, quality and memory remain untested; no CUDA requirement established for inference.",
+        "alternative_targets": [
+          "A selected compatible local, server or hosted route after access, terms and resource review."
+        ],
+        "requirements_and_unknowns": "CPU/ONNX candidate for compatible Python. Apple Silicon speed, quality and memory remain untested; no CUDA requirement established for inference.",
+        "recheck_trigger": "INWORLD-ISOLATE-01 / EVAL-01: after resource and checkpoint checks, compare level-matched clean speech plus known noise with the retained baseline, FP32 and INT8; measure single-stream Mac time, RAM, chunk joins and latency. Do not substitute batch-8 x86 headline gains for single-film performance."
+      }
+    },
+    {
+      "id": "visualize-aaryan",
+      "name": "Visualize · Aaryan1524 explanatory skill",
+      "url": "https://github.com/Aaryan1524/Visualize",
+      "source_urls": [
+        "https://github.com/Aaryan1524/Visualize"
+      ],
+      "upstream_revision": "688a8640815cfe7de3264bc7b822ca398dfc6089",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "One authored delegation protocol:four Node tests,24 independently audited input combinations,and native offline permission/evidence/back-state controls. Native checker/stills pass via explicit2D launch adapter;default launch/software GPU and browser.close problems retained. Six JPEG samples over11.489s are excluded from production;no smooth video export,real agent task,3D layout or general model qualification.",
+      "licence_note": "MIT source; bundled font notices retained. Separate terms apply to models, voices and media. The9December trial used isolated local dependencies and two independent read-only reviewers;no global skill/MCP registration or voice-model download. Upstream demo assets were not imported into production.",
+      "next_trial_or_retest_condition": "Reconsider native video only with a changed capture/browser requirement and bounded frame-cadence/clean-close proof. Native model/still result does not promote production graphics rankings.",
+      "reviewed": "2026-12-09",
+      "review_basis": "One executed native EngineC finite-state model/offline-controls case;still QA/independent reviews and rejected sparse capture retained separately.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-09.md",
+        "docs/experiments/muse-visualize-delegation-2026-12-09.md"
+      ],
+      "stack_admission": {
+        "basis": "executed_scoped",
+        "current_host": "Existing Apple Silicon/macOS studio; no environment or provider admission in this intake.",
+        "current_status": "Node26.11.1,esbuild0.28.2,puppeteer-core25.19.0,native EngineC onMac. External dependency environment.2D launch adapter required;capture and close remain limited. No weights/TTS downloaded.",
+        "alternative_targets": [
+          "A selected compatible local, server or hosted route after access, terms and resource review."
+        ],
+        "requirements_and_unknowns": "Native2D tested with Node26.11.1,esbuild0.28.2,puppeteer-core25.19.0 and an explicit no-SwiftShader launch adapter.3D/TTS not exercised;capture cadence and clean browser close remain unresolved.",
+        "recheck_trigger": "Reconsider native video only with a changed capture/browser requirement and bounded frame-cadence/clean-close proof. Native model/still result does not promote production graphics rankings."
+      }
+    },
+    {
+      "id": "nano-banana-3",
+      "name": "Google Nano Banana 3 · RGBA / layered SVG / sprite candidate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://support.google.com/flow/answer/16729550?hl=en",
+        "https://docs.cloud.google.com/gemini/platform/models/capabilities/svg-layering",
+        "https://docs.cloud.google.com/gemini/platform/models/capabilities/transparent-images",
+        "https://x.com/fofrAI/status/2130387363301879969"
+      ],
+      "upstream_revision": "OfficialGoogle docs/blog snapshot9December2026;modelID gemini-nano-banana-3",
+      "disposition": "conditional",
+      "scope_and_findings": "Native RGBA documented: generateContent imageConfig.background=TRANSPARENT with PNG imageOutputOptions.mimeType. User response_format syntax is not verified for this native contract. SVG_LAYERING returns editable text, embedded raster plates and PNG preview: global endpoint, single-turn, >=300 s timeout, 2K raster cap. Flow plan limits are documented, not account entitlement. Sprite consistency and PNG+JSON app remain proposed tests; fofr X post inaccessible. Hybrid SVG is not all-vector; PNG fallback is not SVG success.",
+      "licence_note": "Hosted Google product/model terms, account plan, API quote and source rights require current checks. Documentation code licensing does not license the model. Existing Flow Music or Good Dog I2V acceptance does not qualify this image model. No user assets uploaded or generation call made.",
+      "next_trial_or_retest_condition": "IMAGE-SCULPT-01 / MOTION-COMPONENT-01 after access and quote checks: own image to layers/SVG, one live-text edit and independent editor reopen; separately test an 8-frame run as PNG alpha plus verified JSON atlas playback against a per-frame route. Check pivots, seam, foot locks, identity, bleed and total budget.",
+      "reviewed": "2026-12-09",
+      "review_basis": "Pinned/public primary-source review only;no install,model download,inference,listening,private upload,account grant or paid call. Author measurements are not local results.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-09.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing Apple Silicon/macOS studio; no environment or provider admission in this intake.",
+        "current_status": "Cloud Gemini/API or supported Flow plan; Mac is a client. Global Cloud route needs project access and possibly GCS output permissions. Current account quota and API price UNKNOWN; no local weights.",
+        "alternative_targets": [
+          "A selected compatible local, server or hosted route after access, terms and resource review."
+        ],
+        "requirements_and_unknowns": "Cloud Gemini/API or supported Flow plan; Mac is a client. Global Cloud route needs project access and possibly GCS output permissions. Current account quota and API price UNKNOWN; no local weights.",
+        "recheck_trigger": "IMAGE-SCULPT-01 / MOTION-COMPONENT-01 after access and quote checks: own image to layers/SVG, one live-text edit and independent editor reopen; separately test an 8-frame run as PNG alpha plus verified JSON atlas playback against a per-frame route. Check pivots, seam, foot locks, identity, bleed and total budget."
+      }
+    },
+    {
+      "id": "previsworld",
+      "name": "PrevisWorld · multilevel previs benchmark/reference",
+      "url": "https://previsworld.github.io/",
+      "source_urls": [
+        "https://previsworld.github.io/",
+        "https://arxiv.org/html/2612.02018v2",
+        "https://github.com/PrevisWorld/PrevisWorld"
+      ],
+      "upstream_revision": "af2eab3a96323b21496e72285002ad608291afa0;arXiv2612.02018v2",
+      "disposition": "reference",
+      "scope_and_findings": "Benchmark with 205 tasks and three proxy levels. GPT-6 Astra proxies across six backends: reference fidelity 3.97 to 4.17; realism 3.95 to 2.96, on a 1–5 scale. Separate 50-task/four-backend text-only Native route leads the overall mean, not every dimension or task. Model-based observer/grader with human alignment check; not our replication. A benchmark reference, not a new renderer. Cost savings remain unproven.",
+      "licence_note": "Dataset CC BY-NC 4.0; paper CC BY-NC-SA 4.0. No blanket permissive root-code licence established. Source video URLs grant no derivative or media rights. Retain noncommercial research eligibility; for a commercial studio probe use an original scene and independent protocol, not the restricted dataset.",
+      "next_trial_or_retest_condition": "PREVIS-01 / PARAM-SHOT-01 / EVAL-01 when selected with provider/budget authority: own 6 s scene, text-only/L1/detailed controls, same model conditions and repeats; separate blind trajectory/contact/realism and accepted-shot cost. A second control changes only L1 camera easing/timing. No ZERO resumption.",
+      "reviewed": "2026-12-09",
+      "review_basis": "Pinned/public primary-source review only;no install,model download,inference,listening,private upload,account grant or paid call. Author measurements are not local results.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-09.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing Apple Silicon/macOS studio; no environment or provider admission in this intake.",
+        "current_status": "Full benchmark needs Blender, agents, media and video/judge APIs; not needed now. A bounded original fixture can use retained Blender and an admitted generator after selection. Quota and cost UNKNOWN.",
+        "alternative_targets": [
+          "A selected compatible local, server or hosted route after access, terms and resource review."
+        ],
+        "requirements_and_unknowns": "Full benchmark needs Blender, agents, media and video/judge APIs; not needed now. A bounded original fixture can use retained Blender and an admitted generator after selection. Quota and cost UNKNOWN.",
+        "recheck_trigger": "PREVIS-01 / PARAM-SHOT-01 / EVAL-01 when selected with provider/budget authority: own 6 s scene, text-only/L1/detailed controls, same model conditions and repeats; separate blind trajectory/contact/realism and accepted-shot cost. A second control changes only L1 camera easing/timing. No ZERO resumption."
+      }
+    },
+    {
+      "id": "magenta-realtime-3",
+      "name": "Magenta RealTime 3 · live audio accompaniment",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "source_urls": [
+        "https://huggingface.co/google/magenta-realtime-3",
+        "https://github.com/magenta/magenta-realtime",
+        "https://magenta.withgoogle.com/magenta-realtime-3",
+        "https://magenta.withgoogle.com/mrt3"
+      ],
+      "upstream_revision": "adac8156e32696298a608349cbe8e8232fcef6c1",
+      "reviewed": "2026-12-09",
+      "review_basis": "Primary-source intake;native Notebook execution is separately accounted and scoped. No weights/new paid API or publication.",
+      "disposition": "candidate",
+      "scope_and_findings": "2.3B streaming audio-to-audio accompaniment with role/style steering,48kHzstereo. Author320msanticipation is not measured end-to-end latency. Local AppleSilicon C++/MLX and offlinePython routes documented;no model/app downloaded or inferred. BaseM4/16GB is outside recommended realtime table. Rawcheckpoint9.47GB,mlxfn2.69GB plus resources.",
+      "licence_note": "Apache-2.0 code;CC BY4.0 weights;Google claims no rights in generated outputs,but inputs/outputs must not infringe others. Retain model attribution and input-rights review.",
+      "next_trial_or_retest_condition": "Own20sphrase:matched bass/drums and tempo-stop controls;measure sync,RTF,RAM and listening. Offline first on baseM4;confirm external resources path and space before downloads.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-09-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "AppleM4/16GB/macOS;external studio storage.",
+        "current_status": "2.3B streaming audio-to-audio accompaniment with role/style steering,48kHzstereo. Author320msanticipation is not measured end-to-end latency. Local AppleSilicon C++/MLX and offlinePython routes documented;no model/app downloaded or inferred. BaseM4/16GB is outside recommended realtime table. Rawcheckpoint9.47GB,mlxfn2.69GB plus resources.",
+        "alternative_targets": [
+          "Selected compatible browser,Mac or external host after current access/resource checks."
+        ],
+        "requirements_and_unknowns": "Own20sphrase:matched bass/drums and tempo-stop controls;measure sync,RTF,RAM and listening. Offline first on baseM4;confirm external resources path and space before downloads.",
+        "recheck_trigger": "Own20sphrase:matched bass/drums and tempo-stop controls;measure sync,RTF,RAM and listening. Offline first on baseM4;confirm external resources path and space before downloads."
+      }
+    },
+    {
+      "id": "playbanana3",
+      "name": "Playbanana3 · single-view depth scene playground",
+      "url": "https://xikhar.github.io/playbanana3/",
+      "source_urls": [
+        "https://xikhar.github.io/playbanana3/",
+        "https://github.com/xikhar/playbanana3"
+      ],
+      "upstream_revision": "1a67d7073330ab672b8b3acebbeb9b16fbbd3458",
+      "reviewed": "2026-12-09",
+      "review_basis": "Primary-source intake;native Notebook execution is separately accounted and scoped. No weights/new paid API or publication.",
+      "disposition": "candidate",
+      "scope_and_findings": "Browser single-view mesh/point-cloud reconstruction from colour+depth,optional normals/segments/background;relight,orbit,toy collisions,GLB vertex-colour export. No model call at view time;maps must be prepared separately. Hidden geometry missing;wide orbit tears. No runtime/export test.",
+      "licence_note": "MIT code;does not clear bundled examples,input pictures or hosted map-generation service terms. Check each map source and asset permission before commercial reuse.",
+      "next_trial_or_retest_condition": "Only a real wider-orbit/relight need with known geometry;current own-graphic shallow pass is bounded,not a room qualification.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-09-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "AppleM4/16GB/macOS;external studio storage.",
+        "current_status": "Browser single-view mesh/point-cloud reconstruction from colour+depth,optional normals/segments/background;relight,orbit,toy collisions,GLB vertex-colour export. No model call at view time;maps must be prepared separately. Hidden geometry missing;wide orbit tears. No runtime/export test.",
+        "alternative_targets": [
+          "Selected compatible browser,Mac or external host after current access/resource checks."
+        ],
+        "requirements_and_unknowns": "PREVIS-01/GLB-NAMED-01:own known room with5/15/30degree orbit;then GLB open/scale/normal/colour/re-light verification in Blender. No paid map generation selected.",
+        "recheck_trigger": "PREVIS-01/GLB-NAMED-01:own known room with5/15/30degree orbit;then GLB open/scale/normal/colour/re-light verification in Blender. No paid map generation selected."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-09",
+          "scope": "One native shallow-graphic/canvas/GLB case;default disocclusion fails;prepared background and small orbit usable;independent structural reopen passes. Owner review pending;no rank promotion.",
+          "evidence": "docs/experiments/playbanana-depth-feed-2026-12-09.md"
+        }
+      ]
+    },
+    {
+      "id": "v2-video",
+      "name": "v2.video · video project version control",
+      "url": "https://v2.video/",
+      "source_urls": [
+        "https://v2.video/",
+        "https://github.com/agentnativeinc/v2"
+      ],
+      "upstream_revision": "3db4d922e32390bdc11baaa7ea6baadeb3dd0de0",
+      "reviewed": "2026-12-09",
+      "review_basis": "Primary-source intake;native Notebook execution is separately accounted and scoped. No weights/new paid API or publication.",
+      "disposition": "candidate",
+      "scope_and_findings": "Local git recipes plus SHA256 binary store,diff preview/timed comments,restore as new version;optional cloudpush. Not a video generator. macOS/Linux needs git/ffmpeg;source build Go+Node24. APFS same-volume clones differ from exFAT/cross-volume copies. No init/install/push executed.",
+      "licence_note": "MIT code;hosted pricing/privacy/retention/share-link guarantees unestablished. Source-media rights and explicit cloud-upload authority separate.",
+      "next_trial_or_retest_condition": "Isolated tiny fixture only:two-version exact-byte restore,then timed-comment revision and disk-use comparison. Extend existing CAPSULE-RECIPE-01/STATE-01 question without reopening closed historical scope.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-09-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "AppleM4/16GB/macOS;external studio storage.",
+        "current_status": "Local git recipes plus SHA256 binary store,diff preview/timed comments,restore as new version;optional cloudpush. Not a video generator. macOS/Linux needs git/ffmpeg;source build Go+Node24. APFS same-volume clones differ from exFAT/cross-volume copies. No init/install/push executed.",
+        "alternative_targets": [
+          "Selected compatible browser,Mac or external host after current access/resource checks."
+        ],
+        "requirements_and_unknowns": "Isolated tiny fixture only:two-version exact-byte restore,then timed-comment revision and disk-use comparison. Extend existing CAPSULE-RECIPE-01/STATE-01 question without reopening closed historical scope.",
+        "recheck_trigger": "Isolated tiny fixture only:two-version exact-byte restore,then timed-comment revision and disk-use comparison. Extend existing CAPSULE-RECIPE-01/STATE-01 question without reopening closed historical scope."
+      }
+    },
+    {
+      "id": "gemini-notebook",
+      "name": "Gemini Notebook · source-grounded visual workspace",
+      "url": "https://notebook.google.com/",
+      "source_urls": [
+        "https://notebook.google.com/",
+        "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+        "https://support.google.com/gemininotebook/answer/16454555?hl=en",
+        "https://support.google.com/gemininotebook/answer/16215270?hl=en"
+      ],
+      "upstream_revision": "Hosted UI observed2026-12-09;model build not exposed",
+      "reviewed": "2026-12-09",
+      "review_basis": "Primary-source intake;native Notebook execution is separately accounted and scoped. No weights/new paid API or publication.",
+      "disposition": "candidate",
+      "scope_and_findings": "Official Comic/NB3 and Cinematic distinct from ordinary VideoOverview. Actual bounded source/chat/Infographic/Explainer suite linked separately;Comic and Cinematic absent in tested account,not quality-failed. No full episode production resumed.",
+      "licence_note": "Google hosted service terms and actual account entitlement apply;not open-weight permission. Inputs remain subject to source rights;no public sharing requested. Preserve generated-content provenance and exact export/usage observations.",
+      "next_trial_or_retest_condition": "Retained visual-continuity suite only;retest Comic/Cinematic when actually visible. Check uploaded-reference success,hero/prop/geography,revision/export,real action and narration separately. No upgrade or purchase selected.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-09-b.md",
+        "docs/experiments/notebook-visual-continuity-2026-12-09.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_native_trial",
+        "current_host": "AppleM4/16GB/macOS;external studio storage.",
+        "current_status": "Source audit and native six-panel Infographic exported;Explainer322s after corrected plan. NativeComic/Cinematic absent. Additional reference imports failed;see retained case.",
+        "alternative_targets": [
+          "Selected compatible browser,Mac or external host after current access/resource checks."
+        ],
+        "requirements_and_unknowns": "Retained visual-continuity suite only;retest Comic/Cinematic when actually visible. Check uploaded-reference success,hero/prop/geography,revision/export,real action and narration separately. No upgrade or purchase selected.",
+        "recheck_trigger": "Retained visual-continuity suite only;retest Comic/Cinematic when actually visible. Check uploaded-reference success,hero/prop/geography,revision/export,real action and narration separately. No upgrade or purchase selected."
+      }
+    },
+    {
+      "id": "left-to-solve",
+      "name": "Left to Solve",
+      "url": "https://lefttosolve.com/",
+      "source_urls": [
+        "https://lefttosolve.com/"
+      ],
+      "reviewed": "2026-12-09",
+      "upstream_revision": "HostedUI/API/protocol2026-12-09",
+      "review_basis": "One bounded owner-requested native service trial and retained receipts.",
+      "disposition": "candidate",
+      "scope_and_findings": "One assignment/release works;known-target existing proof discovered;no full proof/CI or contribution accepted.",
+      "licence_note": "Apache-2.0 repository code;catalogue/source problem data and hosted UI retain their own terms. No publication or prize grant.",
+      "next_trial_or_retest_condition": "Only an owner-selected real contribution with exact statement/version,resource limits and no competing proof;no automatic continuation.",
+      "evidence": [
+        "docs/experiments/left-to-solve-remote-2026-12-09.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "ExistingMac/browser and external studio;remote-only Lean.",
+        "current_status": "One assignment/release works;known-target existing proof discovered;no full proof/CI or contribution accepted.",
+        "alternative_targets": [],
+        "requirements_and_unknowns": "Project CI/full theorem/accepted contribution untested;time/token and compute cost unknown.",
+        "recheck_trigger": "A new owner-selected contribution or verified checker/version change."
+      }
+    },
+    {
+      "id": "lean4web",
+      "name": "Lean4Web / Lean Web playground",
+      "url": "https://live.lean-lang.org/",
+      "source_urls": [
+        "https://live.lean-lang.org/"
+      ],
+      "reviewed": "2026-12-09",
+      "upstream_revision": "HostedMathlib/Lean4.37.0-rc2",
+      "review_basis": "One bounded owner-requested native service trial and retained receipts.",
+      "disposition": "candidate",
+      "scope_and_findings": "One remote helper negative/positive control;no local install;not the Left to Solve authoritative checker.",
+      "licence_note": "Apache-2.0 Lean4Web code;Lean,Mathlib and hosted-service terms remain separate. No target-proof or prize qualification.",
+      "next_trial_or_retest_condition": "Only an owner-selected real contribution with exact statement/version,resource limits and no competing proof;no automatic continuation.",
+      "evidence": [
+        "docs/experiments/left-to-solve-remote-2026-12-09.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "ExistingMac/browser and external studio;remote-only Lean.",
+        "current_status": "One remote helper negative/positive control;no local install;not the Left to Solve authoritative checker.",
+        "alternative_targets": [],
+        "requirements_and_unknowns": "Project CI/full theorem/accepted contribution untested;time/token and compute cost unknown.",
+        "recheck_trigger": "A new owner-selected contribution or verified checker/version change."
+      }
+    },
+    {
+      "id": "threejs-cinematic-scenes",
+      "name": "Three.js Cinematic Scenes for Agents (Michael Heina)",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "reviewed": "2026-12-10",
+      "review_basis": "Pinned primary skill/code/reference review and live third-party demo inspection;no ownscene build/export or paidcall. Demo inspection is not an executed production trial.",
+      "upstream_revision": "036ee2a878f27991a8a3116c3a365f62e2813811",
+      "disposition": "candidate",
+      "scope_and_findings": "Reusable Three.js camera/light/atmosphere/post workflow for reference-led exterior scenes. Potential ZEROcity/road/memoryplates;macroampoule/interior adaptationunproven. Optionalimage-repaintguide informs manual code revision;not exactimage-to3D reconstruction. Proceduralhumans remain toy-likecloseup.",
+      "licence_note": "MITcode withcopyright;third-party/modelassets,musicandSFXtermsseparate.",
+      "next_trial_or_retest_condition": "ExistingPARAM-SHOT-01/PREVIS-01:10–12sownZEROcitypath and6–8sampoulewithoutactors;matchreference,motion,all-frameframing,temporalartifacts,1080pexport and repeatcamera. No ZEROresumeuntilselected.",
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing AppleSiliconmacOS/Chromium;liveexampleviewed,noFPS/GPU/exportbenchmark.",
+        "current_status": "WebGL2demo rendered;skill not installed. Heavy4Kexport/M2Maxreportedbyupstream,not reproduced.",
+        "alternative_targets": [
+          "CompatibledesktopGPUChromium;softwarefallbackslow,notproductionqualified"
+        ],
+        "requirements_and_unknowns": "Ownreference reconstruction,identity,glass/interiorquality,cleanexport,time/storage/resourcecostunknown.No activeprovideradmission.",
+        "recheck_trigger": "Ownerselectsboundedownsceneprobe;storage/GPUpreflightbeforebuild."
+      },
+      "evidence": [
+        "docs/research/threejs-cinematic-zero-2026-12-10.md"
       ]
     }
   ]
