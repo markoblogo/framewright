@@ -1287,8 +1287,8 @@
             "scope": "UncutUI versus onehardcut control;extra end-adjacent boundary retained."
           },
           "owner_evaluation": {
-            "status": "not_recorded",
-            "scope": "Full film prepared;owner review pending",
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication https://youtu.be/UI9ZRIBrDbs accepts the identified full-v2 film picture and sound as used. V1 framing rejection remains; no standalone analysis accuracy, tool-adoption or independent-recipient qualification.",
             "source": "docs/productions/quest-drop-review.md"
           },
           "resources": {
@@ -1299,7 +1299,7 @@
           },
           "limitations": [
             "Same-browser scope only",
-            "Owner evaluation not recorded",
+            "No standalone tool-adoption rating recorded; film acceptance is scoped separately.",
             "No general accuracy or independentrecipient claim"
           ],
           "alternatives": [],
@@ -2367,38 +2367,39 @@
           "scope": "OpenMotion — native Studio text correction, version reopening and export",
           "evidence": "tested",
           "sources": [
-            "docs/experiments/openmotion-panel-ui-2026-12-08.md"
+            "docs/experiments/openmotion-panel-ui-2026-12-08.md",
+            "docs/productions/ai-cut-audit.md"
           ],
           "examples": [],
           "quality": {
             "readability": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/openmotion-panel-ui-2026-12-08.md"
             },
             "motion": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/openmotion-panel-ui-2026-12-08.md"
             },
             "drawing_stability": {
               "status": "not_assessed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/openmotion-panel-ui-2026-12-08.md"
             },
             "artifacts": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/openmotion-panel-ui-2026-12-08.md"
             },
             "controllability": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/openmotion-panel-ui-2026-12-08.md"
             }
           },
@@ -2407,8 +2408,9 @@
             "scope": "The current upstream head7b923c4a8fd6176c15906c49ec31f05b5ea561ac documents hosted Cloud MCP/OAuth. Its proposed local-only current-Studio route is access-blocked and was not executed. No account grant,connector migration or current-version qualification follows. Existing integration and records were preserved."
           },
           "owner_evaluation": {
-            "status": "not_recorded",
-            "scope": "Owner-reported publication accepts delivered full-v2 presentation/listening as used. Rejectedpilot retained. Standalone native tool preference/adoption not recorded;retake/GUI/cloud limits unchanged."
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication https://youtu.be/pxvPatcIsg8 accepts the identified full-v2 film picture and sound as used. Rejected pilot and native retake, GUI and cloud-route limits remain. No standalone tool preference or adoption decision.",
+            "source": "docs/productions/ai-cut-audit.md"
           },
           "resources": {
             "hardware": "Local Mac",
@@ -2420,7 +2422,7 @@
             "One synthetic English fixture",
             "Current cloud OpenMotion not executed",
             "Kdenlive GUI handoff unresolved",
-            "Acoustic listening and owner preference pending"
+            "Standalone acoustic comparison and native tool preference remain unassessed; published-film listening is accepted as owner_report."
           ],
           "alternatives": [],
           "search_terms": [
@@ -16488,38 +16490,39 @@
           "scope": "Auto-editor — controlled speech and an unresolved native GUI handoff",
           "evidence": "tested",
           "sources": [
-            "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
+            "docs/experiments/auto-editor-cut-audit-2026-12-08.md",
+            "docs/productions/ai-cut-audit.md"
           ],
           "examples": [],
           "quality": {
             "readability": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             },
             "motion": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             },
             "drawing_stability": {
               "status": "not_assessed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             },
             "artifacts": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             },
             "controllability": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             }
           },
@@ -16528,8 +16531,9 @@
             "scope": "One bounded follow-up on an original42.971-second synthetic English speech/video fixture, including a false start, complete retake, negation, intentional repeated emphasis and a purposeful pause. Native31.9.0 exports a Kdenlive project and31.658667-second MP4 using audio threshold0.038 and0.20s margin at24fps. The unsupported `--export json` attempt failed; this was corrected to supported native project/video exports and retained as an attempt in this case."
           },
           "owner_evaluation": {
-            "status": "not_recorded",
-            "scope": "Owner-reported publication accepts delivered full-v2 presentation/listening as used. Rejectedpilot retained. Standalone native tool preference/adoption not recorded;retake/GUI/cloud limits unchanged."
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication https://youtu.be/pxvPatcIsg8 accepts the identified full-v2 film picture and sound as used. Rejected pilot and native retake, GUI and cloud-route limits remain. No standalone tool preference or adoption decision.",
+            "source": "docs/productions/ai-cut-audit.md"
           },
           "resources": {
             "hardware": "Local Mac",
@@ -16541,7 +16545,7 @@
             "One synthetic English fixture",
             "Current cloud OpenMotion not executed",
             "Kdenlive GUI handoff unresolved",
-            "Acoustic listening and owner preference pending"
+            "Standalone acoustic comparison and native tool preference remain unassessed; published-film listening is accepted as owner_report."
           ],
           "alternatives": [],
           "search_terms": [
@@ -23857,38 +23861,39 @@
           "scope": "Auto-editor — controlled speech and an unresolved native GUI handoff",
           "evidence": "tested",
           "sources": [
-            "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
+            "docs/experiments/auto-editor-cut-audit-2026-12-08.md",
+            "docs/productions/ai-cut-audit.md"
           ],
           "examples": [],
           "quality": {
             "readability": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             },
             "motion": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             },
             "drawing_stability": {
               "status": "not_assessed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             },
             "artifacts": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             },
             "controllability": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md"
             }
           },
@@ -23897,8 +23902,9 @@
             "scope": "One bounded follow-up on an original42.971-second synthetic English speech/video fixture, including a false start, complete retake, negation, intentional repeated emphasis and a purposeful pause. Native31.9.0 exports a Kdenlive project and31.658667-second MP4 using audio threshold0.038 and0.20s margin at24fps. The unsupported `--export json` attempt failed; this was corrected to supported native project/video exports and retained as an attempt in this case."
           },
           "owner_evaluation": {
-            "status": "not_recorded",
-            "scope": "Owner-reported publication accepts delivered full-v2 presentation/listening as used. Rejectedpilot retained. Standalone native tool preference/adoption not recorded;retake/GUI/cloud limits unchanged."
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication https://youtu.be/pxvPatcIsg8 accepts the identified full-v2 film picture and sound as used. Rejected pilot and native retake, GUI and cloud-route limits remain. No standalone tool preference or adoption decision.",
+            "source": "docs/productions/ai-cut-audit.md"
           },
           "resources": {
             "hardware": "Local Mac",
@@ -23910,7 +23916,7 @@
             "One synthetic English fixture",
             "Current cloud OpenMotion not executed",
             "Kdenlive GUI handoff unresolved",
-            "Acoustic listening and owner preference pending"
+            "Standalone acoustic comparison and native tool preference remain unassessed; published-film listening is accepted as owner_report."
           ],
           "alternatives": [],
           "search_terms": [
@@ -24825,8 +24831,8 @@
             "scope": "Phase wrap/revision, finite bounds, repeated frame, cold mesh and native render retained."
           },
           "owner_evaluation": {
-            "status": "not_recorded",
-            "scope": "Film delivered for review; no owner judgement yet.",
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication https://youtu.be/NKNzPMeytEg accepts the identified full-v1 film picture and sound as used. Acceptance of the insert as used; no fluid-physics, ecological-model or standalone tool-adoption qualification.",
             "source": "docs/productions/ai-rats-reefs.md"
           },
           "resources": {
@@ -24837,7 +24843,7 @@
           },
           "limitations": [
             "Not fluid physics or nutrient simulation",
-            "Owner creative/listening not recorded",
+            "Standalone insert preference not rated; its use in the published film is accepted as owner_report.",
             "Native 720p30 not tested"
           ],
           "alternatives": [],
@@ -30490,8 +30496,8 @@
             "scope": "Capture-only3public+3owned tables;not RAG retrieval."
           },
           "owner_evaluation": {
-            "status": "not_recorded",
-            "scope": "Full film delivered for review;not accepted yet.",
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication https://youtu.be/toaWKCa6uMA accepts the identified full-v1 film picture and sound as used. Capture-only use; retrieval and index remain untested, auth/language mismatch retained.",
             "source": "docs/productions/heypcb-review.md"
           },
           "resources": {
@@ -30501,7 +30507,7 @@
             "cost": "No paid call or purchase;local compute/labour unpriced"
           },
           "limitations": [
-            "Owner evaluation not recorded",
+            "No standalone tool-adoption rating recorded; film acceptance is scoped separately.",
             "No hardware or broad AI accuracy qualification"
           ],
           "alternatives": [],
@@ -34232,38 +34238,39 @@
           "scope": "MakeMyClip0.7.0 — silence removal is not successful retake selection",
           "evidence": "tested",
           "sources": [
-            "docs/experiments/makemyclip-cut-audit-2026-12-08.md"
+            "docs/experiments/makemyclip-cut-audit-2026-12-08.md",
+            "docs/productions/ai-cut-audit.md"
           ],
           "examples": [],
           "quality": {
             "readability": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/makemyclip-cut-audit-2026-12-08.md"
             },
             "motion": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/makemyclip-cut-audit-2026-12-08.md"
             },
             "drawing_stability": {
               "status": "not_assessed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/makemyclip-cut-audit-2026-12-08.md"
             },
             "artifacts": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/makemyclip-cut-audit-2026-12-08.md"
             },
             "controllability": {
               "status": "observed",
               "provenance": "operator_observation",
-              "note": "See retained exact-version case;technical checks and UI/source observations only,owner review pending.",
+              "note": "See retained exact-version case;technical checks and UI/source observations only,film acceptance is recorded separately as owner_report; no standalone dimension rating.",
               "source": "docs/experiments/makemyclip-cut-audit-2026-12-08.md"
             }
           },
@@ -34272,8 +34279,9 @@
             "scope": "Pinned npm0.7.0 was installed in an isolated external tool folder with lifecycle scripts disabled. Node26.11.1 and system FFmpeg8.0.1 are used. Native whisper.cpp1.9.6 was built with Metal disabled and an already-retained base-q5_1 model was reused; no model download or cloud transcription. The fixture is original synthetic speech, not an owner voice recording."
           },
           "owner_evaluation": {
-            "status": "not_recorded",
-            "scope": "Owner-reported publication accepts delivered full-v2 presentation/listening as used. Rejectedpilot retained. Standalone native tool preference/adoption not recorded;retake/GUI/cloud limits unchanged."
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication https://youtu.be/pxvPatcIsg8 accepts the identified full-v2 film picture and sound as used. Rejected pilot and native retake, GUI and cloud-route limits remain. No standalone tool preference or adoption decision.",
+            "source": "docs/productions/ai-cut-audit.md"
           },
           "resources": {
             "hardware": "Local Mac",
@@ -34285,7 +34293,7 @@
             "One synthetic English fixture",
             "Current cloud OpenMotion not executed",
             "Kdenlive GUI handoff unresolved",
-            "Acoustic listening and owner preference pending"
+            "Standalone acoustic comparison and native tool preference remain unassessed; published-film listening is accepted as owner_report."
           ],
           "alternatives": [],
           "search_terms": [
@@ -34730,8 +34738,8 @@
             "scope": "Two board source files,one Ask answer,native DRC/download;not manufacturing."
           },
           "owner_evaluation": {
-            "status": "not_recorded",
-            "scope": "Full film delivered for review;not accepted yet.",
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported publication https://youtu.be/toaWKCa6uMA accepts the identified full-v1 film picture and sound as used. Native samples only; no general source-accuracy, manufacturing or product-adoption qualification.",
             "source": "docs/productions/heypcb-review.md"
           },
           "resources": {
@@ -34741,7 +34749,7 @@
             "cost": "No paid call or purchase;local compute/labour unpriced"
           },
           "limitations": [
-            "Owner evaluation not recorded",
+            "No standalone tool-adoption rating recorded; film acceptance is scoped separately.",
             "No hardware or broad AI accuracy qualification"
           ],
           "alternatives": [],
@@ -35007,7 +35015,8 @@
           "scope": "Original delegation-state illustration;native model/offline controls and stills only. Sparse video capture excluded.",
           "evidence": "tested",
           "sources": [
-            "docs/experiments/muse-visualize-delegation-2026-12-09.md"
+            "docs/experiments/muse-visualize-delegation-2026-12-09.md",
+            "docs/productions/muse-charm.md"
           ],
           "examples": [],
           "technical": {
@@ -35016,8 +35025,8 @@
           },
           "owner_evaluation": {
             "status": "not_recorded",
-            "scope": "No owner visual/listening decision on this trial.",
-            "source": "docs/experiments/muse-visualize-delegation-2026-12-09.md"
+            "scope": "Muse full-v1 was published and accepted, but its native Visualize capture was excluded. No owner visual/listening acceptance of this native trial or standalone tool-adoption decision is recorded.",
+            "source": "docs/productions/muse-charm.md"
           },
           "resources": {
             "hardware": "AppleSilicon/macOS;separateChromeprofile",
