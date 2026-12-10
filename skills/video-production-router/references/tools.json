@@ -183,6 +183,16 @@
       "reviewed": "2026-10-16",
       "revision": null,
       "note": "Retained 0.7.2 local experiment;backfill does not establish latest API behavior"
+    },
+    "shotcut": {
+      "url": "https://github.com/mltframework/shotcut/releases/tag/v26.11.15",
+      "reviewed": "2026-12-08",
+      "revision": "26.11.15"
+    },
+    "shutter-encoder": {
+      "url": "https://www.shutterencoder.com/",
+      "reviewed": "2026-12-08",
+      "revision": "20.5"
     }
   },
   "tools": [
@@ -1615,6 +1625,72 @@
       "limitations": [
         "Existing encoded video required;not a picture renderer.",
         "Only retained authored hard-cut fixture and same-input helper replay tested;fades,complex footage and blind generalisation unqualified."
+      ]
+    },
+    {
+      "id": "shotcut",
+      "name": "Shotcut",
+      "role": "editing",
+      "inputs": [
+        "video"
+      ],
+      "styles": [],
+      "style_note": "No visual-style qualification from an export boundary test.",
+      "tested_version": "26.11.15",
+      "licence_note": "Official application used locally from its vendor/release source. Component and binary redistribution terms are not assessed; no binaries redistributed.",
+      "features": [
+        {
+          "id": "video-export",
+          "status": "documented",
+          "source": "shotcut",
+          "note": "Native export verified: 90 consecutive decoded frame IDs 75–164 at 720p30. Bundled MLT engine independently gives the same range. Native project open/save/export observed; GUI close/reopen not verified. The first hand-authored project lacked Shotcut background-track conventions and imported as 0–89; that recipe error was corrected and the failed output retained. Manual application evidence is in review-ledger/arsenal-facets; no renderer-method qualification is registered.",
+          "experiments": [],
+          "tested_canvases": [
+            {
+              "width": 1280,
+              "height": 720,
+              "fps": 30
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "One six-second controlled fixture only.",
+        "No automatic provider or rank promotion.",
+        "GUI close/reopen and later isolated revision remain unverified."
+      ]
+    },
+    {
+      "id": "shutter-encoder",
+      "name": "Shutter Encoder",
+      "role": "editing",
+      "inputs": [
+        "video"
+      ],
+      "styles": [],
+      "style_note": "No visual-style qualification from an export boundary test.",
+      "tested_version": "20.5",
+      "licence_note": "Official application used locally from its vendor/release source. Component and binary redistribution terms are not assessed; no binaries redistributed.",
+      "features": [
+        {
+          "id": "video-export",
+          "status": "documented",
+          "source": "shutter-encoder",
+          "note": "Native Cut without re-encoding range established at02:15 to05:15,30fps; UI90frames. Normal passthrough decode yields92pictures starting75 and reaching167 (166 absent). IgnoringtheMP4editlist exposes107pictures beginning60. Every output video-packet hash matches a source packet. This single fixture does not meet the exact75–164/90picture range; it does not establish a general application defect.",
+          "experiments": [],
+          "tested_canvases": [
+            {
+              "width": 1280,
+              "height": 720,
+              "fps": 30
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "One six-second controlled fixture only.",
+        "No automatic provider or rank promotion.",
+        "Measured native stream-copy fixture did not meet exact90picture boundary; see scoped manual trial. Catalogue feature remains documented, no provider promotion."
       ]
     }
   ]

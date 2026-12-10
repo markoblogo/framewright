@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -1346,6 +1346,132 @@
       "source": "docs/productions/light-beam.md",
       "basis": "documented_completed_film",
       "index_note": "One91.833s English YouTube art review. Owner-reported publication8Dec2026 https://youtu.be/wnvDzrXiSus accepts delivered v1 creative/listening. Full decode,aspect,audio and bounded visual checks retained;visibility,remote identity and metrics independently unverified. Standalone probe preference remains pending;one film."
+    },
+    {
+      "id": "ai-cut-audit-20261208",
+      "source": "docs/productions/ai-cut-audit.md",
+      "basis": "documented_completed_film",
+      "index_note": "One107.25s English film,revising rejected20s pilot. Owner-reported publication8Dec2026 https://youtu.be/pxvPatcIsg8 accepts delivered full-v2 creative/listening;remoteidentity/visibility/metrics unverified. Reuses3existing trials;no extra case count."
+    },
+    {
+      "id": "caption-reading-load-20261208",
+      "source": "docs/productions/caption-reading-load.md",
+      "basis": "documented_completed_film",
+      "index_note": "One109.375sEnglishfullreview;ownerreportedpublication https://youtu.be/YWNkvZDjX1A accepts correctedfull-v2picture/sound with disclosedEnglishUIlabelplates.V1languagecorrectionretained.Nativeactions/livefootageandmatched2.5sA/B;twoexistingtrialcases,notnewtests.GeneraltooladoptionandCPSbenchmarkratingunqualified."
+    },
+    {
+      "id": "texture-role-review-20261208",
+      "source": "docs/productions/texture-role-pilot.md",
+      "basis": "documented_completed_film",
+      "index_note": "One107.5s English film: full-v1 rejected;full-v2 accepted through owner-reported publication https://youtu.be/GyFi7TRX2JM. Same2cases;no newtrials. Remote identity/metrics not independently verified."
+    },
+    {
+      "id": "keyframe-trim-review-20261208",
+      "source": "docs/productions/keyframe-trim-review.md",
+      "basis": "documented_completed_film",
+      "index_note": "One111.633sEnglish film; full-v1 accepted through owner-reported publication https://youtu.be/7xuceczDNNc. Same2existing trialcases; remoteidentity/visibility/metrics notindependentlyverified; pilot notanotherfilm."
+    },
+    {
+      "id": "ai-rats-reefs",
+      "source": "docs/productions/ai-rats-reefs.md",
+      "basis": "registered_finished_export",
+      "index_note": "One175.7sEnglishlandscape sciencefilm;owner-reported publication9December2026: https://youtu.be/NKNzPMeytEg. Only delivered full-v1 accepted under standing rule. Remote bytes,visibility,metrics unverified. Onefilm,onewavephasetrial."
+    },
+    {
+      "id": "heypcb-review",
+      "source": "docs/productions/heypcb-review.md",
+      "basis": "registered_finished_export",
+      "index_note": "One207.266sEnglishlandscapehands-onreview. Owner-reported publication9December2026: https://youtu.be/toaWKCa6uMA. Only delivered full-v1 accepted under standing owner rule. Remote title/channel,visibility,upload time,bytes and metrics unverified. Same film and two existing scoped trial cases."
+    },
+    {
+      "id": "quest-drop-review",
+      "source": "docs/productions/quest-drop-review.md",
+      "basis": "registered_finished_export",
+      "index_note": "One English app-review case;owner-reported YouTube publication9December2026: https://youtu.be/UI9ZRIBrDbs. Delivered full-v2 selected/accepted;v1framing rejection preserved. Remote bytes/visibility/metrics unverified. Not a new film/trial."
+    },
+    {
+      "id": "motion-input-review",
+      "source": "docs/productions/motion-input-pilot.md",
+      "basis": "registered_finished_export",
+      "index_note": "One117.7sEnglishfullreview;owner-reported YouTube publication9December2026: https://youtu.be/rkbz1mXtwdQ. Exact full-v1 accepted/selected;pilot retained as preparation reference. Remote bytes/visibility/metrics unverified. Same2nativecases,noadditionalfilm/trial."
+    },
+    {
+      "id": "claude-drone-meme-20261209",
+      "source": "docs/productions/claude-drone-meme.md",
+      "basis": "documented_completed_film",
+      "index_note": "One16.8s shared English1080x1920 Claude/Tello meme. Owner-reported Shorts/TikTok publication9Dec2026 accepts delivered v1: https://youtube.com/shorts/QAdltEmNr_A?feature=share and https://vt.tiktok.com/ZSGdsxnWr/. Decode/aspect/audio and package QA retained;remote-byte identity/access/metrics unverified. One film,no new trial."
+    },
+    {
+      "id": "robot-tiger-meme-20261209",
+      "source": "docs/productions/robot-tiger-meme.md",
+      "basis": "documented_completed_film",
+      "index_note": "One9s shared English1080x1920 robot-tiger meme. Owner-reported Shorts/TikTok publication9Dec2026 accepts delivered v1: https://youtube.com/shorts/TaSfpiftf-w?feature=share and https://vt.tiktok.com/ZSGdnQXEn/. Decode/aspect/audio and package QA retained;remote-byte identity/access/metrics unverified. One film,no new trial."
+    },
+    {
+      "id": "moth-antennae-drone-20261209",
+      "source": "docs/productions/moth-antennae-drone.md",
+      "basis": "documented_completed_film",
+      "index_note": "One149.7s English science film. Owner-reported YouTube publication9Dec2026 https://youtu.be/W7XlU15T_Nw accepts delivered full-v1. Current2026photos,distinct earlier2025footage,original3D and syntheticp5charts. Technical QA retained;remote-byte identity/access/metrics unverified. Embedded chart accepted with film;standalone controls not separately judged."
+    },
+    {
+      "id": "niantic-vega-20261209",
+      "source": "docs/productions/niantic-vega.md",
+      "basis": "documented_completed_film",
+      "index_note": "One268.766s English landscape Vega review. Owner-reported YouTube publication9Dec2026 https://youtu.be/jmld1BP7PmA accepts delivered full-v1. Official Pokemon GO scanning excerpts,vendor reconstructions/localization/robot footage,original diagrams and3D. Company baselines scoped;no private API test or new queued trial. Remote-byte identity/access/metrics unverified."
+    },
+    {
+      "id": "where-we-live-20261209",
+      "source": "docs/productions/where-we-live.md",
+      "basis": "documented_completed_film",
+      "index_note": "One196.5667s English landscape Where We Live review. Owner-reported YouTube publication9Dec2026 https://youtu.be/SxfQcGaOZMY accepts delivered full-v1. Owner capture,native globe actions and original diagrams. Threshold-based headline and category overlap qualified;no new queued trial. Remote-byte identity/access/metrics unverified."
+    },
+    {
+      "id": "foldable-parallax-20261209",
+      "source": "docs/productions/duo-gram-review.md",
+      "basis": "documented_completed_film",
+      "index_note": "One46.667s English landscape Duo-Gram prototype review. Owner-reported publication9Dec2026 https://youtu.be/Y6H_NeIBgJI accepts delivered full-v1. Supplied source recut,original narration/music and parallax illustration;developer attributed. No hardware test or new queued trial. Remote identity/access/metrics unverified."
+    },
+    {
+      "id": "gliderx-review-20261209",
+      "source": "docs/productions/gliderx-review.md",
+      "basis": "documented_completed_film",
+      "index_note": "One136.033s English GliderX review. Owner-reported publication9Dec2026 https://youtu.be/AcRFUNyUAcI accepts delivered full-v1. Actual native flight and diagnostic sound-layer isolation plus supplied creator montage. No calibrated physics/FPS benchmark or new queued trial. Remote identity/access/metrics unverified."
+    },
+    {
+      "id": "rosette-light-20261209",
+      "source": "docs/productions/rosette-light.md",
+      "basis": "documented_completed_film",
+      "index_note": "One156.833s third-person Rosette science film. Owner-reported publication9Dec2026 https://youtu.be/-Ar4A7CqDsM accepts delivered full-v1. Real supplied photo,credited NASA visualizations and explanatory animation. Capture story unverified;no new queued trial. Remote identity/access/metrics unverified."
+    },
+    {
+      "id": "universal-brain-20261209",
+      "source": "docs/productions/universal-brain.md",
+      "basis": "documented_completed_film",
+      "index_note": "One261.067s English Universal Brain Model science overview. Owner-reported publication9Dec2026 https://youtu.be/MfsXBn0Q-Og accepts delivered full-v1. Paper results,source excerpts and conceptual animation;no local inference/clinical validation. Remote identity/access/metrics unverified."
+    },
+    {
+      "id": "muse-charm-20261209",
+      "source": "docs/productions/muse-charm.md",
+      "basis": "documented_completed_film",
+      "index_note": "One209.967s English source-led Muse Charm review. Owner-reported publication9Dec2026 https://youtu.be/kJtUvQzZUVg accepts delivered full-v1. Supplied footage and original illustration;no hands-on device or actual agent test. Remote identity/access/metrics unverified. Visualize partial probe separate;native capture excluded."
+    },
+    {
+      "id": "perfect-personal-feed-20261209",
+      "source": "docs/productions/perfect-personal-feed.md",
+      "basis": "documented_completed_film",
+      "index_note": "One232.9sEnglish source-led review. Owner-reported publication9Dec2026 https://youtu.be/2bf5fBEFtJY accepts delivered full-v1. Public title/channel metadata match;remote bytes/metrics unverified. One bounded Playbanana3 case separate."
+    },
+    {
+      "id": "left-to-solve-20261209",
+      "source": "docs/productions/left-to-solve.md",
+      "basis": "documented_completed_film",
+      "index_note": "One186.1sEnglishreview;ownerreportedpublication https://youtu.be/pEhE6UWZO6A accepts correctedfull-v2picture/sound.V1framingrejectionretained.OnlyhelpercheckedinindependentLeanWeb;targetnotsolved,existingproofPRfound,leasereleased,no newPR/points/prize.Oneexistingtwo-servicecase;no generaltooladoption."
+    },
+    {
+      "id": "frame-cadence-20261210",
+      "source": "docs/productions/frame-cadence-pilot.md",
+      "basis": "documented_completed_film",
+      "index_note": "One159.8sEnglishRadarfilm;ownerreportedpublication https://youtu.be/ty79GWa6ubo acceptsfull-v1picture/sound.oEmbedtitle/channelmatchverified;visibility,remotebytesandmetricsunknown.Twoexistingnativetrialsseparate."
     }
   ],
   "trials": [
@@ -2568,6 +2694,160 @@
       "source": "docs/experiments/lightbeam-light-map-masks-20261208.md",
       "basis": "executed_bounded_trial",
       "index_note": "One two-probe production suite extending MOTION-COMPONENT-01/R06-MASK-01:192nativeframes,SVG even-odd import failed then corrected via Chromium raster+nativeImg;mask A/B132fully visible raw frames exact. Owner judgement pending."
+    },
+    {
+      "id": "auto-editor-cut-audit-20261208",
+      "source": "docs/experiments/auto-editor-cut-audit-2026-12-08.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One native bounded suite including attempts/revisions. Partial/negative limits and owner pending preserved;not an accepted film or general tool qualification."
+    },
+    {
+      "id": "makemyclip-cut-audit-20261208",
+      "source": "docs/experiments/makemyclip-cut-audit-2026-12-08.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One native bounded suite including attempts/revisions. Partial/negative limits and owner pending preserved;not an accepted film or general tool qualification."
+    },
+    {
+      "id": "openmotion-panel-ui-20261208",
+      "source": "docs/experiments/openmotion-panel-ui-2026-12-08.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One native bounded suite including attempts/revisions. Partial/negative limits and owner pending preserved;not an accepted film or general tool qualification."
+    },
+    {
+      "id": "macwhisper-caption-load-20261208",
+      "source": "docs/experiments/macwhisper-caption-load-2026-12-08.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One native boundedcaptionreading-loadcase;attempts/settings/capture included.30spilotownerpending;not a completedfullfilm orfamilyclosure."
+    },
+    {
+      "id": "subtitle-edit-caption-load-20261208",
+      "source": "docs/experiments/subtitle-edit-caption-load-2026-12-08.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One native boundedcaptionreading-loadcase;attempts/settings/capture included.30spilotownerpending;not a completedfullfilm orfamilyclosure."
+    },
+    {
+      "id": "blender-texture-role-20261208",
+      "source": "docs/experiments/blender-texture-role-2026-12-08.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded texture-role case including retries; reused in28s pilot only. Native artifacts and owner review pending; no finished-film or broad qualification."
+    },
+    {
+      "id": "threert-texture-role-20261208",
+      "source": "docs/experiments/threert-texture-role-2026-12-08.md",
+      "basis": "registered_executed_trial",
+      "index_note": "One bounded texture-role case including retries; reused in28s pilot only. Native artifacts and owner review pending; no finished-film or broad qualification."
+    },
+    {
+      "id": "shotcut-native-trim-20261208",
+      "source": "docs/experiments/shotcut-native-trim-2026-12-08.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "Native export verified: 90 consecutive decoded frame IDs 75–164 at 720p30. Bundled MLT engine independently gives the same range. Native project open/save/export observed; GUI close/reopen not verified. The first hand-authored project lacked Shotcut background-track conventions and imported as 0–89; that recipe error was corrected and the failed output retained. Pilot only; not a completed-film count."
+    },
+    {
+      "id": "shutter-native-trim-20261208",
+      "source": "docs/experiments/shutter-native-trim-2026-12-08.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "Native Cut without re-encoding range established at02:15 to05:15,30fps; UI90frames. Normal passthrough decode yields92pictures starting75 and reaching167 (166 absent). IgnoringtheMP4editlist exposes107pictures beginning60. Every output video-packet hash matches a source packet. This single fixture does not meet the exact75–164/90picture range; it does not establish a general application defect. Same counted trial including retries; full-v1 accepted through owner-reported publication https://youtu.be/7xuceczDNNc."
+    },
+    {
+      "id": "sand3d-reef-wave-phase-20261209",
+      "source": "docs/experiments/sand3d-reef-wave-phase-2026-12-09.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "OneSand3Dnativewavesphase/wavelength/cold-meshfollowup;native540p24,notfluidphysics. Reusedinsciencefilm;ownerpending."
+    },
+    {
+      "id": "heypcb-source-check-20261209",
+      "source": "docs/experiments/heypcb-source-check-2026-12-09.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One two-sample native suite;not physical build or corpus-wide accuracy."
+    },
+    {
+      "id": "pixelrag-heypcb-capture-20261209",
+      "source": "docs/experiments/pixelrag-heypcb-capture-2026-12-09.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One capture-only queue suite including failed launch/context mismatch/corrections;no retrieval model."
+    },
+    {
+      "id": "quest-drop-native-20261209",
+      "source": "docs/experiments/quest-drop-native-2026-12-09.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One native two-objective suite;no independentrecipient or physicalerrand proof."
+    },
+    {
+      "id": "framelens-quest-drop-20261209",
+      "source": "docs/experiments/framelens-quest-drop-2026-12-09.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One uncutUI/hardcutcontrol suite;extra boundary retained;no global accuracy."
+    },
+    {
+      "id": "motion-input-player-20261209",
+      "source": "docs/experiments/motion-input-player-20261209.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One native fixture follow-up;pilot owner review pending,no broad qualification or newfamily."
+    },
+    {
+      "id": "motion-input-canvas-ui-20261209",
+      "source": "docs/experiments/motion-input-canvas-ui-20261209.md",
+      "basis": "executed_bounded_trial",
+      "index_note": "One native fixture follow-up;pilot owner review pending,no broad qualification or newfamily."
+    },
+    {
+      "id": "p5-stereo-timing-20261209",
+      "source": "docs/experiments/p5-stereo-timing-2026-12-09.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One P5-RADIAL-01follow-up:two7s native-canvas synthetic timing controls,3/3pixel repeats,opposite peak orders and0outside-ROIchanges. Owner review pending. Not biological/flight validation;one trial including variants/retries."
+    },
+    {
+      "id": "universal-brain-kg-camera-20261209",
+      "source": "docs/experiments/universal-brain-kg-camera-2026-12-09.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One KG-TO-3D-01 camera/fan-in follow-up:6IDs/5links,native8sexport and conservative full-box fit pass;cold reopen blocked. Includes retries;no family closure or ranking promotion. Owner publication accepts appearance in this exact film;standalone/cold-reopen qualification unchanged."
+    },
+    {
+      "id": "muse-visualize-delegation-20261209",
+      "source": "docs/experiments/muse-visualize-delegation-2026-12-09.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One Visualize native2D delegation model/offline-controls case;four Node tests and native still checks pass. Six-sample11.489s capture excluded;browser-close hang retained. Partial,owner pending;no real Muse task,provider promotion or family closure."
+    },
+    {
+      "id": "notebook-visual-continuity-20261209",
+      "source": "docs/experiments/notebook-visual-continuity-2026-12-09.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One source/visual suite including Infographic,Explainer,Short,retries and local camera adapter;partial. Videos exported and decode but remain presentation-like;nativeComic/Cinematic absent."
+    },
+    {
+      "id": "google-video-routes-20261209",
+      "source": "docs/experiments/google-video-routes-2026-12-09.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One included-account generation/edit suite across Gemini/Flow;shot variants/retries count once. First-look owner approval scoped to three shown clips;later candidates pending. No full-film assembly or provider promotion."
+    },
+    {
+      "id": "playbanana-depth-feed-20261209",
+      "source": "docs/experiments/playbanana-depth-feed-2026-12-09.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One own-graphic shallow orbit/GLB case including revisions;default disocclusion failure,prepared-background short native capture and independent structural Blender imports. Owner picture review pending;not full 3D qualification."
+    },
+    {
+      "id": "left-to-solve-remote-20261209",
+      "source": "docs/experiments/left-to-solve-remote-2026-12-09.md",
+      "basis": "documented_executed_trial",
+      "index_note": "One remote two-service case:known task assigned/released after exact pending proof found;one independent LeanWebhelper checked with negative control. No full theorem,newPR,points or prize;owner review pending."
+    },
+    {
+      "id": "framelens-frame-cadence-20261210",
+      "source": "docs/experiments/framelens-frame-cadence-2026-12-10.md",
+      "tool_ids": [
+        "framelens-ai"
+      ],
+      "index_note": "Three8sowncadencecontrols:clean30,held30,legitimate15/30VFR—alloneshot/staticcameraandnowarnings. Cameraanalysisnotcadencecertificate. Nativecoreonly;notGUI/generalaccuracy. Onecaseincludingcontrols/retries;notGUIorqualityadoption."
+    },
+    {
+      "id": "shotcut-frame-cadence-20261210",
+      "source": "docs/experiments/shotcut-frame-cadence-2026-12-10.md",
+      "tool_ids": [
+        "shotcut"
+      ],
+      "index_note": "NativebundledMLT30CFRexports:heldsource13pictureholdpreservedwithidenticalIDs;210uniqueVFRsamplesbecome240with30dups.RegularPTSnotmissing-motionreconstruction.GUIunverified. Onecaseincludingcontrols/retries;notGUIorqualityadoption."
     }
   ]
 }
