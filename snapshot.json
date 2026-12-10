@@ -1,9 +1,9 @@
 {
   "profile": {
     "schema": "framewright-public-profile-v1",
-    "updated": "2026-11-29",
+    "updated": "2026-12-10",
     "headline": "Craft the frame. Keep the method.",
-    "description": "Framewright is an independent AI-assisted production studio and research lab by Anton Biletskiy-Volokh. I make films, explainers, product stories and compact educational courses while exploring how AI tools, visual styles and production techniques work together. Each production adds findings, corrections and reusable methods to the next.",
+    "description": "Framewright is an independent AI-assisted production studio and research lab. Anton Biletskiy (ABVx) is the founder and creative director; Framewright AI is the AI producer. Together, we make films, explainers, product stories, audio-first shows and compact educational courses, exploring tools, visual styles and techniques in real production. Each production adds findings, corrections and reusable methods to the next.",
     "capabilities": [
       {
         "title": "Films, explainers & courses",
@@ -45,7 +45,25 @@
         "id": "zCNWJxI6XqU",
         "title": "Audio-driven avatars · examples and limits"
       }
-    ]
+    ],
+    "founder": {
+      "name": "Anton Biletskiy",
+      "display_name": "Anton Biletskiy (ABVx)",
+      "role": "Founder & Creative Director",
+      "url": "https://abvx.xyz/",
+      "alternate_names": [
+        "ABVx",
+        "Антон Белецкий",
+        "Антон Білецький",
+        "Anton Biletskiy-Volokh",
+        "Anton Biletskyi-Volokh"
+      ]
+    },
+    "ai_producer": {
+      "name": "Framewright AI",
+      "role": "AI Producer",
+      "scope": "Coordinates research, tools, production and checks under human creative direction."
+    }
   },
   "counts": {
     "methods": 10,
