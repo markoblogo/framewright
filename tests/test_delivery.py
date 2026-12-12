@@ -44,15 +44,15 @@ class DeliveryTests(unittest.TestCase):
 
     def test_youtube_legacy_copy_is_split_and_never_downloaded(self):
         (self.root/'copy.txt').write_text(
-            'YOUTUBE\n\nPRIMARY TITLE\nMain\n\nALTERNATIVE TITLES FOR A/B\n'
-            '1. Second\n2. Third\n\nDESCRIPTION\nA paragraph.\n'
+            'YOUTUBE\n\nPRIMARY TITLE\nMain\n\nDESCRIPTION\nA paragraph.\n'
             '\nTAGS\nart, ink\n\nOPTIONAL PINNED COMMENT\nHidden note',
             encoding='utf-8')
+        self.data['variants'][0]['publication_length_exception'] = 'Legacy parser fixture with intentionally short test copy.'
         self.run_build()
         page = (self.root/'review.html').read_text()
-        for value in ['Main', 'Second', 'Third', 'A paragraph.', 'art, ink']:
+        for value in ['Main', 'A paragraph.', 'art, ink']:
             self.assertIn('>' + value + '</pre>', page)
-        self.assertEqual(page.count('type="button" data-copy='), 5)
+        self.assertEqual(page.count('type="button" data-copy='), 3)
         self.assertNotIn('Download copy', page)
         self.assertNotIn('Hidden note', page)
 
@@ -86,6 +86,93 @@ class DeliveryTests(unittest.TestCase):
         self.assertIn('data-field="Extra copy"', page)
         self.assertNotIn('href="copy.txt" download', page)
 
+    def test_multiple_youtube_titles_block_packaging(self):
+        self.data['variants'][0]['publication'] = {'titles':['Main','Alternative']}
+        with self.assertRaisesRegex(ValueError, 'one title'):
+            self.run_build()
+
+    def test_underfilled_complete_copy_does_not_replace_review_page(self):
+        self.run_build()
+        before = (self.root/'review.html').read_bytes()
+        self.data['variants'][0]['publication'] = {
+            'titles':['Main'], 'description':'Brief summary.', 'tags':['art','ink']}
+        with self.assertRaisesRegex(ValueError, '4500.*450'):
+            self.run_build()
+        self.assertEqual(before, (self.root/'review.html').read_bytes())
+
+    def test_complete_copy_counts_exact_pasted_separators_and_newlines(self):
+        self.data['variants'][0]['publication'] = {
+            'titles':['Main'], 'description':'é\n' * 2250,
+            'tags':['a' * 224, 'b' * 224]}
+        # A trailing newline is stripped from the actual copied field.
+        self.data['variants'][0]['publication']['description'] += 'x'
+        receipt = self.run_build()
+        check = receipt['publication_checks'][0]
+        self.assertEqual(check['state'], 'pass')
+        self.assertEqual(check['characters'], {'Primary title':4, 'Description':4501, 'Tags':450})
+        self.assertEqual(check['title_count'], 1)
+
+    def test_copy_hard_caps_apply_even_with_length_exception(self):
+        variant = self.data['variants'][0]
+        variant['publication_length_exception'] = 'A short clip only supports a small factual description.'
+        for name, value in [('titles',['x' * 101]), ('description','x' * 5001), ('tags',['a' * 249,'b' * 250])]:
+            with self.subTest(field=name):
+                variant['publication'] = {name:value}
+                with self.assertRaisesRegex(ValueError, 'exceeds'):
+                    self.run_build()
+
+    def test_copy_upper_boundaries_are_accepted(self):
+        self.data['variants'][0]['publication'] = {
+            'titles':['t' * 100], 'description':'d' * 5000,
+            'tags':['a' * 249,'b' * 249]}
+        check = self.run_build()['publication_checks'][0]
+        self.assertEqual(check['characters'], {'Primary title':100, 'Description':5000, 'Tags':500})
+
+    def test_windows_line_endings_cannot_inflate_copy_budget(self):
+        self.data['variants'][0]['publication'] = {
+            'titles':['Main'], 'description':('x\r\n' * 1500) + 'Y',
+            'tags':['a' * 224,'b' * 224]}
+        with self.assertRaisesRegex(ValueError, '4500.*450'):
+            self.run_build()
+
+    def test_windows_line_endings_are_normalized_before_cap_and_render(self):
+        self.data['variants'][0]['publication'] = {
+            'titles':['Main'], 'description':('x\r\n' * 2499) + 'XY',
+            'tags':['a' * 224,'b' * 224]}
+        check = self.run_build()['publication_checks'][0]
+        self.assertEqual(check['characters']['Description'],5000)
+        self.assertNotIn('\r',(self.root/'review.html').read_text())
+        fields = delivery.publication_fields('youtube',{'description':'first\rsecond'},'')
+        self.assertEqual(dict(fields)['Description'],'first\nsecond')
+
+    def test_short_copy_needs_a_specific_retained_reason(self):
+        variant = self.data['variants'][0]
+        variant['publication'] = {'titles':['Main'], 'description':'Only demonstrated facts.', 'tags':['art','ink']}
+        variant['publication_length_exception'] = 'Short'
+        with self.assertRaisesRegex(ValueError, 'specific editorial reason'):
+            self.run_build()
+        reason = 'Short clip; no additional verified facts or useful tag aliases remain.'
+        variant['publication_length_exception'] = reason
+        check = self.run_build()['publication_checks'][0]
+        self.assertEqual(check['state'], 'documented_length_exception')
+        self.assertEqual(check['length_exception'], reason)
+
+    def test_duplicate_tags_do_not_fill_the_budget(self):
+        self.data['variants'][0]['publication'] = {'titles':['Main'], 'tags':['Art',' art ']}
+        with self.assertRaisesRegex(ValueError, 'duplicates'):
+            self.run_build()
+
+    def test_legacy_alternatives_are_not_silently_discarded(self):
+        (self.root/'copy.txt').write_text('PRIMARY TITLE\nMain\nALTERNATIVE TITLES FOR A/B\n1. Other')
+        with self.assertRaisesRegex(ValueError, 'one title'):
+            self.run_build()
+
+    def test_incomplete_legacy_copy_cannot_be_a_final_package(self):
+        self.data['state'] = 'final'
+        self.data['variants'][0]['required_files'] = ['video','copy']
+        with self.assertRaisesRegex(ValueError, 'requires one title, description and tags'):
+            self.run_build()
+
     def test_all_downloads_precede_platform_copy_in_fixed_order(self):
         (self.root/'portrait.mp4').write_bytes(b'portrait fixture')
         (self.root/'sound.wav').write_bytes(b'original audio')
@@ -93,7 +180,7 @@ class DeliveryTests(unittest.TestCase):
             {'platform':'tiktok','files':{'video':'portrait.mp4'},
              'publication':{'caption':'TT caption','first_comment':'TT comment'}},
             {'platform':'youtube','files':{'video':'film #1.mp4'},
-             'publication':{'titles':['YT main','YT second'], 'description':'YT description'}}]
+             'publication':{'titles':['YT main'], 'description':'YT description'}}]
         self.data['extras'] = [{'label':'Audio','path':'sound.wav'}, {'label':'Notes','path':'copy.txt'}]
         self.manifest.write_text(json.dumps(self.data))
         def run(args, **kwargs):
@@ -125,11 +212,15 @@ class DeliveryTests(unittest.TestCase):
         variant['subtitles_required'] = False
         (self.root/'cover.png').write_bytes(b'cover fixture')
         variant['files']['cover'] = 'cover.png'
+        variant['publication'] = {'titles':['Instrumental'], 'description':'Original instrumental test.', 'tags':['instrumental']}
+        variant['publication_length_exception'] = 'Subtitle-policy fixture with intentionally short publication copy.'
         self.run_build()
 
     def test_explicit_final_scope_and_extra_download(self):
         self.data['state'] = 'final'
         self.data['variants'][0]['required_files'] = ['video', 'copy']
+        self.data['variants'][0]['publication'] = {'titles':['Instrumental'], 'description':'Original soundtrack.', 'tags':['instrumental']}
+        self.data['variants'][0]['publication_length_exception'] = 'File-scope fixture with intentionally short publication copy.'
         (self.root/'music.wav').write_bytes(b'music fixture')
         self.data['extras'] = [{'label':'Soundtrack <mix>', 'path':'music.wav'}]
         receipt = self.run_build()

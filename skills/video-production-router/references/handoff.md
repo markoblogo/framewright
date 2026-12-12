@@ -27,6 +27,8 @@ or successful render. Feed later owner corrections back at their supported scope
 
 ## Source-copy and rights checks
 
+For YouTube publication copy,apply the [single-title and full-budget gate](../../../docs/publication-copy.md#mandatory-packaging-gate-12december2026). Inspect the delivery receipt's publication_checks before handoff:one title,description/tag character counts,complete vs incomplete and any specific editorial exception. No routine A/B alternatives or ten-tag default. Numeric checks do not prove relevance or SEO results. Preserve accepted/published copy unless an edit is authorised.
+
 State the comparison explicitly: compare each proposed product claim, title, author,
 feature and CTA against the supplied source/repository. Name the source. If a source
 is available, read the relevant part and identify the supported facts. Do not equate

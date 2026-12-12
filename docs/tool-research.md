@@ -1,5 +1,12 @@
 # Tool review and test inventory
 
+[HandBrake native faststart](experiments/handbrake-faststart-2026-12-11.md):oneCLI1.11.2 off/on case and explicitly separate lossless browser control;byte-range counterexample retained.Corrected full film owner-published;no general quality/rank promotion.
+
+
+[Подборка 11 декабря](research/tool-intake-2026-12-11.md): 18 URL, пять новых исследовательских карточек и четыре обновления. Qwen-SVG, UE 5.9, WorldRender, NB3 perception, Dexter, Google Labs и Pixel Studio; будущие пробы связаны с существующими вопросами. Без установки, генерации, новых семей испытаний и изменения рангов.
+
+[TONFELD STUDIO real-film acceptance](experiments/tonfeld-studio-acceptance-2026-12-11.md): private 0.14.0 A/B independently accepted across 15 check groups, including exact PNG/PCM, both-pin guards, review/2 replay after restart and lifecycle regressions. FW-LOCAL-1 complete;FW-LOCAL-2 used successfully for the genuine Satyress glyph correction,with exact A/B PNGs and restart-idempotent return. Startup-wait incidents retained;film owner review pending. Same case, no new trial, public release or rank promotion.
+
 [Playbanana3 shallow feed probe](experiments/playbanana-depth-feed-2026-12-09.md):one own-graphic PREVIS-01/GLB-NAMED-01 case;prepared-background shallow insert usable,default disocclusion failure and structural Blender reopen retained. Wider orbit,metric scale,normal/relight and general scene reconstruction remain open. No rank promotion.
 
 
@@ -770,3 +777,23 @@ Three actual case-counted trials;variants/retries not extra entries. Existing239
 [Left to Solve full review](productions/left-to-solve.md):one English186.1sfilm;project overview precedes bounded remote test,large native actions and original geometry. Owner review pending;one two-service trial separate,no provider promotion.
 
 Radar06cadencepilot:twoexecutedcorecases, [FrameLens](experiments/framelens-frame-cadence-2026-12-10.md) and [Shotcut](experiments/shotcut-frame-cadence-2026-12-10.md);no newfamily/rankpromotion. Pilotownerreviewpending.
+
+[Elephant Walk local first look](experiments/elephant-walk-local-2026-12-11.md):one scopedMaclaunch/sign-in/licence/help check;retainedstudioKVMutility,cross-deviceoperationuntested. No defaultproductionprovider/rankpromotion.
+
+[Audacity equal-peaks](experiments/audacity-equal-peaks-2026-12-11.md):onepartialnativecorecase fromRadar07. Matchingpeaks differed7.58LU;matchingloudness yielded−26.04LUFS each. Reopen/4.0GUIunverified;no rankpromotion.
+
+
+## MurmurLayer Pro — retained workflow case
+
+One integrated [native ZERO workflow case](experiments/murmurlayer-zero-workflow-2026-12-11.md): known-grid split, first/last extraction, ten-input batch with recovered opening failures and manual offset comparison. Scoped studio application retained; no blanket privacy/codec qualification.
+
+
+## 4ier Zoo review and Pixel Studio
+
+[Nativeworkshopreview](productions/4ier-zoo-review.md) and[one PixelStudio componentcase](experiments/pixel-studio-zoo-bug-2026-12-11.md) retained.Publicfeedbacktrail is not aprivatepipeline/hardwareaudit.Pixel nativecomponentsused;CLI failure andfullapp limits remain.
+
+## Parallax, terrain and live characters — 11–12 December 2026
+
+[20-URL source review](research/tool-intake-2026-12-12.md): eleven new discovery cards, three follow-ups, no executed trial. Separate generative layer preparation from deterministic motion; first optional scope uses owned prepared planes without API spending. TerraBanana licence and LangCore bundled-asset restrictions remain explicit; gflow-cli is unofficial/account-gated. Existing Qwen-SVG/Nano Banana/Playbanana evidence preserved; queue families, ranks and production pauses unchanged.
+
+[C++3DStyles native recipe atlas](experiments/cpp-style-native-transfer-2026-12-12.md):630entries verified;one nativeC++ rebuild/palette/transfer suite. Local evaluation/attributed review;commercial rights unresolved.

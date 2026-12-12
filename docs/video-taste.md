@@ -1,6 +1,6 @@
 # Video taste — this studio's reusable owner preferences
 
-Updated 28 November 2026. These rules preserve explicit owner corrections and
+Updated 11 December 2026. These rules preserve explicit owner corrections and
 standing preferences from the supplied production conversation and linked cases.
 They are scoped working instructions, not universal design laws or model qualification.
 The current brief and a later explicit owner decision take precedence. Each new
@@ -25,6 +25,7 @@ copying settings into a competing policy. New inferred generalisations remain pr
 | VT-BRAND | A film includes an FW ending | Replacing the accepted logo-and-sound master with an invented text card |
 | VT-MIX | Voice-led exploratory tours | Background music competes with speech or needs needless fragment-by-fragment gaps |
 | VT-ENDING | Films intended for standalone playback | An abrupt stop after the final story beat |
+| VT-VERTICAL-LOOP | New vertical videos, including Shorts and TikTok | A branded outro interrupts repeat playback |
 
 ## VT-MOTION — sustain the scene, not just the pilot
 
@@ -77,6 +78,8 @@ Owner correction2December2026 — [cyborg flyV2](productions/cyborg-fly.md#owner
 Owner correction7December2026 — [PLAUD/CardputerV2](productions/plaud-cardputer-reviews.md#v2--owner-picture-and-pacing-correction):in a hands-on personal-use review,remove dead time while searching for the button,repeated handling andunsuccessful mounting attempts when the demonstrated operation is subsequently successful. Show ring placement then the securely mounted result. This does not authorise hiding an actual failed function orpresenting an unverified result as working. Reframe distracting tabletop areas,enlarge the specific Companion field being explained,andreplace a shaky ending. The owner rejected V1as drawn-out,visually unengaging andmonotone;requested shorter narration,contrasting recreated-idea voice,more relevant3Dandclear file-workflow visualisation. Apply to these three revisions;do not make a universal3D/effect quota. Check selected source ranges andthe sequence of input/action/result,not just chapter-centre stills. LinksVT-FRAME,VT-VOICE andVT-MIX.
 
 Follow-up owner correction — [PLAUD/Cardputer V3](productions/plaud-cardputer-reviews.md#v3--restore-the-real-use-story): adding more 3D overcorrected the earlier flat edit. Preserve successful, meaningful real actions: putting on the cap, walking to the car and the mounted recorder on the road. Retain the improved rhythm. Keep explanatory labels outside bounded device geometry and verify every camera phase, not only a centre still. Use an actual device/interface reference for identifiable lettering and keys. A catalogue voice change does not establish improved narration; the owner preferred the earlier English voice. No universal illustration quota follows from this correction.
+
+Owner11December2026 — [MP4 fast-start full film](productions/faststart-pilot.md):the pilot direction was suitable but empty waiting players looked dead,the lower native-export caption touched the video,and the picture felt too dark. Under VT-SCENES/VT-FRAME/VT-READ,show an animated loading indicator in genuine waiting regions,clearly distinguish editorial indicators from native UI evidence,reserve a visible gap between picture and captions,andinspect the overall exposure in encoded source ranges. These are this film’s corrections;do not hide failed playback or alter measured start times.
 
 ## VT-READ — inspect the delivered small-screen result
 
@@ -226,6 +229,16 @@ The owner requested this as a standing rule after reviewing
 [Watch Duty](productions/watch-duty-radio.md). Its one-second fade is
 specific to that cut.
 
+## VT-VERTICAL-LOOP — no branded outro by default
+
+**Rule:** new vertical videos, including YouTube Shorts and TikTok, omit the FW ident, branded end card and its separate sound sting by default. Include them only when the owner explicitly requests them. Design the last picture and audio beat for repeat playback; do not append a forced fade or closing card merely to make a short standalone. A deliberate narrative ending remains a brief-specific choice.
+
+**Owner direction, 11 December 2026:** «в вертикальных видео по умолчанию без нашей фирменной заставки ибо что в шортс что в тикток все ориентированно на повторное проигрывание по кругу и она это разбивает. сейчас опубликовал, но в целом не надо этого делать». [Source case and publications](productions/satyress-roadie.md#owner-publication-and-vertical-ending-default).
+
+**Check:** state ident omitted in the vertical brief/timeline. Before handoff, inspect the encoded end-to-start picture and audio transition; a successful decode alone does not establish a smooth or satisfying loop. If an ident is explicitly requested, use the canonical aspect-matched master and sound under VT-BRAND.
+
+**Scope:** this explicit future default overrides the broader Radar ending wording for vertical outputs. The published Satyress v1 is retained unchanged; this is a new standing preference, not a repeated failure or request to regenerate historical films. Landscape Radar keeps its existing ident default.
+
 ## Keep case-only details in their cases
 
 The phone-screen tracking repair and [Same Street](productions/same-street-three-moods.md)'s wheel/foot surface contact are functional corrections, not new taste laws. Surface-height, planted-stance and encoded contact inspections live in Street's recipe; the requested20% tempo increase stays case-specific.
@@ -298,6 +311,11 @@ Owner8December2026 — texture-role full review:the full film was returned as pr
 
 ### Radar ending — standing owner instruction8December2026
 
-Every Radar video includes the exact accepted landscape FW ending with its sound by default. Omit only when the owner explicitly requests it. This supersedes optional brand placement for Radar;other genres retain their existing scope. Check the actual final encoded ending and matching audio,not only the presence of a source file.
+Landscape Radar videos include the exact accepted landscape FW ending with its sound by default; omit when the owner explicitly requests it. The later 11 December 2026 VT-VERTICAL-LOOP instruction overrides this for vertical outputs: no ident/sting unless explicitly requested. Other genres retain their scoped rules. When selected, check the actual final encoded ending and matching audio, not only the presence of a source file.
 
 Owner9December2026 — Quest Drop framing correction:tiny portrait UI islands on blurred filler,clipped native labels and repeated coffee/feet were rejected despite technical/text-bound QA. For similar web-app reviews,capture a wide enough source first;use large complete native target regions or deliberate UI+footage pairs. Inspect the actual source content at shot start/middle/end across the whole cut,not only the authored captions. Adding more repeats of two stock clips does not establish variety. Record recurrence and owner acceptance separately. [Case](productions/quest-drop-review.md#owner-correction--9-december-2026-full-v2).
+
+
+Owner correction 10 December 2026 — [AI water and energy](productions/ai-water-energy.md#owner-pacing-correction-and-v2). For popular-science films, evaluate the viewer’s progression through the whole edit. A continuously animated composition can still linger after its information and action are exhausted. The owner rejected v1’s repeated 12–17-second explanatory layouts and excessive graph/diagram presence. Build a relatable hook, concrete actions and a varied sequence of live footage, 3D and short comparisons. Let light humour support comprehension. Inspect changes of shot purpose and source ranges alongside caption clearance. V2 uses a shorter narration and 51 shots for this film; its owner review remains pending. These durations are a selected edit, not a universal timing quota.
+
+Owner direction11December2026 — [Elephant Walk](productions/elephant-walk-review.md): v1 was animated and active without gross errors;the owner explicitly classifies v2 as new creative enrichment,not a repeated mistake. For product reviews where a highly technical presentation lacks human presence,choose relevant live-action work/device footage alongside native proof and 3D. Purposeful motion and human presence are separate creative dimensions. Stock illustrates context and must not impersonate a product test or user endorsement;keep facts and genuine observations intact. No universal footage quota follows.

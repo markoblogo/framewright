@@ -60,16 +60,16 @@ Component capabilities:
     }
   },
   "excluded_summary": {
-    "task does not match": 215,
-    "style not indexed for this tool": 350,
-    "input kind does not match or is unindexed": 340,
-    "task evidence below requested level": 265,
-    "requested speech language not indexed at this evidence level": 349,
-    "feature unavailable or below level: video-export": 344,
-    "feature unavailable or below level: paper-cut-regroup": 350,
-    "feature unavailable or below level: narration": 349,
-    "feature unavailable or below level: still-export": 349,
-    "retained rights classification excluded or unknown for requested use": 58,
+    "task does not match": 227,
+    "style not indexed for this tool": 373,
+    "input kind does not match or is unindexed": 363,
+    "task evidence below requested level": 285,
+    "requested speech language not indexed at this evidence level": 372,
+    "feature unavailable or below level: video-export": 367,
+    "feature unavailable or below level: paper-cut-regroup": 373,
+    "feature unavailable or below level: narration": 372,
+    "feature unavailable or below level: still-export": 372,
+    "retained rights classification excluded or unknown for requested use": 61,
     "low-quality explicit fallback;enable --include-fallbacks to inspect": 2
   },
   "excluded": []

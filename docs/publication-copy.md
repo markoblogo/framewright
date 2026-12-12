@@ -1,6 +1,6 @@
 # Publication copy for YouTube and TikTok
 
-Framewright standard. YouTube packaging guidance rechecked 23 November 2026.
+Framewright standard. Owner packaging correction12December2026;description/tag guidance rechecked the same day.
 Connector access was checked 22 November 2026.
 Use with the [standard publication page](../skills/video-production-router/references/preview.md)
 when a film reaches publication packaging. Keep the research and test notes in
@@ -50,6 +50,18 @@ For account audits and publishing tools, see the [publishing and audit research]
   · [YouTube Search](https://support.google.com/youtube/answer/16090438)
   · [Recommendations](https://support.google.com/youtube/answer/16559650)
 
+### Mandatory packaging gate —12December2026
+
+The owner reported another recurrence on the C++3DStyles review:two titles,a short description and roughly ten tags despite the existing rule. The film was published as delivered;preserve that package and apply this correction to subsequent copy. This is a packaging recurrence,not a picture/sound rejection or a new film/trial.
+
+1. **One title.** No second/third title,no A/B labels,no routine title test. Do not append alternatives as extra text. A future explicit owner request is a separate scope;tool suggestions do not override this rule.
+2. **Use the description budget.** The working target for a fully packaged video is **4500–5000 characters** of useful film-specific copy. This target operationalises the owner's request to use the available space;it is not a YouTube ranking recommendation or a promise of better performance. Start with the concrete viewer payoff and primary topic. Develop the actual subject,demonstrated functions/tests,results,practical applications and limitations. Add verified sources,accurate credits,the standard footer and relevant hashtags. Include chapters only when their timings and minimum lengths match the cut. Do not invent facts,repeat paragraphs or paste a keyword list to reach a number.
+3. **Use relevant tag coverage.** Working target **450–500 characters total** in the exact comma-separated copied field. Include the actual project/topic,precise methods,use cases and useful variants. Count spaces and comma separators. Ten is not a tag limit;500characters is. Reject duplicates and unrelated popular keywords. Tags remain separate from the description and its small hashtag footer.
+4. **Do not silently shorten.** If the actual clip cannot support these targets without filler,record a specific editorial reason in the existing brief and variant.publication_length_exception. This is an evidence-based exception,not a stock excuse or permission to omit copy. The receipt exposes it as documented_length_exception rather than an ordinary pass. A short preparation pilot may have partial copy;that is recorded as incomplete,not publication-ready.
+5. **Check before handoff.** The canonical delivery builder rejects multiple titles,over100title characters,over5000description characters,over500tag characters,duplicate tags,and under-target complete copy without the retained reason. For final YouTube copy,all three fields are required,including legacy text input. The receipt's publication_checks records exact field lengths,title/tag counts and exception status. Semantic relevance,source accuracy and usefulness still require editorial inspection. Never trim text silently or weaken the check to get a package through.
+
+Previously generated pages and published metadata remain unchanged. Legacy text-copy input remains readable;legacy A/B alternatives are rejected on a new build rather than silently discarded. Any freshly rebuilt complete copy follows the current gate.
+
 ### YouTube Shorts — owner rule,29November2026
 
 Use `format: "shorts"` and exactly **one** title in `publication.titles`;do not supply an A/B alternative. Append **3–4specific topical hashtags directly after the title wording**,within YouTube’s total100character title limit. Then supply a separate useful description and separate Studio Tags field. Keep those fields distinct from TikTok caption/first comment. The single-title landscape rule above also applies;do not rewrite previously accepted packages automatically.
@@ -82,6 +94,7 @@ YouTube Studio Tags field. [YouTube hashtag guidance](https://support.google.com
    are verified, and tags cover relevant wording without repetition. Use
    content value to set length and tag count. Verify both brand links and the
    final hashtag line.
+   Inspect publication_checks:one title,4500–5000description characters and450–500tag characters,or a specific retained length exception. An incomplete receipt is not a complete publication handoff.
 4. Record the check in the existing production record. During regular
    editorial review, use actual search terms, Home/Suggested and available
    retention data to refine the next packages. Document platform guidance
@@ -126,7 +139,7 @@ or changing published metadata.
 | YouTube Studio Trends and Reach, TikTok Creator Search Insights and native search | Default for wording and measurement. Record missing surfaces or data. |
 | [Google Trends](https://newsinitiative.withgoogle.com/resources/trainings/advanced-google-trends/) with **YouTube Search** selected | Free comparison of relative interest for a fixed region and period. Its normalized index does not provide monthly search counts. |
 | [TikTok Creative Center Trends](https://ads.tiktok.com/resources/help/article/how-to-use-trends) | Optional regional check for relevant hashtags or topics. Creative Center advertising keyword data describes ads. Keep it separate from organic search evidence. |
-| vidIQ YouTube SEO and Packaging Studio skills | Reuse the workflow for audience, search phrasing, evidence and distinct title variants. Metered connector features were unavailable in that reviewed route. Charged keyword estimates and outlier searches are optional and outside the default route. |
+| vidIQ YouTube SEO and Packaging Studio skills | Reuse audience,search phrasing and evidence research;deliver one selected title. Do not inherit suggested A/B variants. Metered connector features were unavailable in that reviewed route. Charged keyword estimates and outlier searches are optional and outside the default route. |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Existing open-source CLI for small samples of public YouTube result titles and IDs. Read metadata only. Useful for vocabulary and packaging examples. Keep samples separate from demand and ranking measurements. Fall back to native search if extraction fails. |
 | [Google API Python Client](https://github.com/googleapis/google-api-python-client) with [YouTube Data API](https://developers.google.com/youtube/data/reference/rest/v3/search/list) | Open-source client and official endpoint for a repeatable public-metadata sample if volume later justifies integration. Requires a configured Google project and quota. |
 | [pytrends](https://github.com/GeneralMills/pytrends), [TikTok-Api](https://github.com/davidteather/TikTok-Api) and [TikTok Research API](https://developers.tiktok.com/products/research-api/) | Reference only. pytrends is archived. The unofficial TikTok wrapper depends on a web session and exposes no verified Creator Search Insights equivalent for this workflow. The official Research API requires qualified access. |
@@ -148,10 +161,7 @@ tools/python/media-acquisition/bin/yt-dlp --ignore-config --skip-download \
 
 For YouTube, review impressions, CTR and retention or watch time by source
 where available. Read actual Search terms separately from Home and Suggested.
-For eligible videos, use the native A/B test when testing is warranted. Change
-one dimension to isolate it and read the result by watch-time share. Record an
-inconclusive result as such. [Reach reports](https://support.google.com/youtube/answer/9314355)
-· [Native title and thumbnail tests](https://support.google.com/youtube/answer/16391400)
+Routine title A/B is owner-disabled. Use actual analytics to improve the next single title and description;do not schedule or propose a native test automatically. An explicitly requested future experiment needs its own scoped decision. [Reach reports](https://support.google.com/youtube/answer/9314355)
 
 For TikTok, compare search exposure where available and watch time, completion
 and shares across similar edits. Record the date, metric and traffic source.

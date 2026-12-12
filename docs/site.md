@@ -238,3 +238,18 @@ Desktop 1280 and mobile 390/320 checks passed with the decoded cover and no hori
 ## Founder, creative direction and AI production —10 December2026
 
 Owner-selected public identity: Anton Biletskiy (ABVx), linked to https://abvx.xyz/, is Founder & Creative Director; Framewright AI is AI Producer under human creative direction. Canonical public profile, static/runtime descriptions, About and footer agree. Person structured data uses Anton Biletskiy with ABVx, Антон Белецкий, Антон Білецький and both Biletskiy-Volokh/Biletskyi-Volokh transliterations as alternate names. The longer documentary names remain metadata aliases; contact email unchanged. This copy update does not add autonomous production or self-service capabilities. Desktop/mobile checks and deployment receipts are retained privately under records/landing-roles-20261210/.
+
+## Elephant Walk toolkit partnership —11 December2026
+
+Owner selected Elephant Walk for the existing Collaborations strip. Official header-mark geometry and a compact wordmark follow the retained logo treatment;all seven previous destinations remain. The primary partner link is the normal vendor URL,with lifetime review access identified in its tooltip. Private account and affiliate operating details stay in studio management;the selected review description carries its brief affiliate/free-access disclosure.
+
+Desktop1280/mobile390and320 checks passed with a decoded icon and no horizontal overflow. GitHubPages commit `0a5e221026f337dff19a5d4816eb0ca5af155500`,run48679262717,succeeded;anonymous public HTML matches the checked source. Owner separately confirmed updating the existing public Sites mirror;version23 from `d3f965330c89816b173244955d0ecf4f03404499` deployed successfully with audience unchanged. Private receipts:records/landing-elephant-walk-20261211/. No Framewright software release.
+
+
+## 11 December — MurmurLayer partner logo
+
+Official MurmurLayer symbol added to both sets of the existing partner logo strip. GitHub Pages commit `1e73ddb33d979def519f9d39995a746609f732db`, native deployment succeeded and anonymous HTML/SVG identity checked. Public mirror version24 also succeeded. Desktop/mobile screenshots showed the logo with the existing row and no horizontal overflow. Private receipt retains deployed hashes; no account or access-grant details exported.
+
+Owner subsequently published [the MurmurLayer Pro review](https://youtu.be/aQnkoP1PGpE). The existing collaboration note now links to it on GitHub Pages (commit `3f0cb7f`, successful native deployment and live HTML check) and mirror version25 (native deployment succeeded).
+
+11December2026:the owner published the[4ier Zoo / Elephant Walk follow-up](https://youtu.be/oV0I1VCD1l4). Added one review link in the existingcollaborationnote,no duplicatepartnercard. GitHubPagescommit`f06541b` succeeded andanonymousliveHTMLwaschecked;publicmirrorversion26 native deployment succeeded. NoFWsoftwarerelease.
