@@ -96,6 +96,8 @@ that exact revision, then explicitly select a final if accepted.
 Caption geometry and reading time are different checks; [timing preflight](../examples/production-reuse/README.md)
 is an English heuristic, not an automatic retime or approval.
 
+Vertical videos omit the FW ident/sting by default unless explicitly requested. Check the encoded end-to-start transition under [VT-VERTICAL-LOOP](video-taste.md#vt-vertical-loop--no-branded-outro-by-default).
+
 ## Shared boundaries
 
 No new paid call, upload or public publication follows from an example, old approval

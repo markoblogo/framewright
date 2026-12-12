@@ -426,6 +426,74 @@ No visual-style qualification from an export boundary test.
 
 **Limits:** One six-second controlled fixture only. No automatic provider or rank promotion. Measured native stream-copy fixture did not meet exact90picture boundary; see scoped manual trial. Catalogue feature remains documented, no provider promotion.
 
+## Audacity
+
+**Role:** editing. **Inputs:** audio.
+
+**Style directions:** .
+Audio-only native controlled comparison;not a visual style qualification.
+
+**Tested version/scope:** 3.7.9ARM;4.0.2GUIunverified
+
+**Licence:** GPL-licensed official Audacity3.7.9ARM application used locally;no binaries redistributed. Bundledcomponent redistribution not assessed.
+
+| Feature | Evidence | Scope / source |
+| --- | --- | --- |
+| `audio-export` | documented | Two owned synthetic speech controls: native Audacity3.7.9 Normalize exports at −3.00dBFS differ7.58LU; native LoudnessNormalization target−26 produces −26.04LUFS for both, with peaks−5.02/−12.60dBFS. SavedAUP3files pass SQLite quick_check. Reopen command failed; GUI save/reopen and4.0.2 processed exports are unverified. [Source](https://github.com/audacity/audacity/releases/tag/Audacity-3.7.9) |
+
+**Limits:** One controlled phrase pair;no population hearing test GUI/reopen/4.0.2 result unverified No automatic provider or rank promotion
+
+## HandBrake
+
+**Role:** editing. **Inputs:** video.
+
+**Style directions:** .
+No visual-style qualification from a container/export test.
+
+**Tested version/scope:** 1.11.2 CLI macOS arm64
+
+**Licence:** HandBrake GPLv2;bundledcomponenttermsseparate.Output source rights require independent clearance;no binary redistribution.
+
+| Feature | Evidence | Scope / source |
+| --- | --- | --- |
+| `video-export` | documented | Native CLI1.11.2 web-optimization off/on on7s720p30;moov end/front.Both decode;native packet payload differs.Controlled browser pair separately preserves210frames;rangeoff/on context retained.No GUI,codec/colour/generalquality qualification. Retained manual native case: docs/experiments/handbrake-faststart-2026-12-11.md;not a routed outputs.json experiment and no provider promotion. [Source](https://handbrake.fr/) |
+
+**Limits:** Transcodes;not a lossless rewrapper. Native-off/on packet payloads differ. No GUI,4K,HDR,colour or subjective quality qualification.
+
+## MurmurLayer
+
+**Role:** editing. **Inputs:** image, video.
+
+**Style directions:** .
+Utility operations do not qualify a visual style.
+
+**Tested version/scope:** Pro web service 2026-12-11 / Chrome UA158.0.0.0
+
+**Licence:** Web service subject to MurmurLayer terms; tested in an authorised Pro account. Source media owned by Framewright. No upstream code or application redistribution; this case does not establish transferability of account access.
+
+| Feature | Evidence | Scope / source |
+| --- | --- | --- |
+| `still-export` | documented | Browser Pro: six-panel split with and without gutters, first/last video frames, native 4K control, ten-clip batch and manual offset comparison. One integrated case; two opening timeouts recovered on one retry. Not a universal codec/privacy or continuity-generation qualification. Retained manual native case: docs/experiments/murmurlayer-zero-workflow-2026-12-11.md; not a routed outputs.json experiment. [Source](https://murmurlayer.com/) |
+
+**Limits:** Manual grids; no automatic panel-layout inference tested. Browser-supported decoding; HEVC, HDR, alpha, VFR precision and other browsers untested. Two of ten short files initially timed out; both recovered on one retry. Comparison playback is best effort, not guaranteed frame lock; no automatic take scoring or motion-speed correction. Only the already-loaded splitter/export was tested offline; no source upload observed in one operation is not a privacy audit. Depth, pose, line-art, presets, project restoration and downstream generation continuity remain untested.
+
+## Pixel Studio native raster/export components
+
+**Role:** illustrator. **Inputs:** image.
+
+**Style directions:** .
+Authored pixel control;not a generative pixel-art style qualification.
+
+**Tested version/scope:** cd5a9ca4e07669ab8090c396f50ce6d1d9761a95
+
+**Licence:** MIT application; provider terms, input assets and generated outputs remain separate. No API key does not mean offline generation or unlimited quota.
+
+| Feature | Evidence | Scope / source |
+| --- | --- | --- |
+| `still-export` | documented | One owned four-frame32x32control: native Python grid/palette functions and GIF/Aseprite writer components. Exact decodedRGBA/timings/pivot and isolated432pixelcolourchange;nativeCLI resource-limit wrapper failed. Full web/catalog/portableZIP,editor import andgeneration untested. Retained manual component case:docs/experiments/pixel-studio-zoo-bug-2026-12-11.md;not routed outputs.json or full application qualification. [Source](https://github.com/alanfrigo/pixel-studio) |
+
+**Limits:** Native CLI wrapper fails at macOS resource.setrlimit(RLIMIT_AS): current limit exceeds maximum limit;no host limits changed. Component call is not a full application,UI,worker or portable-v1ZIP acceptance. No generation,provider quota,API or model used. Native Aseprite editor opening and complex/soft-alphaart untested. GIF delays100/140/100/160ms exact;30fpsvideo samples non-frame-multiple timing.
+
 ## Source freshness
 
 Immutable repository README links retain the reviewed revision. Live documentation

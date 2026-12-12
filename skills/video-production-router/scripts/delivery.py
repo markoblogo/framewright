@@ -109,7 +109,7 @@ def publication_fields(platform, supplied, legacy):
             titles = [data.get('title', '')]
             titles += [re.sub(r'^\s*\d+[.)]\s*', '', line).strip()
                        for line in data.get('alternatives', '').splitlines() if line.strip()]
-            data['titles'] = [title for title in titles if title][:3]
+            data['titles'] = [title for title in titles if title]
         if legacy and not found:
             data['description' if platform in {'youtube', 'course'} else 'caption'] = legacy.strip()
     if platform == 'course':
@@ -118,11 +118,9 @@ def publication_fields(platform, supplied, legacy):
             ('prerequisites', 'Prerequisites'), ('learning_outcomes', 'Learning outcomes')]]
     elif platform == 'youtube':
         titles = data.get('titles', [])
-        if not isinstance(titles, list) or len(titles) > 3 or any(not isinstance(t, str) for t in titles):
-            raise ValueError('YouTube titles must be a list of at most three strings')
-        labels = (['Title A (SEO-focused)', 'Title B (CTR-focused)'] if len(titles) == 2
-                  else ['Primary title', 'Title 2', 'Title 3'])
-        fields = list(zip(labels, titles))
+        if not isinstance(titles, list) or len(titles) > 1 or any(not isinstance(t, str) for t in titles):
+            raise ValueError('YouTube copy allows one title only; remove A/B alternatives')
+        fields = list(zip(['Primary title'], titles))
         tags = data.get('tags', '')
         if isinstance(tags, list) and all(isinstance(t, str) for t in tags):
             tags = ', '.join(tags)
@@ -131,7 +129,10 @@ def publication_fields(platform, supplied, legacy):
         fields = [('Caption', data.get('caption', '')), ('First comment', data.get('first_comment', ''))]
     if any(not isinstance(value, str) for _, value in fields):
         raise ValueError('Publication fields must contain text')
-    return [(label, value.strip()) for label, value in fields if value.strip()]
+    # HTML parsing normalizes CRLF/lone CR before textContent is copied. Apply
+    # the same normalization now so limits, receipts and clipboard text agree.
+    return [(label, value.replace('\r\n', '\n').replace('\r', '\n').strip())
+            for label, value in fields if value.strip()]
 
 def copy_section(identity, label, value):
     return (
@@ -141,6 +142,32 @@ def copy_section(identity, label, value):
         '<span class="copy-status" role="status" aria-live="polite"></span></div>'
         f'<pre id="{identity}">{escape(value)}</pre></section>'
     )
+
+
+def youtube_copy_check(fields, length_exception=None):
+    """Owner's packaging gate; counts exact copyable text, not SEO effectiveness."""
+    values = dict(fields)
+    if length_exception is not None and (not isinstance(length_exception, str) or len(length_exception.strip()) < 20):
+        raise ValueError('publication_length_exception needs a specific editorial reason (20+ characters)')
+    limits = {'Primary title': 100, 'Description': 5000, 'Tags': 500}
+    counts = {name: len(values.get(name, '')) for name in limits}
+    for name, maximum in limits.items():
+        if counts[name] > maximum:
+            raise ValueError(f'YouTube {name} exceeds {maximum} characters ({counts[name]})')
+    tags = [t.strip().casefold() for t in values.get('Tags', '').split(',') if t.strip()]
+    if len(tags) != len(set(tags)):
+        raise ValueError('YouTube tags contain duplicates; add relevant coverage instead')
+    complete = all(counts.values())
+    underfilled = complete and (counts['Description'] < 4500 or counts['Tags'] < 450)
+    if underfilled and not length_exception:
+        raise ValueError('YouTube copy targets 4500–5000 description / 450–500 tag characters; '
+                         'expand useful coverage or record publication_length_exception')
+    return {'policy': 'owner-2026-12-12', 'title_count': int(bool(counts['Primary title'])),
+            'characters': counts, 'tag_count': len(tags),
+            'state': 'incomplete' if not complete else 'documented_length_exception' if underfilled else 'pass',
+            'length_exception': length_exception.strip() if length_exception else None,
+            'semantic_relevance': 'editorial_check_required'}
+
 
 def build(manifest):
     manifest = Path(manifest).resolve()
@@ -155,6 +182,7 @@ def build(manifest):
     if not isinstance(variants, list) or not 1 <= len(variants) <= 2:
         raise ValueError('Provide one or two platform variants')
     seen, records, sections, publication, download_buttons = set(), [], [], [], []
+    copy_checks = []
     # Platform order is a presentation contract,not caller insertion order.
     order = {"youtube": 0, "course": 1, "tiktok": 2}
     variants = sorted(variants, key=lambda v: order.get(v.get("platform"), 99))
@@ -219,6 +247,11 @@ def build(manifest):
             download_buttons.append(f'<a class="download {"primary" if role == "video" else ""}" href="{escape(url)}" download>Download {label} · {size_label(file.stat().st_size)}</a>')
         fields = publication_fields(platform, variant.get('publication'),
                                     checked.get('copy', (None, None, ''))[2])
+        if platform == 'youtube':
+            check = youtube_copy_check(fields, variant.get('publication_length_exception'))
+            if data['state'] == 'final' and check['state'] == 'incomplete':
+                raise ValueError('Final YouTube copy requires one title, description and tags')
+            copy_checks.append({'platform': platform, **check})
         copy_block = ''.join(copy_section(f'copy-{platform}-{i}', label, value)
                              for i, (label, value) in enumerate(fields))
         sections.append(f'''<section class="preview-card {platform}-preview {"shorts-preview" if is_shorts else ""}" id="{platform}">
@@ -258,6 +291,7 @@ def build(manifest):
                'state': data['state'], 'files': records,
                'page_sha256': hashlib.sha256(page.encode('utf-8')).hexdigest(),
                'file_checks': 'present_nonempty_hashed;video_aspect_and_full_decode;utf8_text',
+               'publication_checks': copy_checks,
                'browser_check': 'pending', 'owner_approval': 'not_inferred'}
     # Finish all validation before replacing any generated delivery output.
     for filename, content in [('review.html', page), ('delivery-receipt.json', json.dumps(receipt, ensure_ascii=False, indent=2) + '\n')]:

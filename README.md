@@ -8,7 +8,7 @@
 **Research-driven filmmaking. Every production adds to the method.**
 
 Framewright is an independent creative studio and production lab by
-[Anton Biletskiy-Volokh](https://abvx.xyz). I create films, explainers, audio-first shows, compact educational courses and visual
+[Anton Biletskiy (ABVx)](https://abvx.xyz). I create films, explainers, audio-first shows, compact educational courses and visual
 experiments while investigating how **AI tools, visual styles and production
 techniques work together**.
 
@@ -16,8 +16,11 @@ Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
 open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
-[v0.13.0 release scope](docs/release-notes-0.13.0.md) ·
-[GitHub release and downloads](https://github.com/markoblogo/framewright/releases/tag/v0.13.0).
+[v0.14.0 release scope](docs/release-notes-0.14.0.md) ·
+[GitHub release and downloads](https://github.com/markoblogo/framewright/releases/tag/v0.14.0).
+The release introduces production/publication safeguards and a documented,
+source-bound local review workflow with [TONFELD](docs/methods/tonfeld-local-review.md).
+The router ZIP does not bundle the separate TONFELD application.
 
 The research unit is a real production: a creative result, the combination of
 tools and techniques behind it, and the revisions that made it work. Findings,

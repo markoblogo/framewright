@@ -1,5 +1,8 @@
 # Experiment queue — reconciled 26 November; intake updated 3 December 2026
 
+[Radar13 native HandBrake faststart](experiments/handbrake-faststart-2026-12-11.md):one executed bounded Mac-native intake/export question;nativeoff/on and serverconditions are arms of the same case.Shutterpreflight inconclusive/not counted.No new family row,lifecycle closure or rank promotion;broader intake questions remain.
+
+
 [Playbanana3 shallow feed probe](experiments/playbanana-depth-feed-2026-12-09.md):one own-graphic PREVIS-01/GLB-NAMED-01 case;prepared-background shallow insert usable,default disocclusion failure and structural Blender reopen retained. Wider orbit,metric scale,normal/relight and general scene reconstruction remain open. No rank promotion.
 
 
@@ -489,3 +492,43 @@ Motion-input full-film reuse9December2026:owneracceptsexact27.5spilot;117.7sfull
 [Seven-subject review](research/tool-intake-2026-12-09.md):VisualizeAaryan becomes an INSIGHT-ILLUSTRATION-01/MOTION-COMPONENT-01 candidate;NanoBanana3 RGBA/SVG and sprite questions extend IMAGE-SCULPT-01/MOTION-COMPONENT-01 after account/quote checks;fast-dpdfnet extends INWORLD-ISOLATE-01/EVAL-01 with single-streamMac and level-matched quality controls. PrevisWorld proposes independent own-scene PREVIS-01/PARAM-SHOT-01/EVAL-01 controls,not commercial reuse of its NC dataset;PolyGen3.0 extends existing Hunyuan hosted PREVIS-01/GLB-NAMED-01 questions. Plnty is a lower-priority EDITROOM-01/IMAGE-SCULPT-01 alternative requiring prospective showcase opt-out/endpoint checks before any upload. /animate-pptx remains unidentified,no substituted package. Five new discovery cards and one source follow-up;zero installs,inference,trials,new lifecycle rows,active allocations,ranking changes or resumed owner pauses.
 
 9December2026 Muse review:one [Visualize native delegation probe](experiments/muse-visualize-delegation-2026-12-09.md) extends INSIGHT-ILLUSTRATION-01/MOTION-COMPONENT-01. Model/offline controls and still QA pass at scope;native sparse capture excluded and browser-close issue retained. Separate authored film graphics do not qualify native export. One trial including retries,no new family,closure or ranking promotion;owner pending.
+
+10December2026 [AI-water cooling diagram](experiments/ai-water-drawio-2026-12-10.md):one INSIGHT-ILLUSTRATION-01 native group-move/attached-edge follow-up. Fiveconnectionsresolve,childsublabelretained,PNG/SVGexportpass;initialCLI/dangling-IDfailuresfixed. Owner-triggeredcaption-gaprepairretained;finalpicture/listeningpending. Existingfamilyremainsreserve/partial,noextra lifecycle row/rankpromotion.
+
+10December2026 [DK Neuro Visualize sampler](experiments/dk-neuro-visualize-sampler-2026-12-10.md):one existing INSIGHT-ILLUSTRATION-01/MOTION-COMPONENT-01 follow-up. Native model/fast checks pass;full sweep timeout and round2append-connector overlap retained. Full lesson unaccepted;only limited sampling slice reused in owner-pending film. No new family,closure or ranking promotion.
+
+10December2026: [Living Nicosia cinematic urban suite](experiments/nicosia-cinematic-2026-12-10.md) executed one bounded PARAM-SHOT-01/PREVIS-01 case: matched native720p PBR/cinematic exports, two cameras, repeated seek hashes and an internally corrected clipped tower. Two labelled inserts reused in the English review. Owner judgement/continuous motion pending; no ZERO resumption, new family, active allocation or rank promotion.
+
+10December2026: [eHair curved conducting-shell suite](experiments/ehair-curved-cutaway-2026-12-10.md) executed one INSIGHT-ILLUSTRATION-01/PARAM-SHOT-01 follow-up: matched intact/cutaway arms, alternate camera, repeat seeks and labelled film reuse. One suite including corrections; no biological test, numerical rank promotion or ZERO resumption.
+
+10December2026: owner-reported [eHair publication](https://youtu.be/BRO2wVHQnjI) accepts retained Englishv1 picture/sound and used cutaway inserts; standalone comparison and general renderer qualification remain separate. No rank or queue-family promotion.
+
+10December2026: [MIT bedside radio bloom suite](experiments/mit-radio-bloom-2026-12-10.md) executed one PARAM-SHOT-01 follow-up: matched officialThree.js composer arms,alternate camera,repeat seeks and science-film reuse. One case including corrections;not pmndrs or a medical model test. Owner review pending;no new family,rank promotion or ZERO resumption.
+
+11December2026: [Exsak Hemam editorial tracking](experiments/hemam-editorial-tracking-2026-12-11.md) executed one MOTION-COMPONENT-01 follow-up: native diacritic labels,matched fixed/tracked arms,exact settled frames and unchanged artwork181/181;two film inserts. One case including retries;owner preference pending,no new family/rank promotion or ZERO resumption.
+
+## Source intake — 11 December 2026
+
+[18-link review](research/tool-intake-2026-12-11.md): Pixel Studio → MOTION-COMPONENT-01; NB3 perception → IMAGE-SCULPT-01 / PREVIS-01; Qwen-SVG → MOTION-COMPONENT-01; UE 5.9 → PARAM-SHOT-01 / PREVIS-01; WorldRender → external-GPU PREVIS-01. Playground, Genie and Flow Music extend existing candidates. Dexter remains a reference candidate for a missing UI gesture; no separate trial family is queued. Suggested first scope: offline pixel processing and portable export, then known-geometry perception after access/quote checks. Region, account, model-release and resource barriers remain explicit. No executed trials, new family rows, active allocations, closed-scope reopening, rank changes or lifecycle/count changes.
+
+## TONFELD A/B acceptance — 11 December 2026
+
+[Same retained case](experiments/tonfeld-studio-acceptance-2026-12-11.md): private Preview 0.14.0 passes 15 independent check groups on real version copies and the retained-profile clone. FW-LOCAL-1 accepted;FW-LOCAL-2 ordinary Satyress correction cycle now completed,with explicit operator decisions/exact PNGs/restart-idempotent review/2. Startup waits retained as INCONCLUSIVE;owner film review pending. No new tool identity, trial case, queue-family row, rank promotion, production restart or public release.
+
+
+## MurmurLayer — scoped case completed
+
+[One integrated workflow case](experiments/murmurlayer-zero-workflow-2026-12-11.md) completed. Reuse scoped splitting/extraction/manual comparison; depth/pose, project restoration and downstream continuity remain untested. No generic queue-family closure or ranking promotion.
+
+
+## Pixel Studio —4ier Zoo component trial
+
+[One bounded case](experiments/pixel-studio-zoo-bug-2026-12-11.md) extendsMOTION-COMPONENT-01:exactnativegrid/palette/GIF/ASE componentoutputs;MacCLI wrapper failed.Fullweb/catalogue/portableZIP/provider/editorimport untested.No fullfamilyclosure orrankpromotion.
+
+11December2026: [Edible robot membrane material suite](experiments/edible-robot-membranes-2026-12-11.md) executed one bounded PARAM-SHOT-01 follow-up: matched opaque/translucent4sarms,native reseek hashes and declared pose invariance. Candidate reused for labelled kitchen-science3D;not gelatin optics,dynamics,human nutrition or rescue validation. One case including internal framing/phase checks;no new family,active allocation,rank promotion or ZERO resumption.
+
+[Parallax / terrain / live-character intake, 11–12 December 2026](research/tool-intake-2026-12-12.md): eleven new discovery cards and three existing-card follow-ups; twenty unique URLs, not twenty trials. First optional probe: maobao renderer with three prepared owned RGBA planes, 8 s 1080p60 versus the retained native plane route; inspect face/alpha/holes/loop and repeated seek before paid layer extraction. Layer Explode and official Google parallax extend IMAGE-SCULPT-01/MOTION-COMPONENT-01; panorama ZIPs extend PANORAMA-PLATES-01. API access/quote and portable reopen remain explicit.
+
+TerraBanana extends PREVIS-01/GLB-NAMED-01 only after licence clarification, initially an owned known heightfield and independent GLB/map check. LangCore extends MOTION-COMPONENT-01/PREVIS-01 with a small original parameter-driven rig, no camera/mic and no NC-ND bundled character in commercial output. Playbanana's prior shallow pass/default-disocclusion failure remain; neither a new trial nor a room qualification. Icon Design/Liquid Glass/AXIOM are DESIGN-SKILLS-01 alternatives only for a demonstrated control gap; do not duplicate TONFELD A/B/mixer or redesign the product. Visual Skills is a thin VIDEO-SKILL-DISCOVERY-01/PREVIS-01 reference. gflow-cli stays conditional pending static auth/telemetry/access review and an explicitly selected unmet automation need; no account, cookies, CAPTCHA or credit action performed. Qwen-SVG remains release-gated research. All are source-only proposals: no new family rows, active allocations, executions, rank changes, closed-scope reopening or ZERO resumption.
+
+12December2026: [C++3DStyles scoped suite](experiments/cpp-style-native-transfer-2026-12-12.md) extends PARAM-SHOT-01/PREVIS-01. Study536 rebuild,palette control and own capsule/scanner staging:one case. Preserve reference for reviews/science/fictional diagnostic inserts;clarify licence before commercial copied-source reuse. No new family,allocation,lifecycle closure,rank promotion or ZERO episode assembly.

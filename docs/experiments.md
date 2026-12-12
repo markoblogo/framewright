@@ -306,3 +306,5 @@ Two executed cases;private fixtures stay local,owner creative review pending.
 ## Radar04 parity probes —5December2026
 
 [Domain Modeling](experiments/deft-parity-domain-model-2026-12-05.md) and[EVAL-01](experiments/eval-parity-production-2026-12-05.md):two executed bounded cases,two17/22s review pilots. Owner accepted both scoped probes with a lower-label correction;reused in [the full film](productions/parity-capture.md). No new evaluation framework.
+
+[C++3DStyles source and scanner transfer](experiments/cpp-style-native-transfer-2026-12-12.md):one PARAM-SHOT-01/PREVIS-01case;exact repeat89,palette isolation and new subject staging. Ownerpending;no rank promotion.

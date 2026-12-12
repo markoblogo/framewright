@@ -193,6 +193,26 @@
       "url": "https://www.shutterencoder.com/",
       "reviewed": "2026-12-08",
       "revision": "20.5"
+    },
+    "audacity": {
+      "url": "https://github.com/audacity/audacity/releases/tag/Audacity-3.7.9",
+      "reviewed": "2026-12-11",
+      "revision": "3.7.9"
+    },
+    "handbrake": {
+      "url": "https://handbrake.fr/",
+      "reviewed": "2026-12-11",
+      "revision": "1.11.2"
+    },
+    "murmurlayer": {
+      "url": "https://murmurlayer.com/",
+      "reviewed": "2026-12-11",
+      "revision": "Web service observed 2026-12-11; revision not exposed"
+    },
+    "pixel-studio": {
+      "url": "https://github.com/alanfrigo/pixel-studio",
+      "reviewed": "2026-12-11",
+      "revision": "cd5a9ca4e07669ab8090c396f50ce6d1d9761a95"
     }
   },
   "tools": [
@@ -1691,6 +1711,123 @@
         "One six-second controlled fixture only.",
         "No automatic provider or rank promotion.",
         "Measured native stream-copy fixture did not meet exact90picture boundary; see scoped manual trial. Catalogue feature remains documented, no provider promotion."
+      ]
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "role": "editing",
+      "inputs": [
+        "audio"
+      ],
+      "styles": [],
+      "style_note": "Audio-only native controlled comparison;not a visual style qualification.",
+      "tested_version": "3.7.9ARM;4.0.2GUIunverified",
+      "licence_note": "GPL-licensed official Audacity3.7.9ARM application used locally;no binaries redistributed. Bundledcomponent redistribution not assessed.",
+      "features": [
+        {
+          "id": "audio-export",
+          "status": "documented",
+          "source": "audacity",
+          "note": "Two owned synthetic speech controls: native Audacity3.7.9 Normalize exports at −3.00dBFS differ7.58LU; native LoudnessNormalization target−26 produces −26.04LUFS for both, with peaks−5.02/−12.60dBFS. SavedAUP3files pass SQLite quick_check. Reopen command failed; GUI save/reopen and4.0.2 processed exports are unverified.",
+          "experiments": []
+        }
+      ],
+      "limitations": [
+        "One controlled phrase pair;no population hearing test",
+        "GUI/reopen/4.0.2 result unverified",
+        "No automatic provider or rank promotion"
+      ]
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "role": "editing",
+      "inputs": [
+        "video"
+      ],
+      "styles": [],
+      "style_note": "No visual-style qualification from a container/export test.",
+      "tested_version": "1.11.2 CLI macOS arm64",
+      "licence_note": "HandBrake GPLv2;bundledcomponenttermsseparate.Output source rights require independent clearance;no binary redistribution.",
+      "features": [
+        {
+          "id": "video-export",
+          "status": "documented",
+          "source": "handbrake",
+          "note": "Native CLI1.11.2 web-optimization off/on on7s720p30;moov end/front.Both decode;native packet payload differs.Controlled browser pair separately preserves210frames;rangeoff/on context retained.No GUI,codec/colour/generalquality qualification. Retained manual native case: docs/experiments/handbrake-faststart-2026-12-11.md;not a routed outputs.json experiment and no provider promotion.",
+          "experiments": [],
+          "tested_canvases": [
+            {
+              "width": 1280,
+              "height": 720,
+              "fps": 30
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Transcodes;not a lossless rewrapper.",
+        "Native-off/on packet payloads differ.",
+        "No GUI,4K,HDR,colour or subjective quality qualification."
+      ]
+    },
+    {
+      "id": "murmurlayer",
+      "name": "MurmurLayer",
+      "role": "editing",
+      "inputs": [
+        "image",
+        "video"
+      ],
+      "styles": [],
+      "style_note": "Utility operations do not qualify a visual style.",
+      "tested_version": "Pro web service 2026-12-11 / Chrome UA158.0.0.0",
+      "licence_note": "Web service subject to MurmurLayer terms; tested in an authorised Pro account. Source media owned by Framewright. No upstream code or application redistribution; this case does not establish transferability of account access.",
+      "features": [
+        {
+          "id": "still-export",
+          "status": "documented",
+          "source": "murmurlayer",
+          "note": "Browser Pro: six-panel split with and without gutters, first/last video frames, native 4K control, ten-clip batch and manual offset comparison. One integrated case; two opening timeouts recovered on one retry. Not a universal codec/privacy or continuity-generation qualification. Retained manual native case: docs/experiments/murmurlayer-zero-workflow-2026-12-11.md; not a routed outputs.json experiment.",
+          "experiments": []
+        }
+      ],
+      "limitations": [
+        "Manual grids; no automatic panel-layout inference tested.",
+        "Browser-supported decoding; HEVC, HDR, alpha, VFR precision and other browsers untested.",
+        "Two of ten short files initially timed out; both recovered on one retry.",
+        "Comparison playback is best effort, not guaranteed frame lock; no automatic take scoring or motion-speed correction.",
+        "Only the already-loaded splitter/export was tested offline; no source upload observed in one operation is not a privacy audit.",
+        "Depth, pose, line-art, presets, project restoration and downstream generation continuity remain untested."
+      ]
+    },
+    {
+      "id": "pixel-studio",
+      "name": "Pixel Studio native raster/export components",
+      "role": "illustrator",
+      "inputs": [
+        "image"
+      ],
+      "styles": [],
+      "style_note": "Authored pixel control;not a generative pixel-art style qualification.",
+      "tested_version": "cd5a9ca4e07669ab8090c396f50ce6d1d9761a95",
+      "licence_note": "MIT application; provider terms, input assets and generated outputs remain separate. No API key does not mean offline generation or unlimited quota.",
+      "features": [
+        {
+          "id": "still-export",
+          "status": "documented",
+          "source": "pixel-studio",
+          "note": "One owned four-frame32x32control: native Python grid/palette functions and GIF/Aseprite writer components. Exact decodedRGBA/timings/pivot and isolated432pixelcolourchange;nativeCLI resource-limit wrapper failed. Full web/catalog/portableZIP,editor import andgeneration untested. Retained manual component case:docs/experiments/pixel-studio-zoo-bug-2026-12-11.md;not routed outputs.json or full application qualification.",
+          "experiments": []
+        }
+      ],
+      "limitations": [
+        "Native CLI wrapper fails at macOS resource.setrlimit(RLIMIT_AS): current limit exceeds maximum limit;no host limits changed.",
+        "Component call is not a full application,UI,worker or portable-v1ZIP acceptance.",
+        "No generation,provider quota,API or model used.",
+        "Native Aseprite editor opening and complex/soft-alphaart untested.",
+        "GIF delays100/140/100/160ms exact;30fpsvideo samples non-frame-multiple timing."
       ]
     }
   ]

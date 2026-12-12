@@ -1,7 +1,9 @@
 # Production and research direction
 
-Updated 6 December 2026. [Start / continue / correct](start-here.md) ·
+Updated 12 December 2026. [Start / continue / correct](start-here.md) ·
 [Public scope](public-scope.md) · [Roadmap](roadmap.md).
+
+Owner selected PR,merge and the [v0.14.0release](release-notes-0.14.0.md) on12December2026,including the [TONFELD local-review method](methods/tonfeld-local-review.md). Earlier unselected-release wording below records the prior planning state;the readiness/actual GitHub release govern this selected scope. No new film,paid job or TONFELD release follows.
 
 ## Current baseline
 
@@ -30,6 +32,16 @@ Keep evidence in the existing brief/journal/case; no separate project or film
 count is required. Propose a release when a useful preventive change is proven,
 accepted, reusable and checked. Version/date and publication remain unselected;
 no new film, paid job or schedule is activated.
+
+## Own local studio tooling — owner direction 11 December 2026
+
+Build an owned local production capability around demonstrated FW gaps, with
+TONFELD as the implementation base. Use the [capability milestones](roadmap.md#own-local-studio-tooling--capability-milestones): the scoped 0.13.1 review baseline and private 0.14.0 A/B correction-verification block are independently accepted; FW-LOCAL-2 ordinary use is now completed on the source-bound Satyress glyph correction,with actual A/B evidence and idempotent review/2 return. Owner film approval and release remain separate. The next selected block is FW-LOCAL-3:source-bound exact sampled frames/contact sheets for agent inspection,using the existing decoder and FW checkpoint. Private0.15–0.18implementation is accepted at retained0.18.2scope after cumulative evidence review and targeted independent checks;ordinary-use/time-saving assessment remains separate. HistoricalUNKNOWN and startup-loaderINCONCLUSIVE retained;no public release/new feature block selected. Browser-source intake and local search remain unselected.
+
+Each relevant release proposal should name the studio capability gained, its
+acceptance evidence and compatible tool/contract versions. Production quality and
+client/partner/commercial goals continue alongside this lane. Tool and FW release
+decisions stay separate; no implementation, public release or new test starts here.
 
 ## Selected production learning
 

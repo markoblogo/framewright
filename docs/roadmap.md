@@ -1,6 +1,6 @@
 # Framewright roadmap
 
-Updated 6 December 2026. Version **0.13.0**: [reliable studio reuse and correction](release-notes-0.13.0.md). [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.13.0) and exact assets determine public availability. Previous published baseline: [v0.12.0](release-notes-0.12.0.md).
+Updated 12 December 2026. Version **0.14.0**: [production safeguards and local review](release-notes-0.14.0.md). Owner authorised PR,merge and release on12December2026. The [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.14.0) and exact assets determine public availability;preparation alone does not. Previous published baseline: [v0.13.0](release-notes-0.13.0.md). [Readiness and limits](release-readiness-0.14.0-2026-12-12.md).
 [Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
 [archived operational history](history/next-cycle-through-2026-11-14.md) preserves superseded status text.
 This is the priority and milestone map. A roadmap entry does not start production,
@@ -142,6 +142,68 @@ recoverable. External deployment remains demand-led and separately selected.
 Existing production priorities, pauses, permissions and resource limits stand.
 The goal authorises this lightweight learning/check step in normal work, not new
 production, spending, a push, merge, tag or release.
+
+## Own local studio tooling — capability milestones
+
+The owner-selected v0.14.0 release includes the [TONFELD local review method](methods/tonfeld-local-review.md),the actual FW-LOCAL-2 production case and retained private0.18.2compatibility evidence. The application remains a separate project/build;this is not publication of TONFELD0.18.2 or a general bundled media player.
+
+Owner direction,11 December 2026: strengthen FW by building its own local production
+tool to close demonstrated gaps in the studio's workflow. TONFELD is the first
+implementation base. The milestone unit is an accepted FW capability and its
+actual use, rather than a general-purpose TONFELD feature list or version number.
+This adds a development lane alongside production quality, client/partner value
+and commercial evidence; their existing goals remain in force.
+
+### Gap → capability → acceptance → release proposal
+
+Before selecting a block, record in the existing plan: the studio task that is
+currently awkward or unsupported; how the existing arsenal handles it; the smallest
+useful addition; its inputs/outputs and owning project; a bounded acceptance test;
+and the FW result that would justify a release proposal. Reuse an adequate local
+tool or thin adapter when possible. Building ownership is useful when it closes a
+real gap and retains a reusable capability, not merely when it duplicates a player,
+browser or media command already available to the studio.
+
+| Milestone | Gap closed / usable studio result | Current state | Release relationship |
+| --- | --- | --- | --- |
+| FW-LOCAL-0 — reliable review evidence | Exact-version local review, frame/range notes, exports and an idempotent return to the FW journal survive restart/recovery. | Scoped independent Preview 0.13.1 acceptance passed; TF-STUDIO-001 closed. See [retained case](experiments/tonfeld-studio-acceptance-2026-12-11.md). This is not broad production admission or a public release. | Baseline evidence; no automatic FW or TONFELD release. |
+| FW-LOCAL-1 — verify a correction between versions | Select two pinned versions, compare at a shared source time with explicit offset, and return a reviewer's fixed/not fixed/unclear decision linked to the original note and both versions. | Private Preview 0.14.0 passed independent A/B acceptance in 15 check groups; both-pin guards, exact frames, restart replay and lifecycle checks retained in the [same case](experiments/tonfeld-studio-acceptance-2026-12-11.md). FW-LOCAL-1 accepted; no public release. | A tested compatible TONFELD build supplies the capability; FW may include the verified receiving contract/method in its scoped release candidate. |
+| FW-LOCAL-2 — use the complete local review loop | On a suitable ordinary FW production, go from review/note to correction, recheck and retained closure without manually re-entering the same notes, pins or decisions. Preserve the existing journal as authority. | Completed in the ordinary [Satyress review](productions/satyress-project-review.md): genuine glyph correction,explicit A/B decision,exact frames,review/2 and idempotent restart replay. Small adapter/no repeated manual note entry;operator interpretation remains required. Startup-wait incidents retained;effort/savings unknown. Film owner approval and next feature selection remain separate. | These accepted capability/use results can support an FW release proposal centred on the local review loop. Relevant contract compatibility and recovery checks must pass. |
+| FW-LOCAL-3 — source-bound frame inspection pack | One bounded request returns exact sampled PNGs,contact sheets and source/time identity for agent visual inspection;reuse the existing decoder/export/receipt and FW journal. | Implemented in private0.15–0.18and independently accepted at retained0.18.2scope;see the existing acceptance case. Up to48explicit times;sampled-frame coverage only,no audio/continuous-view/AI-quality claim. Ordinary-use/time-saving assessment and broader hosts remain separate;historicalUNKNOWN/startupINCONCLUSIVE retained. | A later compatible private build and independent FW acceptance can support a scoped release proposal;no release selected. |
+| FW-LOCAL-N — next material local gap | Select one further evidenced gap after checking the arsenal and ordinary work. Possible candidates: browser-source provenance/intake, agent access to timed media observations, or local source search. Freeze one bounded outcome before implementation. | Candidates only; not an approved combined browser/search/AI-review programme. | A later release is tied to that selected accepted capability, not to completion of every candidate. |
+
+### Ownership and acceptance
+
+TONFELD owns its local player/browser/workspace and implementation. FW owns the
+production need, source/return contract, independent acceptance and adoption in
+real work. Change the receiving FW adapter only against a concrete versioned
+contract and specimen packet; retain compatibility or an explicit migration.
+Use existing checkpoints and trial accounting, not a second status database.
+The already delegated A/B work stays in TONFELD's development context; this plan does
+not implement it here or enlarge that block.
+
+For agent media review, handing over a file, playing audio or exposing an API does
+not establish that a model actually received or understood the audio/video.
+A selected capability must retain its actual input modality and coverage, and test
+the claimed observation on a known bounded example. Unsupported perception remains
+visible. This is a candidate gap, not a promise to solve it on the present machine.
+
+### Release rule
+
+A release containing local-tooling work is proposed when the selected gap is
+closed in its stated scope, the result is independently checked and accepted,
+the compatible tool/contract versions and recovery path are pinned, and the useful
+FW workflow is documented. Describe what the studio can now do and retain the
+evidence; claim numerical time/cost savings only when measured. Avoid a fixed film
+quota or a demand for a large feature bundle.
+
+FW and TONFELD keep separate version numbers and release decisions. Link the FW
+capability milestone to the tested TONFELD build and the relevant FW release scope;
+an upstream build alone does not release FW. The existing [next release goal](#next-release-goal)
+continues: prevent known production mistakes before the first owner review.
+Local-tooling milestones are not mandatory gates for unrelated FW releases.
+No version, date, tag, push, merge, public release or additional spending is authorised
+by this planning update.
 
 ## Historical release planning — superseded where it conflicts with 6 December
 
