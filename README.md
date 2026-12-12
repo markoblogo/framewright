@@ -5,12 +5,20 @@
 [![GitHub releases](https://img.shields.io/badge/GitHub-releases-293F48?style=flat-square)](https://github.com/markoblogo/framewright/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-E7BA6A?style=flat-square)](LICENSE)
 
-**Research-driven filmmaking. Every production adds to the method.**
+**Creative production. Selective AI. Smarter economics.**
 
-Framewright is an independent creative studio and production lab by
-[Anton Biletskiy (ABVx)](https://abvx.xyz). I create films, explainers, audio-first shows, compact educational courses and visual
-experiments while investigating how **AI tools, visual styles and production
-techniques work together**.
+Framewright is an independent, research-driven video studio led by
+[Anton Biletskiy (ABVx)](https://abvx.xyz), founder and creative director.
+Framewright AI is the AI producer. We combine creative editing, procedural
+animation, 3D graphics and selective AI generation to control production costs.
+
+We make product demonstrations, technical and science explainers, and cinematic
+stories. We also test production tools on specific shots and document the results.
+Some films need no new generated video. For each scene we consider the desired
+effect, the available material and the cost of making a revision.
+
+[Production methods and evidence](docs/audits/studio-capabilities-2026-12-12.md) ·
+[Release plan through v0.18](docs/roadmap.md#release-sequence)
 
 Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains

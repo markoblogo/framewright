@@ -69,7 +69,38 @@ and delivery. Apply them when the next suitable production is selected.
 
 v0.12.0 remains the latest published experimental prerelease. The current consolidation adds source-linked production,course/podcast delivery,small accepted probes,artwork/publication methods and updated statuses;it does not establish a new selected software-release scope. At that dated closeout, the v0.13.0 row below was a working hypothesis, now superseded by the 6 December goal:matched repeat-use evidence with active review time/revision measurements is not recorded as complete. Independent operator/clean-machine proof remains unqualified and is required only for a release claiming it. Udemy marketplace approval is a separate publication gate,not a universal software-release prerequisite. No version bump,tag or new release follows from this closeout.
 
+## Release sequence
+
+Agreed 12 December 2026. Framewright is an independent, research-driven video studio.
+The aim is to make creatively distinctive work with controllable costs and editable
+shots. The [capability audit and research](audits/studio-capabilities-2026-12-12.md)
+connects these milestones to existing work. Versions describe scope, not dates or release approval.
+
+| Target | Studio outcome | Evidence for a release review |
+| --- | --- | --- |
+| 0.15 · Local Production Intelligence | Find and inspect exact media, detect weak cuts early and measure effort. | One independently verified local capability used on an ordinary edit, a traceable cost breakdown with unknowns, pre-review decisions, and a shareable case. |
+| 0.16 · Creative Production Engine | Reuse editable 3D, photographic motion, sound and continuity techniques. | Change a documented parameter on a different production, review the result and record dependencies and rights. A second render of the same shot is insufficient. |
+| 0.17 · Commercial Studio | Scope a demonstration, explainer, cinematic sequence or production test from a brief. | Compare an estimate with an executed scope, include revisions, deliverables and usage terms. Identify any internal pilot as such. Commercial preparation starts now. |
+| 0.18 · Studio Assets | Identify what can be reused, licensed or transferred. | Trace a selected component to its source, licence, dependencies and replacement route. Separate original work, restricted media and account-bound access. |
+
+Start recording rights and labour now. Defer broad semantic search until basic
+retrieval is tested. Preserve MIT scope and the existing boundary for private media.
+No sale, third-party release or change in repository visibility is required.
+
 ## Next release goal
+
+12 December 2026 · v0.15.0 working direction · **Local Production Intelligence**
+
+Build sequences through editing, sound design, photography, compositing, typography, procedural animation and local 3D. A new shoot or generative video model is optional. Track the creative technique separately from the origin of the material. Use new video generation selectively where it improves the story. Record how each decision affects the finished minute.
+
+1. Independently accept a local capability and use it in ordinary production. Start with FW-LOCAL-3 frame inspection. Assess the remaining retrieval gap before specifying FW-LOCAL-4.
+2. Check pacing, framing, sound and repetition before first review. Separate internal fixes, recurring owner corrections and new creative requests.
+3. Retain the actual contribution and limitations of relevant experiments in the edit. A rejected route is useful evidence but does not count as adopted.
+4. Update methods and shareable cases with traceable evidence. Keep private costs and partner terms outside public records.
+
+Use accepted timeline seconds once per interval, record reused generated footage separately from new generations, and keep unknown provenance visible. Compare like deliverables only. A paid sale is not a release gate. Release decisions remain separate.
+
+### Previous cycle · v0.14.0
 
 Owner-adopted after publication of v0.13.0, 6 December 2026.
 
@@ -170,7 +201,7 @@ browser or media command already available to the studio.
 | FW-LOCAL-1 — verify a correction between versions | Select two pinned versions, compare at a shared source time with explicit offset, and return a reviewer's fixed/not fixed/unclear decision linked to the original note and both versions. | Private Preview 0.14.0 passed independent A/B acceptance in 15 check groups; both-pin guards, exact frames, restart replay and lifecycle checks retained in the [same case](experiments/tonfeld-studio-acceptance-2026-12-11.md). FW-LOCAL-1 accepted; no public release. | A tested compatible TONFELD build supplies the capability; FW may include the verified receiving contract/method in its scoped release candidate. |
 | FW-LOCAL-2 — use the complete local review loop | On a suitable ordinary FW production, go from review/note to correction, recheck and retained closure without manually re-entering the same notes, pins or decisions. Preserve the existing journal as authority. | Completed in the ordinary [Satyress review](productions/satyress-project-review.md): genuine glyph correction,explicit A/B decision,exact frames,review/2 and idempotent restart replay. Small adapter/no repeated manual note entry;operator interpretation remains required. Startup-wait incidents retained;effort/savings unknown. Film owner approval and next feature selection remain separate. | These accepted capability/use results can support an FW release proposal centred on the local review loop. Relevant contract compatibility and recovery checks must pass. |
 | FW-LOCAL-3 — source-bound frame inspection pack | One bounded request returns exact sampled PNGs,contact sheets and source/time identity for agent visual inspection;reuse the existing decoder/export/receipt and FW journal. | Implemented in private0.15–0.18and independently accepted at retained0.18.2scope;see the existing acceptance case. Up to48explicit times;sampled-frame coverage only,no audio/continuous-view/AI-quality claim. Ordinary-use/time-saving assessment and broader hosts remain separate;historicalUNKNOWN/startupINCONCLUSIVE retained. | A later compatible private build and independent FW acceptance can support a scoped release proposal;no release selected. |
-| FW-LOCAL-N — next material local gap | Select one further evidenced gap after checking the arsenal and ordinary work. Possible candidates: browser-source provenance/intake, agent access to timed media observations, or local source search. Freeze one bounded outcome before implementation. | Candidates only; not an approved combined browser/search/AI-review programme. | A later release is tied to that selected accepted capability, not to completion of every candidate. |
+| FW-LOCAL-4 — local clip selection | Find a source in a chosen folder, group identical bytes and return a versioned selection with exact source and time range. | Requested separately from the pending media-player retest. Check a sample packet, changed or missing media, repeat export and actual use before adoption. | Candidate for later inclusion. FW-LOCAL-3 ordinary use can satisfy the local capability requirement independently. |
 
 ### Ownership and acceptance
 

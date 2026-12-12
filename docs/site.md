@@ -5,6 +5,8 @@ Owner requested9November2026: minimalist black/silver identity, accepted respons
 FW intro, project explanation, animated evidence counters, current release, GitHub,
 AMI-like video carousel and contact. No analytics or background update schedule.
 
+The 12 December positioning presents research-driven production, selective AI and cost control. The three service cards group product demonstrations with explainers, alongside cinematic production and production R&D. Keep profile, static metadata, structured data and fallback snapshot aligned.
+
 ## One source for the facts
 
 - [Public profile](public-profile.json): editable project headline, description,

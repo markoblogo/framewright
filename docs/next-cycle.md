@@ -7,6 +7,16 @@ Owner selected PR,merge and the [v0.14.0release](release-notes-0.14.0.md) on12De
 
 ## Current baseline
 
+[v0.14.0](release-notes-0.14.0.md) is the released baseline. Follow the [v0.15.0 working direction](roadmap.md#next-release-goal) for current priorities.
+
+## What to try next
+
+Choose the expressive action first. Block it with existing images, a rough 3D set and temporary sound, then decide which shot warrants new generation. Use the existing brief to record a reusable element, its rights, a change request and the outcome. Track work time and direct spend separately. Compare similar scopes only.
+
+[Capability audit and trial designs](audits/studio-capabilities-2026-12-12.md) · [Release sequence](roadmap.md#release-sequence).
+
+## Earlier cycle · v0.13.0
+
 **v0.13.0** is the owner-selected experimental release scope:
 [reliable studio reuse and correction](release-notes-0.13.0.md). The
 [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.13.0)
