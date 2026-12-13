@@ -1,6 +1,6 @@
 # Why 30 FPS Can Still Look Choppy
 
-10 December 2026. A 159.8-second English landscape Radar film extends the owner-accepted 28-second pilot. It asks whether a frame-rate label proves smooth motion, using original moving controls, native FrameLens/Shotcut results, live illustrative footage and two original 3D explanations. Full-film picture and listening review are pending. No public upload is asserted.
+10 December 2026. A 159.8-second English landscape Radar film extends the owner-accepted 28-second pilot. It asks whether a frame-rate label proves smooth motion, using original moving controls, native FrameLens/Shotcut results, live illustrative footage and two original 3D explanations. The owner accepted the full cut through publication. See the publication record below.
 
 ## Controls and results
 

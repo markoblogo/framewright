@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## 0.15.0 — experimental candidate
+
+- Inspect frame packages and read local TONFELD selections with source and range checks.
+- Document 15 Radar productions, 32 linked trials and a frame-by-frame cost example.
+- Keep the 45-second media fixture deadline with 48 kb/s mono AAC test cues.
+
+[Scope and limits](docs/release-notes-0.15.0.md).
+
+## 0.14.0 — 2026-12-12 — experimental
+
+- Added publication copy safeguards and the source-bound TONFELD review method.
+  [Release notes](docs/release-notes-0.14.0.md).
+
 ## 0.13.0 — 2026-12-06 — experimental
 
 - Prioritise the owner's studio: reusable material and methods, correction memory,

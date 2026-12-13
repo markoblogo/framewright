@@ -1,4 +1,6 @@
-# Experiment queue — reconciled 26 November; intake updated 3 December 2026
+# Experiment queue — priorities reconciled 12 December 2026
+
+[Auto-Edits / ACE Music Flash — исследование12декабря](research/auto-edits-ace-music-flash-2026-12-12.md):предложены bounded footage-edit и20s instrumental probes после доступа/ресурсного preflight. Ничего не активировано;закрытый MUSIC-CUE-01,пауза TONFELD и счётчики испытаний неизменны.
 
 [Radar13 native HandBrake faststart](experiments/handbrake-faststart-2026-12-11.md):one executed bounded Mac-native intake/export question;nativeoff/on and serverconditions are arms of the same case.Shutterpreflight inconclusive/not counted.No new family row,lifecycle closure or rank promotion;broader intake questions remain.
 
@@ -25,13 +27,25 @@
 
 This is the current lifecycle view of the existing queue, not permission to execute trials. [Strengthening plan](studio-strengthening-plan-2026-11-26.md) · [Current work](next-cycle.md) · [Audit](audits/step1-order-2026-11-26.md).
 
+## Fiction warm-ups in priority order
+
+12 December 2026. Run one bounded question at a time. Active means shortlisted. Keep the prior result column intact until new evidence exists. Use an applicable shot in the next production and keep its editable source. If the scene is unrelated, use the normal [production opportunity check](#production-opportunity-check).
+
+1. **PREVIS-01** — adapt the [clinic set](experiments/blueprint-clinic-previs-2026-12-02.md) to an eye-level reverse angle. Check sightline, hand visibility and continuity after a lighting revision and reopen.
+2. **ZERO-CENSUS-LOCAL-01** — compare the same dry voice with a matched-level transition from a person to a speaker. Check perceived identity and intelligibility in mono and stereo. Reuse the [local assembly](experiments/zero-census-local-first-2026-11-29.md).
+3. **PARAM-SHOT-01** — transfer [road alignment](experiments/haffner-road-alignment-2026-12-12.md) to a moving interior detail. Compare a dissolve with a registered transition after encoding. Measure edge drift and inspect highlights.
+4. **MOTION-COMPONENT-01** — compare local planes with the [maobao renderer candidate](research/tool-intake-2026-12-12.md) on the same three prepared layers. Check edges and repeated seek. If blocked, bound local travel separately.
+5. **MANGA-PANEL-01** — compare a page move with two drawn action phases under identical timing and sound. Check whether a gesture reads before the spoken cue. Preserve [prior negative evidence](experiments/zero-census-episode-01-storytelling-2026-11-30.md).
+
+The shortlist moves five existing reserve entries. No new family, test result, installation, provider promotion or spending follows. The inventory includes the supplementary tables below the main ledger.
+
 ## Counting contract
 
 One named bounded trial/follow-up family per row. Numeric IDs retain existing identity; previously unnamed bounded trials use their existing names,not invented new experiments. A lifecycle is a current scheduling decision,not a tool-quality rating. Results remain separate. Partial prior success does not qualify remaining functions. Scope-complete negative trials may be closed. Optional unselected extensions do not automatically reopen closed scopes.
 
 The historical file contained158 explicit experiment-like IDs. The ledger also captures41 previously unnamed bounded families (including Bencho's executed trial); broad tool lists,galleries,phase aspirations and programme/checklist references are reference material,not extra commitments. REA-VIDEO-01 aliases REVERSE-VIDEO-01 and counts once. GD-NEXT shorthand /02,/05,/07 remains a source checklist,not three newly invented tool tests. Future discoveries need a named bounded question before entering this count.
 
-**Inventory: 218 rows; 1 alias and 9 programme/reference rows excluded from trial counts. Remaining: 155 open trial/follow-up families = 0 active shortlist + 87 reserve + 59 blocked + 9 hold. Closed bounded scopes: 53.** This is not a count of ready-to-run tests or untested products. No UNKNOWN is converted into passed/failed.
+**Inventory: 221 rows; 1 alias and 9 programme/reference rows excluded from trial counts. Remaining: 156 open trial/follow-up families = 5 active shortlist + 83 reserve + 59 blocked + 9 hold. Closed bounded scopes: 55.** This is not a count of ready-to-run tests or untested products. No UNKNOWN is converted into passed/failed.
 
 ## Selected five — closed at recorded scope
 
@@ -51,7 +65,13 @@ Shortlist means selected next work,not five concurrent executions. Only one subs
 
 ## Production opportunity check
 
-Owner instruction28November2026:every production is a potential chance to test queued tools or approaches. At intake inspect actual scene needs and ready local candidates;choose one main useful question plus up to two inexpensive supporting checks,or record a concrete reason that no current candidate helps. No production must acquire irrelevant effects,new models or a paid dependency merely to create a test count.
+Owner update, 12 December 2026. Every new production, including short vertical edits, must run at least one relevant experiment that broadens or deepens a technique, tool or production decision. In the existing brief identify the unknown, control or reference and a checkable criterion. Start with the existing queue. If access fails, choose an affordable local comparison on the same material. For example compare two sound entrances or change one camera parameter. No new spend or installation follows from this rule.
+
+Before closeout retain the actual evidence, decision and reusable limitation in the existing journal and case. A useful negative result counts. Discovery, standard QA, planned tests and unchanged reuse do not. Count a suite once across retries and formats. Keep a blocked test open if no experiment ran.
+
+[Compass verification](experiments/vedamore-field-2026-12-12.md) tests PARAM-SHOT-01 after encoding.
+
+[Road alignment](experiments/haffner-road-alignment-2026-12-12.md) applies PARAM-SHOT-01 to the transition between a moving road and a still image.
 
 Use the existing family IDs,source/baseline and one bounded pass question;check access before allocation. A10–20minute preparation limit is a useful initial bound for a small local check,not a mandate to extend scope. Run sequentially with the substantive production. At closeout record one of:adopt scoped use,named remaining question,reserve,reject. A negative completed scope can close a question;an access gap is blocked,not a quality failure. Previously adopted reuse and unexecuted plans are not new closures.
 
@@ -134,9 +154,9 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | LOCAL-VIDEO-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L1195](history/experiment-queue-through-2026-11-26.md) |
 | MACWHISPER-SRT-01 | reserve | partial | Installed Small WhisperKit and actual SRT export tested; 6/6 synthetic English meaning anchors retained. Owner listening/timing review remains. | [trial](experiments/macwhisper-srt-2026-12-06.md) |
 | MAGO-AUTHOR-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L196](history/experiment-queue-through-2026-11-26.md) |
-| MANGA-PANEL-01 | reserve | partial | EpisodeI8sA/B executed;operator rejected pasted-window/flat-cupB. HybridC uses additional generated source phases,not a matched-input superiority result. Owner review pending. | [executed suite](experiments/zero-census-episode-01-storytelling-2026-11-30.md);[archive L1259](history/experiment-queue-through-2026-11-26.md) |
+| MANGA-PANEL-01 | active | partial | EpisodeI8sA/B executed;operator rejected pasted-window/flat-cupB. HybridC uses additional generated source phases,not a matched-input superiority result. Owner review pending. | [executed suite](experiments/zero-census-episode-01-storytelling-2026-11-30.md);[archive L1259](history/experiment-queue-through-2026-11-26.md) |
 | MEGASCANS-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L190](history/experiment-queue-through-2026-11-26.md) |
-| MOTION-COMPONENT-01 | reserve | partial | Native3.17.2site-overlay and moving-ranked-video probes accepted at retained scope;Erosion light-path/header-invariance follow-up executed with separate owner review pending. Shared locked runtime restored;no broad provider qualification. | [trial](experiments/motioncanvas-microcontroland-site-2026-12-03.md);[prior intake](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md) |
+| MOTION-COMPONENT-01 | active | partial | Native3.17.2site-overlay and moving-ranked-video probes accepted at retained scope;Erosion light-path/header-invariance follow-up executed with separate owner review pending. Shared locked runtime restored;no broad provider qualification. | [trial](experiments/motioncanvas-microcontroland-site-2026-12-03.md);[prior intake](research/opengame-remotion-motioncanvas-dooom-2026-11-29.md) |
 | Media-control human validation | reserve | partial | Eight authored controls prepared; independent per-label human validation missing. | [case](../skills/video-production-router/references/media-perception-pilot.md) |
 | OCIO colour handoff | reserve | partial | Analytic NumPy/FFmpeg SDR/alpha branch executed2Dec;final encode tags and patch checks pass after metadata repair. Native OCIO/config/Blender and second-player display comparison remain untested;no install. | [new branch](experiments/linear-sdr-handoff-2026-12-02.md);[original](research/arsenal-gaps-2026-10-26.md) |
 | OM-BOARD-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L290](history/experiment-queue-through-2026-11-26.md) |
@@ -146,9 +166,9 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | OPENMOTION-REFERENCE-01 | closed | partial | Manual/source-assisted10s reference reconstruction,independent source reopen and native A/B label/colour revision exports completed;native font differs,owner review pending. | [trial](experiments/openmotion-reference-edit-2026-11-27.md) |
 | P5-RADIAL-01 | reserve | partial | [Second-production timing control](experiments/p5-stereo-timing-2026-12-09.md):two7s nativep5clips,3/3pixel repeats,opposite onset order and0outside-ROIchanges pass. Owner comprehension pending;not biology or broadp5qualification. | [original](experiments/kazan-rooftop.md) |
 | PANORAMA-PLATES-01 | reserve | partial | Synthetic owned10swide/portrait360turn,cap/seam/decode executed;mirrored lettering fixed and failure retained. Real photographic plate/stitching/HDR remains;no parallax or paid HY-World call. | [trial](experiments/panorama-synthetic-plates-2026-12-02.md);[archive](history/experiment-queue-through-2026-11-26.md) |
-| PARAM-SHOT-01 | reserve | partial | NativeBlenderROAMpause and InfraShieldcamera-height cases executed2Dec:actor invariance/seek/export;new height case head visibility3.708→1.542s and full bounds. Owner comprehension,physics and generalisation remain. | [pause](experiments/roam-native-pause-2026-12-02.md);[height](experiments/infrashield-camera-height-2026-12-02.md) |
+| PARAM-SHOT-01 | active | partial | NativeBlenderROAMpause and InfraShieldcamera-height cases executed2Dec:actor invariance/seek/export;new height case head visibility3.708→1.542s and full bounds. Owner comprehension,physics and generalisation remain. | [pause](experiments/roam-native-pause-2026-12-02.md);[height](experiments/infrashield-camera-height-2026-12-02.md) |
 | PIXELFX-01 | closed | conducted | Native collect-burst8s two palettes passed bounded raster/composition/decode checks;owner preference pending;full library/CLI unqualified. | [trial](experiments/pixelfx-lighthouse-palettes-2026-11-27.md) |
-| PREVIS-01 | reserve | partial | Actual Blueprint primitives,threeboards and8s moving-set preview in Blender;owner judgement/full upstream setup pending. | [case](experiments/blueprint-clinic-previs-2026-12-02.md) |
+| PREVIS-01 | active | partial | Actual Blueprint primitives,threeboards and8s moving-set preview in Blender;owner judgement/full upstream setup pending. | [case](experiments/blueprint-clinic-previs-2026-12-02.md) |
 | PROD-01 | reserve | partial | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L90](history/experiment-queue-through-2026-11-26.md) |
 | Paper Crumple VAT | closed | conducted | Native8s silent unfold versus simple card appearance passed with authored time/pose/art wrapper;seek/fresh-page/bounds/decode checked. Owner adopts into arsenal;new simulation/interactive physics unqualified. | [trial](experiments/paper-crumple-8s-2026-11-27.md) |
 | PlayCanvas controlled scene | reserve | partial | Standalone2.24.3/Three matched gait and new opaque-van visibility cases executed2Dec:actual poses,camera matrices,first-visible frames,reset and complete panes pass. Native sound,physics,Editor MCP and Snap remain separate. | [gait](experiments/playcanvas-fly-contact-2026-12-02.md);[occlusion](experiments/infrashield-occlusion-engines-2026-12-02.md) |
@@ -239,7 +259,7 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | COURSE-TEXT-EDIT-01 | hold | not_recorded | Descript text-edit comparison remains unselected;the existing course route does not require it. | [archive L78](history/experiment-queue-through-2026-11-26.md) |
 | Devault ASCII footage | hold | partial | 720p sample exported; PocketOS-dependent real-UI/1080p follow-up paused. | [case](experiments/creative-tools-pilot-2026-10-27.md) |
 | IMG26-01 | blocked | not_recorded | Specific model/backend is not selectable in generic imagegen; no verified2.6 claim. Associated Quixote branch frozen. | [archive L82](history/experiment-queue-through-2026-11-26.md) |
-| KORG Kaossilator export | hold | partial | Owner-deferred response/own-loop/reliable-export task; no new app installation. | [case](experiments/android-companions-2026-11-13.md) |
+| KORG Kaossilator export | closed | accepted_scoped | Owner repeatedly verified in-app saving and native file export. Separate Moto G15 test covered performance and USB capture. | [case](experiments/kaossilator-android-2026-12-12.md) |
 | PETER-MOTION-AB-01 | hold | rejected | Owner rejected acting output and stopped Quixote branch; preserve failed evidence, no automatic retry. | [archive L1413](history/experiment-queue-through-2026-11-26.md) |
 | SAND3D-01 | reserve | partial | Executed owner-selected Microcontroland schematic:7boards,120markers,35mmpaper joint,GLB cold import,two camera views and8snative render. Owner accepted retained schematic for film reuse;no Quixote resumption,physics or speed comparison. Native waves phase/cold-mesh follow-up on9December: finite bounds,repeat and cold reopen passed;owner not recorded,no fluid-physics qualification. | [trial](experiments/sand3d-microcontroland-map-2026-12-03.md) · [wave follow-up](experiments/sand3d-reef-wave-phase-2026-12-09.md) |
 | YT-RADAR-01 | hold | not_recorded | Production programme reference retained; current20-topic slate closed16published/4withdrawn; paused through29November. | [archive L1279](history/experiment-queue-through-2026-11-26.md) |
@@ -327,7 +347,7 @@ Existing generalqueue;five boundedfamilies,tworeserve/threeblocked. No immediate
 | ZERO-SOURCE-METHODS-01 | closed | partial | V1 owner mixed:portrait angle/cadence returned,pose flow requested,paper accepted. V2 owner accepts both portrait branches,rapid double contours,faster phase and offscreen treatments;pose morph occasional. Scanner occlusion correction owner-accepted. Voice okay;test sound effects distracting and not accepted as a reusable mix. Same suite;full episode remains paused. | [suite](experiments/zero-census-source-methods-2026-12-01.md) |
 | ZERO-GAP-BRIDGES-01 | closed | partial | Owner review:01Afunctional/graphics revision;01Bpositive,replace01Adocument inserts with symbols;02Apreferred over02B,graphics pending;03Aconditional;03Brejected. Concrete series identity subsequently accepted;three source-bound follow-up approaches accepted. Whole-story rough/runtime await owner viewing. One counted suite. | [review](experiments/zero-census-gap-bridges-2026-12-01.md#owner-review--1-december2026) |
 | ZERO-VISOR-RECON-01 | reserve | partial | Prior manualhand/card branch retained. New6sfull-frame automatic own3D→ASCII executed;denseA/contourB one case. Owner pending;foreign motion/identity/3D reconstruction remain untested. | [new case](experiments/zero-automatic-fullframe-ascii-2026-12-02.md);[prior](experiments/zero-census-gap-bridges-2026-12-01.md#owner-review--1-december2026) |
-| ZERO-CENSUS-LOCAL-01 | reserve | partial | Original128sstudy returned for narrative/sound revision;working scanner/panels/drone/door retained. New131.5sTrailerII candidate:shortASCII(ownerpositive,3slimit),42GIF activityaudit,sharedvisor,event-driven sound,one included-credit Flow shot. Owneracceptedrevisedfullfilm;50sportrait/packageprepared. EarlierAB/8samplelimitsremain;no publicationclaim. | [case](experiments/zero-census-local-first-2026-11-29.md) |
+| ZERO-CENSUS-LOCAL-01 | active | partial | Original128sstudy returned for narrative/sound revision;working scanner/panels/drone/door retained. New131.5sTrailerII candidate:shortASCII(ownerpositive,3slimit),42GIF activityaudit,sharedvisor,event-driven sound,one included-credit Flow shot. Owneracceptedrevisedfullfilm;50sportrait/packageprepared. EarlierAB/8samplelimitsremain;no publicationclaim. | [case](experiments/zero-census-local-first-2026-11-29.md) |
 
 ## Owner-selected game/motion intake —29November2026
 
@@ -526,6 +546,8 @@ Motion-input full-film reuse9December2026:owneracceptsexact27.5spilot;117.7sfull
 [One bounded case](experiments/pixel-studio-zoo-bug-2026-12-11.md) extendsMOTION-COMPONENT-01:exactnativegrid/palette/GIF/ASE componentoutputs;MacCLI wrapper failed.Fullweb/catalogue/portableZIP/provider/editorimport untested.No fullfamilyclosure orrankpromotion.
 
 11December2026: [Edible robot membrane material suite](experiments/edible-robot-membranes-2026-12-11.md) executed one bounded PARAM-SHOT-01 follow-up: matched opaque/translucent4sarms,native reseek hashes and declared pose invariance. Candidate reused for labelled kitchen-science3D;not gelatin optics,dynamics,human nutrition or rescue validation. One case including internal framing/phase checks;no new family,active allocation,rank promotion or ZERO resumption.
+
+[Recovery and Radar, 13 December](research/tool-intake-2026-12-13.md) — proposed PREVIS-01 extension for Jun’s sensor reach. Vary gaze timing only. For Radar #14 test six labels at fixed player size before trying spatial anchoring separately. For #9 check the synthetic mask through scaling and boundary frames. Reuse DESIGN-SKILLS-01 for an actual glyph gap. No new trial counted.
 
 [Parallax / terrain / live-character intake, 11–12 December 2026](research/tool-intake-2026-12-12.md): eleven new discovery cards and three existing-card follow-ups; twenty unique URLs, not twenty trials. First optional probe: maobao renderer with three prepared owned RGBA planes, 8 s 1080p60 versus the retained native plane route; inspect face/alpha/holes/loop and repeated seek before paid layer extraction. Layer Explode and official Google parallax extend IMAGE-SCULPT-01/MOTION-COMPONENT-01; panorama ZIPs extend PANORAMA-PLATES-01. API access/quote and portable reopen remain explicit.
 

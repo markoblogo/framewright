@@ -1,6 +1,6 @@
 # A Motion Graphic That Waits for You
 
-9December2026. Owner-selected Radar8December position5,yt-20261207-motion-input.27.5s English1280x72030fps pilot only;fullfilm and publication unselected. Real hand/lamp opening,original native MotionCanvas forward/back operation,source-bound pixel-return proof,native CanvasUI pointer reveal and same-content plain/effect comparison. No Wisp runtime/size/speed benchmark.
+9December2026. Owner-selected Radar8December position5,yt-20261207-motion-input.The first stage was a 27.5 s English 720p30 pilot. The accepted full cut is documented below. Real hand/lamp opening,original native MotionCanvas forward/back operation,source-bound pixel-return proof,native CanvasUI pointer reveal and same-content plain/effect comparison. No Wisp runtime/size/speed benchmark.
 
 Two bounded queue follow-ups:[native Player](../experiments/motion-input-player-20261209.md),[native HTML reveal](../experiments/motion-input-canvas-ui-20261209.md). Actual results are scoped,not two new families or blanket adoption. Captures normalised to30fps;native tool timing performance not inferred. No additional aspect version.
 

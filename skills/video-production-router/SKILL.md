@@ -12,7 +12,7 @@ Search/comparison alone never authorises execution. This skill selects and recor
 it does not replace rendering skills or confer permission to publish.
 
 For a new owner-selected production, check the [post-release work blocks](../../docs/post-release-validation.md)
-and choose one fitting reuse/onboarding/agent-action question when useful. Do not
+and run at least one relevant experiment on each production. Log the question, baseline, measured or observed result and reuse decision. Use a local fallback when access is blocked. Routine QA and unchanged reuse do not count. Do not
 make every film run all blocks or start a separate benchmark/budget automatically.
 
 For a bounded new-method comparison or environment preflight, read

@@ -192,9 +192,11 @@ def build(output,seed=None):
             with raw.open('wb') as stream:
                 for i in range(FPS*SECONDS):stream.write(frame(kind,i))
             audio(wav,.65 if kind=='sync' else 0)
+            # 16 kHz mono cues can stall the FFmpeg 9.1 AAC encoder at 64 kb/s.
+            # Keep the 45 s deadline and check decoded cue timing below.
             args=['ffmpeg','-v','error','-nostdin','-f','rawvideo','-pixel_format','rgb24','-video_size',f'{WIDTH}x{HEIGHT}',
                   '-framerate',str(FPS),'-i',str(raw),'-i',str(wav),'-map','0:v:0','-map','1:a:0','-t',str(SECONDS),
-                  '-c:v','libx264','-preset','veryfast','-crf','18','-threads','2','-pix_fmt','yuv420p','-c:a','aac','-b:a','64k','-movflags','+faststart',str(target)]
+                  '-c:v','libx264','-preset','veryfast','-crf','18','-threads','2','-pix_fmt','yuv420p','-c:a','aac','-b:a','48k','-movflags','+faststart',str(target)]
             subprocess.run(args,check=True,capture_output=True,timeout=45)
             report=MEDIA['build'](target)
             require(report['technical']['result']=='pass','Encoded control did not complete technical decode')

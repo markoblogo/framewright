@@ -14472,6 +14472,1412 @@
             "no ident"
           ],
           "granularity": "executed_case"
+        },
+        {
+          "id": "ffmpeg--robot-beggar-plan-b-20261212",
+          "tasks": [
+            "editing",
+            "video",
+            "audio"
+          ],
+          "inputs": [
+            "video",
+            "audio"
+          ],
+          "styles": [
+            "source-led-comedy"
+          ],
+          "style_basis": "authored_editorial",
+          "techniques": [
+            "portrait-adaptation",
+            "voice-ducking",
+            "editorial-overlays",
+            "portrait-captions"
+          ],
+          "version": "FFmpeg9.1/Pillow13/NumPy;KokoroONNXv1.0am_michael",
+          "scope": "One15.6sEnglish native-portrait source comedy;five1xshots,animatedlabels,originalgroove,noident,Shorts/TikTokcaptionvariants.",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/robot-beggar-plan-b.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/robot-beggar-plan-b.md",
+              "note": "Encoded2fpsstates,cover and360x640occlusion inspected;addedtype outside top150/bottom350/rightcontrolregions."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/robot-beggar-plan-b.md",
+              "note": "Five1xforwardsourceexcerpts andwraparound frames inspected;no generated action.Continuoussubjectiveviewingpending."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/robot-beggar-plan-b.md",
+              "note": "Realrobot preserved,proportional native portrait scaling,no nonuniform deformation."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/robot-beggar-plan-b.md",
+              "note": "Both468frame1080x1920/30mastersfullydecoded;squarepixels,sourcehashunchanged,-1.5dBFStruepeak."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/robot-beggar-plan-b.md",
+              "note": "Five measured non-overlapping voice cues,independent platformcaptionlayers,shotEDL,sourcepins andseparatestems retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Both468frame1080x1920/30mastersfulldecode,hash,aspect,audiometering,encodedstates,cover/occlusionandfull standard delivery browser checks."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner-reported Shorts and TikTok publication accepts exact15.6sEnglishv1picture/sound. No correction requested. Remote bytes/visibility/metrics unverified;no broad tool or audience qualification.",
+            "source": "docs/productions/robot-beggar-plan-b.md"
+          },
+          "resources": {
+            "hardware": "ExistingAppleSiliconMac,externalproduction",
+            "formats": "1080x1920/30H264AAC;JPGcover,SRT,WAV",
+            "timing": "15.6sfilm;finalrender48.71s,active labourunmeasured",
+            "cost": "No paidAPI;existinglocalmodels;localcompute/labourunpriced"
+          },
+          "limitations": [
+            "Originalauthor/sourcepost/manufacturer/reuse license unknown",
+            "Humorous PlanB/contactless wording iscommentary,not verified function",
+            "Owner picture/sound acceptance is owner_report through publication;remote media identity and metrics unverified"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "robot beggar",
+            "AI jobs",
+            "vertical comedy",
+            "no ident"
+          ],
+          "granularity": "executed_case"
+        },
+        {
+          "id": "ffmpeg--haffner-road-alignment-20261212",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video",
+            "image"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "perspective-match",
+            "dissolve"
+          ],
+          "version": "FFmpeg 9.1 with Python/Pillow projected road recipe",
+          "scope": "Seven calibrated forward compositions and a separate night side view.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/haffner-road-alignment-2026-12-12.md",
+            "docs/productions/haffner-roads.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/haffner-road-alignment-2026-12-12.md",
+              "note": "Full plates with separated type inspected."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/haffner-road-alignment-2026-12-12.md",
+              "note": "Seven forward views and one lateral shot."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/haffner-road-alignment-2026-12-12.md",
+              "note": "Full artwork settles after widening."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/haffner-road-alignment-2026-12-12.md",
+              "note": "Moon crop fixed before delivery. Wire continuity requires operator review."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/haffner-road-alignment-2026-12-12.md",
+              "note": "Two configurable landmarks and separate bend settings."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "2429 decoded frames, 8 transition windows and a verified delivery player."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner reported film publication https://youtu.be/W_sBznJkUJo. Applies to this edit only."
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "720p30 H264 AAC",
+            "timing": "Active time unknown",
+            "cost": "No paid calls. Existing music and local compute not priced."
+          },
+          "limitations": [
+            "Manual anchors, no rights clearance implied."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "road",
+            "gallery",
+            "alignment"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--vedamore-field-20261212",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video",
+            "image"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "compass-angle-check"
+          ],
+          "version": "FFmpeg 9.1 with Python/Pillow compass",
+          "scope": "Two modeled angles sampled after encoding.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/vedamore-field-2026-12-12.md",
+            "docs/productions/vedamore.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/vedamore-field-2026-12-12.md",
+              "note": "Readable numeric values."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/vedamore-field-2026-12-12.md",
+              "note": "Needle changes with date."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/vedamore-field-2026-12-12.md",
+              "note": "Same pivot across frames."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/vedamore-field-2026-12-12.md",
+              "note": "Up to 0.201 degrees sampled error."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/vedamore-field-2026-12-12.md",
+              "note": "Date parameter."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "3557 decoded frames and two steady compass readings."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner reported film publication https://youtu.be/fH_TRIImOAY. Applies to this edit only."
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "720p30 H264 AAC",
+            "timing": "Active time unknown",
+            "cost": "No paid calls. Existing music and local compute not priced."
+          },
+          "limitations": [
+            "Pixel and compression error."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "compass",
+            "declination"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--tia-keyboard-20261212",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video",
+            "image"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "planar-registration"
+          ],
+          "version": "FFmpeg with OpenCV and Pillow",
+          "scope": "Keyboard macro insert.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/tia-keyboard-2026-12-12.md",
+            "docs/productions/chatgpt-tia.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/tia-keyboard-2026-12-12.md",
+              "note": "Legible C."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/tia-keyboard-2026-12-12.md",
+              "note": "Animated key press."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/tia-keyboard-2026-12-12.md",
+              "note": "Four projected corners."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/tia-keyboard-2026-12-12.md",
+              "note": "Centered overlay drifts."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/tia-keyboard-2026-12-12.md",
+              "note": "Camera controls projection."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "4079 decoded frames. Three geometric samples before encoding."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Published cut only https://youtu.be/wMh1NyTRVQE"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "720p30 H264 AAC",
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Planar procedural insert only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "keyboard",
+            "perspective"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--kaossilator-voice-20261212",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "speaker-crossfade"
+          ],
+          "version": "FFmpeg 9.1 with NumPy",
+          "scope": "Voice handoff on one phrase.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/kaossilator-voice-2026-12-12.md",
+            "docs/productions/korg-kaossilator.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-voice-2026-12-12.md",
+              "note": "USB cue intelligible."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-voice-2026-12-12.md",
+              "note": "Gradual audible shift."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-voice-2026-12-12.md",
+              "note": "Voice identity stable in this audio test."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-voice-2026-12-12.md",
+              "note": "No obvious mono dropout."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-voice-2026-12-12.md",
+              "note": "Adjust blend and gain."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Stereo matched, mono within 0.1 LU."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Published review only https://youtu.be/GEy_J6Lx2s8"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "48 kHz stereo and mono",
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single phrase."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "voice",
+            "speaker"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--afterlight-lighting-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "fixed-camera-comparison"
+          ],
+          "version": "FFmpeg 9.1 with OpenCV",
+          "scope": "Encode fixed-camera comparisons in a browser walkthrough.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/afterlight-lighting-2026-12-13.md",
+            "docs/productions/afterlight.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/afterlight-lighting-2026-12-13.md",
+              "note": "Labels highlight the relevant switch."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/afterlight-lighting-2026-12-13.md",
+              "note": "Stationary view during each toggle."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/afterlight-lighting-2026-12-13.md",
+              "note": "Same composition within pairs."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/afterlight-lighting-2026-12-13.md",
+              "note": "Interrupted takes replaced before export."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/afterlight-lighting-2026-12-13.md",
+              "note": "Separate toggles isolate two visual effects."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full decode of 2579 frames and player checks passed."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner reported publication of revision 01. https://youtu.be/Xwt3Tiq74Cc"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "H.264 720p30, AAC",
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No GPU performance measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "reflections",
+            "lighting",
+            "screencast"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar12-alpha-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "browser-alpha"
+          ],
+          "version": "FFmpeg 9.1",
+          "scope": "Chrome 158 headless and Safari 27.2 native on one Mac played the same VP9 WebM. Four canvas samples per browser gave background and rim alpha 0/129 in Chrome and 255/255 in Safari. The MP4 control returned 255/255 and the static PNG 0/128 in both. All 180 libvpx decoded rim samples were 129. Test the actual target browser and keep the PNG fallback.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar12-alpha-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-alpha-20261213.md",
+              "provenance": "operator_observation",
+              "note": "White background separates results."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-alpha-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Both players advance."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-alpha-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Rim alpha stayed at 129 in local decode."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-alpha-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Safari produced a black rectangle."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-alpha-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Separate PNG control passed."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Controlled comparison completed. Chrome 158 headless and Safari 27.2 native on one Mac played the same VP9 WebM. Four canvas samples per browser gave background and rim alpha 0/129 in Chrome and 255/255 in Safari. The MP4 control returned 255/255 and the static PNG 0/128 in both. All 180 libvpx decoded rim samples were 129. Test the actual target browser and keep the PNG fallback."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner publication covers the corrected film only. No broader tool qualification.",
+            "source": "docs/productions/radar-alpha.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "720p VP9 and H.264",
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single local scene and environment."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "browser-alpha",
+            "alpha",
+            "alpha"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar12-glass-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "glass-registration"
+          ],
+          "version": "FFmpeg 9.1",
+          "scope": "Six-second 1080p24 approach. With a known placement error, dissolving alone produced a double rim. Registering two marked corners and a highlight before the blend reduced peak decoded marker centroid offset from 62.60 to 0.22 px over 84 samples per arm. Recheck real anchors on the target shot. No automatic tracking claim.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar12-glass-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Three marked anchors visible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Six second approach."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Aligned markers within 0.23 px."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Double rim on plain dissolve."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Known affine placement corrected."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Controlled comparison completed. Six-second 1080p24 approach. With a known placement error, dissolving alone produced a double rim. Registering two marked corners and a highlight before the blend reduced peak decoded marker centroid offset from 62.60 to 0.22 px over 84 samples per arm. Recheck real anchors on the target shot. No automatic tracking claim."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner publication covers the corrected film only. No broader tool qualification.",
+            "source": "docs/productions/radar-alpha.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "1080p24",
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single local scene and environment."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "glass-registration",
+            "alpha",
+            "glass"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar15-loop-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "room-tone"
+          ],
+          "version": "FFmpeg and NumPy",
+          "scope": "Can four seconds of synthetic ventilation bridge an edit? Deliberately choose opposed endpoints. Compare a hard splice (B) with a sine/cosine equal-power 100 ms overlap (A), both at −21 LUFS for six seconds. The owner identified B blind. One listener, one source. Mean absolute channel step at the inspected boundary fell from 0.36725 to 0.00251, close to the median adjacent step of 0.00243. Both final AAC windows measured −15.8 LUFS. Reuse the 3.9 s cycle as a starting point. Check for repeating events over the actual scene.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar15-loop-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-loop-20261213.md",
+              "provenance": "operator_observation",
+              "note": "A and B are labelled before the answer."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-loop-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Same corridor movement for both."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-loop-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Panel and join detail remain inside frame."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-loop-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Owner identified B before reveal."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-loop-20261213.md",
+              "provenance": "operator_observation",
+              "note": "100 ms overlap on the same source."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Signal measurements only. Can four seconds of synthetic ventilation bridge an edit? Deliberately choose opposed endpoints. Compare a hard splice (B) with a sine/cosine equal-power 100 ms overlap (A), both at −21 LUFS for six seconds. The owner identified B blind. One listener, one source. Mean absolute channel step at the inspected boundary fell from 0.36725 to 0.00251, close to the median adjacent step of 0.00243. Both final AAC windows measured −15.8 LUFS. Reuse the 3.9 s cycle as a starting point. Check for repeating events over the actual scene."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01 and identified B blind. Voice identity in Recovery remains unassessed.",
+            "source": "docs/productions/radar-room-tone.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "48 kHz PCM 24 bit",
+              "AAC stereo"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One synthetic source and one listening observation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "loop",
+            "audio"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar15-voice-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "voice-handoff"
+          ],
+          "version": "FFmpeg and NumPy",
+          "scope": "Can a voice change carrier without losing identity? One synthetic spoken take. Compare dry centre to seven stereo early reflections plus two late taps, then a 390–3150 Hz shaped intercom with rightward bias. NumPy processing, FFmpeg measurement. Both stereo versions −20 LUFS. Mono −23.0 and −23.3 LUFS. Processed L/R correlation 0.902. Keep the name close. Move into the room from 9 to 32 percent and into the speaker from 46 to 63 percent of the take. Hold the same ventilation bed. Check identity and intelligibility by ear before reusing for R1/R4/R7, VI or X.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar15-voice-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Carrier transition begins after the name."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Picture moves to the speaker."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Single unchanged voice take."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Mono level difference 0.3 LU. Perception pending."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar15-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Separate dry and processed stems."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Signal measurements only. Can a voice change carrier without losing identity? One synthetic spoken take. Compare dry centre to seven stereo early reflections plus two late taps, then a 390–3150 Hz shaped intercom with rightward bias. NumPy processing, FFmpeg measurement. Both stereo versions −20 LUFS. Mono −23.0 and −23.3 LUFS. Processed L/R correlation 0.902. Keep the name close. Move into the room from 9 to 32 percent and into the speaker from 46 to 63 percent of the take. Hold the same ventilation bed. Check identity and intelligibility by ear before reusing for R1/R4/R7, VI or X."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01 and identified B blind. Voice identity in Recovery remains unassessed.",
+            "source": "docs/productions/radar-room-tone.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "48 kHz PCM 24 bit",
+              "AAC stereo"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One synthetic source and one listening observation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "voice",
+            "audio"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar11-phases-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "phases"
+          ],
+          "version": "SVG / OpenCV / FFmpeg",
+          "scope": "Compare two eight-second studies with a shared command and identical camera path. Original SVG drawings switch under a dark foreground wipe. In B the gaze shifts and contact precedes the cue. A holds the initial drawing per panel. Keep both as Recovery R2 options until an owner reads the gesture. This does not supersede the earlier rejected Episode I overlay.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar11-phases-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-phases-20261213.md",
+              "provenance": "operator_observation",
+              "note": "A and B labelled."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-phases-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Contact visible at 4.97 seconds in B."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-phases-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Artwork changes under occlusion."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-phases-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Hard graphic wipe visible."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-phases-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Shared scene audio, 192 frames each."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Compare two eight-second studies with a shared command and identical camera path. Original SVG drawings switch under a dark foreground wipe. In B the gaze shifts and contact precedes the cue. A holds the initial drawing per panel. Keep both as Recovery R2 options until an owner reads the gesture. This does not supersede the earlier rejected Episode I overlay."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 02 with revised hand poses. Separate Recovery use is not implied.",
+            "source": "docs/productions/radar-handles.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "24 fps FFV1"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "phases",
+            "handles"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar08-glass-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "glass"
+          ],
+          "version": "FFmpeg + OpenCV",
+          "scope": "Compared plain and registered transitions into detailed panel on a six-second approach. Intentional shift 21 px right and 11 up. OpenCV median translation from three marker centroids. Peak decoded layer error fell from 24.31 to 0.62 px across 432 samples per arm at 1080p. Inspect the reflected streak and top corner during dissolve. Only rigid translation tested.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar08-glass-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Markers and grille checked."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Same 144-frame move."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Aligned peak below 3 px."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Simple dissolve doubles edge and marks."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-glass-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Known offset corrected before blend."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Compared plain and registered transitions into detailed panel on a six-second approach. Intentional shift 21 px right and 11 up. OpenCV median translation from three marker centroids. Peak decoded layer error fell from 24.31 to 0.62 px across 432 samples per arm at 1080p. Inspect the reflected streak and top corner during dissolve. Only rigid translation tested."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01 without requested revisions. Recovery staging remains a study.",
+            "source": "docs/productions/radar-proxy.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "1080p24 and 720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "glass",
+            "handles"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar10-mono-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "mono"
+          ],
+          "version": "NumPy and FFmpeg",
+          "scope": "One spoken line copied to two channels. Invert one and average for digital zero. The opposite stereo AAC excerpt folded down at -79.1 dBFS versus -15.61 dBFS per channel. The explicit mono cancellation segment decoded to silence. A 48-sample delay produced a different failure, a comb response and 1.31 dB RMS loss in the PCM test. Realigning the known offset restored the source exactly. No pair of real microphones tested.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar10-mono-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-mono-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Distinct channel labels."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-mono-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Measured audio drives traces."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-mono-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Matched demonstration line."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-mono-20261213.md",
+              "provenance": "operator_observation",
+              "note": "AAC residual in stereo fold."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-mono-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Independent delay and polarity."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "One spoken line copied to two channels. Invert one and average for digital zero. The opposite stereo AAC excerpt folded down at -79.1 dBFS versus -15.61 dBFS per channel. The explicit mono cancellation segment decoded to silence. A 48-sample delay produced a different failure, a comb response and 1.31 dB RMS loss in the PCM test. Realigning the known offset restored the source exactly. No pair of real microphones tested."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01 without requested revisions. R4 remains a study.",
+            "source": "docs/productions/radar-mono.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24, 48 kHz"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "mono",
+            "handles"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar10-voice-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "voice"
+          ],
+          "version": "NumPy and FFmpeg",
+          "scope": "21 seconds of provisional dialogue. Keep direct signal centred through room, intercom, tram PA and orbital link. Same picture and background for dry and processed versions. Separate dual-mono fold. Processed speech L/R correlation 0.9584, RMS loss 0.091 dB after averaging. Check the last line by ear before reuse.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar10-voice-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Dialogue cue preserved."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Four spaces."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Same images and bed."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "No severe mono collapse measured."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-voice-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Dry and processed stems."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "21 seconds of provisional dialogue. Keep direct signal centred through room, intercom, tram PA and orbital link. Same picture and background for dry and processed versions. Separate dual-mono fold. Processed speech L/R correlation 0.9584, RMS loss 0.091 dB after averaging. Check the last line by ear before reuse."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01 without requested revisions. R4 remains a study.",
+            "source": "docs/productions/radar-mono.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24, 48 kHz"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "voice",
+            "handles"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar14-labels-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "labels"
+          ],
+          "version": "FFmpeg 9.1 / Tesseract 5.5.5",
+          "scope": "144 local Chrome PNGs at 1280 × 720, 24 fps, zoom 100%, DPR 1. FFmpeg 9.1 libx264 medium, GOP 48, yuv420p, target and max rate 180 vs 1800 kb/s with one second VBV. A 640 × 360, 133236 bytes. B 1280 × 720, 1286285 bytes. OpenCV Lanczos4 to 960 × 540, inverted gray crop x65:208 y79:440 every 24 frames starting at 0. Tesseract 5.5.5 PSM 6, spaces removed, strict case and punctuation. A 22/36, B 34/36. Six repeated labels, two settings varied jointly. One viewer found A slightly blurry but readable. No exact human score. Keep B for this screen and enlarge essential text. No recorder or streaming benchmark.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar14-labels-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Six sampled instants."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Single capsule motion source."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Text stays fixed."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Extra punctuation on B."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Same crop and player."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "144 local Chrome PNGs at 1280 × 720, 24 fps, zoom 100%, DPR 1. FFmpeg 9.1 libx264 medium, GOP 48, yuv420p, target and max rate 180 vs 1800 kb/s with one second VBV. A 640 × 360, 133236 bytes. B 1280 × 720, 1286285 bytes. OpenCV Lanczos4 to 960 × 540, inverted gray crop x65:208 y79:440 every 24 frames starting at 0. Tesseract 5.5.5 PSM 6, spaces removed, strict case and punctuation. A 22/36, B 34/36. Six repeated labels, two settings varied jointly. One viewer found A slightly blurry but readable. No exact human score. Keep B for this screen and enlarge essential text. No recorder or streaming benchmark."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01. Recovery use remains provisional.",
+            "source": "docs/productions/radar-labels.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "No paid calls."
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "labels",
+            "screen text"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar09-mask-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "mask"
+          ],
+          "version": "FFmpeg 9.1",
+          "scope": "Motion Canvas 3.17.2 Player and Stage produced 144 matte frames at source indices 12–155. Local composite against an authored synthetic screen, pan and 100–132% scale. FFmpeg H.264 exports decoded separately. Pink region detected in 108 source frames (18–125 inclusive), one frame of late cover (18), zero with corrected timing. Checked every frame including 16–17 and 126–127. Independently derived source bounds from pink pixel locations. Corrected region max channel 9/255 versus exposed 255. Only this fixture. Native OpenMotion panel was not tested.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar09-mask-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Synthetic white code visible on control."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Scale and pan shared."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Every intended frame checked."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Known miss detected."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "One frame correction."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Motion Canvas 3.17.2 Player and Stage produced 144 matte frames at source indices 12–155. Local composite against an authored synthetic screen, pan and 100–132% scale. FFmpeg H.264 exports decoded separately. Pink region detected in 108 source frames (18–125 inclusive), one frame of late cover (18), zero with corrected timing. Checked every frame including 16–17 and 126–127. Independently derived source bounds from pink pixel locations. Corrected region max channel 9/255 versus exposed 255. Only this fixture. Native OpenMotion panel was not tested."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01. Recovery use remains provisional.",
+            "source": "docs/productions/radar-redaction.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "No paid calls."
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "mask",
+            "mask and marker"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar09-occlusion-20261213",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "occlusion"
+          ],
+          "version": "FFmpeg 9.1",
+          "scope": "Three.js r187 rail sequence, 144 frames. FFmpeg H.264 then OpenCV pixel tracker using area and bounding box ratio on a unique pink marker. Projected coordinates reserved for comparison only. Hold-last marks a stale location. Hide on loss suppressed the pointer at 55–89 inclusive, resumed at 90. 109 detections with maximum centre error 3.48 px or less. Use for a known, unique graphic target only. Avoid hide-on-loss for redaction.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar09-occlusion-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Marker stroke visible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Camera and subject move."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "35 suppressed frames."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Partial edge affects centre."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Reacquired on frame 90."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three.js r187 rail sequence, 144 frames. FFmpeg H.264 then OpenCV pixel tracker using area and bounding box ratio on a unique pink marker. Projected coordinates reserved for comparison only. Hold-last marks a stale location. Hide on loss suppressed the pointer at 55–89 inclusive, resumed at 90. 109 detections with maximum centre error 3.48 px or less. Use for a known, unique graphic target only. Avoid hide-on-loss for redaction."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01. Recovery use remains provisional.",
+            "source": "docs/productions/radar-redaction.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "No paid calls."
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "occlusion",
+            "mask and marker"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -16436,6 +17842,336 @@
             "opacity",
             "cookie rods",
             "inflation"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--radar12-planes-20261213",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "3d"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "three-plane-parallax"
+          ],
+          "version": "Three.js r187 + OpenCV",
+          "scope": "Three original RGBA layers projected by Three.js r187 and composited with OpenCV. At 1080p60 with 24 fps review copies the smaller eight-second move kept 191 px minimum horizontal foreground margin. The larger move exposed up to 293 px beyond the glass. Retain the short move for this setup. Neither maobao nor a finished ZERO shot was tested.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar12-planes-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-planes-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Hand visible over skyline."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-planes-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Two travel amplitudes."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-planes-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Rigid art layers preserve facial geometry."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-planes-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Wide path reveals layer boundary."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar12-planes-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Short move retains margin."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Controlled comparison completed. Three original RGBA layers projected by Three.js r187 and composited with OpenCV. At 1080p60 with 24 fps review copies the smaller eight-second move kept 191 px minimum horizontal foreground margin. The larger move exposed up to 293 px beyond the glass. Retain the short move for this setup. Neither maobao nor a finished ZERO shot was tested."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner publication covers the corrected film only. No broader tool qualification.",
+            "source": "docs/productions/radar-alpha.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "1080p60 and 24 fps",
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single local scene and environment."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "three-plane-parallax",
+            "alpha",
+            "planes"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--radar10-orbit-20261213",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "3d"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "orbit"
+          ],
+          "version": "Three.js r187",
+          "scope": "Three.js r187. Planet, station and foreground light paths. Compare unified camera motion on left with differential travel on right. Read frames 0,57,110,57,0 after encoding. Both repeated frames matched prior decoded hashes. Inspect station edges and route change in motion. Local experiment only. No external renderer comparison or final episode approval.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar10-orbit-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-orbit-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Pulse coupled to voice level."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-orbit-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Independent motion on three planes."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-orbit-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Two repeated seeks matched."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-orbit-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Check keyed edge in final grade."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar10-orbit-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Retain separate renders."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three.js r187. Planet, station and foreground light paths. Compare unified camera motion on left with differential travel on right. Read frames 0,57,110,57,0 after encoding. Both repeated frames matched prior decoded hashes. Inspect station edges and route change in motion. Local experiment only. No external renderer comparison or final episode approval."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01 without requested revisions. R4 remains a study.",
+            "source": "docs/productions/radar-mono.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24, 48 kHz"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "orbit",
+            "handles"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--radar14-anchor-20261213",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "anchor"
+          ],
+          "version": "Three.js r187",
+          "scope": "Three.js r187 with separate OpenCV leader. Compare a frozen screen tip against projection of a mesh landmark through the same camera on all 144 frames. Peak displacement 131.16 vs 0.68 px before encoding at 1280 × 720. Orange point visibility checked at each projected centre. Fixed label with moving tip retained for known geometry. No live tracking or occlusion test.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar14-anchor-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-anchor-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Stationary text."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-anchor-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Tip follows rotation."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-anchor-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Centre checked on all frames."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-anchor-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Subpixel rounding measured."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-anchor-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Explicit camera projection."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three.js r187 with separate OpenCV leader. Compare a frozen screen tip against projection of a mesh landmark through the same camera on all 144 frames. Peak displacement 131.16 vs 0.68 px before encoding at 1280 × 720. Orange point visibility checked at each projected centre. Fixed label with moving tip retained for known geometry. No live tracking or occlusion test."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01. Recovery use remains provisional.",
+            "source": "docs/productions/radar-labels.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "No paid calls."
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "anchor",
+            "screen text"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--radar09-occlusion-20261213",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "occlusion"
+          ],
+          "version": "Three.js r187",
+          "scope": "Three.js r187 rail sequence, 144 frames. FFmpeg H.264 then OpenCV pixel tracker using area and bounding box ratio on a unique pink marker. Projected coordinates reserved for comparison only. Hold-last marks a stale location. Hide on loss suppressed the pointer at 55–89 inclusive, resumed at 90. 109 detections with maximum centre error 3.48 px or less. Use for a known, unique graphic target only. Avoid hide-on-loss for redaction.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar09-occlusion-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Marker stroke visible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Camera and subject move."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "35 suppressed frames."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Partial edge affects centre."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-occlusion-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Reacquired on frame 90."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three.js r187 rail sequence, 144 frames. FFmpeg H.264 then OpenCV pixel tracker using area and bounding box ratio on a unique pink marker. Projected coordinates reserved for comparison only. Hold-last marks a stale location. Hide on loss suppressed the pointer at 55–89 inclusive, resumed at 90. 109 detections with maximum centre error 3.48 px or less. Use for a known, unique graphic target only. Avoid hide-on-loss for redaction."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01. Recovery use remains provisional.",
+            "source": "docs/productions/radar-redaction.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "No paid calls."
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "occlusion",
+            "mask and marker"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -20767,6 +22503,89 @@
             "GLB"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--radar08-previs-20261213",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "silver-studio-control"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "previs"
+          ],
+          "version": "Blender 5.3.0 + Three.js r187",
+          "scope": "Staged an empty chair, POV, reverse and panel in a Blender 5.3.0 copy. Moved key light and checked transforms on reopen. Three.js r187 renders the detailed set from the layout. The wall panel is too far from the chair for seated contact. Alternative right armrest layout puts the sensor 0.56 m from an estimated shoulder. Use the near variant for blocking. Hand insert is separate. No character rig or verified physical reach.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar08-previs-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-previs-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Lit armrests provide orientation."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-previs-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Wide, POV, reverse and push."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-previs-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Light transform checked after reopen."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-previs-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Wall panel out of reach."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-previs-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Two editable staging files."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Staged an empty chair, POV, reverse and panel in a Blender 5.3.0 copy. Moved key light and checked transforms on reopen. Three.js r187 renders the detailed set from the layout. The wall panel is too far from the chair for seated contact. Alternative right armrest layout puts the sensor 0.56 m from an estimated shoulder. Use the near variant for blocking. Hand insert is separate. No character rig or verified physical reach."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01 without requested revisions. Recovery staging remains a study.",
+            "source": "docs/productions/radar-proxy.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "1080p24 and 720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "previs",
+            "handles"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -21482,6 +23301,88 @@
             "editorial",
             "serif",
             "portfolio"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "motion-canvas--radar09-mask-20261213",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "code"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "mask"
+          ],
+          "version": "Motion Canvas 3.17.2",
+          "scope": "Motion Canvas 3.17.2 Player and Stage produced 144 matte frames at source indices 12–155. Local composite against an authored synthetic screen, pan and 100–132% scale. FFmpeg H.264 exports decoded separately. Pink region detected in 108 source frames (18–125 inclusive), one frame of late cover (18), zero with corrected timing. Checked every frame including 16–17 and 126–127. Independently derived source bounds from pink pixel locations. Corrected region max channel 9/255 versus exposed 255. Only this fixture. Native OpenMotion panel was not tested.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar09-mask-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Synthetic white code visible on control."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Scale and pan shared."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Every intended frame checked."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Known miss detected."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar09-mask-20261213.md",
+              "provenance": "operator_observation",
+              "note": "One frame correction."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Motion Canvas 3.17.2 Player and Stage produced 144 matte frames at source indices 12–155. Local composite against an authored synthetic screen, pan and 100–132% scale. FFmpeg H.264 exports decoded separately. Pink region detected in 108 source frames (18–125 inclusive), one frame of late cover (18), zero with corrected timing. Checked every frame including 16–17 and 126–127. Independently derived source bounds from pink pixel locations. Corrected region max channel 9/255 versus exposed 255. Only this fixture. Native OpenMotion panel was not tested."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01. Recovery use remains provisional.",
+            "source": "docs/productions/radar-redaction.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "No paid calls."
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "mask",
+            "mask and marker"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -22256,6 +24157,88 @@
           "search_terms": [],
           "granularity": "retained_scope_summary",
           "scope_note": "Not evidence for any specific feature/experiment. Consult original feature experiment IDs and case sources;no per-experiment application assessment was extracted."
+        },
+        {
+          "id": "tesseract-ocr--radar14-labels-20261213",
+          "tasks": [
+            "image"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "labels"
+          ],
+          "version": "FFmpeg 9.1 / Tesseract 5.5.5",
+          "scope": "144 local Chrome PNGs at 1280 × 720, 24 fps, zoom 100%, DPR 1. FFmpeg 9.1 libx264 medium, GOP 48, yuv420p, target and max rate 180 vs 1800 kb/s with one second VBV. A 640 × 360, 133236 bytes. B 1280 × 720, 1286285 bytes. OpenCV Lanczos4 to 960 × 540, inverted gray crop x65:208 y79:440 every 24 frames starting at 0. Tesseract 5.5.5 PSM 6, spaces removed, strict case and punctuation. A 22/36, B 34/36. Six repeated labels, two settings varied jointly. One viewer found A slightly blurry but readable. No exact human score. Keep B for this screen and enlarge essential text. No recorder or streaming benchmark.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar14-labels-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Six sampled instants."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Single capsule motion source."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Text stays fixed."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Extra punctuation on B."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar14-labels-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Same crop and player."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "144 local Chrome PNGs at 1280 × 720, 24 fps, zoom 100%, DPR 1. FFmpeg 9.1 libx264 medium, GOP 48, yuv420p, target and max rate 180 vs 1800 kb/s with one second VBV. A 640 × 360, 133236 bytes. B 1280 × 720, 1286285 bytes. OpenCV Lanczos4 to 960 × 540, inverted gray crop x65:208 y79:440 every 24 frames starting at 0. Tesseract 5.5.5 PSM 6, spaces removed, strict case and punctuation. A 22/36, B 34/36. Six repeated labels, two settings varied jointly. One viewer found A slightly blurry but readable. No exact human score. Keep B for this screen and enlarge essential text. No recorder or streaming benchmark."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01. Recovery use remains provisional.",
+            "source": "docs/productions/radar-labels.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "No paid calls."
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "labels",
+            "screen text"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -24227,6 +26210,86 @@
             "shot analysis",
             "technical video breakdown",
             "video markdown"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "opentimelineio--radar11-ranges-20261213",
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "ranges"
+          ],
+          "version": "OTIO 0.18.1",
+          "scope": "Three lossless FFV1 clips, 24 fps. Reopen native OTIO 0.18.1, check each path, range and file frame count. Full vs trimmed media produced identical hashes for 192 decoded frames. Rolling the boundary from 132 to 130 changed only 130 and 131 with originals. Trimmed sources have no earlier pictures. Keep spare media when exporting an editable cut. Other editor imports untested.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar11-ranges-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-ranges-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Source range values shown."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-ranges-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Roll shown at quarter speed."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-ranges-20261213.md",
+              "provenance": "operator_observation",
+              "note": "192 original matches."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-ranges-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Trimmed media lost both head frames."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar11-ranges-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Known two-frame extension."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three lossless FFV1 clips, 24 fps. Reopen native OTIO 0.18.1, check each path, range and file frame count. Full vs trimmed media produced identical hashes for 192 decoded frames. Rolling the boundary from 132 to 130 changed only 130 and 131 with originals. Trimmed sources have no earlier pictures. Keep spare media when exporting an editable cut. Other editor imports untested."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 02 with revised hand poses. Separate Recovery use is not implied.",
+            "source": "docs/productions/radar-handles.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "24 fps FFV1"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "ranges",
+            "handles"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -35268,6 +37331,87 @@
           ],
           "granularity": "specific_bounded_trial",
           "scope_note": "Existing bounded native trial reused in one full Radar film;no new case,rank,provider or GUI qualification."
+        },
+        {
+          "id": "shotcut--radar08-proxy-20261213",
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "proxy"
+          ],
+          "version": "MLT melt 7.43.0",
+          "scope": "MLT melt 7.43.0 bundled with Shotcut. Three controlled XML timelines, 144 frames each, all outputs 1080p24. Original retained short ticks, manual 320x180 proxy substitution softened them. The missing path produced INVALID frames. No automatic substitution or GUI claim. Check a short export against the actual linked source.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar08-proxy-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-proxy-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Code shown in matched crops."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-proxy-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Same six-second camera move."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-proxy-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Both sources encoded to 1920x1080."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-proxy-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Missing reference produced INVALID."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar08-proxy-20261213.md",
+              "provenance": "operator_observation",
+              "note": "Explicit media URLs."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "MLT melt 7.43.0 bundled with Shotcut. Three controlled XML timelines, 144 frames each, all outputs 1080p24. Original retained short ticks, manual 320x180 proxy substitution softened them. The missing path produced INVALID frames. No automatic substitution or GUI claim. Check a short export against the actual linked source."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Cut 01 without requested revisions. Recovery staging remains a study.",
+            "source": "docs/productions/radar-proxy.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "1080p24 and 720p24"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Local fixture only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "proxy",
+            "handles"
+          ],
+          "granularity": "specific_bounded_trial",
+          "scope_note": "Existing bounded native trial reused in one full Radar film;no new case,rank,provider or GUI qualification."
         }
       ]
     },
@@ -37261,6 +39405,154 @@
           "granularity": "specific_bounded_trial"
         }
       ]
+    },
+    "ace-music-v1-flash": {
+      "tasks": [
+        "music",
+        "song",
+        "audio"
+      ],
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "3046d439977b3a5200b1bd1a96ca6b6faf31759c99f9584da371a3158422b1e0",
+      "applications": []
+    },
+    "korg-kaossilator-android": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "0e36bb7c63d9a1b3d3e9a072ad3672353f741f292ae2c686ffb1365006d5582b",
+      "applications": [
+        {
+          "id": "korg-kaossilator-android--kaossilator-android-20261212",
+          "tasks": [
+            "music",
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [
+            "electronic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "touch-performance",
+            "internal-audio-capture"
+          ],
+          "version": "Android on Moto G15 · build unknown",
+          "scope": "Touch synthesizer for music production. Captured phone parts for Glass Transit. In-app save and native file export verified repeatedly by owner.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/kaossilator-android-2026-12-12.md",
+            "docs/productions/korg-kaossilator.md",
+            "docs/productions/glass-transit.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-android-2026-12-12.md",
+              "note": "Scale change audible in the matched phrase."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-android-2026-12-12.md",
+              "note": "Timed touches tracked the phrase at two tempos."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-android-2026-12-12.md",
+              "note": "Recorded phone interface visible in review."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-android-2026-12-12.md",
+              "note": "Gesture timing subject to jitter. No sample-accuracy claim."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/experiments/kaossilator-android-2026-12-12.md",
+              "note": "Same gesture compared across scales. Separate takes aligned on Mac."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Internal audio captured. Scale change measured on the same gesture at 140.8 BPM."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the review and Glass Transit Full 02 with sound. Owner reports repeated successful saves and exports in the app."
+          },
+          "resources": {
+            "hardware": "Moto G15 and studio Mac via USB",
+            "formats": "Android internal audio capture, Mac stereo WAV 48 kHz",
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "USB gesture timing can vary. Separate stem export not assessed."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Kaossilator",
+            "KORG",
+            "Android",
+            "music",
+            "synthesizer",
+            "soundtrack",
+            "bass",
+            "pad",
+            "музыка",
+            "синтезатор",
+            "native export",
+            "project save"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "mengto-skills": {
+      "tasks": [
+        "3d",
+        "video",
+        "montage"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "21c10427d391884de1926bbd6d756a19fd135a6e538150a356c6ac4bbacb1abf",
+      "applications": []
+    },
+    "extract-taste": {
+      "tasks": [
+        "interface",
+        "graphics",
+        "analysis"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "6b3098f611ea7ee78668c4daf93c4d9162c669593e512a927a7b1822c3e3de28",
+      "applications": []
+    },
+    "mirabase": {
+      "tasks": [
+        "software",
+        "analysis"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "22602cfb204201451c76a08b3839402c6522436eab7b900f891bf6707c24e196",
+      "applications": []
     }
   },
   "application_contract": {

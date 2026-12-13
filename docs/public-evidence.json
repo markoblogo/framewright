@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -1563,6 +1563,90 @@
       "source": "docs/productions/cpp-3d-styles-review.md",
       "basis": "owner_reported_published",
       "index_note": "Owner-reported https://youtu.be/NOH3IyUQjmo accepts sole114.2sEnglishv1picture/sound;metadata recurrence:two titles/underfilled copy. Historical package unchanged;future single-title/full-budget gate added. Remote bytes/visibility/metrics unverified. Same one film/trial."
+    },
+    {
+      "id": "robot-beggar-plan-b-20261212",
+      "source": "docs/productions/robot-beggar-plan-b.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-reported Shorts https://youtube.com/shorts/PZkZhRppxno?feature=share and TikTok https://vt.tiktok.com/ZSGMFaupY/ accept both exact15.6sEnglishv1picture/soundmasters. One film,two variants,noident/no new trial. Local technical checks retained;remote visibility/bytes/metrics unverified."
+    },
+    {
+      "id": "haffner-roads-20261212",
+      "source": "docs/productions/haffner-roads.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner reported publication https://youtu.be/W_sBznJkUJo. English v1 228116eb2b420f86373d1022d857e9146e7069daf83edf9fad307c1686fafc9d accepted for picture and listening. YouTube oEmbed title and channel match. Visibility, remote bytes and metrics unknown."
+    },
+    {
+      "id": "vedamore-20261212",
+      "source": "docs/productions/vedamore.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner reported publication https://youtu.be/fH_TRIImOAY. English v1 4f360757be5d7db7b48c1e2f93e8e10414c324a181a8d9ddf3403a5be8f1433c accepted for picture and listening. YouTube oEmbed title and channel match. Visibility, remote bytes and metrics unknown."
+    },
+    {
+      "id": "chatgpt-tia-20261212",
+      "source": "docs/productions/chatgpt-tia.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner reported publication https://youtu.be/wMh1NyTRVQE. English v1 1a1dac6acd57513e95919a70d016f5f64155fd754a064d01f8c2281e70df3b53 accepted for picture and listening. YouTube oEmbed title and channel match. Visibility, remote bytes and metrics unknown."
+    },
+    {
+      "id": "kaossilator-20261212",
+      "source": "docs/productions/korg-kaossilator.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner reported YouTube https://youtu.be/GEy_J6Lx2s8 and TikTok https://vt.tiktok.com/ZSGrVCtbr/ v2. One story."
+    },
+    {
+      "id": "glass-transit-20261212",
+      "source": "docs/productions/glass-transit.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner reported https://youtu.be/zIWyQFYYhXs after Full 02 acceptance. Standalone music video."
+    },
+    {
+      "id": "afterlight-piscine-20261212",
+      "source": "docs/productions/afterlight.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner reported revision 01. https://youtu.be/Xwt3Tiq74Cc"
+    },
+    {
+      "id": "radar-alpha-20261213",
+      "source": "docs/productions/radar-alpha.md",
+      "basis": "owner_reported_published",
+      "index_note": "Full 01. https://youtu.be/L4GLBHHPrI4"
+    },
+    {
+      "id": "radar-room-tone-20261213",
+      "source": "docs/productions/radar-room-tone.md",
+      "basis": "owner_reported_published",
+      "index_note": "Cut 01. https://youtu.be/t32NzqnOzD4"
+    },
+    {
+      "id": "radar-handles-20261213",
+      "source": "docs/productions/radar-handles.md",
+      "basis": "owner_reported_published",
+      "index_note": "Cut 02. https://youtu.be/ea3nMJWPqbo"
+    },
+    {
+      "id": "radar-proxy-20261213",
+      "source": "docs/productions/radar-proxy.md",
+      "basis": "owner_reported_published",
+      "index_note": "Cut 01. https://youtu.be/Qn6XoBuMXFA"
+    },
+    {
+      "id": "radar-mono-20261213",
+      "source": "docs/productions/radar-mono.md",
+      "basis": "owner_reported_published",
+      "index_note": "Cut 01. https://youtu.be/rZ2b1P4ricU"
+    },
+    {
+      "id": "radar-labels-20261213",
+      "source": "docs/productions/radar-labels.md",
+      "basis": "owner_reported_published",
+      "index_note": "Cut 01. https://youtu.be/Z33KcHqpHbg"
+    },
+    {
+      "id": "radar-redaction-20261213",
+      "source": "docs/productions/radar-redaction.md",
+      "basis": "owner_reported_published",
+      "index_note": "Cut 01. https://youtu.be/h1uzMCFx_Ew"
     }
   ],
   "trials": [
@@ -3051,6 +3135,193 @@
         "cpp-3d-style-atlas"
       ],
       "index_note": "Study536 C++20 rebuild, isolated mint-to-blue palette edit, exact repeat RGB89 and matched serialized depth/grid/hot at that frame; new capsule/scanner staging. Six-second1024x576/24fps outputs; not630-entry, cross-platform or physical-simulation qualification. One suite;commercial rights and owner review unresolved."
+    },
+    {
+      "id": "haffner-road-alignment-20261212",
+      "source": "docs/experiments/haffner-road-alignment-2026-12-12.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "One PARAM-SHOT-01 comparison of fixed and calibrated framing for seven road views."
+    },
+    {
+      "id": "vedamore-field-20261212",
+      "source": "docs/experiments/vedamore-field-2026-12-12.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "One PARAM-SHOT-01 comparison of two compass dates in encoded video."
+    },
+    {
+      "id": "tia-keyboard-20261212",
+      "source": "docs/experiments/tia-keyboard-2026-12-12.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Planar keycap registration before encoding."
+    },
+    {
+      "id": "kaossilator-voice-20261212",
+      "source": "docs/experiments/kaossilator-voice-2026-12-12.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "One matched-level voice transition comparison in stereo and mono."
+    },
+    {
+      "id": "kaossilator-android-20261212",
+      "source": "docs/experiments/kaossilator-android-2026-12-12.md",
+      "tool_ids": [
+        "korg-kaossilator-android"
+      ],
+      "index_note": "One Android touch instrument trial covering the tempo and scale comparison and retained takes."
+    },
+    {
+      "id": "afterlight-lighting-20261213",
+      "source": "docs/experiments/afterlight-lighting-2026-12-13.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "One comparison of lighting controls across fixed views."
+    },
+    {
+      "id": "radar12-alpha-20261213",
+      "source": "docs/experiments/radar12-alpha-20261213.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Video transparency over two backgrounds"
+    },
+    {
+      "id": "radar12-planes-20261213",
+      "source": "docs/experiments/radar12-planes-20261213.md",
+      "tool_ids": [
+        "three-js"
+      ],
+      "index_note": "MOTION-COMPONENT-01 · camera travel"
+    },
+    {
+      "id": "radar12-glass-20261213",
+      "source": "docs/experiments/radar12-glass-20261213.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "PARAM-SHOT-01 · match before dissolving"
+    },
+    {
+      "id": "radar15-loop-20261213",
+      "source": "docs/experiments/radar15-loop-20261213.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Room tone at the edit"
+    },
+    {
+      "id": "radar15-voice-20261213",
+      "source": "docs/experiments/radar15-voice-20261213.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "ZERO-CENSUS-LOCAL-01 · Recovery handoff"
+    },
+    {
+      "id": "radar11-ranges-20261213",
+      "source": "docs/experiments/radar11-ranges-20261213.md",
+      "tool_ids": [
+        "opentimelineio"
+      ],
+      "index_note": "Two-frame roll after native OTIO round trip"
+    },
+    {
+      "id": "radar11-phases-20261213",
+      "source": "docs/experiments/radar11-phases-20261213.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "MANGA-PANEL-01 · Jun and the sensor"
+    },
+    {
+      "id": "radar08-proxy-20261213",
+      "source": "docs/experiments/radar08-proxy-20261213.md",
+      "tool_ids": [
+        "shotcut"
+      ],
+      "index_note": "Source substitution at a fixed output resolution"
+    },
+    {
+      "id": "radar08-previs-20261213",
+      "source": "docs/experiments/radar08-previs-20261213.md",
+      "tool_ids": [
+        "blender"
+      ],
+      "index_note": "PREVIS-01 · Clinic sightline and reach"
+    },
+    {
+      "id": "radar08-glass-20261213",
+      "source": "docs/experiments/radar08-glass-20261213.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "PARAM-SHOT-01 · Clinic glass in motion"
+    },
+    {
+      "id": "radar10-mono-20261213",
+      "source": "docs/experiments/radar10-mono-20261213.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Polarity and short delay at 48 kHz"
+    },
+    {
+      "id": "radar10-voice-20261213",
+      "source": "docs/experiments/radar10-voice-20261213.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "ZERO-CENSUS-LOCAL-01 · Recovery R4 voice"
+    },
+    {
+      "id": "radar10-orbit-20261213",
+      "source": "docs/experiments/radar10-orbit-20261213.md",
+      "tool_ids": [
+        "three-js"
+      ],
+      "index_note": "MOTION-COMPONENT-01 · orbital pulse"
+    },
+    {
+      "id": "radar14-labels-20261213",
+      "source": "docs/experiments/radar14-labels-20261213.md",
+      "tool_ids": [
+        "ffmpeg",
+        "tesseract-ocr"
+      ],
+      "index_note": "Six rows at one viewing size"
+    },
+    {
+      "id": "radar14-anchor-20261213",
+      "source": "docs/experiments/radar14-anchor-20261213.md",
+      "tool_ids": [
+        "three-js"
+      ],
+      "index_note": "Recovery · anchored readout"
+    },
+    {
+      "id": "radar09-mask-20261213",
+      "source": "docs/experiments/radar09-mask-20261213.md",
+      "tool_ids": [
+        "motion-canvas",
+        "ffmpeg"
+      ],
+      "index_note": "Screen recording · a single exposed frame"
+    },
+    {
+      "id": "radar09-occlusion-20261213",
+      "source": "docs/experiments/radar09-occlusion-20261213.md",
+      "tool_ids": [
+        "three-js",
+        "ffmpeg"
+      ],
+      "index_note": "Recovery · marker lost behind a pillar"
     }
   ]
 }

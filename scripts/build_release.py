@@ -153,7 +153,7 @@ def build(root, output):
                        check=True, capture_output=True, text=True)
         subprocess.run([sys.executable, str(target / 'video-production-router/scripts/editing.py'), '--help'],
                        check=True, capture_output=True, text=True)
-        for script in ['revisions.py', 'templates.py']:
+        for script in ['revisions.py', 'templates.py', 'tonfeld_selections.py']:
             subprocess.run([sys.executable, str(target / 'video-production-router/scripts'/script), '--help'],
                            check=True, capture_output=True, text=True)
     print(f'PASS: standalone package {archive.name}; SHA-256 {digest}')

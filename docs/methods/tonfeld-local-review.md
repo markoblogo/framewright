@@ -66,3 +66,53 @@ unknowns into passes. Keep source/profile/export dependencies local and intact.
 This closes scoped FW-LOCAL-1/2 and records FW-LOCAL-3acceptance. It does not
 authorise a new implementation block,public TONFELD release,paid processing or
 automatic upload. [Capability milestones](../roadmap.md#own-local-studio-tooling--capability-milestones).
+
+## FW-LOCAL-4 · local selections
+
+Source handoff, 12 December 2026. A separate local adapter reads a TONFELD
+selection export. Keep the local export in a private, stable location.
+Run from the router scripts directory, granting exactly the folder chosen in STUDIO.
+
+```sh
+python3 tonfeld_selections.py choices.json
+python3 tonfeld_selections.py choices.local.json --root /absolute/chosen
+python3 tonfeld_selections.py choices.local.json --root /absolute/chosen --project project.json
+```
+
+The first command checks identities only. Portable or ungranted data stays
+UNRESOLVED. Export with local bindings to proceed. The second verifies the
+occurrences, hashes and source PTS using ffprobe. Use the third only when
+adding inputs is intended. New inputs invalidate dependent project checks.
+Repeat identical selections reuse the existing input. Conflicting labels or
+occurrences require explicit reconciliation. Keep the pinned file and verify
+again before use. Local exports contain private paths and must stay local.
+
+The source-only test covered a VFR range, a still, repeat export across an
+isolated Electron restart, stale occurrences and an already published film
+extract of 75 frames. A separate FFmpeg renderer checked the film boundaries.
+The CLI checks frame PTS and requires explicit duration for final-frame ends.
+It does not perform editing, resolve portable paths or assert creative approval.
+Packaged STUDIO Preview 0.20.0 subsequently passed folder selection, exact
+duplicate grouping and repeated import after restart. An unavailable source was
+rejected despite an identical copy elsewhere. Restore the original occurrence
+or select a new one explicitly. MEDIA-3 and selection use on a new edit remain separate.
+
+## From inspection to publication
+
+| Stage | What we verified | What to keep |
+| --- | --- | --- |
+| FW-LOCAL-3 · Agent 0.1.1 | Fourteen PNGs matched independent FFmpeg decodes across three files. On [Glass Transit](../productions/glass-transit.md), two 19.1 s working cuts each returned eight requested frames and a sheet. Source and manifest hashes matched on recheck. | Keep the request, source hash, frame numbers and manifest together. A sample cannot establish continuous motion or sound quality. |
+| Delivery · Preview 0.28.2 | [KORG](../productions/korg-kaossilator.md) switched YouTube → TikTok → YouTube and five downloaded files matched their hashes. A colour-tag warning prompted a metadata fix. | Open the delivery manifest adjacent to its receipt and review page. Fall back to the local page. Compare pasted text separately. |
+| Browser Preview 0.30.0 | The [Radar set](../audits/radar-2026-12-13.md) returned the expected video IDs and author handles. Anonymous opening of the last video failed for both URL forms. | Keep the publication record and player result separate. Never infer successful playback from metadata or a signed-in session. |
+
+When inspection fails, verify the original file and stream before retrying.
+Reopen the same request only if the hash still matches. Otherwise create a new
+request. If the agent is unavailable, inspect the same source frames with a local
+decoder and record the fallback. Preserve the earlier evidence. Do not rely on
+a contact sheet where a single missed frame matters.
+
+The selection reader requires Python and ffprobe for local media verification.
+Use a trusted export and an explicitly chosen folder. Keep the packet and source
+in place while importing. A changed binding or missing source calls for another
+operator decision. The published method includes no private application, media,
+profile or service credentials.

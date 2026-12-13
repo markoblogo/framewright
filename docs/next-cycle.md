@@ -1,13 +1,15 @@
 # Production and research direction
 
-Updated 12 December 2026. [Start / continue / correct](start-here.md) ·
-[Public scope](public-scope.md) · [Roadmap](roadmap.md).
-
-Owner selected PR,merge and the [v0.14.0release](release-notes-0.14.0.md) on12December2026,including the [TONFELD local-review method](methods/tonfeld-local-review.md). Earlier unselected-release wording below records the prior planning state;the readiness/actual GitHub release govern this selected scope. No new film,paid job or TONFELD release follows.
+Updated 13 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.md).
 
 ## Current baseline
 
-[v0.14.0](release-notes-0.14.0.md) is the released baseline. Follow the [v0.15.0 working direction](roadmap.md#next-release-goal) for current priorities.
+[v0.15.0](release-notes-0.15.0.md) is the local production intelligence candidate.
+[GitHub releases](https://github.com/markoblogo/framewright/releases) show published builds.
+The [Radar synthesis](audits/radar-2026-12-13.md) separates accepted edits from
+methods that still need a second production. The next creative milestone is v0.16.
+Reapply a parameterised shot on a different film, retain the changed parameter,
+source rights and the resulting review. A new render alone is insufficient.
 
 ## What to try next
 
@@ -34,19 +36,24 @@ and visible resource use. Keep the repository open under MIT. Another computer,
 external users and independent-operator handoff are not active goals or release
 conditions. Demand-led deployment can be selected separately when needed.
 
-After v0.13.0, the owner adopted the [next release goal](roadmap.md#next-release-goal):
+For v0.14.0, the owner adopted this production goal:
 prevent known production mistakes before the first owner review. On the next
 suitable ordinary videos, choose relevant past feedback before editing, record
 actual pre-review checks and distinguish recurring known issues from new ones.
 Keep evidence in the existing brief/journal/case; no separate project or film
 count is required. Propose a release when a useful preventive change is proven,
-accepted, reusable and checked. Version/date and publication remain unselected;
-no new film, paid job or schedule is activated.
+accepted, reusable and checked. The [v0.14.0 release record](release-notes-0.14.0.md) covers that decision.
 
-## Own local studio tooling — owner direction 11 December 2026
+## Own local studio tooling — 12 December 2026
 
-Build an owned local production capability around demonstrated FW gaps, with
-TONFELD as the implementation base. Use the [capability milestones](roadmap.md#own-local-studio-tooling--capability-milestones): the scoped 0.13.1 review baseline and private 0.14.0 A/B correction-verification block are independently accepted; FW-LOCAL-2 ordinary use is now completed on the source-bound Satyress glyph correction,with actual A/B evidence and idempotent review/2 return. Owner film approval and release remain separate. The next selected block is FW-LOCAL-3:source-bound exact sampled frames/contact sheets for agent inspection,using the existing decoder and FW checkpoint. Private0.15–0.18implementation is accepted at retained0.18.2scope after cumulative evidence review and targeted independent checks;ordinary-use/time-saving assessment remains separate. HistoricalUNKNOWN and startup-loaderINCONCLUSIVE retained;no public release/new feature block selected. Browser-source intake and local search remain unselected.
+TONFELD is the intended primary local tool for Framewright. The general player
+develops in parallel. [Studio adoption and browser direction](roadmap.md#tonfeld-adoption-and-browser-direction)
+covers delivery pages, media research, screencasts and the eventual site feature.
+
+FW-LOCAL-2 was used on Satyress. FW-LOCAL-3 has scoped frame inspection
+acceptance. FW-LOCAL-4 passed source and receiver checks on a retrospective
+excerpt. Next, retest collection and clip selection in a versioned integrated
+Preview, then use it in a new production. Keep MEDIA-3 acceptance separate.
 
 Each relevant release proposal should name the studio capability gained, its
 acceptance evidence and compatible tool/contract versions. Production quality and
@@ -65,7 +72,7 @@ decisions stay separate; no implementation, public release or new test starts he
 
 Continue owner-selected production interleaved with [small useful probes](studio-strengthening-plan-2026-11-26.md#agreed-working-format--small-warm-ups), ordinarily 5–15 seconds and 15–30 minutes with existing material and stack. Selection and access checks precede execution. Do not repeat answered questions merely to reduce queue counts.
 
-[Queue](experiment-queue.md): **218 rows; 159 open families = 0 active shortlist + 91 reserve + 59 blocked + 9 hold; 49 closed scopes**. One alias and nine programme/reference rows are excluded. These are scheduling categories, not 159 available products or execution permissions. Deft,Krea/Meshy/process-3D/Hy-MT3 and the latest OpenGame/game-motion intake belong to that same queue; none activates a separate programme.
+[Queue and fiction warm-ups](experiment-queue.md#fiction-warm-ups-in-priority-order) · 221 rows, including one alias and nine reference rows. Of 156 open families, 5 are shortlisted, 83 in reserve, 59 blocked and 9 on hold. Another 55 scopes are closed. Follow the ordered shortlist for suitable work. Scheduling does not grant execution or spending permission.
 
 Recent outcomes: Paper Crumple adopted; Emerging Images adopted with its retained colour adapter; Yumina retained with the local save-list repair caveat. Stopmotion-beat A/B were both accepted, with B preferred only for the cassette scene; Inkworks was adopted with its pixel-repeat caveat. Line-boil lighthouse B was rejected for unnatural vibration. Exploded-view compact and spatial treatments both accepted; compact preferred only for that module. See [experiments](experiments.md) and the queue for exact evidence and untested extensions.
 

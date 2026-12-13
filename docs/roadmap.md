@@ -1,6 +1,9 @@
 # Framewright roadmap
 
-Updated 12 December 2026. Version **0.14.0**: [production safeguards and local review](release-notes-0.14.0.md). Owner authorised PR,merge and release on12December2026. The [GitHub release](https://github.com/markoblogo/framewright/releases/tag/v0.14.0) and exact assets determine public availability;preparation alone does not. Previous published baseline: [v0.13.0](release-notes-0.13.0.md). [Readiness and limits](release-readiness-0.14.0-2026-12-12.md).
+Updated 13 December 2026. [v0.15.0 candidate](release-notes-0.15.0.md) ·
+[Readiness](release-readiness-0.15.0-2026-12-13.md) ·
+[Published builds](https://github.com/markoblogo/framewright/releases).
+
 [Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
 [archived operational history](history/next-cycle-through-2026-11-14.md) preserves superseded status text.
 This is the priority and milestone map. A roadmap entry does not start production,
@@ -89,16 +92,20 @@ No sale, third-party release or change in repository visibility is required.
 
 ## Next release goal
 
-12 December 2026 · v0.15.0 working direction · **Local Production Intelligence**
+### v0.15.0 · Local Production Intelligence
 
-Build sequences through editing, sound design, photography, compositing, typography, procedural animation and local 3D. A new shoot or generative video model is optional. Track the creative technique separately from the origin of the material. Use new video generation selectively where it improves the story. Record how each decision affects the finished minute.
+[Review evidence](release-readiness-0.15.0-2026-12-13.md) covers inspection on
+working edits, preventive checks, the contribution of individual experiments
+and a timeline breakdown. Count each accepted interval once. Track reused
+footage, new generation, active labour and direct spend separately. Leave
+unmeasured inputs unknown. Release approval is separate.
 
-1. Independently accept a local capability and use it in ordinary production. Start with FW-LOCAL-3 frame inspection. Assess the remaining retrieval gap before specifying FW-LOCAL-4.
-2. Check pacing, framing, sound and repetition before first review. Separate internal fixes, recurring owner corrections and new creative requests.
-3. Retain the actual contribution and limitations of relevant experiments in the edit. A rejected route is useful evidence but does not count as adopted.
-4. Update methods and shareable cases with traceable evidence. Keep private costs and partner terms outside public records.
+### Following cycle · v0.16.0 · Creative Production Engine
 
-Use accepted timeline seconds once per interval, record reused generated footage separately from new generations, and keep unknown provenance visible. Compare like deliverables only. A paid sale is not a release gate. Release decisions remain separate.
+Transfer an editable setup to a different production. Record dependencies, rights,
+the changed parameter and a review of the result. The [Radar trials](audits/radar-2026-12-13.md)
+provide candidates for registered transitions, camera travel and voice continuity.
+Select a method for the scene, then compare the revision with its control.
 
 ### Previous cycle · v0.14.0
 
@@ -178,12 +185,21 @@ production, spending, a push, merge, tag or release.
 
 The owner-selected v0.14.0 release includes the [TONFELD local review method](methods/tonfeld-local-review.md),the actual FW-LOCAL-2 production case and retained private0.18.2compatibility evidence. The application remains a separate project/build;this is not publication of TONFELD0.18.2 or a general bundled media player.
 
-Owner direction,11 December 2026: strengthen FW by building its own local production
-tool to close demonstrated gaps in the studio's workflow. TONFELD is the first
-implementation base. The milestone unit is an accepted FW capability and its
-actual use, rather than a general-purpose TONFELD feature list or version number.
-This adds a development lane alongside production quality, client/partner value
-and commercial evidence; their existing goals remain in force.
+The studio aims to make TONFELD its primary local production tool for both
+the creative director and the AI producer. Framewright tracks capabilities
+that work in real productions. TONFELD also develops its general media player
+in parallel, with its own releases. Production quality, partner relationships
+and commercial evidence remain active goals.
+
+### TONFELD adoption and browser direction
+
+1. **Inspection and selection.** Agent 0.1.1 produced frame sheets for two Glass Transit edits. STUDIO 0.20.0 passed a scoped packaged selection test. Retain the first verified selection actually used in a new timeline and any manual steps.
+2. **Delivery.** Preview 0.28.2 opened real FW manifests. Five downloaded assets matched expected hashes on the KORG package. Clipboard confirmations alone do not prove clipboard contents.
+3. **Publication checks.** Browser Preview 0.30.0 matched ID and channel for all 15 Radar videos. Check anonymous playback independently. Preserve unavailable results.
+4. **Media and screencasts.** Test an authorised download with provenance and a tab capture with picture, sound, sync and redaction checks. Verify exact reuse in an edit before claiming production adoption.
+
+The landing page introduces TONFELD through a working example. Its distribution
+and release decisions remain separate from FW.
 
 ### Gap → capability → acceptance → release proposal
 
@@ -200,8 +216,8 @@ browser or media command already available to the studio.
 | FW-LOCAL-0 — reliable review evidence | Exact-version local review, frame/range notes, exports and an idempotent return to the FW journal survive restart/recovery. | Scoped independent Preview 0.13.1 acceptance passed; TF-STUDIO-001 closed. See [retained case](experiments/tonfeld-studio-acceptance-2026-12-11.md). This is not broad production admission or a public release. | Baseline evidence; no automatic FW or TONFELD release. |
 | FW-LOCAL-1 — verify a correction between versions | Select two pinned versions, compare at a shared source time with explicit offset, and return a reviewer's fixed/not fixed/unclear decision linked to the original note and both versions. | Private Preview 0.14.0 passed independent A/B acceptance in 15 check groups; both-pin guards, exact frames, restart replay and lifecycle checks retained in the [same case](experiments/tonfeld-studio-acceptance-2026-12-11.md). FW-LOCAL-1 accepted; no public release. | A tested compatible TONFELD build supplies the capability; FW may include the verified receiving contract/method in its scoped release candidate. |
 | FW-LOCAL-2 — use the complete local review loop | On a suitable ordinary FW production, go from review/note to correction, recheck and retained closure without manually re-entering the same notes, pins or decisions. Preserve the existing journal as authority. | Completed in the ordinary [Satyress review](productions/satyress-project-review.md): genuine glyph correction,explicit A/B decision,exact frames,review/2 and idempotent restart replay. Small adapter/no repeated manual note entry;operator interpretation remains required. Startup-wait incidents retained;effort/savings unknown. Film owner approval and next feature selection remain separate. | These accepted capability/use results can support an FW release proposal centred on the local review loop. Relevant contract compatibility and recovery checks must pass. |
-| FW-LOCAL-3 — source-bound frame inspection pack | One bounded request returns exact sampled PNGs,contact sheets and source/time identity for agent visual inspection;reuse the existing decoder/export/receipt and FW journal. | Implemented in private0.15–0.18and independently accepted at retained0.18.2scope;see the existing acceptance case. Up to48explicit times;sampled-frame coverage only,no audio/continuous-view/AI-quality claim. Ordinary-use/time-saving assessment and broader hosts remain separate;historicalUNKNOWN/startupINCONCLUSIVE retained. | A later compatible private build and independent FW acceptance can support a scoped release proposal;no release selected. |
-| FW-LOCAL-4 — local clip selection | Find a source in a chosen folder, group identical bytes and return a versioned selection with exact source and time range. | Requested separately from the pending media-player retest. Check a sample packet, changed or missing media, repeat export and actual use before adoption. | Candidate for later inclusion. FW-LOCAL-3 ordinary use can satisfy the local capability requirement independently. |
+| FW-LOCAL-3 — source-bound frame inspection pack | One bounded request returns exact sampled PNGs,contact sheets and source/time identity for agent visual inspection;reuse the existing decoder/export/receipt and FW journal. | Implemented in private0.15–0.18and independently accepted at retained0.18.2scope;see the existing acceptance case. Up to48explicit times;sampled-frame coverage only,no audio/continuous-view/AI-quality claim. Agent 0.1.1 subsequently returned pinned samples on two Glass Transit cuts. Savings and broader hosts remain unmeasured;historicalUNKNOWN/startupINCONCLUSIVE retained. | A later compatible private build and independent FW acceptance can support a scoped release proposal;no release selected. |
+| FW-LOCAL-4 — local clip selection | Find a source in a chosen folder, group identical bytes and return a versioned selection with exact source and time range. | Source and local [receiver](methods/tonfeld-local-review.md#fw-local-4--local-selections) checked on VFR, still and a 75-frame film excerpt. Packaged STUDIO 0.20.0 passed bounded folder, duplicate, unavailable-source and replay checks. Ordinary selection-to-edit use remains open. | Candidate for later inclusion. FW-LOCAL-3 ordinary use can satisfy the local capability requirement independently. |
 
 ### Ownership and acceptance
 
