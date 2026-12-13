@@ -43,6 +43,16 @@ research counted as an executed trial. No hardcoded landing total changes.
 30 November reconciliation: 224 review cards, 136 executed trial cases and 181
 film cases. This is a dated observation, not a replacement for live registry reads.
 
+## TONFELD section
+
+The companion Pages candidate adds a keyboard-accessible three-frame example
+based on [Radar 09](productions/radar-redaction.md). The diagram illustrates
+the edit and is independent of the TONFELD application. No source footage or
+profile data is embedded. The visitor can compare timing, watch the published
+film and open the review method. The release link uses the newest non-draft
+GitHub release, including prereleases. Keep the last published fallback until
+a new tag and its assets have been verified.
+
 ## Playlist and contact
 
 Playlist: https://www.youtube.com/playlist?list=PLXX_Mo7C9ZvA .

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -290,6 +290,13 @@
           "basis": "production_reuse",
           "evidence": "docs/productions/partial-render-review.md",
           "finding": "Two exact pilots owneraccepted;150.9sEnglish fullfilm built with realfootage/nativeUI,originalscore andcanonicalending;fullfilm ownerreview pending,no newtrial."
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "read_only_source_review",
+          "version": "Studio Auto-Edits announcement9December2026;exact feature build unknown",
+          "evidence": "docs/research/auto-edits-ace-music-flash-2026-12-12.md",
+          "outcome": "No-prompt footage assembly announcement cross-checked through two mirrors;official Studio features support storyboard/timeline/inspiration,but Auto-Edits entitlement and UI unknown.No execution or transfer of CLI qualification."
         }
       ]
     },
@@ -359,7 +366,23 @@
         "docs/productions/parity-capture.md",
         "docs/productions/folies-douces.md",
         "docs/experiments/lightbeam-light-map-masks-20261208.md",
-        "docs/productions/muse-charm.md"
+        "docs/productions/muse-charm.md",
+        "docs/experiments/haffner-road-alignment-2026-12-12.md",
+        "docs/experiments/vedamore-field-2026-12-12.md",
+        "docs/experiments/tia-keyboard-2026-12-12.md",
+        "docs/experiments/kaossilator-voice-2026-12-12.md",
+        "docs/experiments/afterlight-lighting-2026-12-13.md",
+        "docs/experiments/radar12-alpha-20261213.md",
+        "docs/experiments/radar12-glass-20261213.md",
+        "docs/experiments/radar15-loop-20261213.md",
+        "docs/experiments/radar15-voice-20261213.md",
+        "docs/experiments/radar11-phases-20261213.md",
+        "docs/experiments/radar08-glass-20261213.md",
+        "docs/experiments/radar10-mono-20261213.md",
+        "docs/experiments/radar10-voice-20261213.md",
+        "docs/experiments/radar14-labels-20261213.md",
+        "docs/experiments/radar09-mask-20261213.md",
+        "docs/experiments/radar09-occlusion-20261213.md"
       ],
       "followup_reviews": [
         {
@@ -575,6 +598,30 @@
           "kind": "owner_publication_and_future_preference",
           "evidence": "docs/productions/satyress-roadie.md",
           "outcome": "Both retained Satyress v1 platform masters accepted through owner publication. New vertical no-ident/sting default protects loops;published cut retained unchanged. No new trial or rank promotion."
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "bounded_projection_alignment",
+          "evidence": "docs/experiments/haffner-road-alignment-2026-12-12.md",
+          "outcome": "Seven manual framing comparisons, local encode and decode only."
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "compass_verification",
+          "evidence": "docs/experiments/vedamore-field-2026-12-12.md",
+          "outcome": "Two decoded angle checks against IGRF."
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "keyboard_registration",
+          "evidence": "docs/experiments/tia-keyboard-2026-12-12.md",
+          "outcome": "Planar registration measured before encoding."
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "speaker_crossfade",
+          "evidence": "docs/experiments/kaossilator-voice-2026-12-12.md",
+          "outcome": "Matched stereo level and 0.1 LU mono difference."
         }
       ],
       "followups": [
@@ -817,7 +864,11 @@
         "docs/experiments/scroll-video-framewright-2026-12-07.md",
         "docs/experiments/ehair-curved-cutaway-2026-12-10.md",
         "docs/experiments/mit-radio-bloom-2026-12-10.md",
-        "docs/experiments/edible-robot-membranes-2026-12-11.md"
+        "docs/experiments/edible-robot-membranes-2026-12-11.md",
+        "docs/experiments/radar12-planes-20261213.md",
+        "docs/experiments/radar10-orbit-20261213.md",
+        "docs/experiments/radar14-anchor-20261213.md",
+        "docs/experiments/radar09-occlusion-20261213.md"
       ],
       "followup_reviews": [
         {
@@ -1864,7 +1915,8 @@
         "docs/productions/playmyps5-concept-review.md",
         "docs/productions/borderlands-science.md",
         "docs/productions/parity-capture.md",
-        "docs/experiments/scroll-video-framewright-2026-12-07.md"
+        "docs/experiments/scroll-video-framewright-2026-12-07.md",
+        "docs/experiments/radar08-previs-20261213.md"
       ],
       "followup_reviews": [
         {
@@ -2071,7 +2123,8 @@
         "docs/productions/clipstral.md",
         "docs/experiments/lightbeam-light-map-masks-20261208.md",
         "docs/experiments/motion-input-player-20261209.md",
-        "docs/experiments/hemam-editorial-tracking-2026-12-11.md"
+        "docs/experiments/hemam-editorial-tracking-2026-12-11.md",
+        "docs/experiments/radar09-mask-20261213.md"
       ],
       "followup_reviews": [
         {
@@ -2385,7 +2438,8 @@
       "next_trial_or_retest_condition": "Only another concrete retrieval need with its own retained labels; no unchanged rerun for a better score.",
       "evidence": [
         "docs/experiments/one-random-life.md",
-        "experiments/2026-10-25/evidence/one-random-life.json"
+        "experiments/2026-10-25/evidence/one-random-life.json",
+        "docs/experiments/radar14-labels-20261213.md"
       ]
     },
     {
@@ -3142,7 +3196,8 @@
         "experiments/2026-10-28/evidence/otio-mn7r.json",
         "skills/video-production-router/references/otio-export.md",
         "experiments/2026-10-28/evidence/otio-kdenlive.json",
-        "experiments/2026-10-28/evidence/otio-return.json"
+        "experiments/2026-10-28/evidence/otio-return.json",
+        "docs/experiments/radar11-ranges-20261213.md"
       ]
     },
     {
@@ -8659,7 +8714,8 @@
       "next_trial_or_retest_condition": "Only after an owner-selected production need; establish exact trim state for Shutter, native close/reopen and a bounded revision for Shotcut. No automatic promotion.",
       "evidence": [
         "docs/experiments/shotcut-native-trim-2026-12-08.md",
-        "docs/experiments/shotcut-frame-cadence-2026-12-10.md"
+        "docs/experiments/shotcut-frame-cadence-2026-12-10.md",
+        "docs/experiments/radar08-proxy-20261213.md"
       ],
       "followups": [
         {
@@ -9292,7 +9348,15 @@
         ],
         "requirements_and_unknowns": "Large engine/setup;current Mac features,installedbuild,resources and plugin compatibility UNKNOWN. No install or APIkeys.",
         "recheck_trigger": "PARAM-SHOT-01 / PREVIS-01 with a justified compatible environment: own small street, two 6 s camera passes, one agent revision, reopen and exact export; compare Blender/Three.js."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-13",
+          "kind": "documentation_followup",
+          "evidence": "docs/research/tool-intake-2026-12-13.md",
+          "outcome": "Review editor automation for repeated performance work. Keep current Recovery route."
+        }
+      ]
     },
     {
       "id": "worldrender",
@@ -9529,7 +9593,15 @@
         ],
         "requirements_and_unknowns": "Python 3.10+ audit/gallery advertised without external dependencies; local execution not performed.",
         "recheck_trigger": "DESIGN-SKILLS-01: six owned studio-control glyphs at 16/24 px in the existing family, light/dark gallery, currentColor/cutout/ID/bounds audit. Only after a concrete TONFELD/FW control gap is selected."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-13",
+          "kind": "documentation_followup",
+          "evidence": "docs/research/tool-intake-2026-12-13.md",
+          "outcome": "Retain DESIGN-SKILLS-01 for a confirmed missing TONFELD glyph. No new trial."
+        }
+      ]
     },
     {
       "id": "nano-banana-parallax",
@@ -9754,6 +9826,134 @@
         ],
         "requirements_and_unknowns": "Individual source/build requirements vary. Peak memory,cross-device pixel parity and commercial reuse rights unknown.",
         "recheck_trigger": "Different selected source,toolchain or real production need;rights clarification before broader reuse."
+      }
+    },
+    {
+      "id": "ace-music-v1-flash",
+      "name": "ACE Music v1 Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "reviewed": "2026-12-12",
+      "review_basis": "Read-only official README/model card/install/results/service/weights licence plus current host resource checks;no model execution",
+      "upstream_revision": null,
+      "disposition": "documented_resource_gated",
+      "scope_and_findings": "Local text/lyrics-to-song and instrumental generation,ABC score edits,GUI/CLI/HTTP.AppleSiliconMLX documented.M4/16GiB requires staged route qualification;8GBGPU claim is not a Mac memory guarantee.AA first rank is fullv1,not Flash.",
+      "licence_note": "Code Apache-2.0;weights ACE Music v1 Flash Community License. Commercial/hosted-service/revenue/attribution conditions;output rights and third-party rights separate. Hosted acemusic.ai terms separate.",
+      "next_trial_or_retest_condition": "Owner-selected20second own-fiction instrumental after external storage/dependency/memory preflight,pinned release/weights/licence;one motif edit only after first technical/listening result.No blind install or unchanged ACE-Step replay.",
+      "evidence": [
+        "docs/research/auto-edits-ace-music-flash-2026-12-12.md"
+      ],
+      "stack_admission": {
+        "basis": "official_documentation_and_current_host_checks",
+        "current_host": "AppleM4,16GiB unified memory;Work~140GiB free,internal~3.9GiB free on12December2026",
+        "current_status": "MLX platform supported in docs;ordinary Mchips staged by default.No current-host runtime/audio/peak-memory result;heavy internal setup blocked by storage policy.",
+        "alternative_targets": [
+          "NVIDIA8GB+with appropriate precision/staged setup",
+          "AppleM5Max48GB measured by vendor",
+          "C++Metal/Vulkan/CPU after separate backend qualification"
+        ],
+        "requirements_and_unknowns": "About13GB weights plus environment/cache. M5Max memory figures are not M4 guarantees;4bitLM does not quantize DiT/decoder. Exact local peak,latency and audio quality unknown.",
+        "recheck_trigger": "Concrete selected music task,pinned release,external installation layout and system-memory/disk headroom;no automatic download."
+      }
+    },
+    {
+      "id": "korg-kaossilator-android",
+      "name": "KORG Kaossilator for Android",
+      "url": "https://www.korg.com/us/products/software/korg_kaossilator_for_android/",
+      "reviewed": "2026-12-12",
+      "review_basis": "Retained Moto G15 phone performances, internal audio captures, tempo and scale comparison, accepted Full 02. Owner report of repeated successful native saves and exports.",
+      "upstream_revision": null,
+      "disposition": "supported_scoped",
+      "scope_and_findings": "Tested Android touch instrument for music production via USB. Five captured parts arranged on Mac. In-app save and native file export accepted on owner evidence. No separate stem export or tablet file menu claim.",
+      "licence_note": "Proprietary app. Confirm applicable sound, loop and distribution terms for each intended use. No blanket clearance.",
+      "next_trial_or_retest_condition": "No pending retest. Revisit if a regression occurs or separate stem export is required.",
+      "evidence": [
+        "docs/experiments/kaossilator-android-2026-12-12.md",
+        "docs/productions/korg-kaossilator.md",
+        "docs/productions/glass-transit.md"
+      ]
+    },
+    {
+      "id": "mengto-skills",
+      "name": "MengTo Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "source_urls": [
+        "https://github.com/MengTo/Skills"
+      ],
+      "reviewed": "2026-12-13",
+      "review_basis": "Primary-source documentation/code/archive inspection only; no installation, runtime trial, generation, account grant or paid call. Author measurements are not local results.",
+      "upstream_revision": "Public documentation inspected on 2026-12-13. No pinned execution revision.",
+      "disposition": "candidate",
+      "scope_and_findings": "Procedural film guides for contact poses, first-person gaze and motion across cuts. Room 07 adds practical lighting and surface examples.",
+      "licence_note": "MIT for repository material. Check external assets, demos and references separately.",
+      "next_trial_or_retest_condition": "PREVIS-01: compare gaze timing in a 6–8 s Jun sensor reach. Check contact and pre-command intent.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-13.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing Apple Silicon macOS studio; external production storage.",
+        "current_status": "Adapt staging to existing tools. Three.js examples and host performance untested.",
+        "alternative_targets": [
+          "Selected compatible local or hosted route only after current access, resource and rights checks."
+        ],
+        "requirements_and_unknowns": "Adapt staging to existing tools. Three.js examples and host performance untested.",
+        "recheck_trigger": "PREVIS-01: compare gaze timing in a 6–8 s Jun sensor reach. Check contact and pre-command intent."
+      }
+    },
+    {
+      "id": "extract-taste",
+      "name": "Extract Taste by ibelick",
+      "url": "https://github.com/ibelick/skills/blob/main/skills/extract-taste/SKILL.md",
+      "source_urls": [
+        "https://github.com/ibelick/skills/blob/main/skills/extract-taste/SKILL.md"
+      ],
+      "reviewed": "2026-12-13",
+      "review_basis": "Primary-source documentation/code/archive inspection only; no installation, runtime trial, generation, account grant or paid call. Author measurements are not local results.",
+      "upstream_revision": "Public documentation inspected on 2026-12-13. No pinned execution revision.",
+      "disposition": "candidate",
+      "scope_and_findings": "Derive repeatable visual rules and a rendered reference from interface samples. Adapt to approved ZERO cuts.",
+      "licence_note": "MIT for skill. Input footage and embedded fonts require separate rights.",
+      "next_trial_or_retest_condition": "Compare six accepted source frames with one held-out Recovery transition.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-13.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing Apple Silicon macOS studio; external production storage.",
+        "current_status": "Manual reference analysis first. Browser workflow not tested.",
+        "alternative_targets": [
+          "Selected compatible local or hosted route only after current access, resource and rights checks."
+        ],
+        "requirements_and_unknowns": "Manual reference analysis first. Browser workflow not tested.",
+        "recheck_trigger": "Compare six accepted source frames with one held-out Recovery transition."
+      }
+    },
+    {
+      "id": "mirabase",
+      "name": "Mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "source_urls": [
+        "https://github.com/mirabase/mirabase"
+      ],
+      "reviewed": "2026-12-13",
+      "review_basis": "Primary-source documentation/code/archive inspection only; no installation, runtime trial, generation, account grant or paid call. Author measurements are not local results.",
+      "upstream_revision": "Public documentation inspected on 2026-12-13. No pinned execution revision.",
+      "disposition": "candidate",
+      "scope_and_findings": "Versioned document retrieval and source references via REST and MCP. Potential review-note search only.",
+      "licence_note": "README advertises Apache-2.0. Verify licence file, dependencies, model and data rights before use.",
+      "next_trial_or_retest_condition": "Only after retrieval failures compare ten synthetic notes across two cuts with existing manifest search.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-13.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "Existing Apple Silicon macOS studio; external production storage.",
+        "current_status": "Local Docker starter specifies 6 GiB RAM and 12 GB disk. Answers and memory require model setup.",
+        "alternative_targets": [
+          "Selected compatible local or hosted route only after current access, resource and rights checks."
+        ],
+        "requirements_and_unknowns": "Local Docker starter specifies 6 GiB RAM and 12 GB disk. Answers and memory require model setup.",
+        "recheck_trigger": "Only after retrieval failures compare ten synthetic notes across two cuts with existing manifest search."
       }
     }
   ]

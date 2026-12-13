@@ -1,5 +1,9 @@
 # Tool review and test inventory
 
+[Recovery и Radar, 13 декабря](research/tool-intake-2026-12-13.md) — MengTo Skills, Extract Taste и Mirabase. Повторно проверены Unreal и Icon Design. Памятка birep учтена отдельно. Испытаний пока нет.
+
+[Auto-Edits и ACE Music Flash](research/auto-edits-ace-music-flash-2026-12-12.md):одно обновление HyperFrames и одна новая исследовательская карточка;монтаж своих кадров и локальная музыка на MLX/staged. Доступ/кредиты и M4-память не проверены исполнением;ноль установок,генераций и новых испытаний.
+
 [HandBrake native faststart](experiments/handbrake-faststart-2026-12-11.md):oneCLI1.11.2 off/on case and explicitly separate lossless browser control;byte-range counterexample retained.Corrected full film owner-published;no general quality/rank promotion.
 
 
@@ -136,7 +140,7 @@ unverified reference pending provenance and terms. No tool qualified by intake.
 
 [InShot feature follow-up](experiments/inshot-functions-2026-11-13.md): exported English caption/text/PIP/chroma/mix/speed fixtures and photo/collage outputs on the owner’s Premium tablet. Endpoint-frame parity, tracking, AI processing locality and long-form work remain open. Tablet Chrome capture and a Babylon tour are the selected production application; LocalSend is a conditional transfer candidate.
 
-[VLC / LocalSend / Kaossilator follow-up](experiments/android-companions-2026-11-13.md): bounded playback/seek, no successful LAN transfer, KORG owner-deferred. Installed does not mean every function is qualified.
+[VLC / LocalSend / Kaossilator follow-up](experiments/android-companions-2026-11-13.md): bounded playback/seek, no successful LAN transfer, KORG deferred on tablet. [Later Moto G15 trial](experiments/kaossilator-android-2026-12-12.md) supports touch performance and USB capture. The owner separately verified in-app saving and native file export repeatedly. Installed does not mean every function is qualified.
 
 ## Latest intake and scoped closeout —11November2026
 

@@ -8,6 +8,12 @@ in a private project folder; example files are demonstrations, not your live pro
 repository. Internal administration is not a prerequisite for trying a production
 plan or adapting a recipe.
 
+## Review an edit locally
+
+For an existing cut, start with the [TONFELD workflow](methods/tonfeld-local-review.md).
+Confirm source identity before inspecting a frame. For a reproducible example,
+see the [one-frame test](productions/radar-redaction.md).
+
 ## Start a film
 
 Tell the agent the intended viewer/result, source material, language, aspect ratio,
@@ -26,7 +32,7 @@ sees a strong TikTok angle.
 > Make a40-second English guide from my photos and footage. YouTube16:9 first,
 > free tools on my Mac, no publication. Show the proposed source clips before assembly.
 
-Before every production,apply the [production opportunity check](experiment-queue.md#production-opportunity-check) to the existing queue and retain the chosen bounded question or reason for omission. For full film/concept trailers,use [trailer development](methods/film-trailer-development.md).
+Before every production choose at least one relevant experiment using the [production opportunity check](experiment-queue.md#production-opportunity-check). Run it during production and record the result before closeout. For full film/concept trailers use [trailer development](methods/film-trailer-development.md).
 
 1. Review existing sources and permissions; distinguish find/adapt/create. Search the [existing arsenal and retained applications](../skills/video-production-router/references/arsenal-search.md) by task/style/technique before choosing tools;read scope,quality observations and owner decisions separately.
 2. For reusable or stateful motion, use the [readable motion specification](../skills/video-production-router/references/motion-spec.md) alongside the existing brief and recipe; keep current status in the journal. Apply relevant [video-taste rules](video-taste.md) in the same brief, then agree a short concept and feasible production route with gaps, tradeoffs,

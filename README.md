@@ -24,11 +24,19 @@ Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
 open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
-[v0.14.0 release scope](docs/release-notes-0.14.0.md) ·
-[GitHub release and downloads](https://github.com/markoblogo/framewright/releases/tag/v0.14.0).
-The release introduces production/publication safeguards and a documented,
-source-bound local review workflow with [TONFELD](docs/methods/tonfeld-local-review.md).
-The router ZIP does not bundle the separate TONFELD application.
+## Local Production Intelligence · v0.15.0
+
+A notification appeared for one frame in a deliberately mistimed export.
+[Step through the test](docs/productions/radar-redaction.md) and see how a
+one-frame correction was checked against the decoded video.
+
+We use [TONFELD](docs/methods/tonfeld-local-review.md) to inspect exact frames,
+compare revisions and review delivery packages. The router includes a local
+selection reader. TONFELD itself is a separate application.
+
+[Release notes](docs/release-notes-0.15.0.md) ·
+[15 films and 32 experiments](docs/audits/radar-2026-12-13.md) ·
+[Published releases and downloads](https://github.com/markoblogo/framewright/releases)
 
 The research unit is a real production: a creative result, the combination of
 tools and techniques behind it, and the revisions that made it work. Findings,
