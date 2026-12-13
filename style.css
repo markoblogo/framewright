@@ -129,3 +129,33 @@ footer .social-links{margin-left:auto}
 @media(max-width:760px){.collab-set{gap:24px;padding-inline:12px}.collab-set>a,.collab-set>span{flex-basis:132px;width:132px}.collab-wordmark{font-size:18px}}
 .collab-window:focus-within .collab-set{flex:1 1 100%;width:100%;flex-wrap:wrap;padding:0;gap:16px}.collab-window:focus-within .collab-set>a{flex:1 1 140px;width:auto}
 @media(prefers-reduced-motion:reduce){.collab-track{width:100%;animation:none}.collab-set{flex:1 1 100%;width:100%;flex-wrap:wrap;padding:0;gap:16px}.collab-set>a{flex:1 1 140px;width:auto}.collab-copy{display:none}}
+
+/* TONFELD frame study */
+.tf{padding:clamp(54px,7vw,100px) 0;border-top:1px solid var(--line);display:grid;grid-template-columns: .87fr 1.13fr;align-items:center;gap:6%}
+.tf-copy,.tf-demo{min-width:0}
+.tf-copy h2{font:800 clamp(44px,6.2vw,86px)/1 Manrope,Arial,sans-serif;letter-spacing:-.065em}
+.tf-lead{font-size:clamp(20px,2.1vw,30px);letter-spacing:-.035em;line-height:1.18;margin:24px 0 16px;max-width:22em}
+.tf-lead+p{font-size:16px;line-height:1.58;color:#b1b8b7;max-width:48ch;margin:0}
+.tf-links{display:flex;gap:14px 22px;flex-wrap:wrap;margin-top:27px;font-size:14px}
+.tf-links a{border-bottom:1px solid #66736e;padding-bottom:4px}
+.tf-links a:hover{color:var(--accent)}
+.tf-demo{border:1px solid #353d3c;margin:0;padding:clamp(12px,1.55vw,24px);background:#0e1111;border-radius:20px;box-shadow:0 12px 48px #0004}
+.tf-demo figcaption,.tf-result{font-size:13px;color:#cdd5d1;line-height:1.5}
+.tf-demo figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;margin:0 0 14px;gap:5px}
+.tf-demo figcaption span{color:#a7b3af}
+.tf-scene{position:relative;overflow:hidden;border-radius:10px;aspect-ratio:64/29;container-type:inline-size}
+.tf-scene svg{display:block}
+.tf-message{position:absolute;top:24%;left:45%;width:48%;height:39%;display:flex;flex-direction:column;justify-content:center;gap:1cqw;background:#ed5282;color:#1b0c13;font:bold 5.2cqw/1 Arial,sans-serif;padding-left:3cqw}
+.tf-message span{font:bold 2.25cqw/1 monospace;letter-spacing:.05em}
+.tf-demo[data-frame="17"] .tf-message{display:none}
+.tf-demo[data-frame="19"] .tf-message,.tf-demo.is-fixed .tf-message{background:#050607;color:transparent}
+.tf-controls{display:flex;gap:6px;margin:14px 0 0}
+.tf-controls button{min-width:44px;min-height:44px;color:#e5ebe8;background:#181e1c;border:1px solid #38413d;border-radius:8px;font-weight:600;line-height:1.2;font-family:inherit;font-size:14px;font-variant-numeric:tabular-nums}
+.tf-controls [data-step]{flex:1}
+.tf-controls .tf-fix{padding:0 16px;margin-left:10px}
+.tf-controls button[aria-pressed=true]{background:#c9e6d9;color:#10271e;border-color:#c9e6d9}
+.tf-controls button:focus-visible,.tf-links a:focus-visible{outline:2px solid white;outline-offset:3px}
+.tf-result{margin:14px 0 0;font-variant-numeric:tabular-nums}
+.tf-demo[data-frame="18"]:not(.is-fixed) .tf-result{color:#ff95b4}
+@media(max-width:850px){.tf{grid-template-columns:1fr;gap:32px}.tf-copy .eyebrow{margin-bottom:20px}.tf-lead+p{max-width:60ch}}
+@media(max-width:450px){.tf-controls .tf-fix{margin-left:0;padding:0 7px}.tf-controls button{font-size:12px}.tf-demo figcaption,.tf-result{font-size:11px}.tf-links{font-size:13px}}
