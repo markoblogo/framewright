@@ -11,17 +11,24 @@ const base='https://raw.githubusercontent.com/markoblogo/framewright/main/';
 async function readJSON(url){const r=await fetch(url,{cache:'no-cache',signal:AbortSignal.timeout(8000)});if(!r.ok)throw Error('Source unavailable');return r.json();}
 function selectProfile(candidate,current){const date=p=>typeof p?.updated==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(p.updated)?p.updated:'';return date(candidate)&&date(candidate)>=date(current)?candidate:current;}
 function applyProfile(p){if(typeof p.description==='string'){const el=$('#description'),name='Anton Biletskiy (ABVx)',parts=p.description.split(name);el.textContent='';if(parts.length===2){const a=document.createElement('a');a.textContent=name;a.href='https://abvx.xyz/';a.target='_blank';a.rel='noopener noreferrer';el.append(document.createTextNode(parts[0]),a,document.createTextNode(parts[1]));}else el.textContent=p.description;}if(typeof p.headline==='string'){const h=$('#headline');h.textContent='';const parts=p.headline.match(/^(.+?[.!?])\s+(.+)$/);if(parts){h.append(document.createTextNode(parts[1]),document.createElement('br'));let em=document.createElement('em');em.textContent=parts[2];h.append(em);}else h.textContent=p.headline;}if(typeof p.boundary==='string'&&$('#boundary'))$('#boundary').textContent=p.boundary;if(Array.isArray(p.capabilities)&&p.capabilities.length===3){document.querySelectorAll('.capabilities article').forEach((a,i)=>{a.querySelector('h3').textContent=p.capabilities[i].title;a.querySelector('p').textContent=p.capabilities[i].text;});}}
-async function updateData(){let snapshot;try{snapshot=await readJSON('snapshot.json');}catch{return;}try{let saved=JSON.parse(localStorage.getItem('fw-catalogue'));if(saved&&saved.counts&&saved.profile&&saved.date)snapshot={...(saved.date>snapshot.date?saved:snapshot),profile:selectProfile(saved.profile,snapshot.profile)};}catch{}applyProfile(snapshot.profile);currentCounts=snapshot.counts;if(counterSeen)countUp();const sources=[base+'docs/public-profile.json',base+'skills/video-production-router/references/catalog.json',base+'skills/video-production-router/references/tools.json',base+'skills/video-production-router/references/review-ledger.json','https://api.github.com/repos/markoblogo/framewright/releases?per_page=10',base+'docs/public-evidence.json'];
-const r=await Promise.allSettled(sources.map(readJSON));const toolsOK=r.slice(1,4).every(x=>x.status==='fulfilled');
-const storiesOK=r[5].status==='fulfilled' && Array.isArray(r[5].value?.films) && Array.isArray(r[5].value?.trials);
+async function updateData(){let snapshot;try{snapshot=await readJSON('snapshot.json');}catch{return;}try{let saved=JSON.parse(localStorage.getItem('fw-catalogue'));if(saved&&saved.counts&&saved.profile&&saved.date&&saved.evidenceVersion===1)snapshot={...(saved.date>snapshot.date?saved:snapshot),profile:selectProfile(saved.profile,snapshot.profile)};}catch{}applyProfile(snapshot.profile);currentCounts=snapshot.counts;if(counterSeen)countUp();const sources=[base+'docs/public-profile.json',base+'skills/video-production-router/references/catalog.json',base+'skills/video-production-router/references/tools.json',base+'skills/video-production-router/references/review-ledger.json','https://api.github.com/repos/markoblogo/framewright/releases?per_page=10',base+'docs/public-evidence.json'];
+const r=await Promise.allSettled(sources.map(readJSON));const toolsOK=[['methods',1],['tools',2],['tools',3]].every(([key,i])=>Array.isArray(r[i].value?.[key]));
+const evidence=r[5].value;
+const storiesOK=Array.isArray(evidence?.films) && Array.isArray(evidence?.trials) &&
+  /^\d{4}-\d{2}-\d{2}$/.test(evidence.updated) && evidence.updated>=snapshot.date;
 const countsOK=toolsOK && storiesOK;
 if(r[0].status==='fulfilled')snapshot.profile=selectProfile(r[0].value,snapshot.profile);
-if(countsOK){snapshot.counts={...snapshot.counts,methods:r[1].value.methods.length,profiles:r[2].value.tools.length,reviews:r[3].value.tools.length};snapshot.date=new Date().toISOString().slice(0,10);currentCounts=snapshot.counts;countUp();}
+if(countsOK){
+  snapshot.counts={methods:r[1].value.methods.length,profiles:r[2].value.tools.length,
+    reviews:r[3].value.tools.length,films:evidence.films.length,trials:evidence.trials.length};
+  snapshot.date=evidence.updated;
+  currentCounts=snapshot.counts;
+  countUp();
+}
 if(r[4].status==='fulfilled'){const rel=r[4].value.find(v=>!v.draft);if(rel&&/^https:\/\/github.com\/markoblogo\/framewright\/releases\//.test(rel.html_url))snapshot.release=rel;}
-if(countsOK){snapshot.counts.films=r[5].value.films.length;snapshot.counts.trials=r[5].value.trials.length;currentCounts=snapshot.counts;countUp();}
 applyProfile(snapshot.profile);const rel=snapshot.release;if(rel){const a=$('#release');a.textContent=rel.tag_name+' · '+(rel.prerelease?'experimental release ↗':'release ↗');a.href=rel.html_url;}
 $('#data-status').textContent=(countsOK?'Catalogue read from GitHub · ':'Saved catalogue · ')+snapshot.date+'. Format variants count once. Trials include partial and failed attempts. '+snapshot.counts.profiles+' detailed tool profiles. Review entries include untested candidates.'+(r[0].status==='fulfilled'?'':' Description uses the saved snapshot.');
-try{if(countsOK)localStorage.setItem('fw-catalogue',JSON.stringify(snapshot));}catch{}}
+try{if(countsOK)localStorage.setItem('fw-catalogue',JSON.stringify({...snapshot,evidenceVersion:1}));}catch{}}
 updateData();
 let ids=['zZx5ZM5p59g','RGHZ8AY3Z2k','_fkugk-1FbA','oObZ_K32IDI','4almCynPti8','qwEvrajpM-o'];
 const titles={'zZx5ZM5p59g':'Can I Speak to a Human? · A Robot Meets CAPTCHA','RGHZ8AY3Z2k':'Can This AI-Built World Leave the Browser?','_fkugk-1FbA':'One Robot. Many Bodies. Meet TeCoBot','oObZ_K32IDI':'AI Can Rewrite It. Who Maintains It?','4almCynPti8':"The Brain Is Onboard. The Battery Isn’t.",'qwEvrajpM-o':'AI Is Coming for Your Nose'};
