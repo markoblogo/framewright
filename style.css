@@ -159,3 +159,9 @@ footer .social-links{margin-left:auto}
 .tf-demo[data-frame="18"]:not(.is-fixed) .tf-result{color:#ff95b4}
 @media(max-width:850px){.tf{grid-template-columns:1fr;gap:32px}.tf-copy .eyebrow{margin-bottom:20px}.tf-lead+p{max-width:60ch}}
 @media(max-width:450px){.tf-controls .tf-fix{margin-left:0;padding:0 7px}.tf-controls button{font-size:12px}.tf-demo figcaption,.tf-result{font-size:11px}.tf-links{font-size:13px}}
+
+.field-update{border-top:1px solid var(--line);margin-top:32px;padding:26px 0 0}
+.field-update h2{font-size:clamp(24px,3vw,40px);font-weight:500;line-height:1.13;letter-spacing:-.03em;margin:14px 0}
+.field-update h2+p{max-width:65ch;color:#b9c1bc;font-size:16px;line-height:1.55}
+.field-update div{display:flex;gap:14px 28px;flex-wrap:wrap;margin-top:18px}
+.field-update a{font-size:14px;color:var(--accent);text-decoration:underline;text-underline-offset:4px}
