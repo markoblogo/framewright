@@ -259,6 +259,10 @@ image to black. Allow enough time to read the final takeaway before the cut.
 Radar 20 established the reference: approximately 1.3 seconds for the image
 and fade together, with the approved timing and narration preserved.
 
+### Documentary identification of named people
+
+Owner preference, 15 December 2026. For future science explainers, reviews and other factual films, plan a brief authentic view of a named person at or near the first mention. Aim for one to several seconds of identifiable archival footage or a photograph. Verify identity, source and reuse terms, and carry the credit into the package. Keep names clear of faces and player controls. If no suitable material is available, retain the name and use accurately labelled context. Never imply that a stand-in is the person. The approved AlphaFold cut stays unchanged.
+
 ### Radar visual rotation
 
 For each new Radar pilot, check the recent releases and choose a visual treatment
@@ -292,6 +296,8 @@ Owner correction 29 November 2026 — Beyond the Render: for this weekly studio 
 
 
 ### ZERO CENSUS: persistent series graphics
+
+**Memory fragments · owner preference, 15 December 2026.** For rapid intrusive memories, dreams and hallucinations, prefer C. Group roughly twenty visually related stills per motif. Accelerate from four to three to two frames per still at 24 fps. Anchor the burst with a return to the character. Match brightness, check flicker and omit the sweeping light stripe by default. Keep A (slow moves and dissolves) and B (depth and a motivated glint) available for individual shots. The reference timing is adjustable.
 
 Owner1December2026: one stable series title and graphic language across covers, trailers and episodes. The world is cold-toned/grey/monochrome; documents must use cold grey-white rather than warm beige. IDENTITY UNRESOLVED and corresponding ambiguous sensor data use lemon-lime rather than orange/beige. Slightly pixelated/ASCII-like typography applies to internal messages (terminals, records, statuses, visor), **not the film title or external credits**. A fixed logo asset and versioned graphic system are required; the corrected concrete style kit was subsequently reviewed and accepted by the owner on1December2026. Preserve its fixed assets and version; new films require their own review. [Research and accepted scope](research/zero-census-screen-identity-2026-12-01.md). These choices apply to ZERO CENSUS only.
 

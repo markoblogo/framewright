@@ -2,7 +2,11 @@
 
 ## Unreleased
 
-## 0.15.0 — experimental candidate
+- Check Shorts title hashtags and flag TikTok copy issues in delivery receipts.
+- Refresh the search example and isolate macOS temporary paths in Radar tests.
+- Reconcile recent productions and document the [transfer test still needed for v0.16](docs/audits/studio-2026-12-16.md).
+
+## 0.15.0 — experimental prerelease · 13 December 2026
 
 - Inspect frame packages and read local TONFELD selections with source and range checks.
 - Document 15 Radar productions, 32 linked trials and a frame-by-frame cost example.

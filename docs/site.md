@@ -43,9 +43,13 @@ research counted as an executed trial. No hardcoded landing total changes.
 30 November reconciliation: 224 review cards, 136 executed trial cases and 181
 film cases. This is a dated observation, not a replacement for live registry reads.
 
+## 16 December 2026 snapshot
+
+The [studio audit](audits/studio-2026-12-16.md) reconciles the catalogue. The fallback release points to the verified v0.15.0 prerelease. A snapshot update does not issue a new release.
+
 ## TONFELD section
 
-The companion Pages candidate adds a keyboard-accessible three-frame example
+The published Pages site includes a keyboard-accessible three-frame example
 based on [Radar 09](productions/radar-redaction.md). The diagram illustrates
 the edit and is independent of the TONFELD application. No source footage or
 profile data is embedded. The visitor can compare timing, watch the published

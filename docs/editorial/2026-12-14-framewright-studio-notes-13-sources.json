@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-14",
+  "edition": "weekly",
+  "baseline_git_head": "b7b54e4f18f1d20a160087a7bffd34815dbb4066",
+  "source_sha256": {
+    "docs/productions/radar-handles.md": "f739d8a415e5b9bceeb7d1190f4785061b39aefb28240e53c28e42bd00cf354c",
+    "docs/productions/glass-transit.md": "0d6f289721fe41f2c16b439c78323a5fb7c30a54785574e5499de3eb6d288103",
+    "docs/productions/radar-room-tone.md": "0c1170bdec37e45dacb55b39d2dfb65cbd9c02ec997c5c720c852e25830a6b9a",
+    "docs/experiments/radar11-ranges-20261213.md": "e9472d8ee662c1f87428febccffd2ca3ab5b12709ddcf63521505429451c6af2",
+    "docs/experiments/radar11-phases-20261213.md": "ef973051303dade57ec904626dce101459a084a10a702596d332bade1b0bee15",
+    "docs/experiments/radar15-loop-20261213.md": "ef1aec7f22d12e53bc06aa862f7e7f8c5db175d41089fd1090826ee6b889f83c",
+    "docs/release-readiness-0.15.0-2026-12-13.md": "9f933624b872446f1bbf59d550061b1ab9c8f8238b622116119e093a8ae32c6b"
+  },
+  "book_source": {
+    "chapters": [
+      "C07",
+      "C08",
+      "C09"
+    ],
+    "cases": [
+      "P05"
+    ],
+    "gaps": [
+      "G07",
+      "G08",
+      "G09"
+    ],
+    "new_reader_reproductions": 0,
+    "gap_status_changes": [],
+    "status": "candidate_material",
+    "intended_reuse": [
+      "handle test",
+      "gesture correction",
+      "loop seam listening exercise"
+    ],
+    "chapter_approval": false,
+    "readiness_change": false
+  },
+  "covered_capabilities": [
+    "Native OTIO two-frame roll",
+    "Reference-based hand correction",
+    "Blind room tone comparison",
+    "Local frame sampling"
+  ],
+  "cover": {
+    "file": "studio-notes-13-cover.png",
+    "sha256": "d3b6033a859b0b283bb1e4c3baa87f59b5f4eaa029acff6d1ba92e29ce6f0bb4",
+    "width": 1672,
+    "height": 941,
+    "format": "PNG",
+    "bytes": 2233962,
+    "headline": "Two Frames to Spare",
+    "series_issue_label": "Framewright Studio Notes 13",
+    "alt": "Two amber frames glow beneath a metal film gate on a charcoal editing bench. A teal filmstrip crosses the image above a silver waveform. The cover reads Two Frames to Spare and Framewright Studio Notes 13.",
+    "tool": "built-in imagegen, original, no references",
+    "prompt_file": "cover-prompt.txt",
+    "prompt_sha256": "db299f7cf0d244654d35d40cd5b4a24fafdcfe5fdcc5d96f542b13aff79aa74d",
+    "full_size_visual_review": "pass",
+    "reduced_400px_review": "pass",
+    "text_accuracy_review": "pass",
+    "owner_approval": "pending",
+    "resource_accounting": "cost unknown",
+    "illustration_status": "editorial cover only, book reuse not cleared"
+  },
+  "schema": "framewright-editorial-sources-v1",
+  "issue": "studio-notes-13",
+  "previous_weekly_issue": "studio-notes-11",
+  "article": "docs/editorial/2026-12-14-framewright-studio-notes-13.md",
+  "article_sha256": "f3cc7fe65b3307e124e8852b40460e4d07d5146513a98be49406c04b645351fb",
+  "youtube_examples": [
+    {
+      "url": "https://youtu.be/ea3nMJWPqbo",
+      "source": "docs/productions/radar-handles.md",
+      "publication": "owner_report",
+      "access": "not rechecked, prior oEmbed metadata match",
+      "file_identity": "unknown",
+      "metrics": "unknown"
+    },
+    {
+      "url": "https://youtu.be/zIWyQFYYhXs",
+      "source": "docs/productions/glass-transit.md",
+      "publication": "owner_report",
+      "access": "not rechecked",
+      "file_identity": "unknown",
+      "metrics": "unknown"
+    },
+    {
+      "url": "https://youtu.be/t32NzqnOzD4",
+      "source": "docs/productions/radar-room-tone.md",
+      "publication": "owner_report",
+      "access": "not rechecked, prior oEmbed metadata match",
+      "file_identity": "unknown",
+      "metrics": "unknown"
+    }
+  ],
+  "publication": {
+    "state": "published_owner_report",
+    "blog_url": "https://abvx.xyz/writing/framewright-two-frames-to-spare-weekly-13",
+    "cms_collection": "unverified",
+    "observation": {
+      "type": "owner_provided_publication_url",
+      "received_date": "2026-12-14",
+      "provenance": "owner_provided_url",
+      "url": "https://abvx.xyz/writing/framewright-two-frames-to-spare-weekly-13",
+      "independent_visibility": "public HTML, title, canonical, three video IDs and cover WebP response verified",
+      "text_and_cover_identity": "not_independently_verified",
+      "metrics": "not_checked"
+    },
+    "landing": {
+      "url": "https://markoblogo.github.io/framewright/#studio-notes",
+      "commit": "fb70e8003a6d11914df3e656c5315d4e687577a3",
+      "html_sha256": "82a787880d52de43c3b34eb3aeb7733ec4bf06db2cf2bc19232d814dc3687a4b",
+      "state": "public_html_verified",
+      "archive_count": 13
+    }
+  },
+  "claims": {
+    "192 identical frames, then only 130 and 131 changed": "docs/experiments/radar11-ranges-20261213.md",
+    "hand correction": "docs/experiments/radar11-phases-20261213.md",
+    "one listener, levels, seam step and overlap": "docs/experiments/radar15-loop-20261213.md",
+    "eight frames and sheet per edit": "docs/release-readiness-0.15.0-2026-12-13.md"
+  },
+  "claim_limits": [
+    "No NLE interchange qualification",
+    "No Recovery approval",
+    "No audience or savings claims",
+    "Bidirectional roll and long listening are proposed exercises"
+  ]
+}

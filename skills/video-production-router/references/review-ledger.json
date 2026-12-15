@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -382,7 +382,10 @@
         "docs/experiments/radar10-voice-20261213.md",
         "docs/experiments/radar14-labels-20261213.md",
         "docs/experiments/radar09-mask-20261213.md",
-        "docs/experiments/radar09-occlusion-20261213.md"
+        "docs/experiments/radar09-occlusion-20261213.md",
+        "docs/experiments/music-lab-edit-20261214.md",
+        "docs/experiments/chatcut-local-cut-20261214.md",
+        "docs/experiments/bepi-clocks-20261214.md"
       ],
       "followup_reviews": [
         {
@@ -622,6 +625,11 @@
           "kind": "speaker_crossfade",
           "evidence": "docs/experiments/kaossilator-voice-2026-12-12.md",
           "outcome": "Matched stereo level and 0.1 LU mono difference."
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "Encoded three authored corridor edits and two platform masters. Geometry rendered by original WebGL code. FFmpeg handled encoding.",
+          "evidence": "docs/experiments/radar-splat-2026-12-15.md"
         }
       ],
       "followups": [
@@ -868,7 +876,11 @@
         "docs/experiments/radar12-planes-20261213.md",
         "docs/experiments/radar10-orbit-20261213.md",
         "docs/experiments/radar14-anchor-20261213.md",
-        "docs/experiments/radar09-occlusion-20261213.md"
+        "docs/experiments/radar09-occlusion-20261213.md",
+        "docs/experiments/cpp-three-20261213.md",
+        "docs/experiments/recovery-lighting-20261213.md",
+        "docs/productions/recovery-render.md",
+        "docs/experiments/recovery-scale-20261214.md"
       ],
       "followup_reviews": [
         {
@@ -1299,6 +1311,11 @@
           "kind": "beyond_the_render_episode_02",
           "evidence": "docs/productions/beyond-the-render-episode-02.md",
           "outcome": "Existing local voices reused for477.333s English programme. Decode/timing/continuous ASR checks and sampled visual review completed;owner listening/creative pending. No new model or general voice qualification."
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "Silent Earth owner selected B. Local three-plane push and dry-to-speaker edit, limited to retained material.",
+          "evidence": "docs/experiments/silent-earth-2026-12-15.md"
         }
       ],
       "followups": [
@@ -1916,7 +1933,10 @@
         "docs/productions/borderlands-science.md",
         "docs/productions/parity-capture.md",
         "docs/experiments/scroll-video-framewright-2026-12-07.md",
-        "docs/experiments/radar08-previs-20261213.md"
+        "docs/experiments/radar08-previs-20261213.md",
+        "docs/experiments/recovery-lighting-20261213.md",
+        "docs/productions/recovery-render.md",
+        "docs/experiments/ai-mesh-fixer-20261215.md"
       ],
       "followup_reviews": [
         {
@@ -2049,6 +2069,11 @@
           "kind": "texture_role_owner_reported_publication",
           "evidence": "docs/productions/texture-role-pilot.md",
           "outcome": "Owner link https://youtu.be/GyFi7TRX2JM accepts full-v2 creative/listening. Full-v1 rejection preserved;one film/two cases;no broader adoption,ranks or independently verified remote identity/metrics."
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "Three matched CPU frames at 32 samples. Reference views only. Different blending and timing scope.",
+          "evidence": "docs/experiments/radar-splat-2026-12-15.md"
         }
       ],
       "followups": [
@@ -5828,6 +5853,11 @@
           "kind": "bounded_internal_episode_preparation",
           "evidence": "docs/experiments/reall3d-own-splat-negative-2026-12-02.md",
           "outcome": "Reall3DViewer: own small splat nonblank failure: failed. Technical outcome separate from owner judgement and whole-pipeline eligibility."
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "Visible after settling, failed continuity during camera moves. Local preview only. Preserve prior blank result separately.",
+          "evidence": "docs/experiments/radar-splat-2026-12-15.md"
         }
       ]
     },
@@ -5854,7 +5884,14 @@
         ],
         "requirements_and_unknowns": "Cross-platform3DGS conversion/optimization CLI;PLY/splat/SPX/SPZ/SOG,LOD,transforms and merging. ItsGLB support targetsKHR_gaussian_splatting,not arbitrarymeshGLB. Complement to Reall3dViewer,not a scene generator.",
         "recheck_trigger": "Same RECON-01viewer branch:one owned PLY→SPXv4/otherselectedformat;compare point/SH/transform information,size,visual loss and viewer reopening. Conversion is not automatically lossless or95%smaller."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-15",
+          "scope": "Conversion and reopen. 44,788 records preserved. 11.11 to 1.43 MB. Three paired views of a flat color fixture.",
+          "evidence": "docs/experiments/radar-splat-2026-12-15.md"
+        }
+      ]
     },
     {
       "id": "sana-video-2-5",
@@ -9508,7 +9545,14 @@
         ],
         "requirements_and_unknowns": "Local CPU renderer candidate on existing Apple Silicon Mac; Python 3.10+ and FFmpeg. Existing dependency compatibility and render time UNKNOWN; all task paths external.",
         "recheck_trigger": "MOTION-COMPONENT-01 / PREVIS-01: own prepared 3-layer fixture, 8 s 1080p60, modest push/orbit versus retained native plane baseline; inspect face/alpha/holes, exact frame count, repeated seeks and loop seam. Generative extraction only later after adapter/access/quote checks."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-15",
+          "scope": "Silent Earth owner selected B. Local three-plane push and dry-to-speaker edit, limited to retained material.",
+          "evidence": "docs/experiments/silent-earth-2026-12-15.md"
+        }
+      ]
     },
     {
       "id": "liquid-glass-ui",
@@ -9954,6 +9998,290 @@
         ],
         "requirements_and_unknowns": "Local Docker starter specifies 6 GiB RAM and 12 GB disk. Answers and memory require model setup.",
         "recheck_trigger": "Only after retrieval failures compare ten synthetic notes across two cuts with existing manifest search."
+      }
+    },
+    {
+      "id": "baku",
+      "name": "Baku",
+      "url": "https://github.com/anomalyco/baku",
+      "reviewed": "2026-12-13",
+      "review_basis": "Executed local scene study, owner accepted combined edit.",
+      "upstream_revision": "897b091",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Local CLI edited a clinic copy, restored light energy and rendered three camera angles. Retained a colour-matched speaker detail with Three.js staging.",
+      "licence_note": "GPL-3.0-or-later for Baku. Check scene and asset permissions separately.",
+      "next_trial_or_retest_condition": "Check camera markers and rim visibility. MCP untested. Four Metal frames cannot establish overall performance.",
+      "evidence": [
+        "docs/methods/hybrid-intercom.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Apple Silicon macOS",
+        "current_status": "Local CLI edited a clinic copy, restored light energy and rendered three camera angles. Retained a colour-matched speaker detail with Three.js staging.",
+        "alternative_targets": [
+          "Recheck on other hosts before reuse."
+        ],
+        "requirements_and_unknowns": "Check camera markers and rim visibility. MCP untested. Four Metal frames cannot establish overall performance.",
+        "recheck_trigger": "Check camera markers and rim visibility. MCP untested. Four Metal frames cannot establish overall performance."
+      }
+    },
+    {
+      "id": "evangelion-ui",
+      "name": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion/components",
+      "reviewed": "2026-12-13",
+      "review_basis": "Executed local scene study, owner accepted combined edit.",
+      "upstream_revision": null,
+      "disposition": "tested_scoped",
+      "scope_and_findings": "React SVG and local raster overlays driven by contact and cue frames and the voice envelope. Keep graphics clear of the action.",
+      "licence_note": "MIT per installation documentation. Retain the notice when distributing code. Check assets and fonts separately.",
+      "next_trial_or_retest_condition": "Only two adapted components. Recheck labels at delivery size and verify event times against each edit.",
+      "evidence": [
+        "docs/methods/hybrid-intercom.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Apple Silicon macOS",
+        "current_status": "React SVG and local raster overlays driven by contact and cue frames and the voice envelope. Keep graphics clear of the action.",
+        "alternative_targets": [
+          "Recheck on other hosts before reuse."
+        ],
+        "requirements_and_unknowns": "Only two adapted components. Recheck labels at delivery size and verify event times against each edit.",
+        "recheck_trigger": "Only two adapted components. Recheck labels at delivery size and verify event times against each edit."
+      }
+    },
+    {
+      "id": "vhs-productions",
+      "name": "VHS Productions",
+      "url": "https://github.com/dmitrykurash/vhs-productions",
+      "reviewed": "2026-12-13",
+      "review_basis": "Hosted editor walkthrough and controlled local render comparison.",
+      "upstream_revision": "b35dd81d10c49f886e7aa51ecd632f9e963ea2cb",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Chrome on Apple Silicon. Ten local MP4 exports covering 12 distinct filters, all 108 frames at 720p30 with AAC. D04 and D06 introduce sample footage. F05 leaves a motion trace, B12 bends scan lines.",
+      "licence_note": "MIT for upstream code. Retain the notice on redistribution. Review dependencies including Remotion, fonts and footage separately.",
+      "next_trial_or_retest_condition": "Tested one short source. Review transition frames and final crop. Recheck codecs, longer clips and other browsers before adoption.",
+      "evidence": [
+        "docs/experiments/vhs-recovery-20261213.md",
+        "docs/productions/vhs-productions.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Apple Silicon macOS",
+        "current_status": "Chrome on Apple Silicon. Ten local MP4 exports covering 12 distinct filters, all 108 frames at 720p30 with AAC. D04 and D06 introduce sample footage. F05 leaves a motion trace, B12 bends scan lines.",
+        "alternative_targets": [
+          "Recheck on other hosts before reuse."
+        ],
+        "requirements_and_unknowns": "Tested one short source. Review transition frames and final crop. Recheck codecs, longer clips and other browsers before adoption.",
+        "recheck_trigger": "Tested one short source. Review transition frames and final crop. Recheck codecs, longer clips and other browsers before adoption."
+      }
+    },
+    {
+      "id": "metal-compute",
+      "name": "Metal Compute · custom ray tracing",
+      "url": "https://developer.apple.com/metal/",
+      "reviewed": "2026-12-13",
+      "review_basis": "Executed two local sample passes against shared scene and camera data.",
+      "upstream_revision": "Apple M4, Metal compute and ray intersection API",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Recovery intercom · 48 matched camera poses at 960 × 540. Metal triangle intersections with secondary rays at 8 and 128 samples. The latter reduced speckling but retained noise on metal.",
+      "licence_note": "Apple SDK terms apply to the build. Check rights for scene content separately.",
+      "next_trial_or_retest_condition": "One scene, existing Blender set and M4 only. Different lighting models, denoising and timers. No CUDA run or universal ranking.",
+      "evidence": [
+        "docs/experiments/recovery-lighting-20261213.md",
+        "docs/productions/recovery-render.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Apple Silicon macOS",
+        "current_status": "Recovery intercom · 48 matched camera poses at 960 × 540. Metal triangle intersections with secondary rays at 8 and 128 samples. The latter reduced speckling but retained noise on metal.",
+        "alternative_targets": [
+          "Recheck on other hosts before reuse."
+        ],
+        "requirements_and_unknowns": "One scene, existing Blender set and M4 only. Different lighting models, denoising and timers. No CUDA run or universal ranking.",
+        "recheck_trigger": "One scene, existing Blender set and M4 only. Different lighting models, denoising and timers. No CUDA run or universal ranking."
+      }
+    },
+    {
+      "id": "chatcut-desktop",
+      "name": "ChatCut Desktop",
+      "url": "https://chatcut.io/desktop",
+      "reviewed": "2026-12-14",
+      "review_basis": "Executed local timeline test in an owner-accepted film.",
+      "upstream_revision": "0.12.16 macOS Apple Silicon",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "A 20-second, 480-frame edit at 24 fps with three H.264 sources, ProRes 4444 overlay and WAV. Two video tracks and one audio track. Local MCP import, persisted project readback, two-frame roll and MP4 export verified.",
+      "licence_note": "Desktop application terms apply. Check source rights and cloud processing separately. A public plugin repository does not license the editor or its outputs.",
+      "next_trial_or_retest_condition": "Test replacement of a transparent layer against a locked voice track. Check media relinking and Resolve import separately. No general offline, speed or cost claim.",
+      "evidence": [
+        "docs/experiments/chatcut-local-cut-20261214.md",
+        "docs/productions/radar-scale.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Apple Silicon macOS",
+        "current_status": "A 20-second, 480-frame edit at 24 fps with three H.264 sources, ProRes 4444 overlay and WAV. Two video tracks and one audio track. Local MCP import, persisted project readback, two-frame roll and MP4 export verified.",
+        "alternative_targets": [
+          "Recheck on other hosts before reuse."
+        ],
+        "requirements_and_unknowns": "Test replacement of a transparent layer against a locked voice track. Check media relinking and Resolve import separately. No general offline, speed or cost claim.",
+        "recheck_trigger": "Test replacement of a transparent layer against a locked voice track. Check media relinking and Resolve import separately. No general offline, speed or cost claim."
+      }
+    },
+    {
+      "id": "stanislavsky-ai",
+      "name": "Stanislavsky AI",
+      "url": "https://stanislavsky.ai/",
+      "reviewed": "2026-12-14",
+      "review_basis": "Executed manual trial across six departments.",
+      "upstream_revision": "Web app observed 2026-12-14, build unknown, Nano Banana 2 Draft",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Safari trial on a 15-second screenplay. Six department views tested, one lighting draft, two storyboard sheets, 25 PNG files, PDF binder, project XML, edit XML and EDL. XML and EDL picture cuts matched after origin normalization.",
+      "licence_note": "Commercial hosted service. Check project confidentiality, reference permissions, plan and output terms before use. Trial access alone does not establish redistribution rights.",
+      "next_trial_or_retest_condition": "Test a locked prop and anatomical hand, then verify relinking and sound in a real NLE using cleared clips. No automation or paid plan approved.",
+      "evidence": [
+        "docs/experiments/stanislavsky-recovery-20261214.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Safari on macOS",
+        "current_status": "Safari trial on a 15-second screenplay. Six department views tested, one lighting draft, two storyboard sheets, 25 PNG files, PDF binder, project XML, edit XML and EDL. XML and EDL picture cuts matched after origin normalization.",
+        "alternative_targets": [
+          "Other browsers untested."
+        ],
+        "requirements_and_unknowns": "Test a locked prop and anatomical hand, then verify relinking and sound in a real NLE using cleared clips. No automation or paid plan approved.",
+        "recheck_trigger": "Interface, account limits, models or export format change."
+      }
+    },
+    {
+      "id": "soundraw",
+      "name": "SOUNDRAW",
+      "url": "https://soundraw.io/edit_music",
+      "reviewed": "2026-12-14",
+      "review_basis": "Free browser preview and export gate",
+      "upstream_revision": "Web app, build unknown",
+      "disposition": "conditional",
+      "scope_and_findings": "Two free browser runs returned six previews each. Playback and mixer available. Download opened paid plans. No audio file entered the local workflow.",
+      "licence_note": "Check the plan and project rights. No preview audio extracted or cleared for publication.",
+      "next_trial_or_retest_condition": "Revisit when a permitted trial export or integration allows one complete local dialogue mix, agent analysis and listening comparison before payment.",
+      "evidence": [
+        "docs/experiments/soundraw-preview-20261214.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Chrome on macOS",
+        "current_status": "Two free browser runs returned six previews each. Playback and mixer available. Download opened paid plans. No audio file entered the local workflow.",
+        "alternative_targets": [
+          "Other browsers untested."
+        ],
+        "requirements_and_unknowns": "Revisit when a permitted trial export or integration allows one complete local dialogue mix, agent analysis and listening comparison before payment.",
+        "recheck_trigger": "Revisit when a permitted trial export or integration allows one complete local dialogue mix, agent analysis and listening comparison before payment."
+      }
+    },
+    {
+      "id": "phosphene",
+      "name": "Phosphene",
+      "url": "https://phosphene.video/",
+      "source_urls": [
+        "https://github.com/mrbizarro/Phosphene/releases/tag/v5.2.9",
+        "https://phosphene.video/",
+        "https://pinokio.co/apps/github-com-mrbizarro-phosphene",
+        "https://github.com/mrbizarro/Phosphene/releases/tag/v5.2.11"
+      ],
+      "reviewed": "2026-12-14",
+      "review_basis": "Documentation and release comparison. No runtime trial.",
+      "upstream_revision": "v5.2.9 and v5.2.11",
+      "disposition": "deferred",
+      "scope_and_findings": "Apple Silicon local video. Developer reports 1024x576 at a simulated 16 GB limit on 5.2.11. Native app and Pinokio are delivery routes for the same family.",
+      "licence_note": "MIT code. Model terms vary and include noncommercial restrictions. Check each weight and source before use.",
+      "next_trial_or_retest_condition": "Owner deferred installation, weights and testing until a new external drive is available. Only then compare a cleared three-second Recovery cut with one local LTX-2.5 pass. Log hand, prop, identity, swap, elapsed time and storage.",
+      "evidence": [
+        "docs/research/phosphene-2026-12-14.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "M4 16 GB macOS",
+        "current_status": "Not installed. External storage required for the planned test.",
+        "alternative_targets": [
+          "Higher memory Mac after separate verification."
+        ],
+        "requirements_and_unknowns": "Actual M4 speed, memory pressure and reliability unknown.",
+        "recheck_trigger": "Owner deferred installation, weights and testing until a new external drive is available. Only then compare a cleared three-second Recovery cut with one local LTX-2.5 pass. Log hand, prop, identity, swap, elapsed time and storage."
+      }
+    },
+    {
+      "id": "aiadapter",
+      "name": "AIAdapter",
+      "url": "https://www.aiadapter.com/",
+      "reviewed": "2026-12-15",
+      "review_basis": "Executed two chat and six video requests.",
+      "upstream_revision": "API v1 observed 2026-12-15, volcengine/deepseek-v4-1-flash-261017 and aliyun-bailian/happywan",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Two DeepSeek V4.1 Flash requests and six HappyWan text-to-video jobs for a 24-second Recovery scene. Local Canvas frame 109 matched after seeking to 204 and back. The second glass prop changed shape.",
+      "licence_note": "Hosted API. Verify provider and model output terms, consent and reference rights for each release. Test credits confer no blanket licence.",
+      "next_trial_or_retest_condition": "Recheck rates and fees before any new run. Test fixed framing and a cleared reference only if a continuity gap remains.",
+      "evidence": [
+        "docs/experiments/aiadapter-recovery-20261215.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS client, hosted API",
+        "current_status": "Two DeepSeek V4.1 Flash requests and six HappyWan text-to-video jobs for a 24-second Recovery scene. Local Canvas frame 109 matched after seeking to 204 and back. The second glass prop changed shape.",
+        "alternative_targets": [
+          "Other providers untested in this case."
+        ],
+        "requirements_and_unknowns": "Recheck rates and fees before any new run. Test fixed framing and a cleared reference only if a continuity gap remains.",
+        "recheck_trigger": "Pricing, provider version, job schema or intended use changes."
+      }
+    },
+    {
+      "id": "ai-mesh-fixer",
+      "name": "AI Mesh Fixer",
+      "url": "https://superhivemarket.com/products/ai-mesh-fixer",
+      "reviewed": "2026-12-15",
+      "review_basis": "Executed local three-model digital preflight.",
+      "upstream_revision": "1.3.1 in Blender 5.3",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Repaired three meshes. Six slots stayed open. A detached fragment survived on Jun’s arm.",
+      "licence_note": "Use the licensed add-on locally. Check asset rights and applicable terms before redistribution.",
+      "next_trial_or_retest_condition": "Retest on a copy after version, geometry or profile changes. No physical print or animation transfer verified.",
+      "evidence": [
+        "docs/experiments/ai-mesh-fixer-20261215.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Repaired three meshes. Six slots stayed open. A detached fragment survived on Jun’s arm.",
+        "alternative_targets": [
+          "Other systems untested."
+        ],
+        "requirements_and_unknowns": "Retest on a copy after version, geometry or profile changes. No physical print or animation transfer verified.",
+        "recheck_trigger": "Version, asset or profile change."
+      }
+    },
+    {
+      "id": "prusaslicer",
+      "name": "PrusaSlicer",
+      "url": "https://github.com/prusa3d/PrusaSlicer",
+      "reviewed": "2026-12-15",
+      "review_basis": "Executed local three-model digital preflight.",
+      "upstream_revision": "2.9.8",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Sliced six STL files offline. Restored a toolpath at 42 mm on repaired Suzanne. Detected a floating part on Jun.",
+      "licence_note": "AGPL-3.0 software. Review model rights and distribution terms separately.",
+      "next_trial_or_retest_condition": "Retest on a copy after version, geometry or profile changes. No physical print or animation transfer verified.",
+      "evidence": [
+        "docs/experiments/ai-mesh-fixer-20261215.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Sliced six STL files offline. Restored a toolpath at 42 mm on repaired Suzanne. Detected a floating part on Jun.",
+        "alternative_targets": [
+          "Other systems untested."
+        ],
+        "requirements_and_unknowns": "Retest on a copy after version, geometry or profile changes. No physical print or animation transfer verified.",
+        "recheck_trigger": "Version, asset or profile change."
       }
     }
   ]

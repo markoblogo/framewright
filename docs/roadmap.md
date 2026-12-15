@@ -1,6 +1,6 @@
 # Framewright roadmap
 
-Updated 13 December 2026. [v0.15.0 candidate](release-notes-0.15.0.md) ·
+Updated 16 December 2026. [Published v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0) ·
 [Readiness](release-readiness-0.15.0-2026-12-13.md) ·
 [Published builds](https://github.com/markoblogo/framewright/releases).
 
@@ -70,7 +70,7 @@ and delivery. Apply them when the next suitable production is selected.
 
 ## Closeout —30 November2026
 
-v0.12.0 remains the latest published experimental prerelease. The current consolidation adds source-linked production,course/podcast delivery,small accepted probes,artwork/publication methods and updated statuses;it does not establish a new selected software-release scope. At that dated closeout, the v0.13.0 row below was a working hypothesis, now superseded by the 6 December goal:matched repeat-use evidence with active review time/revision measurements is not recorded as complete. Independent operator/clean-machine proof remains unqualified and is required only for a release claiming it. Udemy marketplace approval is a separate publication gate,not a universal software-release prerequisite. No version bump,tag or new release follows from this closeout.
+On 30 November, v0.12.0 was the latest published experimental prerelease. That consolidation added source-linked production,course/podcast delivery,small accepted probes,artwork/publication methods and updated statuses;it does not establish a new selected software-release scope. At that dated closeout, the v0.13.0 row below was a working hypothesis, now superseded by the 6 December goal:matched repeat-use evidence with active review time/revision measurements is not recorded as complete. Independent operator/clean-machine proof remains unqualified and is required only for a release claiming it. Udemy marketplace approval is a separate publication gate,not a universal software-release prerequisite. No version bump,tag or new release follows from this closeout.
 
 ## Release sequence
 
@@ -92,15 +92,17 @@ No sale, third-party release or change in repository visibility is required.
 
 ## Next release goal
 
-### v0.15.0 · Local Production Intelligence
+### Published baseline · v0.15.0 · Local Production Intelligence
 
 [Review evidence](release-readiness-0.15.0-2026-12-13.md) covers inspection on
 working edits, preventive checks, the contribution of individual experiments
 and a timeline breakdown. Count each accepted interval once. Track reused
 footage, new generation, active labour and direct spend separately. Leave
-unmeasured inputs unknown. Release approval is separate.
+unmeasured inputs unknown. Published as an experimental prerelease on 13 December 2026.
 
-### Following cycle · v0.16.0 · Creative Production Engine
+### v0.16.0 · Creative Production Engine
+
+[16 December audit](audits/studio-2026-12-16.md) · Open. The next test is a registered dissolve on a second production.
 
 Transfer an editable setup to a different production. Record dependencies, rights,
 the changed parameter and a review of the result. The [Radar trials](audits/radar-2026-12-13.md)

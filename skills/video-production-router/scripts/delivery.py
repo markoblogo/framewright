@@ -144,6 +144,38 @@ def copy_section(identity, label, value):
     )
 
 
+def vertical_copy_check(fields, *, shorts=False, final=False):
+    """FW editorial conventions. These counts are not platform ranking signals."""
+    import re
+    values = dict(fields)
+    field = 'Primary title' if shorts else 'Caption'
+    text = values.get(field, '').strip()
+    tokens = text.split()
+    tags = [t for t in tokens if re.fullmatch(r'#\w+', t)]
+    issues = []
+    if shorts:
+        if not (3 <= len(tags) <= 4 and len(tokens) > len(tags)
+                and tokens[-len(tags):] == tags and text.count('#') == len(tags)
+                and len(set(t.casefold() for t in tags)) == len(tags)):
+            issues.append('Shorts needs title wording followed by 3–4 distinct topical hashtags')
+        if final and issues:
+            raise ValueError(issues[0])
+    else:
+        if not text or text.startswith('#'):
+            issues.append('Lead with a TikTok-specific opening sentence')
+        if not tags or len(tags) > 5 or len({t.casefold() for t in tags}) != len(tags):
+            issues.append('Review topical TikTok hashtags')
+        comment = values.get('First comment', '').strip()
+        if comment and comment.casefold() == text.casefold():
+            issues.append('First comment repeats the caption')
+    body = values.get('Description' if shorts else 'Caption', '')
+    if not all(line in body.splitlines() for line in (
+            'Made in Framewright — https://markoblogo.github.io/framewright/',
+            'By ABVX — https://abvx.xyz/')):
+        issues.append('Review Framewright and ABVX credits')
+    return {'hashtag_count': len(tags), 'editorial_review': issues}
+
+
 def youtube_copy_check(fields, length_exception=None):
     """Owner's packaging gate; counts exact copyable text, not SEO effectiveness."""
     values = dict(fields)
@@ -251,7 +283,11 @@ def build(manifest):
             check = youtube_copy_check(fields, variant.get('publication_length_exception'))
             if data['state'] == 'final' and check['state'] == 'incomplete':
                 raise ValueError('Final YouTube copy requires one title, description and tags')
+            if is_shorts:
+                check.update(vertical_copy_check(fields, shorts=True, final=data['state'] == 'final'))
             copy_checks.append({'platform': platform, **check})
+        elif platform == 'tiktok' and fields:
+            copy_checks.append({'platform': platform, **vertical_copy_check(fields)})
         copy_block = ''.join(copy_section(f'copy-{platform}-{i}', label, value)
                              for i, (label, value) in enumerate(fields))
         sections.append(f'''<section class="preview-card {platform}-preview {"shorts-preview" if is_shorts else ""}" id="{platform}">

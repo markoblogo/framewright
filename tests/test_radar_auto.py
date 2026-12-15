@@ -3,6 +3,14 @@ from pathlib import Path
 from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'skills/video-production-router/scripts'))
 import radar_auto as A
+
+def setUpModule():
+    # Keep macOS /var symlinks out of synthetic exchange roots.
+    old = tempfile.tempdir
+    tempfile.tempdir = str(Path(tempfile.gettempdir()).resolve())
+    unittest.addModuleCleanup(setattr, tempfile, "tempdir", old)
+
+
 class AutoCheckpointTest(unittest.TestCase):
     def test_default_checkpoint_is_disabled(self):
         with tempfile.TemporaryDirectory() as t:

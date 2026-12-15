@@ -5667,6 +5667,87 @@
             "bilingualreview"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "id": "kokoro--silent-earth-20261215",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "speaker-transition"
+          ],
+          "version": "Kokoro ONNX v1",
+          "scope": "One English line, local postprocessing.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/silent-earth-2026-12-15.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "passed",
+            "scope": "Mono and stereo loudness measured."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner preferred B in this shot.",
+            "source": "docs/experiments/silent-earth-2026-12-15.md"
+          },
+          "resources": {
+            "hardware": "Local Mac, peak memory unknown",
+            "formats": [
+              "48 kHz stereo"
+            ],
+            "timing": "Operator time unmeasured",
+            "cost": "No paid service used"
+          },
+          "limitations": [
+            "Limited to the retained comparison."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "silent-earth",
+            "recovery"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Owner accepted narration."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "No separate visual or artifact test for this voice."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "No separate visual or artifact test for this voice."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "No separate visual or artifact test for this voice."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Same line, stereo loudness within 0.1 LU."
+            }
+          },
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -15878,6 +15959,511 @@
             "mask and marker"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--music-lab-edit-20261214",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "audio-envelope"
+          ],
+          "version": "FFmpeg 9.1",
+          "scope": "Music Lab 01. Repeat one staircase source, then suggest cuts from a sampled audio envelope.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-edit-20261214.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-edit-20261214.md",
+              "provenance": "operator_observation",
+              "note": "Distinct take labels."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-edit-20261214.md",
+              "provenance": "operator_observation",
+              "note": "Cuts follow selected accents."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-edit-20261214.md",
+              "provenance": "operator_observation",
+              "note": "Same staircase shot and in point."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-edit-20261214.md",
+              "provenance": "operator_observation",
+              "note": "Automatic lyric recognition uncertain."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-edit-20261214.md",
+              "provenance": "operator_observation",
+              "note": "Twelve-frame search window."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full decode, 11946 frames. Sixteen of seventeen internal cut positions shifted."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner published Music Lab 01 Cut 01 only.",
+            "source": "docs/productions/music-lab-01.md"
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": [
+              "720p30",
+              "48 kHz stereo"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Manual timing review required. No beat-grid accuracy measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "music editing",
+            "audio accents",
+            "fixed shot"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--bepi-clocks-20261214",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "dual-clock",
+            "split-screen"
+          ],
+          "version": "FFmpeg 9.1",
+          "scope": "Pillow and FFmpeg paired calendar views for a single separation event.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/bepi-clocks-20261214.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/bepi-clocks-20261214.md",
+              "provenance": "retained_report",
+              "note": "B includes both dates."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/bepi-clocks-20261214.md",
+              "provenance": "retained_report",
+              "note": "Motion synchronized."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/bepi-clocks-20261214.md",
+              "provenance": "retained_report",
+              "note": "Same geometry in both arms."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/bepi-clocks-20261214.md",
+              "provenance": "retained_report",
+              "note": "Corrected the top crop."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/bepi-clocks-20261214.md",
+              "provenance": "retained_report",
+              "note": "Independent clock labels."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Silent six-second 720p24 comparison decoded."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "B accepted for Recovery.",
+            "source": "docs/experiments/bepi-clocks-20261214.md"
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Operator time not measured.",
+            "cost": "No paid inference. Total cost unknown."
+          },
+          "limitations": [
+            "Editorial preference only. No audience study."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "UTC",
+            "JST",
+            "BepiColombo",
+            "time zones"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--sid-jun-20261214",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "frame-diff",
+            "glyph-grid"
+          ],
+          "version": "FFmpeg 9.1",
+          "scope": "Pillow glyph portrait and staggered reveal encoded with FFmpeg",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/sid-jun-20261214.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/sid-jun-20261214.md",
+              "provenance": "retained_report",
+              "note": "128 columns for glyph legibility."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/sid-jun-20261214.md",
+              "provenance": "retained_report",
+              "note": "Peak change 15.87 to 11.48."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/sid-jun-20261214.md",
+              "provenance": "retained_report",
+              "note": "256 columns preserved facial shading better."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/sid-jun-20261214.md",
+              "provenance": "retained_report",
+              "note": "A cut masked the first comparison."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/sid-jun-20261214.md",
+              "provenance": "retained_report",
+              "note": "32 staggered strips on a single shot."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "720p24 decode and comparison on continuous shot"
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "B accepted for both density and reveal",
+            "source": "docs/experiments/sid-jun-20261214.md"
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Operator time not measured.",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single continuous Jun shot. Luma metrics are proxies."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun",
+            "Recovery",
+            "glyph-grid",
+            "staggered reveal"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--chatcut-local-cut-20261214",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "frame-diff"
+          ],
+          "version": "FFmpeg 9.1",
+          "scope": "Lossless reference for the two-frame roll.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/chatcut-local-cut-20261214.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "Label collision visible in control too."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "Changed frames 286 and 287."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "478 exact matches."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "FFV1 did not introduce changes elsewhere."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "Independent marker stayed at frame 288."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Lossless reference for the two-frame roll."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted Cut 01, not a generic tool rating.",
+            "source": "docs/productions/radar-scale.md"
+          },
+          "resources": {
+            "hardware": "Apple M4",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Operator time not measured.",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Test replacement of a transparent layer against a locked voice track. Check media relinking and Resolve import separately. No general offline, speed or cost claim."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "frame-diff",
+            "ffmpeg",
+            "Radar 03"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--keytremor-match-20261215",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "frame-diff"
+          ],
+          "version": "FFmpeg 9.1",
+          "scope": "Moving detail dissolve. OpenCV patch comparison after FFmpeg encode.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/keytremor-match-20261215.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/keytremor-match-20261215.md",
+              "provenance": "retained_report",
+              "note": "Keyboard readable during transition."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/keytremor-match-20261215.md",
+              "provenance": "retained_report",
+              "note": "Late samples differ by 99–108 pixels horizontally."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/keytremor-match-20261215.md",
+              "provenance": "retained_report",
+              "note": "Hand outline stays anchored relative to keyboard in B."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/keytremor-match-20261215.md",
+              "provenance": "retained_report",
+              "note": "A shows lateral slip at the dissolve."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/keytremor-match-20261215.md",
+              "provenance": "retained_report",
+              "note": "Shared crop lets overlay color change independently."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Both encoded variants decoded and compared."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner preferred B and accepted YouTube v1.",
+            "source": "docs/experiments/keytremor-match-20261215.md"
+          },
+          "resources": {
+            "hardware": "Local Mac, peak memory unknown",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Operator time unmeasured",
+            "cost": "No paid service used"
+          },
+          "limitations": [
+            "A contains an intentional offset. Shared source geometry only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "param-shot-01",
+            "keytremor",
+            "moving detail"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--recovery-splat-20261215",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "synthetic-gaussian-clinic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "frame-diff"
+          ],
+          "version": "9.1",
+          "scope": "Encoded three authored corridor edits and two platform masters.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-splat-2026-12-15.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "passed",
+            "scope": "Encoded three authored corridor edits and two platform masters."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "A selected for Recovery. Tool qualification was not requested.",
+            "source": "docs/experiments/radar-splat-2026-12-15.md"
+          },
+          "resources": {
+            "hardware": "Local Apple Silicon Mac. Per-tool GPU memory unknown.",
+            "formats": [
+              "720p24",
+              "portrait"
+            ],
+            "timing": "Measured scopes in case report. Labor unknown.",
+            "cost": "No paid service used"
+          },
+          "limitations": [
+            "Geometry rendered by original WebGL code. FFmpeg handled encoding."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "recon-01",
+            "recovery",
+            "gaussian-splatting"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Corridor readable before decay."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Forward motion over ten seconds."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Variant A loses both depth planes deliberately."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Particle breakup is authored."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Three retained edits with matching duration."
+            }
+          },
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -18172,6 +18758,266 @@
             "Recovery",
             "occlusion",
             "mask and marker"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--cpp-three-20261213",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "sci-fi"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "procedural-shading",
+            "supersampling"
+          ],
+          "version": "Three.js r187, WebGL 2 and native C++ OpenGL",
+          "scope": "A custom GLSL intercom with a moving camera, thin dial marks and a button press. Three.js r187 WebGL2 via ANGLE Metal versus a native C++ OpenGL control on the same Apple M4. One full-screen triangle, shared analytic scene shader, RGBA8 and no dithering. Compared raw RGB before video encoding over 73 frames at 1280 × 720 for each sampling level. Mean absolute cross-backend difference at four samples per pixel was 7.1e-05 on a 0–255 scale.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/cpp-three-20261213.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/cpp-three-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/cpp-three-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/cpp-three-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/cpp-three-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/cpp-three-20261213.md",
+              "provenance": "retained_report",
+              "note": "A custom GLSL intercom with a moving camera, thin dial marks and a button press. Three.js r187 WebGL2 via ANGLE Metal versus a native C++ OpenGL control on the same Apple M4. One full-screen triangle, shared analytic scene shader, RGBA8 and no dithering. Compared raw RGB before video encoding over 73 frames at 1280 × 720 for each sampling level. Mean absolute cross-backend difference at four samples per pixel was 7.1e-05 on a 0–255 scale."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "note": "A custom GLSL intercom with a moving camera, thin dial marks and a button press. Three.js r187 WebGL2 via ANGLE Metal versus a native C++ OpenGL control on the same Apple M4. One full-screen triangle, shared analytic scene shader, RGBA8 and no dithering. Compared raw RGB before video encoding over 73 frames at 1280 × 720 for each sampling level. Mean absolute cross-backend difference at four samples per pixel was 7.1e-05 on a 0–255 scale."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No owner verdict recorded.",
+            "source": "docs/experiments/cpp-three-20261213.md"
+          },
+          "resources": {
+            "hardware": "Apple Silicon Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "73 frames per pass and one reference frame per backend",
+            "cost": "No generation credits. Total cost unknown."
+          },
+          "limitations": [
+            "One shader and one Mac. No general engine, mesh throughput, production render speed or path tracing verdict. The 16-sample reference is a finite approximation on frame 36."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "GLSL",
+            "C++",
+            "antialiasing"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--recovery-lighting-20261213",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "sci-fi"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "shadow-maps"
+          ],
+          "version": "Three.js r187",
+          "scope": "Fast browser framing with reusable point shadow maps. Limited spill at the luminous rim.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/recovery-lighting-20261213.md"
+          ],
+          "examples": [
+            {
+              "url": "https://youtu.be/BaEAvh-BLqQ",
+              "provenance": "owner_provided_url",
+              "independent_visibility": "not_checked",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "retained_report",
+              "note": "Fast browser framing with reusable point shadow maps. Limited spill at the luminous rim."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "note": "Fast browser framing with reusable point shadow maps. Limited spill at the luminous rim."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the published comparison URL. No separate rating for this tool.",
+            "source": "docs/productions/recovery-render.md"
+          },
+          "resources": {
+            "hardware": "Apple Silicon Mac",
+            "formats": [
+              "960x540"
+            ],
+            "timing": "48 poses. See method for timing boundaries.",
+            "cost": "No generation credits. Total cost unknown."
+          },
+          "limitations": [
+            "One scene, existing Blender set and M4 only. Different lighting models, denoising and timers. No CUDA run or universal ranking."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZERO CENSUS",
+            "Recovery",
+            "intercom",
+            "lighting",
+            "rendering"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--recovery-scale-20261214",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "sci-fi"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "motion-parallax"
+          ],
+          "version": "Three.js r187",
+          "scope": "Three matched 192-frame passes on the Recovery set at 1280 × 720. Three identical first JPEG hashes. Projected relative travel of the headrest against a jamb was about 380, 95 and 24 pixels.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/recovery-scale-20261214.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/recovery-scale-20261214.md",
+              "provenance": "retained_report",
+              "note": "Two reference markers identified."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/recovery-scale-20261214.md",
+              "provenance": "retained_report",
+              "note": "Relative shift tracked throughout three passes."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/recovery-scale-20261214.md",
+              "provenance": "retained_report",
+              "note": "Initial frames identical."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/recovery-scale-20261214.md",
+              "provenance": "retained_report",
+              "note": "No independent perception test."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/recovery-scale-20261214.md",
+              "provenance": "retained_report",
+              "note": "Scale varied with a fixed lens."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three matched 192-frame passes on the Recovery set at 1280 × 720. Three identical first JPEG hashes. Projected relative travel of the headrest against a jamb was about 380, 95 and 24 pixels."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted Cut 01, not a generic tool rating.",
+            "source": "docs/productions/radar-scale.md"
+          },
+          "resources": {
+            "hardware": "Apple M4",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Operator time not measured.",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One virtual set only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "motion-parallax",
+            "three-scene",
+            "Radar 03"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -22584,6 +23430,269 @@
             "Recovery",
             "previs",
             "handles"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--recovery-lighting-20261213",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "sci-fi"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "cycles-denoising"
+          ],
+          "version": "Blender 5.3.0 CPU",
+          "scope": "Cycles 10 samples with denoising preserved light around the ring. Check small shadows and the no-denoise control.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/recovery-lighting-20261213.md"
+          ],
+          "examples": [
+            {
+              "url": "https://youtu.be/BaEAvh-BLqQ",
+              "provenance": "owner_provided_url",
+              "independent_visibility": "not_checked",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "retained_report",
+              "note": "Cycles 10 samples with denoising preserved light around the ring. Check small shadows and the no-denoise control."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "note": "Cycles 10 samples with denoising preserved light around the ring. Check small shadows and the no-denoise control."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the published comparison URL. No separate rating for this tool.",
+            "source": "docs/productions/recovery-render.md"
+          },
+          "resources": {
+            "hardware": "Apple Silicon Mac",
+            "formats": [
+              "960x540"
+            ],
+            "timing": "48 poses. See method for timing boundaries.",
+            "cost": "No generation credits. Total cost unknown."
+          },
+          "limitations": [
+            "One scene, existing Blender set and M4 only. Different lighting models, denoising and timers. No CUDA run or universal ranking."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZERO CENSUS",
+            "Recovery",
+            "intercom",
+            "lighting",
+            "rendering"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--recovery-splat-20261215",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "scene",
+            "code"
+          ],
+          "styles": [
+            "synthetic-gaussian-clinic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "cycles-cpu"
+          ],
+          "version": "5.3.0",
+          "scope": "Three matched CPU frames at 32 samples.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-splat-2026-12-15.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "passed",
+            "scope": "Three matched CPU frames at 32 samples."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No standalone tool verdict. Owner accepted the film.",
+            "source": "docs/experiments/radar-splat-2026-12-15.md"
+          },
+          "resources": {
+            "hardware": "Local Apple Silicon Mac. Per-tool GPU memory unknown.",
+            "formats": [
+              "640x360"
+            ],
+            "timing": "Measured scopes in case report. Labor unknown.",
+            "cost": "No paid service used"
+          },
+          "limitations": [
+            "Reference views only. Different blending and timing scope."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "recon-01",
+            "recovery",
+            "gaussian-splatting"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Ceiling lights visible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Three fixed poses."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Camera orientation corrected."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Grain visible in the ceiling lights."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Shared lens and pose with WebGL."
+            }
+          },
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--mesh-preflight-20261215",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical-inspection"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "mesh-inspection",
+            "stl-export"
+          ],
+          "version": "5.3.0",
+          "scope": "Local host for AI Mesh Fixer and matched surface inspections.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/ai-mesh-fixer-20261215.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Recorded the AI Fix panel."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Viewport orbit showed the hand from several angles."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Gauge dimensions stayed 100 × 52 × 8 mm."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "One shell remained above the fingers."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Export and restore were demonstrated."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Digital workflow completed with documented geometry warnings."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Published technical review only. Episode placement open.",
+            "source": "docs/experiments/ai-mesh-fixer-20261215.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "GLB",
+              "STL"
+            ],
+            "timing": "Runtime not isolated.",
+            "cost": "No production fee. Resource costs unmeasured."
+          },
+          "limitations": [
+            "Retest on a copy after version, geometry or profile changes. No physical print or animation transfer verified."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "Jun",
+            "ZERO CENSUS",
+            "STL",
+            "watertight",
+            "mesh repair",
+            "3D printing"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -32241,6 +33350,89 @@
             "nonblank-control"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "reall3dviewer--recovery-splat-20261215",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "scene",
+            "code"
+          ],
+          "styles": [
+            "synthetic-gaussian-clinic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "gaussian-viewer-preflight"
+          ],
+          "version": "3.3.0",
+          "scope": "Visible after settling, failed continuity during camera moves.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-splat-2026-12-15.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "failed",
+            "scope": "Visible after settling, failed continuity during camera moves."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No standalone tool verdict. Owner accepted the film.",
+            "source": "docs/experiments/radar-splat-2026-12-15.md"
+          },
+          "resources": {
+            "hardware": "Local Apple Silicon Mac. Per-tool GPU memory unknown.",
+            "formats": [
+              "640x360"
+            ],
+            "timing": "Measured scopes in case report. Labor unknown.",
+            "cost": "No paid service used"
+          },
+          "limitations": [
+            "Local preview only. Preserve prior blank result separately."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "recon-01",
+            "recovery",
+            "gaussian-splatting"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Corridor visible after load."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Orbit and zoom produced changes."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Door center line unstable."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Far outline faded during zoom."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Repeat open succeeded with optional metadata absent."
+            }
+          },
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -32249,7 +33441,93 @@
         "3d"
       ],
       "rights_class": "conditional",
-      "licence_note_sha256": "81ea44ff14e9f03495b582ae4605af00ef698368fe6e1621bb6eb9a9b03534b3"
+      "licence_note_sha256": "81ea44ff14e9f03495b582ae4605af00ef698368fe6e1621bb6eb9a9b03534b3",
+      "applications": [
+        {
+          "id": "gsbox--recovery-splat-20261215",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "scene",
+            "code"
+          ],
+          "styles": [
+            "synthetic-gaussian-clinic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "ply-to-splat"
+          ],
+          "version": "4.10.0",
+          "scope": "Conversion and reopen. 44,788 records preserved.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-splat-2026-12-15.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "passed",
+            "scope": "Conversion and reopen. 44,788 records preserved."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No standalone tool verdict. Owner accepted the film.",
+            "source": "docs/experiments/radar-splat-2026-12-15.md"
+          },
+          "resources": {
+            "hardware": "Local Apple Silicon Mac. Per-tool GPU memory unknown.",
+            "formats": [
+              "PLY",
+              "SPLAT"
+            ],
+            "timing": "Measured scopes in case report. Labor unknown.",
+            "cost": "No paid service used"
+          },
+          "limitations": [
+            "11.11 to 1.43 MB. Three paired views of a flat color fixture."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "recon-01",
+            "recovery",
+            "gaussian-splatting"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Door readable in controlled WebGL."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Three fixed camera poses."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Positions unchanged."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "RGB max difference two in our renderer."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-splat-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Packed file reopened to PLY."
+            }
+          },
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "sana-video-2-5": {
       "tasks": [
@@ -39202,7 +40480,90 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "67ef6e77903189321a88f67b506ac2475cf54a9cbea6b0ba60fdc38d4e39fdaf",
-      "applications": []
+      "applications": [
+        {
+          "id": "banana3-25d-parallax--silent-earth-20261215",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "prepared-layer-push"
+          ],
+          "version": "a78e63015e6c",
+          "scope": "Three prepared layers.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/silent-earth-2026-12-15.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "passed",
+            "scope": "Repeat seek matched."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner preferred B in this shot.",
+            "source": "docs/experiments/silent-earth-2026-12-15.md"
+          },
+          "resources": {
+            "hardware": "Local Mac, peak memory unknown",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Operator time unmeasured",
+            "cost": "No paid service used"
+          },
+          "limitations": [
+            "Limited to the retained comparison."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "silent-earth",
+            "recovery"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Forecast legible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Forward push separated layers."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Laptop outline stayed aligned."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "No gaps on sampled frames."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/silent-earth-2026-12-15.md",
+              "provenance": "retained_report",
+              "note": "Repeat seeks matched."
+            }
+          },
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "liquid-glass-ui": {
       "tasks": [
@@ -39553,6 +40914,1012 @@
       "rights_class": "conditional",
       "licence_note_sha256": "22602cfb204201451c76a08b3839402c6522436eab7b900f891bf6707c24e196",
       "applications": []
+    },
+    "baku": {
+      "tasks": [
+        "3d",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "35c2a612baadc679d42aa8bea0c4089d943d49f0056ba924488c0642e73af48e",
+      "applications": [
+        {
+          "id": "baku--hybrid-intercom-20261213",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "sci-fi"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-blocking",
+            "lighting",
+            "snapshot-restore"
+          ],
+          "version": "0.5.1 darwin-arm64 / Blender 5.3",
+          "scope": "Local CLI edited a clinic copy, restored light energy and rendered three camera angles. Retained a colour-matched speaker detail with Three.js staging.",
+          "evidence": "tested",
+          "sources": [
+            "docs/methods/hybrid-intercom.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "retained_report",
+              "note": "Local CLI edited a clinic copy, restored light energy and rendered three camera angles. Retained a colour-matched speaker detail with Three.js staging."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "note": "Local CLI edited a clinic copy, restored light energy and rendered three camera angles. Retained a colour-matched speaker detail with Three.js staging."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Combined 24-second pilot only.",
+            "source": "docs/methods/hybrid-intercom.md"
+          },
+          "resources": {
+            "hardware": "Apple Silicon Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "24 s study",
+            "cost": "No generation credits. Total cost unknown."
+          },
+          "limitations": [
+            "Check camera markers and rim visibility. MCP untested. Four Metal frames cannot establish overall performance."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "intercom",
+            "Baku"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "evangelion-ui": {
+      "tasks": [
+        "video",
+        "editing"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "2374213545a8409b6dcc15a682f2c407b406eb1b6c48ad1a3b40fc805ce659ee",
+      "applications": [
+        {
+          "id": "evangelion-ui--hybrid-intercom-20261213",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "audio",
+            "video"
+          ],
+          "styles": [
+            "sci-fi"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "offset-strips",
+            "voice-envelope",
+            "svg-overlay"
+          ],
+          "version": "Offset Strips and Scope registry snapshot 2026-12-13",
+          "scope": "React SVG and local raster overlays driven by contact and cue frames and the voice envelope. Keep graphics clear of the action.",
+          "evidence": "tested",
+          "sources": [
+            "docs/methods/hybrid-intercom.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/methods/hybrid-intercom.md",
+              "provenance": "retained_report",
+              "note": "React SVG and local raster overlays driven by contact and cue frames and the voice envelope. Keep graphics clear of the action."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "note": "React SVG and local raster overlays driven by contact and cue frames and the voice envelope. Keep graphics clear of the action."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Combined 24-second pilot only.",
+            "source": "docs/methods/hybrid-intercom.md"
+          },
+          "resources": {
+            "hardware": "Apple Silicon Mac",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "24 s study",
+            "cost": "No generation credits. Total cost unknown."
+          },
+          "limitations": [
+            "Only two adapted components. Recheck labels at delivery size and verify event times against each edit."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Recovery",
+            "intercom",
+            "Evangelion UI"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "vhs-productions": {
+      "tasks": [
+        "video",
+        "editing"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "73a07f6b9873713b1b9ae3de794119a717462ac0e74b8beb28caba41c279e5cf",
+      "applications": [
+        {
+          "id": "vhs-productions--vhs-recovery-20261213",
+          "tasks": [
+            "video",
+            "editing"
+          ],
+          "inputs": [
+            "audio",
+            "video"
+          ],
+          "styles": [
+            "sci-fi"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "vhs-tape",
+            "scan-processor",
+            "temporal-echo"
+          ],
+          "version": "b35dd81d10c49f886e7aa51ecd632f9e963ea2cb",
+          "scope": "Chrome on Apple Silicon. Ten local MP4 exports covering 12 distinct filters, all 108 frames at 720p30 with AAC. D04 and D06 introduce sample footage. F05 leaves a motion trace, B12 bends scan lines.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/vhs-recovery-20261213.md"
+          ],
+          "examples": [
+            {
+              "url": "https://youtu.be/ZL5yspq-hQg",
+              "provenance": "owner_provided_url",
+              "independent_visibility": "not_checked",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/vhs-recovery-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/vhs-recovery-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/vhs-recovery-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/vhs-recovery-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/vhs-recovery-20261213.md",
+              "provenance": "retained_report",
+              "note": "Chrome on Apple Silicon. Ten local MP4 exports covering 12 distinct filters, all 108 frames at 720p30 with AAC. D04 and D06 introduce sample footage. F05 leaves a motion trace, B12 bends scan lines."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "note": "Chrome on Apple Silicon. Ten local MP4 exports covering 12 distinct filters, all 108 frames at 720p30 with AAC. D04 and D06 introduce sample footage. F05 leaves a motion trace, B12 bends scan lines."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the published review URL. No separate rating of individual effects.",
+            "source": "docs/experiments/vhs-recovery-20261213.md"
+          },
+          "resources": {
+            "hardware": "Apple Silicon Mac",
+            "formats": [
+              "720p30"
+            ],
+            "timing": "10 exports of 3.6 seconds each",
+            "cost": "No generation credits. Total cost unknown."
+          },
+          "limitations": [
+            "Tested one short source. Review transition frames and final crop. Recheck codecs, longer clips and other browsers before adoption."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZERO CENSUS",
+            "Recovery",
+            "RUN SIGNAL",
+            "CRT",
+            "glitch",
+            "VHS Productions"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "metal-compute": {
+      "tasks": [
+        "video",
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "4b69794c7b86e3005df18eac4defeb8200869c6122d523ad76cd2a9b63d81a2f",
+      "applications": [
+        {
+          "id": "metal-compute--recovery-lighting-20261213",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "sci-fi"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "ray-tracing"
+          ],
+          "version": "Apple M4, Metal compute and ray intersection API",
+          "scope": "Recovery intercom · 48 matched camera poses at 960 × 540. Metal triangle intersections with secondary rays at 8 and 128 samples. The latter reduced speckling but retained noise on metal.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/recovery-lighting-20261213.md"
+          ],
+          "examples": [
+            {
+              "url": "https://youtu.be/BaEAvh-BLqQ",
+              "provenance": "owner_provided_url",
+              "independent_visibility": "not_checked",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "not_assessed",
+              "note": "No separate rating."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/recovery-lighting-20261213.md",
+              "provenance": "retained_report",
+              "note": "Recovery intercom · 48 matched camera poses at 960 × 540. Metal triangle intersections with secondary rays at 8 and 128 samples. The latter reduced speckling but retained noise on metal."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "note": "Recovery intercom · 48 matched camera poses at 960 × 540. Metal triangle intersections with secondary rays at 8 and 128 samples. The latter reduced speckling but retained noise on metal."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner supplied the published comparison URL. No separate rating for this tool.",
+            "source": "docs/productions/recovery-render.md"
+          },
+          "resources": {
+            "hardware": "Apple Silicon Mac",
+            "formats": [
+              "960x540"
+            ],
+            "timing": "48 poses. See method for timing boundaries.",
+            "cost": "No generation credits. Total cost unknown."
+          },
+          "limitations": [
+            "One scene, existing Blender set and M4 only. Different lighting models, denoising and timers. No CUDA run or universal ranking."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ZERO CENSUS",
+            "Recovery",
+            "intercom",
+            "lighting",
+            "rendering"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "soundraw": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "5a0466b5211c146828fb529a74367861324817e9d3134a8b36d90731ab2a43a8",
+      "applications": [
+        {
+          "id": "soundraw--soundraw-preview-20261214",
+          "tasks": [
+            "music",
+            "audio"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "ambient"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "browser-preview",
+            "export-check"
+          ],
+          "version": "Web app observed 2026-12-14, build unknown",
+          "scope": "Two free browser runs returned six previews each. Playback and mixer available. Download opened paid plans. No audio file entered the local workflow.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/soundraw-preview-20261214.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/soundraw-preview-20261214.md",
+              "provenance": "retained_report",
+              "note": "Small timing labels need a close crop."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/soundraw-preview-20261214.md",
+              "provenance": "retained_report",
+              "note": "Playback indicator advanced."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/soundraw-preview-20261214.md",
+              "provenance": "retained_report",
+              "note": "No drawing assessment."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/soundraw-preview-20261214.md",
+              "provenance": "retained_report",
+              "note": "No audio artifact evaluation."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/soundraw-preview-20261214.md",
+              "provenance": "retained_report",
+              "note": "Mood filters and mixer visible. Export gated."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Two free browser runs returned six previews each. Playback and mixer available. Download opened paid plans. No audio file entered the local workflow."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Conditional listing only. No audio quality verdict.",
+            "source": "docs/experiments/soundraw-preview-20261214.md"
+          },
+          "resources": {
+            "hardware": "macOS client, remote hardware unknown",
+            "formats": [
+              "Browser preview"
+            ],
+            "timing": "Generation time unknown.",
+            "cost": "No purchase. Quota unknown."
+          },
+          "limitations": [
+            "Revisit when a permitted trial export or integration allows one complete local dialogue mix, agent analysis and listening comparison before payment."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "SOUNDRAW",
+            "preview",
+            "dialogue"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "phosphene": {
+      "tasks": [
+        "video",
+        "image",
+        "preproduction"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "17b5f0b586604ce5608c366407ea10d07c11880eb3982288bbc1da40abf6f129",
+      "applications": []
+    },
+    "stanislavsky-ai": {
+      "tasks": [
+        "preproduction",
+        "storyboard",
+        "editing"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "b8139cc1e5c5fe1fbfe170f314f281c98b0b88d5cb7b49adc992c5a244ab6c79",
+      "applications": [
+        {
+          "id": "stanislavsky-ai--stanislavsky-recovery-20261214",
+          "tasks": [
+            "preproduction",
+            "storyboard",
+            "editing"
+          ],
+          "inputs": [
+            "text",
+            "image"
+          ],
+          "styles": [
+            "cinematic",
+            "monochrome"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "script-breakdown",
+            "continuity",
+            "storyboard",
+            "xml-edl-conform"
+          ],
+          "version": "Web app observed 2026-12-14, build unknown, Nano Banana 2 Draft",
+          "scope": "Safari trial on a 15-second screenplay. Six department views tested, one lighting draft, two storyboard sheets, 25 PNG files, PDF binder, project XML, edit XML and EDL. XML and EDL picture cuts matched after origin normalization.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/stanislavsky-recovery-20261214.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/stanislavsky-recovery-20261214.md",
+              "provenance": "retained_report",
+              "note": "Small source UI labels require punch-ins and dedicated title space."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/stanislavsky-recovery-20261214.md",
+              "provenance": "retained_report",
+              "note": "Two still boards played at identical frame boundaries. No animated performance tested."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/stanislavsky-recovery-20261214.md",
+              "provenance": "retained_report",
+              "note": "Hair and room orientation matched better on the referenced sheet."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/stanislavsky-recovery-20261214.md",
+              "provenance": "retained_report",
+              "note": "Vial shape drifted and the last pose needs a hand check."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/stanislavsky-recovery-20261214.md",
+              "provenance": "retained_report",
+              "note": "Base and healed portraits were separable. The assigned makeup state required its own full-length views."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Export inspection and local still conform only."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner found the trial useful and requested retention. Film revision and character approval separate.",
+            "source": "docs/experiments/stanislavsky-recovery-20261214.md"
+          },
+          "resources": {
+            "hardware": "macOS client, remote hardware unknown",
+            "formats": [
+              "1080p24 timeline",
+              "PNG",
+              "PDF",
+              "XML",
+              "EDL"
+            ],
+            "timing": "First breakdown 155 seconds. Total effort unknown.",
+            "cost": "42 trial credits observed. Cash equivalent unknown."
+          },
+          "limitations": [
+            "Test a locked prop and anatomical hand, then verify relinking and sound in a real NLE using cleared clips. No automation or paid plan approved."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Stanislavsky",
+            "casting",
+            "makeup",
+            "production design",
+            "shot list",
+            "Jun",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "aiadapter": {
+      "tasks": [
+        "video",
+        "graphics",
+        "interface"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "a9df02c30e493f7fb678cc255f5db1740cb3a609b948a85bd9161e8ca182ef56",
+      "applications": [
+        {
+          "id": "aiadapter--aiadapter-recovery-20261215",
+          "tasks": [
+            "video",
+            "graphics",
+            "interface"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "text-to-video",
+            "canvas",
+            "frame-accuracy"
+          ],
+          "version": "API v1 observed 2026-12-15, volcengine/deepseek-v4-1-flash-261017 and aliyun-bailian/happywan",
+          "scope": "Two DeepSeek V4.1 Flash requests and six HappyWan text-to-video jobs for a 24-second Recovery scene. Local Canvas frame 109 matched after seeking to 204 and back. The second glass prop changed shape.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/aiadapter-recovery-20261215.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/aiadapter-recovery-20261215.md",
+              "provenance": "retained_report",
+              "note": "Status label needed enlargement."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/aiadapter-recovery-20261215.md",
+              "provenance": "retained_report",
+              "note": "Button contact and amber switch were usable."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/aiadapter-recovery-20261215.md",
+              "provenance": "retained_report",
+              "note": "Matching frame hashes after a seek apply only to the local Canvas render."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/aiadapter-recovery-20261215.md",
+              "provenance": "retained_report",
+              "note": "Prop shape changed and eye reflection read as an overlay."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/aiadapter-recovery-20261215.md",
+              "provenance": "retained_report",
+              "note": "Text-only prompts returned two frame shapes."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Second code response and six video jobs only."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Review cut accepted for packaging. Episode casting remains open.",
+            "source": "docs/experiments/aiadapter-recovery-20261215.md"
+          },
+          "resources": {
+            "hardware": "macOS client, hosted hardware unknown",
+            "formats": [
+              "MP4",
+              "HTML",
+              "PNG"
+            ],
+            "timing": "Six videos took 467 to 649 seconds per job.",
+            "cost": "USD 4.939582 including service fees from test credits."
+          },
+          "limitations": [
+            "Recheck rates and fees before any new run. Test fixed framing and a cleared reference only if a continuity gap remains."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "AIAdapter",
+            "DeepSeek V4.1 Flash",
+            "HappyWan",
+            "Jun",
+            "Recovery",
+            "Canvas"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "chatcut-desktop": {
+      "tasks": [
+        "editing",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "a519f81a41318f13e1f01a1c8f5005ec24d84dee4c3520fda8ac939abee21abf",
+      "applications": [
+        {
+          "id": "chatcut-desktop--chatcut-local-cut-20261214",
+          "tasks": [
+            "editing",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "layered-edit"
+          ],
+          "version": "ChatCut Desktop 0.12.16",
+          "scope": "A 20-second, 480-frame edit at 24 fps with three H.264 sources, ProRes 4444 overlay and WAV. Two video tracks and one audio track. Local MCP import, persisted project readback, two-frame roll and MP4 export verified.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/chatcut-local-cut-20261214.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "Overlapping labels corrected."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "Right two frames showed dominant changes."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "Same frame count after edit."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "QTRLE failed. ProRes 4444 worked."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/chatcut-local-cut-20261214.md",
+              "provenance": "retained_report",
+              "note": "Cue remained at 288."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "A 20-second, 480-frame edit at 24 fps with three H.264 sources, ProRes 4444 overlay and WAV. Two video tracks and one audio track. Local MCP import, persisted project readback, two-frame roll and MP4 export verified."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted Cut 01, not a generic tool rating.",
+            "source": "docs/productions/radar-scale.md"
+          },
+          "resources": {
+            "hardware": "Apple M4",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Operator time not measured.",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Test replacement of a transparent layer against a locked voice track. Check media relinking and Resolve import separately. No general offline, speed or cost claim."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "layered-edit",
+            "chatcut-desktop",
+            "Radar 03"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "ai-mesh-fixer": {
+      "tasks": [
+        "3d"
+      ],
+      "inputs": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "9abd98088819170b8cae6949f154577435362e65a2ef747fba3505344d2c8477",
+      "applications": [
+        {
+          "id": "ai-mesh-fixer--mesh-preflight-20261215",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical-inspection"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "mesh-repair",
+            "component-inspection"
+          ],
+          "version": "1.3.1 in Blender 5.3",
+          "scope": "Repaired three meshes. Six slots stayed open. A detached fragment survived on Jun’s arm.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/ai-mesh-fixer-20261215.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Before and after labels identify the input."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "The Blender orbit exposed the floating part."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Six slot centre rays stayed clear."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "A 6.24 mm piece remained detached."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Compare and Restore worked on the gauge."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Digital workflow completed with documented geometry warnings."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Published technical review only. Episode placement open.",
+            "source": "docs/experiments/ai-mesh-fixer-20261215.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "GLB",
+              "STL"
+            ],
+            "timing": "Gauge repair 2.7 s on first run.",
+            "cost": "No production fee. Resource costs unmeasured."
+          },
+          "limitations": [
+            "Retest on a copy after version, geometry or profile changes. No physical print or animation transfer verified."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "AI Mesh Fixer",
+            "Jun",
+            "ZERO CENSUS",
+            "STL",
+            "watertight",
+            "mesh repair",
+            "3D printing"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "prusaslicer": {
+      "tasks": [
+        "3d"
+      ],
+      "inputs": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "d53714922e10890774f2e3ff943c106da2ada81aebbf6b402d4379fa93302a42",
+      "applications": [
+        {
+          "id": "prusaslicer--mesh-preflight-20261215",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical-inspection"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "slicing",
+            "gcode-inspection"
+          ],
+          "version": "2.9.8",
+          "scope": "Sliced six STL files offline. Restored a toolpath at 42 mm on repaired Suzanne. Detected a floating part on Jun.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/ai-mesh-fixer-20261215.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Matched Z labels made the missing path visible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Framewright scrolled through exported toolpaths."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "317 and 360 distinct layer heights on Suzanne."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Overhang and adhesion warnings remained."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-mesh-fixer-20261215.md",
+              "provenance": "retained_report",
+              "note": "Matched orientation and profile with supports off."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Digital workflow completed with documented geometry warnings."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Published technical review only. Episode placement open.",
+            "source": "docs/experiments/ai-mesh-fixer-20261215.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "STL",
+              "G-code"
+            ],
+            "timing": "Runtime not isolated.",
+            "cost": "No production fee. Resource costs unmeasured."
+          },
+          "limitations": [
+            "Retest on a copy after version, geometry or profile changes. No physical print or animation transfer verified."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "PrusaSlicer",
+            "Jun",
+            "ZERO CENSUS",
+            "STL",
+            "watertight",
+            "mesh repair",
+            "3D printing"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     }
   },
   "application_contract": {

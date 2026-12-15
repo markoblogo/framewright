@@ -8,6 +8,14 @@ SCRIPTS = Path(__file__).resolve().parents[1] / 'skills/video-production-router/
 sys.path.insert(0, str(SCRIPTS))
 import radar_wire as wire
 
+
+def setUpModule():
+    # Keep macOS /var symlinks out of synthetic exchange roots.
+    old = tempfile.tempdir
+    tempfile.tempdir = str(Path(tempfile.gettempdir()).resolve())
+    unittest.addModuleCleanup(setattr, tempfile, "tempdir", old)
+
+
 class WireTest(unittest.TestCase):
     def test_retry_after_commit_does_not_apply_twice(self):
         with tempfile.TemporaryDirectory() as t:
