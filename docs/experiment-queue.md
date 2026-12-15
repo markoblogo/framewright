@@ -1,5 +1,14 @@
 # Experiment queue — priorities reconciled 12 December 2026
 
+[Phosphene](research/phosphene-2026-12-14.md) · Deferred by owner until a new external drive is available. No install or weight downloads before then. After that, compare one short Recovery insert against local editing. No model installed.
+
+14 December 2026 · [BepiColombo clocks](experiments/bepi-clocks-20261214.md) · B accepted for Recovery. Show both full dates.
+
+14 December 2026 · [Stanislavsky AI](experiments/stanislavsky-recovery-20261214.md) · Six departments and a local storyboard conform tested. At the next suitable scene, lock the prop reference and verify hand continuity. Test media relinking and sound in an editor separately. Keep source labels outside scrolling screen recordings. No follow-up run scheduled.
+
+14 December 2026 · [ChatCut Desktop](experiments/chatcut-local-cut-20261214.md) · scoped local edit accepted in Radar 03. Next suitable try, Radar 01 Snowfall: replace one transparent particle layer and check the locked speech, base layer and frame count after reopen. Then test relinking moved media in an isolated copy. No unapproved uploads. Keep the FFmpeg fallback. Neither follow-up has run.
+
+
 [Auto-Edits / ACE Music Flash — исследование12декабря](research/auto-edits-ace-music-flash-2026-12-12.md):предложены bounded footage-edit и20s instrumental probes после доступа/ресурсного preflight. Ничего не активировано;закрытый MUSIC-CUE-01,пауза TONFELD и счётчики испытаний неизменны.
 
 [Radar13 native HandBrake faststart](experiments/handbrake-faststart-2026-12-11.md):one executed bounded Mac-native intake/export question;nativeoff/on and serverconditions are arms of the same case.Shutterpreflight inconclusive/not counted.No new family row,lifecycle closure or rank promotion;broader intake questions remain.

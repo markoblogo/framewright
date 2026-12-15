@@ -249,6 +249,19 @@ class DeliveryTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.run_build(1280,720)
 
+    def test_vertical_copy_rules(self):
+        for suffix in ('', ' #One #Two', ' #One #Two #one', ' #One #Two #Three extra',
+                       ' #A #B #C #D #E'):
+            with self.assertRaisesRegex(ValueError, 'Shorts needs'):
+                delivery.vertical_copy_check([('Primary title','Camera tricks'+suffix)], shorts=True, final=True)
+        for count in (3, 4):
+            title = 'Camera tricks ' + ' '.join(['#3D','#Zoom','#Камера','#Parallax'][:count])
+            check = delivery.vertical_copy_check([('Primary title',title)], shorts=True, final=True)
+            self.assertEqual(check['hashtag_count'], count)
+        text = 'Watch the wall. #Camera'
+        check = delivery.vertical_copy_check([('Caption',text),('First comment',text)])
+        self.assertIn('First comment repeats the caption', check['editorial_review'])
+
     def test_youtube_without_shorts_flag_preserves_landscape_policy(self):
         with self.assertRaises(ValueError):
             self.run_build(720,1280)

@@ -1,5 +1,8 @@
 # Publication copy for YouTube and TikTok
 
+**One YouTube format per story · 15 December 2026.** Check published and planned videos before packaging. Use either landscape or Shorts. Never duplicate the same story in the other YouTube format, in either order. TikTok can accompany either format. This also applies to the vertical copy checks below.
+
+
 Framewright standard. Owner packaging correction12December2026;description/tag guidance rechecked the same day.
 Connector access was checked 22 November 2026.
 Use with the [standard publication page](../skills/video-production-router/references/preview.md)
@@ -65,6 +68,18 @@ Previously generated pages and published metadata remain unchanged. Legacy text-
 ### YouTube Shorts — owner rule,29November2026
 
 Use `format: "shorts"` and exactly **one** title in `publication.titles`;do not supply an A/B alternative. Append **3–4specific topical hashtags directly after the title wording**,within YouTube’s total100character title limit. Then supply a separate useful description and separate Studio Tags field. Keep those fields distinct from TikTok caption/first comment. The single-title landscape rule above also applies;do not rewrite previously accepted packages automatically.
+
+## Vertical copy check · 15 December 2026
+
+Apply this check to each new vertical handoff. The hashtag counts are Framewright editorial choices. Do not promise reach or transfer TikTok popularity figures to YouTube.
+
+1. Record the viewer question, one main phrase, the on-screen proof and any source for demand in the production notes. For fiction, preserve the reveal. Check the first sentence without expanding the rest.
+2. **Shorts.** Lead with a readable promise. End the single title with 3–4 distinct, specific hashtags within 100 characters. Keep landscape titles free of routine hashtag suffixes. The delivery builder rejects a missing or malformed Shorts suffix on final export. Read the tags aloud for relevance. A count alone cannot check meaning.
+3. **Description and Studio tags.** Make the first lines useful on their own. Include evidence, credits, relevant original work and the standard footer. Apply the existing copy targets or give an individual reason tied to the cut. Use precise concepts and useful spelling variants. Avoid repeated permutations. Keep tags out of prose. Record a suggested [Related Video](https://support.google.com/youtube/answer/14075157) separately. Shorts URLs are references only.
+4. **TikTok.** Write a fresh caption around the search phrase and a visible detail. Use a small set of relevant hashtags, normally 3–5. Skip generic reach bait. A first comment should ask a concrete question or offer a second viewing cue. Retain the credit block and material disclosures. Inspect the receipt for duplicate comments, hashtag and credit warnings.
+5. Check copied fields, actual claims, disclosure, links and thumbnails independently. Keep the platform copy separate. Track search traffic, viewing time and completion by platform after 24 hours, 72 hours and seven days. Treat results as observations.
+
+Sources checked 15 December 2026 · [Titles](https://support.google.com/youtube/answer/12340300) · [Hashtags](https://support.google.com/youtube/answer/6390658) · [Studio tags](https://support.google.com/youtube/answer/146402) · [TikTok captions](https://newsroom.tiktok.com/5-tips-for-tiktok-creators?lang=en)
 
 ### Standard description footer
 

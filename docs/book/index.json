@@ -1,6 +1,6 @@
 {
   "schema": "framewright-book-materials-v1",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "language_of_working_docs": "ru",
   "book_language": "not_decided",
   "scope": "Video-production methods with Framewright and without it; parallel routes, same outcome criteria",
@@ -308,7 +308,14 @@
     "docs/experiments/voice-export-tablet-2026-11-14.md": "a2da97505648680ff056cfd029dd1010d4a446673986fe1b6e9c96ee04201f96",
     "docs/roadmap.md": "7137b395c9efa82b43480abaee131745831ce59af11ade5f5b46b72725657517",
     "docs/next-cycle.md": "92497b190e53ed7ec711ab68f5651df4d8b3253a0ae1fc996aefba7d571559d0",
-    "skills/video-production-router/references/video-taste.md": "c238ad3d9b26d1d6467d8bfdb857fb41d77fbbe53a7c39ca93a84fdaf47c90d6"
+    "skills/video-production-router/references/video-taste.md": "c238ad3d9b26d1d6467d8bfdb857fb41d77fbbe53a7c39ca93a84fdaf47c90d6",
+    "docs/productions/radar-handles.md": "f739d8a415e5b9bceeb7d1190f4785061b39aefb28240e53c28e42bd00cf354c",
+    "docs/productions/glass-transit.md": "0d6f289721fe41f2c16b439c78323a5fb7c30a54785574e5499de3eb6d288103",
+    "docs/productions/radar-room-tone.md": "0c1170bdec37e45dacb55b39d2dfb65cbd9c02ec997c5c720c852e25830a6b9a",
+    "docs/experiments/radar11-ranges-20261213.md": "e9472d8ee662c1f87428febccffd2ca3ab5b12709ddcf63521505429451c6af2",
+    "docs/experiments/radar11-phases-20261213.md": "ef973051303dade57ec904626dce101459a084a10a702596d332bade1b0bee15",
+    "docs/experiments/radar15-loop-20261213.md": "ef1aec7f22d12e53bc06aa862f7e7f8c5db175d41089fd1090826ee6b889f83c",
+    "docs/release-readiness-0.15.0-2026-12-13.md": "9f933624b872446f1bbf59d550061b1ab9c8f8238b622116119e093a8ae32c6b"
   },
   "editorial_source_index": "docs/editorial/series.json",
   "post_reuse_requires": [
@@ -614,6 +621,43 @@
       "book_readiness_threshold_changed": false,
       "working_material_sha256": {
         "docs/book/updates-2026-12-07.md": "4885b01930387937a63178b62363d84266df47d029f31bbc89772589fb9a5502"
+      }
+    },
+    {
+      "chapters": [
+        "C07",
+        "C08",
+        "C09"
+      ],
+      "cases": [
+        "P05"
+      ],
+      "gaps": [
+        "G07",
+        "G08",
+        "G09"
+      ],
+      "new_reader_reproductions": 0,
+      "gap_status_changes": [],
+      "date": "2026-12-14",
+      "file": "docs/book/updates-2026-12-14.md",
+      "editorial_issue": "studio-notes-13",
+      "book_source_article": "docs/editorial/2026-12-14-framewright-studio-notes-13.md",
+      "chapter_status": "working_notes_only",
+      "rights": "specific_book_illustrations_not_cleared",
+      "book_readiness_threshold_changed": false,
+      "source_sha256": {
+        "docs/productions/radar-handles.md": "f739d8a415e5b9bceeb7d1190f4785061b39aefb28240e53c28e42bd00cf354c",
+        "docs/productions/glass-transit.md": "0d6f289721fe41f2c16b439c78323a5fb7c30a54785574e5499de3eb6d288103",
+        "docs/productions/radar-room-tone.md": "0c1170bdec37e45dacb55b39d2dfb65cbd9c02ec997c5c720c852e25830a6b9a",
+        "docs/experiments/radar11-ranges-20261213.md": "e9472d8ee662c1f87428febccffd2ca3ab5b12709ddcf63521505429451c6af2",
+        "docs/experiments/radar11-phases-20261213.md": "ef973051303dade57ec904626dce101459a084a10a702596d332bade1b0bee15",
+        "docs/experiments/radar15-loop-20261213.md": "ef1aec7f22d12e53bc06aa862f7e7f8c5db175d41089fd1090826ee6b889f83c",
+        "docs/release-readiness-0.15.0-2026-12-13.md": "9f933624b872446f1bbf59d550061b1ab9c8f8238b622116119e093a8ae32c6b",
+        "docs/editorial/2026-12-14-framewright-studio-notes-13.md": "f3cc7fe65b3307e124e8852b40460e4d07d5146513a98be49406c04b645351fb"
+      },
+      "working_material_sha256": {
+        "docs/book/updates-2026-12-14.md": "6d81f67663e3c047e3137959c23b8b26e4d51322d681a9b70c0e1f8c03219455"
       }
     }
   ],

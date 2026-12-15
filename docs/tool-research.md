@@ -1,5 +1,7 @@
 # Tool review and test inventory
 
+[Phosphene](research/phosphene-2026-12-14.md) · 5.2.9 and 5.2.11, one Apple Silicon candidate. Runtime unverified.
+
 [Recovery и Radar, 13 декабря](research/tool-intake-2026-12-13.md) — MengTo Skills, Extract Taste и Mirabase. Повторно проверены Unreal и Icon Design. Памятка birep учтена отдельно. Испытаний пока нет.
 
 [Auto-Edits и ACE Music Flash](research/auto-edits-ace-music-flash-2026-12-12.md):одно обновление HyperFrames и одна новая исследовательская карточка;монтаж своих кадров и локальная музыка на MLX/staged. Доступ/кредиты и M4-память не проверены исполнением;ноль установок,генераций и новых испытаний.

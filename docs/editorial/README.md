@@ -1,10 +1,12 @@
 # Framewright Studio Notes — production essays and source records
 
-Latest published special edition: [12 — The Real Cost of AI Filmmaking](2026-12-09-framewright-studio-notes-12.md). [Published article](https://abvx.xyz/writing/real-cost-ai-filmmaking-471-takes-73-shots). External Mila Zima production case: usable-shot costs, character continuity and editorial selection. Creator-supplied figures remain unaudited; this is not a Framewright executed trial. The weekly baseline remains issue 11.
+Latest weekly edition · [13 — Two Frames to Spare](2026-12-14-framewright-studio-notes-13.md) · [published article](https://abvx.xyz/writing/framewright-two-frames-to-spare-weekly-13) · [sources](2026-12-14-framewright-studio-notes-13-sources.json). Owner URL received 14 December 2026. Public article and Pages card checked. Prepared text and cover hashes retained.
 
-Latest published weekly edition: [11 — Real Footage, Real Decisions](2026-12-07-framewright-studio-notes-11.md). [Published article](https://abvx.xyz/writing/framewright-real-footage-real-decisions-weekly-11), owner URL received7December2026. Prepared text/cover hashes preserved;independent visibility and remote text identity not verified.
+Latest published special edition: [12 — The Real Cost of AI Filmmaking](2026-12-09-framewright-studio-notes-12.md). [Published article](https://abvx.xyz/writing/real-cost-ai-filmmaking-471-takes-73-shots). External Mila Zima production case: usable-shot costs, character continuity and editorial selection. Creator-supplied figures remain unaudited; this is not a Framewright executed trial. The weekly baseline at that time was issue 11.
 
-Previous published weekly edition: [10 — A Studio That Keeps Learning](2026-11-30-framewright-studio-notes-10.md). [Published article](https://abvx.xyz/writing/framewright-studio-that-keeps-learning-weekly-10), owner URL received30November2026; canonical/title/OG metadata checked. Covers the course package, local/hybrid trailer reuse, browser-world reviews, podcasts and bounded tests.
+Previous published weekly edition: [11 — Real Footage, Real Decisions](2026-12-07-framewright-studio-notes-11.md). [Published article](https://abvx.xyz/writing/framewright-real-footage-real-decisions-weekly-11), owner URL received7December2026. Prepared text/cover hashes preserved;independent visibility and remote text identity not verified.
+
+Earlier weekly edition: [10 — A Studio That Keeps Learning](2026-11-30-framewright-studio-notes-10.md). [Published article](https://abvx.xyz/writing/framewright-studio-that-keeps-learning-weekly-10), owner URL received30November2026; canonical/title/OG metadata checked. Covers the course package, local/hybrid trailer reuse, browser-world reviews, podcasts and bounded tests.
 
 Latest published special edition: [09 — Two Podcasts, One Studio](2026-11-30-framewright-studio-notes-09.md).
 [Published article](https://abvx.xyz/writing/framewright-two-podcasts-beyond-the-render-run-signal)

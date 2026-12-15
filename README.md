@@ -24,7 +24,9 @@ Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
 open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
-## Local Production Intelligence · v0.15.0
+## Current release · [v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0)
+
+Local Production Intelligence was published as an experimental prerelease on 13 December 2026. The [16 December studio audit](docs/audits/studio-2026-12-16.md) covers recent work and the remaining cross-production test for v0.16.0.
 
 A notification appeared for one frame in a deliberately mistimed export.
 [Step through the test](docs/productions/radar-redaction.md) and see how a
@@ -139,7 +141,7 @@ python3 skills/video-production-router/scripts/plan.py examples/briefs/mixed-pro
 This prints a plan; it does not render, install, call a model or spend money.
 [Example output](examples/plans/mixed-promo.md) · [Agent setup](docs/production-guide.md#use-the-agent-skill).
 
-## Current release and tested scope
+## Earlier delivery recovery and tested scope
 
 **[v0.12.0 — recover the selected delivery](https://github.com/markoblogo/framewright/releases/tag/v0.12.0)**
 is an experimental prerelease. It binds an accepted master to its existing
