@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.16.0 — Creative Production Engine · experimental prerelease candidate
+
+- Transfer a registered dissolve between two productions. [Reproduce the comparison](docs/release-notes-0.16.0.md#try-the-transfer) with a new anchor and a displaced control.
+- Preserve deck labels in a shorter browser walkthrough and keep portrait captions clear of a moving subject.
+- Add 46 film records, 52 trial records and 39 reviewed tool identities since v0.15.0. These are catalogue changes, including reconciled cases.
+
 - Check Shorts title hashtags and flag TikTok copy issues in delivery receipts.
 - Refresh the search example and isolate macOS temporary paths in Radar tests.
 - Reconcile recent productions and document the [accepted transfer test for v0.16](docs/audits/studio-2026-12-16.md).

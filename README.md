@@ -24,6 +24,10 @@ Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
 open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
+## Release candidate · [v0.16.0 · Creative Production Engine](docs/release-notes-0.16.0.md)
+
+A moving photograph becomes an illustration. Can the same camera move hold a machined part and its drawing in alignment? The [second production](docs/audits/studio-2026-12-16.md) changes the anchor and checks the resulting edges against a displaced control. [Readiness record](docs/release-readiness-0.16.0-2026-12-18.md).
+
 ## Current release · [v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0)
 
 Local Production Intelligence was published as an experimental prerelease on 13 December 2026. The [16 December studio audit](docs/audits/studio-2026-12-16.md) covers recent work and the accepted cross-production test for v0.16.0.

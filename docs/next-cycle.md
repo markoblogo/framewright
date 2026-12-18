@@ -1,15 +1,13 @@
 # Production and research direction
 
-Updated 16 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.md).
+Updated 18 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.md).
 
 ## Current baseline
 
 [v0.15.0](release-notes-0.15.0.md) is the published Local Production Intelligence prerelease. See the [16 December audit](audits/studio-2026-12-16.md) for the accepted Keytremor transfer to Radar 15.
 [GitHub releases](https://github.com/markoblogo/framewright/releases) show published builds.
 The [Radar synthesis](audits/radar-2026-12-13.md) separates accepted edits from
-methods that still need a second production. The next creative milestone is v0.16.
-Reapply a parameterised shot on a different film, retain the changed parameter,
-source rights and the resulting review. A new render alone is insufficient.
+methods that still need a second production. The [v0.16.0 candidate](release-notes-0.16.0.md) meets the production criterion with a registered dissolve on a second film. Camera travel and voice continuity still need their own evidence.
 
 ## What to try next
 
