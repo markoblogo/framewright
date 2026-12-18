@@ -1,6 +1,6 @@
 # Framewright roadmap
 
-Updated 16 December 2026. [Published v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0) ·
+Updated 18 December 2026. [Published v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0) ·
 [Readiness](release-readiness-0.15.0-2026-12-13.md) ·
 [Published builds](https://github.com/markoblogo/framewright/releases).
 
@@ -102,7 +102,7 @@ unmeasured inputs unknown. Published as an experimental prerelease on 13 Decembe
 
 ### v0.16.0 · Creative Production Engine
 
-[16 December audit](audits/studio-2026-12-16.md) · Production criterion met. The owner accepted the Keytremor dissolve on Radar 15 with a new anchor. Release pending.
+[16 December audit](audits/studio-2026-12-16.md) · Production criterion met. The owner accepted the Keytremor dissolve on Radar 15 with a new anchor. [Candidate scope](release-notes-0.16.0.md) · [Readiness](release-readiness-0.16.0-2026-12-18.md). Publication pending.
 
 Transfer an editable setup to a different production. Record dependencies, rights,
 the changed parameter and a review of the result. The [Radar trials](audits/radar-2026-12-13.md)
