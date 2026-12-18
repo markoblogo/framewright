@@ -4,7 +4,7 @@
 
 - Check Shorts title hashtags and flag TikTok copy issues in delivery receipts.
 - Refresh the search example and isolate macOS temporary paths in Radar tests.
-- Reconcile recent productions and document the [transfer test still needed for v0.16](docs/audits/studio-2026-12-16.md).
+- Reconcile recent productions and document the [accepted transfer test for v0.16](docs/audits/studio-2026-12-16.md).
 
 ## 0.15.0 — experimental prerelease · 13 December 2026
 

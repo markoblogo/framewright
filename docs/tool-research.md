@@ -1,5 +1,25 @@
 # Tool review and test inventory
 
+[18 декабря · персонажи, физика и монтаж](research/tool-intake-2026-12-18.md) · 14 ссылок, семь новых карточек, два повторных обзора и одна демонстрация. Без запусков.
+
+[Radar 13 · 16 December](productions/radar-bill-20261216.md) · MOTION-COMPONENT-01 Maobao rendered three planes. PARAM-SHOT-01 contour comparison and PREVIS-01 reverse angle executed at bounded scope. Recovery R5 signature C preferred.
+
+[Radar 05 · 16 December](productions/radar-friday-20261216.md) · MOTION-COMPONENT-01 rendered three curves. Event-driven narration used 15 prepared cues. ASR-PARAKEET-01 remains partial at 12/14 onsets. Recovery C selected without a timer.
+
+[Night City · three completed trials](productions/night-city-20261216.md) · Reuse street recipes, camera easing and a two-scale light check. Full agent-driven scene generation remains untested.
+
+[Code Film · six completed trials](productions/codefilm-six-20261216.md) · Retain contact timing, flat-roof paper skylines and J-cut panels. Check FFrames codecs and serialize OpenMotion exports.
+
+[Eight Astra trials](productions/astra-eight-20261216.md) · Keep the waterline transition, repeatable sky, orbital assembly and graphics workflow. Reuse only the speech timing from the portrait. The point-cloud composite, capsule treatments and pixel turntable were rejected.
+
+[Praxis motion](experiments/praxis-motion-20261216.md) · Blender Lab MCP edit and restore checked. Owner selected A, the translucent future pose, for this shot.
+
+[Lid movement](experiments/lid-transfer-20261216.md) · Studio lathe and sampling scripts, Rust bridge edits and recorded motion transfer. Next check independent rebuilds.
+
+[BMJ stage lighting](experiments/bmj-stage-20261216.md) · manfye filmkit in Cycles, EL4CTEO grille framing, private light transfer.
+
+[Sound and Blender · 16 December](research/tool-intake-2026-12-16.md) · 20 sources, 14 new cards, three family updates. [Camera check](experiments/radar-tennis-20261216.md).
+
 [Phosphene](research/phosphene-2026-12-14.md) · 5.2.9 and 5.2.11, one Apple Silicon candidate. Runtime unverified.
 
 [Recovery и Radar, 13 декабря](research/tool-intake-2026-12-13.md) — MengTo Skills, Extract Taste и Mirabase. Повторно проверены Unreal и Icon Design. Памятка birep учтена отдельно. Испытаний пока нет.

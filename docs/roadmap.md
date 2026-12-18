@@ -102,7 +102,7 @@ unmeasured inputs unknown. Published as an experimental prerelease on 13 Decembe
 
 ### v0.16.0 · Creative Production Engine
 
-[16 December audit](audits/studio-2026-12-16.md) · Open. The next test is a registered dissolve on a second production.
+[16 December audit](audits/studio-2026-12-16.md) · Production criterion met. The owner accepted the Keytremor dissolve on Radar 15 with a new anchor. Release pending.
 
 Transfer an editable setup to a different production. Record dependencies, rights,
 the changed parameter and a review of the result. The [Radar trials](audits/radar-2026-12-13.md)

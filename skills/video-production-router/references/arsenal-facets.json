@@ -2432,6 +2432,87 @@
             "panel UI correction"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "id": "openmotion--codefilm-openmotion-20261216",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "revision-pinned-export"
+          ],
+          "version": "fcbaa2b local MCP",
+          "scope": "Saved and reopened versions 2 and 3 of the original town. Moved the window from 2.45 to 4.35 s. Preview conflict interrupted polling. A concurrent request returned EXPORT_BUSY. Both jobs passed after checking the first output and resubmitting the saved revision.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/codefilm-openmotion-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/codefilm-openmotion-20261216.md",
+              "provenance": "retained_report",
+              "note": "Saved and reopened versions 2 and 3 of the original town. Moved the window from 2.45 to 4.35 s. Preview conflict interrupted polling. A concurrent request returned EXPORT_BUSY. Both jobs passed after checking the first output and resubmitting the saved revision."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-openmotion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-openmotion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-openmotion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-openmotion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Saved and reopened versions 2 and 3 of the original town. Moved the window from 2.45 to 4.35 s. Preview conflict interrupted polling. A concurrent request returned EXPORT_BUSY. Both jobs passed after checking the first output and resubmitting the saved revision."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Technical pass after recovery. No preference for the editor was recorded.",
+            "source": "docs/experiments/codefilm-openmotion-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Two 6 s, 30 fps exports. 387.478 s and 270.419 s job time.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Queue exports sequentially, inspect actual job files, and verify revision before retry. The later metropolis cut used direct browser rendering at 24 fps. No claim about manual Studio editing."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "OpenMotion",
+            "revision-pinned-export",
+            "Code Film",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -16464,6 +16545,571 @@
             }
           },
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar-bill-ffmpeg-20261216",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "foreground-occlusion"
+          ],
+          "version": "9.1",
+          "scope": "The fixed outline averaged 10.4 pixels to the nearest bright contour, versus zero for a fresh outline from the same frame. OpenCV made the contours and FFmpeg encoded the comparison. Recovery tested the transition separately with three edits.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-bill-ffmpeg-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-ffmpeg-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-bill-ffmpeg-20261216.md",
+              "provenance": "retained_report",
+              "note": "The fixed outline averaged 10.4 pixels to the nearest bright contour, versus zero for a fresh outline from the same frame. OpenCV made the contours and FFmpeg encoded the comparison. Recovery tested the transition separately with three edits."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-ffmpeg-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-ffmpeg-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-ffmpeg-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "The fixed outline averaged 10.4 pixels to the nearest bright contour, versus zero for a fresh outline from the same frame. OpenCV made the contours and FFmpeg encoded the comparison. Recovery tested the transition separately with three edits."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner preferred C for the signature shot. A foreground post hides the change from the document to the ampoule.",
+            "source": "docs/experiments/radar-bill-ffmpeg-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "34 decoded contour samples and three 12-second scene probes.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "The contour test measures self-consistency only. The preference concerns the wipe, not a quantitative tracking verdict."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "FFmpeg and local contour composite",
+            "foreground-occlusion",
+            "Radar 13",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--ai-bubble-closing-price-row-check-20261216",
+          "tasks": [
+            "screen-capture"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "closing-price-row-check"
+          ],
+          "version": "9.1",
+          "scope": "Date selection hit a dividend row on SOXX. Matching the traded price and checking the decoded highlight corrected it. The revised frame keeps the trading date visible.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/ai-bubble-closing-price-row-check-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-closing-price-row-check-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-bubble-closing-price-row-check-20261216.md",
+              "provenance": "retained_report",
+              "note": "Date selection hit a dividend row on SOXX. Matching the traded price and checking the decoded highlight corrected it. The revised frame keeps the trading date visible."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-closing-price-row-check-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-closing-price-row-check-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-closing-price-row-check-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Date selection hit a dividend row on SOXX. Matching the traded price and checking the decoded highlight corrected it. The revised frame keeps the trading date visible."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Cut 02 accepted for packaging. Retain the final frame check.",
+            "source": "docs/experiments/ai-bubble-closing-price-row-check-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Three final table excerpts.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "The public event page failed certificate verification locally. Its outcome is an editorial graphic."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "FFmpeg and browser capture",
+            "closing-price-row-check",
+            "AI bubble",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--ai-bubble-voice-handoff-20261216",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "voice-handoff"
+          ],
+          "version": "9.1",
+          "scope": "Same two voice lines and shot change. A switches during the pause and B during speech. A and B differ by 0.2 LU in each format.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/ai-bubble-voice-handoff-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-bubble-voice-handoff-20261216.md",
+              "provenance": "retained_report",
+              "note": "Same two voice lines and shot change. A switches during the pause and B during speech. A and B differ by 0.2 LU in each format."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-voice-handoff-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-voice-handoff-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-voice-handoff-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-voice-handoff-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Same two voice lines and shot change. A switches during the pause and B during speech. A and B differ by 0.2 LU in each format."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No preference recorded for the study.",
+            "source": "docs/experiments/ai-bubble-voice-handoff-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Two 11-second takes each in stereo and mono.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Level matching alone does not establish intelligibility. Preserve separate listening review."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "FFmpeg stereo and mono comparison",
+            "voice-handoff",
+            "AI bubble",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--shopify-editions-catalog-focus-20261217",
+          "tasks": [
+            "screen-capture"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "catalog-focus"
+          ],
+          "version": "FFmpeg 9.1 / OpenCV 4.14",
+          "scope": "The median highlighted Shopify Catalog rectangle grew from 162 by 34 pixels to 312 by 66 pixels when the camera followed the commentary. A color and shape filter located the rectangle in all 188 sampled frames per view.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/shopify-editions-catalog-focus-20261217.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shopify-editions-catalog-focus-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/shopify-editions-catalog-focus-20261217.md",
+              "provenance": "retained_report",
+              "note": "The median highlighted Shopify Catalog rectangle grew from 162 by 34 pixels to 312 by 66 pixels when the camera followed the commentary. A color and shape filter located the rectangle in all 188 sampled frames per view."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shopify-editions-catalog-focus-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shopify-editions-catalog-focus-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shopify-editions-catalog-focus-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "The median highlighted Shopify Catalog rectangle grew from 162 by 34 pixels to 312 by 66 pixels when the camera followed the commentary. A color and shape filter located the rectangle in all 188 sampled frames per view."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the revised timing and framing in the review.",
+            "source": "docs/experiments/shopify-editions-catalog-focus-20261217.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "188 frames per view.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "This measures the label box. No comprehension or search speed was measured. Search was filmed separately and the return to the graph is a cut."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "FFmpeg and OpenCV screencast framing",
+            "catalog-focus",
+            "Shopify Editions",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--shopify-editions-memory-links-20261217",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "memory-links"
+          ],
+          "version": "FFmpeg 9.1 / OpenCV 4.14",
+          "scope": "Seven original memory plates connected Jun, the signature and the sealed ampoule. A retained adjacent memories. B dimmed the edges and moved closer.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/shopify-editions-memory-links-20261217.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shopify-editions-memory-links-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shopify-editions-memory-links-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/shopify-editions-memory-links-20261217.md",
+              "provenance": "retained_report",
+              "note": "Seven original memory plates connected Jun, the signature and the sealed ampoule. A retained adjacent memories. B dimmed the edges and moved closer."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shopify-editions-memory-links-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shopify-editions-memory-links-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Seven original memory plates connected Jun, the signature and the sealed ampoule. A retained adjacent memories. B dimmed the edges and moved closer."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner preferred A. Preserve neighboring paths around the current association.",
+            "source": "docs/experiments/shopify-editions-memory-links-20261217.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Two 10-second edits at 24 fps with the same audio.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Brightness and camera distance changed together. The choice applies to the full treatment. No placement in the episode is locked."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Memory Links A and B",
+            "memory-links",
+            "Shopify Editions",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--robot-dogs-20261218",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "portrait-caption-placement"
+          ],
+          "version": "Local FFmpeg with OpenCV and Pillow",
+          "scope": "Portrait detail cut and caption placement",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/robot-dogs-20261218.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/robot-dogs-20261218.md",
+              "provenance": "retained_report",
+              "note": "Caption placement varied independently."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/robot-dogs-20261218.md",
+              "provenance": "retained_report",
+              "note": "Later captions clear the wheels."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/robot-dogs-20261218.md",
+              "provenance": "retained_report",
+              "note": "Wheel movement visible across the detail cut."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/robot-dogs-20261218.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/robot-dogs-20261218.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Both exports decoded, 502 frames, matching AAC hashes."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner published both versions.",
+            "source": "docs/experiments/robot-dogs-20261218.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "16.73 seconds each",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No audience evaluation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "portrait",
+            "caption placement",
+            "robot dogs"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--cybercab-20261218",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "foreground-reveal-timing"
+          ],
+          "version": "Local FFmpeg with OpenCV and Pillow",
+          "scope": "Portrait comedy cut with a foreground wipe",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/cybercab-20261218.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/cybercab-20261218.md",
+              "provenance": "retained_report",
+              "note": "Framing changed without dropping frames."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/cybercab-20261218.md",
+              "provenance": "retained_report",
+              "note": "Captions below the riders in samples."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/cybercab-20261218.md",
+              "provenance": "retained_report",
+              "note": "The passing car cleared before the reversal."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/cybercab-20261218.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/cybercab-20261218.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Both exports decoded, 455 frames, matching AAC hashes."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner published both versions.",
+            "source": "docs/experiments/cybercab-20261218.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "15.17 seconds each",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No audience evaluation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "portrait",
+            "foreground wipe",
+            "Cybercab"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -20837,6 +21483,87 @@
             "caption timing",
             "middle cut"
           ]
+        },
+        {
+          "id": "parakeet-mlx--radar-friday-parakeet-mlx-20261216",
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "speech-onset-audit"
+          ],
+          "version": "0.8.0 / TDT 0.6b v3",
+          "scope": "12 of 14 first word pieces within 250 ms of amplitude onset at 0.012. Lines 3 and 14 were 290 and 310 ms early. Raw text confused buy with by and returned 5% points.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-friday-parakeet-mlx-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-parakeet-mlx-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-parakeet-mlx-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-parakeet-mlx-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-parakeet-mlx-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar-friday-parakeet-mlx-20261216.md",
+              "provenance": "retained_report",
+              "note": "12 of 14 first word pieces within 250 ms of amplitude onset at 0.012. Lines 3 and 14 were 290 and 310 ms early. Raw text confused buy with by and returned 5% points."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "12 of 14 first word pieces within 250 ms of amplitude onset at 0.012. Lines 3 and 14 were 290 and 310 ms early. Raw text confused buy with by and returned 5% points."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Keep authored captions and review cue timing manually.",
+            "source": "docs/experiments/radar-friday-parakeet-mlx-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Load 74.76 s, inference 12.39 s.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Amplitude is a proxy. Check more speakers before automatic alignment."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Parakeet MLX",
+            "speech-onset-audit",
+            "Radar 05",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ],
       "inputs": [
@@ -23695,6 +24422,422 @@
             "3D printing"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--tennis-camera-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical-inspection"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-framing",
+            "safe-area"
+          ],
+          "version": "5.3.0",
+          "scope": "Safe bounds of a proxy orbit only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-tennis-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "Selected geometry stays inside margins at 20 mm."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "All 145 frames sampled."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "Both paths coincide in the reference projection."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "22 mm violates margins for 16 frames."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "Changed lens only."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "20 mm proxy passed all 145 samples."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted Radar 02 as edited. No tool ranking inferred. Separate listening study yielded a weak preference for C with little perceived difference.",
+            "source": "docs/experiments/radar-tennis-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND"
+            ],
+            "timing": "Not isolated.",
+            "cost": "Local run. Peak memory unknown."
+          },
+          "limitations": [
+            "Framing checks cover proxy geometry only. Review labels and occlusion by eye. The audio preference is shot-specific."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "camera",
+            "tennis",
+            "orbit",
+            "Blender"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--bmj-stage-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "stage-lighting"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-framing",
+            "lighting"
+          ],
+          "version": "5.3.0",
+          "scope": "Cycles stage and five lighting states on existing geometry.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/bmj-stage-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Grille visible at the reveal."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Camera and light change over 32 source frames."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Both safe rectangles passed."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Grille framing does not test occlusion or handle cropping."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Separate light target and camera. Five sampled panel states."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Cycles stage and five lighting states on existing geometry."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the landscape edit. Preferred the softer B panel light in the private transfer. No inference about voice localization.",
+            "source": "docs/experiments/bmj-stage-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND",
+              "PNG"
+            ],
+            "timing": "Not isolated.",
+            "cost": "Local. Peak memory unknown."
+          },
+          "limitations": [
+            "Source poses only, no occlusion check."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "lighting",
+            "camera",
+            "microphone"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--lid-transfer-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "motion-transfer"
+          ],
+          "version": "5.3.0",
+          "scope": "Cycles hinge and canopy pose libraries, one repeat image matched.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/lid-transfer-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "retained_report",
+              "note": "Cycles hinge and canopy pose libraries, one repeat image matched."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Cycles hinge and canopy pose libraries, one repeat image matched."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the landscape film and motion B. The extra reversal in C felt unnatural. No ranking of the tools.",
+            "source": "docs/experiments/lid-transfer-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND",
+              "PNG"
+            ],
+            "timing": "Single probe only.",
+            "cost": "Local. Peak memory unknown."
+          },
+          "limitations": [
+            "Scoped runtime only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "hinge",
+            "motion"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--praxis-motion-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "motion-transfer"
+          ],
+          "version": "5.3.0",
+          "scope": "Rendered 61 articulated poses. Reversible parameter check matched MCP.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/praxis-motion-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "retained_report",
+              "note": "Rendered 61 articulated poses. Reversible parameter check matched MCP."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Rendered 61 articulated poses. Reversible parameter check matched MCP."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Both vertical edits accepted. In the separate compositing test the owner chose the translucent future hand A for clarity. This does not rank the Blender tools.",
+            "source": "docs/experiments/praxis-motion-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND",
+              "PNG"
+            ],
+            "timing": "Single probe only.",
+            "cost": "Local. Peak memory unknown."
+          },
+          "limitations": [
+            "Scoped runtime only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "hinge",
+            "motion"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--radar-bill-blueprint-architecture-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "clinic-reverse-angle"
+          ],
+          "version": "2d3463e42de902bef64157fdfb0dc1d09790b740 / Blender 5.3.0",
+          "scope": "Simplified table rebuilt with bkit helpers. Assigning the scene root resolved the first run failure. Hand proxy, file and vial centers stayed in frame after changing the reverse light.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-bill-blueprint-architecture-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "retained_report",
+              "note": "Simplified table rebuilt with bkit helpers. Assigning the scene root resolved the first run failure. Hand proxy, file and vial centers stayed in frame after changing the reverse light."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Simplified table rebuilt with bkit helpers. Assigning the scene root resolved the first run failure. Hand proxy, file and vial centers stayed in frame after changing the reverse light."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Use for spatial checks only. Give the vial more room on the right.",
+            "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Two cameras and a relight, three boards.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "No full clinic rebuild, actor performance or occlusion validation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blueprint and Blender",
+            "clinic-reverse-angle",
+            "Radar 13",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -24492,6 +25635,168 @@
             "Recovery",
             "mask",
             "mask and marker"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "motion-canvas--radar-friday-motion-canvas-20261216",
+          "tasks": [
+            "diagram"
+          ],
+          "inputs": [
+            "data"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "forecast-curves"
+          ],
+          "version": "3.17.2",
+          "scope": "Three curves show 5 and 15 points per day and a revised Wednesday. Native render completed despite Vite metadata timeouts.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-friday-motion-canvas-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-motion-canvas-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-motion-canvas-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-friday-motion-canvas-20261216.md",
+              "provenance": "retained_report",
+              "note": "Three curves show 5 and 15 points per day and a revised Wednesday. Native render completed despite Vite metadata timeouts."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-motion-canvas-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-motion-canvas-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three curves show 5 and 15 points per day and a revised Wednesday. Native render completed despite Vite metadata timeouts."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Reuse the editable chart with a shared clock.",
+            "source": "docs/experiments/radar-friday-motion-canvas-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "12 seconds, 361 PNGs including both endpoints.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Verify metadata persistence before relying on editor saves. Keep live action around the graph."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Motion Canvas",
+            "forecast-curves",
+            "Radar 05",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "motion-canvas--ai-bubble-discrete-threshold-states-20261216",
+          "tasks": [
+            "diagram"
+          ],
+          "inputs": [
+            "data"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "discrete-threshold-states"
+          ],
+          "version": "3.17.2",
+          "scope": "The first cut showed daily snapshots separately from a persistent event result. Two, three and one of three tracked prices crossed thresholds across three closes.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md",
+              "provenance": "retained_report",
+              "note": "The first cut showed daily snapshots separately from a persistent event result. Two, three and one of three tracked prices crossed thresholds across three closes."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "The first cut showed daily snapshots separately from a persistent event result. Two, three and one of three tracked prices crossed thresholds across three closes."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Keep the discrete state logic. Cut 02 uses new red and green graphics.",
+            "source": "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "361 frames including endpoint.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "The earlier look was returned as too dry. Do not treat the first cut as visually approved."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Motion Canvas",
+            "discrete-threshold-states",
+            "AI bubble",
+            "Recovery"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -26893,7 +28198,90 @@
         "text"
       ],
       "rights_class": "conditional",
-      "licence_note_sha256": "fa95376390c40df2dcad1705246066b4ded7dbdf1e19090756d10101aa4747e8"
+      "licence_note_sha256": "fa95376390c40df2dcad1705246066b4ded7dbdf1e19090756d10101aa4747e8",
+      "applications": [
+        {
+          "id": "event-driven-narration--radar-friday-event-driven-narration-20261216",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "speech-cued-events"
+          ],
+          "version": "Framewright local events.py 2026-12-16",
+          "scope": "Known words in timed narration drive the curves, screen replay and effects. The local test covers this direction only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-friday-event-driven-narration-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-friday-event-driven-narration-20261216.md",
+              "provenance": "retained_report",
+              "note": "Known words in timed narration drive the curves, screen replay and effects. The local test covers this direction only."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-event-driven-narration-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-event-driven-narration-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-event-driven-narration-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-friday-event-driven-narration-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Known words in timed narration drive the curves, screen replay and effects. The local test covers this direction only."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Reuse prepared cues for the interruption at the glass.",
+            "source": "docs/experiments/radar-friday-event-driven-narration-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "15 prepared anchors over 14 script windows.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Check against unprepared speech separately. No automatic direction or scene choice was tested."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Event-driven narration",
+            "speech-cued-events",
+            "Radar 05",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "rhubarb-lip-sync": {
       "tasks": [
@@ -34186,6 +35574,87 @@
             "blender"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blueprint-architecture--radar-bill-blueprint-architecture-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "clinic-reverse-angle"
+          ],
+          "version": "2d3463e42de902bef64157fdfb0dc1d09790b740 / Blender 5.3.0",
+          "scope": "Simplified table rebuilt with bkit helpers. Assigning the scene root resolved the first run failure. Hand proxy, file and vial centers stayed in frame after changing the reverse light.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-bill-blueprint-architecture-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "retained_report",
+              "note": "Simplified table rebuilt with bkit helpers. Assigning the scene root resolved the first run failure. Hand proxy, file and vial centers stayed in frame after changing the reverse light."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Simplified table rebuilt with bkit helpers. Assigning the scene root resolved the first run failure. Hand proxy, file and vial centers stayed in frame after changing the reverse light."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Use for spatial checks only. Give the vial more room on the right.",
+            "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Two cameras and a relight, three boards.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "No full clinic rebuild, actor performance or occlusion validation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blueprint and Blender",
+            "clinic-reverse-angle",
+            "Radar 13",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -37244,7 +38713,89 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "55343cf29f857518f7f6a63fa2b7db96de2581cdbc1b9baa4bc698285943c491",
-      "applications": []
+      "applications": [
+        {
+          "id": "fframes--codefilm-fframes-20261216",
+          "tasks": [
+            "graphics"
+          ],
+          "inputs": [
+            "json"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "frame-indexed-svg"
+          ],
+          "version": "1.5.0 Cargo registry, CPU debug",
+          "scope": "Identical drawing instructions through FFrames, Three.js and OpenCV. All hit frame 96. For the FFrames color revision the first 96 decoded frames matched. A 4–6 s render returned 48 frames, mean absolute channel difference 1.406 out of 255 versus the full edit.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/codefilm-fframes-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/codefilm-fframes-20261216.md",
+              "provenance": "retained_report",
+              "note": "Identical drawing instructions through FFrames, Three.js and OpenCV. All hit frame 96. For the FFrames color revision the first 96 decoded frames matched. A 4–6 s render returned 48 frames, mean absolute channel difference 1.406 out of 255 versus the full edit."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-fframes-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-fframes-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-fframes-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-fframes-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Identical drawing instructions through FFrames, Three.js and OpenCV. All hit frame 96. For the FFrames color revision the first 96 decoded frames matched. A 4–6 s render returned 48 frames, mean absolute channel difference 1.406 out of 255 versus the full edit."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No renderer winner selected. The accepted sensor scene uses a separate custom glass effect.",
+            "source": "docs/experiments/codefilm-fframes-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "8 s at 24 fps. 16.99 s initial, 4.80 s revised, 5.49 s range.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Check the encoder first. This build fell back to MPEG-4 Part 2 and required a separate H.264 preview. The initial Git checkout failed. Timings under variable I/O do not establish a speed ranking."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "FFrames",
+            "frame-indexed-svg",
+            "Code Film",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "threejs-game-skills": {
       "tasks": [
@@ -37384,6 +38935,87 @@
             "paper island"
           ],
           "granularity": "executed_case"
+        },
+        {
+          "id": "papercraft--codefilm-papercraft-20261216",
+          "tasks": [
+            "graphics"
+          ],
+          "inputs": [
+            "code"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "layered-paper-skyline"
+          ],
+          "version": "30e9aaff",
+          "scope": "Used paperkit-2d for seeded textures and original canvas art. The pitched-roof town contradicted the story world. Rebuilt the skyline with flat roofs, bridges and high rises, preserving the paper and the window timing comparison.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/codefilm-papercraft-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-papercraft-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-papercraft-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-papercraft-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/codefilm-papercraft-20261216.md",
+              "provenance": "retained_report",
+              "note": "Used paperkit-2d for seeded textures and original canvas art. The pitched-roof town contradicted the story world. Rebuilt the skyline with flat roofs, bridges and high rises, preserving the paper and the window timing comparison."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-papercraft-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Used paperkit-2d for seeded textures and original canvas art. The pitched-roof town contradicted the story world. Rebuilt the skyline with flat roofs, bridges and high rises, preserving the paper and the window timing comparison."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Metropolis A selected. Window at 10.70 s in the scene. B at 12.60 s retained as an alternate.",
+            "source": "docs/experiments/codefilm-papercraft-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "6 s insert at 24 fps. 17 s composite.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Check skyline and silhouette against the series before polishing motion. This test covers a layered illustration only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Papercraft",
+            "layered-paper-skyline",
+            "Code Film",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -37425,7 +39057,89 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "95e4b0f206e56b68ef1e8c01b1a5cfaf6b27000aacf122317c5b5d3f4bc51e43",
-      "applications": []
+      "applications": [
+        {
+          "id": "make-the-film--codefilm-make-the-film-20261216",
+          "tasks": [
+            "preproduction"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "sound-first-workprint"
+          ],
+          "version": "04f6df49",
+          "scope": "Used the directing guide with a custom procedural glass insert, existing dialogue and two timing passes. A rough cut placed the speaker under Jun’s question. Held on the glass until the answer and removed a repeated head turn.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/codefilm-make-the-film-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-make-the-film-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/codefilm-make-the-film-20261216.md",
+              "provenance": "retained_report",
+              "note": "Used the directing guide with a custom procedural glass insert, existing dialogue and two timing passes. A rough cut placed the speaker under Jun’s question. Held on the glass until the answer and removed a repeated head turn."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-make-the-film-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-make-the-film-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-make-the-film-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Used the directing guide with a custom procedural glass insert, existing dialogue and two timing passes. A rough cut placed the speaker under Jun’s question. Held on the glass until the answer and removed a repeated head turn."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Touch A won. The click lands at 7.50 s. Moving it to 5.20 s suggested foreknowledge.",
+            "source": "docs/experiments/codefilm-make-the-film-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "15 s, 360 frames, 24 fps.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Use a voiced workprint to decide who appears to be speaking. Keep anticipation only for a deliberate story change. The guide itself did not render the film."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Make the Film",
+            "sound-first-workprint",
+            "Code Film",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "lumreels": {
       "tasks": [
@@ -37467,7 +39181,89 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "5604e930c9d4f962c91f1bcb8c35c20716f8951513d0037f8e608caa52282503",
-      "applications": []
+      "applications": [
+        {
+          "id": "video-shotcraft--codefilm-video-shotcraft-20261216",
+          "tasks": [
+            "graphics"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "panel-grid-moves"
+          ],
+          "version": "16e66b02 + Remotion 4.0.535",
+          "scope": "Tested a text mask, split panels, circular transition and wordmark. Reframed Jun inside the right panel. Replaced the timed-out headless shell with installed Chrome. Adapted the panel idea in a separate OpenCV composite for Recovery.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/codefilm-video-shotcraft-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-video-shotcraft-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/codefilm-video-shotcraft-20261216.md",
+              "provenance": "retained_report",
+              "note": "Tested a text mask, split panels, circular transition and wordmark. Reframed Jun inside the right panel. Replaced the timed-out headless shell with installed Chrome. Adapted the panel idea in a separate OpenCV composite for Recovery."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-video-shotcraft-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-video-shotcraft-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-video-shotcraft-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Tested a text mask, split panels, circular transition and wordmark. Reframed Jun inside the right panel. Replaced the timed-out headless shell with installed Chrome. Adapted the panel idea in a separate OpenCV composite for Recovery."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "One Touch R2 approved as an in-film promo. C preferred for Recovery.",
+            "source": "docs/experiments/codefilm-video-shotcraft-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "16 s, 384 frames at 24 fps.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Check each face at the narrowest crop. Clear the panels before the empty chair becomes the focus. Preserve the regular FW ident at the end of the long review."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Video Shotcraft",
+            "panel-grid-moves",
+            "Code Film",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "ffmpeg-skill": {
       "tasks": [
@@ -37481,7 +39277,89 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "7f1f4bf445d948fcc880a252b44f0247db5c85fb10db4ea76e6fc331b1fd2e4e",
-      "applications": []
+      "applications": [
+        {
+          "id": "ffmpeg-skill--codefilm-ffmpeg-skill-20261216",
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "j-cut-change-scope"
+          ],
+          "version": "041d3f3a + FFmpeg 9.1",
+          "scope": "Used probe, cut, join and check. Allowed 1.25 s overlap for the J-cut. Reused the same AAC stream for A and B after custom leveling. The check found 30 changed frames from 8.25 to 9.50 s, no unexpected interval and no detected audio change. Compressed audio hashes also matched.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/codefilm-ffmpeg-skill-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/codefilm-ffmpeg-skill-20261216.md",
+              "provenance": "retained_report",
+              "note": "Used probe, cut, join and check. Allowed 1.25 s overlap for the J-cut. Reused the same AAC stream for A and B after custom leveling. The check found 30 changed frames from 8.25 to 9.50 s, no unexpected interval and no detected audio change. Compressed audio hashes also matched."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-ffmpeg-skill-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-ffmpeg-skill-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-ffmpeg-skill-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/codefilm-ffmpeg-skill-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Used probe, cut, join and check. Allowed 1.25 s overlap for the J-cut. Reused the same AAC stream for A and B after custom leveling. The check found 30 changed frames from 8.25 to 9.50 s, no unexpected interval and no detected audio change. Compressed audio hashes also matched."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "The owner preferred C, combining the B sound bridge with revised memory panels. The measured A/B difference does not apply to C.",
+            "source": "docs/experiments/codefilm-ffmpeg-skill-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "12.25 s, 294 frames at 24 fps.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Use a shared audio master for controlled tests. Distinguish intentional similarity warnings from failures. Keep loudness and caption checks for the delivery itself."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "FFmpeg Skill",
+            "j-cut-change-scope",
+            "Code Film",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "video-use": {
       "tasks": [
@@ -40030,6 +41908,256 @@
               "note": "Version pins,inspectioncache/restart/FWidempotency,BUSY/auth/foreignjob/source-change refusals and explicit recovery checked;wholecandidate approval withheld. Exact0.18.2 retainedscope accepted;actual native focused Escape and interrupted-job X/CmdQ observed."
             }
           }
+        },
+        {
+          "id": "tonfeld--tonfeld-fw-20261218",
+          "tasks": [
+            "software"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "native-interface"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "frame-inspection"
+          ],
+          "version": "TONFELD 0.41.7 isolated app code",
+          "scope": "Local playback advanced during Studio frame seeks. Separate MCP inspection and 4–7 s export on Recovery B.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/tonfeld-fw-20261218.md",
+            "docs/productions/satyress-project-review.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "passed",
+            "scope": "Local playback advanced during Studio frame seeks. Separate MCP inspection and 4–7 s export on Recovery B."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Owner accepted the studio-first Cut 02.",
+            "source": "docs/experiments/tonfeld-fw-20261218.md"
+          },
+          "resources": {
+            "hardware": "AppleSilicon16GiB,externalstudioapp/media/testprofile",
+            "formats": [
+              "MP4",
+              "WAV",
+              "PNG"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No three-window sync test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "TONFELD",
+            "Studio",
+            "MCP",
+            "ZERO CENSUS",
+            "frame review"
+          ],
+          "quality": {
+            "readability": {
+              "status": "limitation_observed",
+              "provenance": "retained_report",
+              "source": "docs/experiments/tonfeld-fw-20261218.md",
+              "note": "Source-bound sheet labels readable outside uncropped images;expandedPLAYERMP4/GIFplaces245logicalpxoffscreen on this display."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "retained_report",
+              "source": "docs/experiments/tonfeld-fw-20261218.md",
+              "note": "Filetransport/EOF/replay and GIFrepeat/limits checked;sampledframes do not prove whole-film viewing."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "retained_report",
+              "source": "docs/experiments/tonfeld-fw-20261218.md",
+              "note": "32inspectionPNG,6A-BPNG,rangePNG andUHDPNG exact to independent RGB source decoding."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "retained_report",
+              "source": "docs/experiments/tonfeld-fw-20261218.md",
+              "note": "One reproducible native window geometry defect;driver/setup errors kept separate.No detected source pixel corruption in tested exports. 0.18.2 follow-up: native fullscreen/Escape/X/Quit passed;one startup-loader blank remains INCONCLUSIVE,not a confirmed fixed regression."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "retained_report",
+              "source": "docs/experiments/tonfeld-fw-20261218.md",
+              "note": "Local playback advanced during Studio frame seeks. Separate MCP inspection and 4–7 s export on Recovery B."
+            }
+          }
+        },
+        {
+          "id": "tonfeld--tonfeld-browser-0392-20261217",
+          "tasks": [
+            "software"
+          ],
+          "inputs": [
+            "html"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "public-page-screenshot"
+          ],
+          "version": "TONFELD Browser 0.39.2",
+          "scope": "TONFELD Browser 0.39.2 via tonfeld_browser_preview: anonymous public HTTPS read and tab PNG only. Example Domain read, nonempty PNG returned, stop and empty list confirmed.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/tonfeld-browser-0392-20261217.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/tonfeld-browser-0392-20261217.md",
+              "provenance": "retained_report",
+              "note": "TONFELD Browser 0.39.2 via tonfeld_browser_preview: anonymous public HTTPS read and tab PNG only. Example Domain read, nonempty PNG returned, stop and empty list confirmed."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/tonfeld-browser-0392-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/tonfeld-browser-0392-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/tonfeld-browser-0392-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/tonfeld-browser-0392-20261217.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "TONFELD Browser 0.39.2 via tonfeld_browser_preview: anonymous public HTTPS read and tab PNG only. Example Domain read, nonempty PNG returned, stop and empty list confirmed."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner adopted anonymous public reading and tab screenshots for Framewright.",
+            "source": "docs/experiments/tonfeld-browser-0392-20261217.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "PNG"
+            ],
+            "timing": "13 s page operations, 20 s through cleanup",
+            "cost": "No paid calls."
+          },
+          "limitations": [
+            "Focus UNKNOWN. No recording approval. Recheck live schema after connection changes."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "TONFELD Browser",
+            "screenshot",
+            "openPublic",
+            "anonymous reading",
+            "tab PNG"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "tonfeld--titanic-astra-20261218",
+          "tasks": [
+            "software"
+          ],
+          "inputs": [
+            "html"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "interactive-tab-recording"
+          ],
+          "version": "TONFELD Browser Preview · exact build unknown",
+          "scope": "Preserved deck indicators A through D and gate opening while shortening the lift passage from 24.2 to 16.2 seconds.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/titanic-astra-20261218.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/titanic-astra-20261218.md",
+              "provenance": "retained_report",
+              "note": "Keyboard movement and deck selection worked."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/titanic-astra-20261218.md",
+              "provenance": "retained_report",
+              "note": "Deck labels A through D readable in samples."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/titanic-astra-20261218.md",
+              "provenance": "retained_report",
+              "note": "Gate opening retained at normal speed."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/titanic-astra-20261218.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/titanic-astra-20261218.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Retained 1080p tab capture and decoded master."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the complete film only.",
+            "source": "docs/experiments/titanic-astra-20261218.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WebM",
+              "MP4"
+            ],
+            "timing": "24.2 s control, 16.2 s edit",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Two SOURCE_NOT_READY starts. Site audio off."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "TONFELD Browser",
+            "screencast",
+            "Titanic",
+            "lift"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -40562,6 +42690,87 @@
             }
           },
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "banana3-25d-parallax--radar-bill-banana3-25d-parallax-20261216",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "three-plane-projection"
+          ],
+          "version": "renderer 1e34d09fa821a5b791c1f8525cf58d950e469c9f",
+          "scope": "Three original planes rendered. Automatic zoom rose to 1.1166. Three decoded frames matched on repeated seeks. The episode uses the projection helper. Recovery B uses the native render.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md",
+              "provenance": "retained_report",
+              "note": "Three original planes rendered. Automatic zoom rose to 1.1166. Three decoded frames matched on repeated seeks. The episode uses the projection helper. Recovery B uses the native render."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three original planes rendered. Automatic zoom rose to 1.1166. Three decoded frames matched on repeated seeks. The episode uses the projection helper. Recovery B uses the native render."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Retain as a subtle option for layered stills. The owner preferred the separate foreground wipe in C.",
+            "source": "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "8 s, 1920 × 1080 at 60 fps, 53.84 s on three workers.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "No broader editor test. Avoid a second copy of the signature during transitions."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Maobao parallax",
+            "three-plane-projection",
+            "Radar 13",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -40619,7 +42828,91 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "5c5b00b8e9cd2ca06e6841fe41034cfcf4ae593fe8dbdf1dd8c224f399a1a569",
-      "applications": []
+      "applications": [
+        {
+          "id": "langcore-live2d-studio--astra-langcore-live2d-studio-20261216",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [
+            "2d-cartoon"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "audio-viseme-alignment"
+          ],
+          "version": "eb433788158f",
+          "scope": "Connected local speech analysis and English viseme timing to an original vector portrait using the existing Recovery line. The first word starts after a short lead-in. No camera, microphone or full 47-layer character import.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/astra-langcore-live2d-studio-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-langcore-live2d-studio-20261216.md",
+              "provenance": "retained_report",
+              "note": "Viseme alignment and the drawn rig are separate."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-langcore-live2d-studio-20261216.md",
+              "provenance": "retained_report",
+              "note": "The portrait missed the intended expression."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/astra-langcore-live2d-studio-20261216.md",
+              "provenance": "retained_report",
+              "note": "Mouth opening followed the line closely. Eye and shoulder motion fell short."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/astra-langcore-live2d-studio-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/astra-langcore-live2d-studio-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Connected local speech analysis and English viseme timing to an original vector portrait using the existing Recovery line. The first word starts after a short lead-in. No camera, microphone or full 47-layer character import."
+          },
+          "owner_evaluation": {
+            "status": "mixed",
+            "scope": "Reject this animation. The owner heard close mouth timing. Preserve the timing data for a different portrait.",
+            "source": "docs/experiments/astra-langcore-live2d-studio-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV",
+              "MP4"
+            ],
+            "timing": "3.75 seconds with a 650 ms lead-in.",
+            "cost": "No paid generation recorded. Total cost and peak memory unknown."
+          },
+          "limitations": [
+            "Retest the same line with a stronger portrait and independently directed eye and shoulder motion. Do not promote the full rig."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "LangCore Live2D Studio",
+            "audio-viseme-alignment",
+            "Astra"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "visual-skills": {
       "tasks": [
@@ -41920,6 +44213,1577 @@
           "granularity": "specific_bounded_trial"
         }
       ]
+    },
+    "irodori-cpu": {
+      "tasks": [
+        "narration"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "d10dc395df5d68ef47d0076b3aff9035c87472751082cde591a026f7b04aafff",
+      "applications": []
+    },
+    "eleven-dubbing": {
+      "tasks": [
+        "narration"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "018a7931c35bfe2df408c9c07e257144545a5ce1302212fc2b317b2ee95b6d38",
+      "applications": []
+    },
+    "sandflow-dust": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "b0023ac05661f1694860ceee45c794a193dd5f602c0dc015233f17cf98d88b7a",
+      "applications": []
+    },
+    "blender-lab-mcp": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "6fb16527f69c2c029d43483854c7953d392275e84809f2dd8b1d8ceb7256eeee",
+      "applications": [
+        {
+          "id": "blender-lab-mcp--praxis-motion-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "motion-transfer"
+          ],
+          "version": "1.0.2",
+          "scope": "Isolated CLI bridge edited and restored camera, pose and surface. Matched direct Python.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/praxis-motion-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "retained_report",
+              "note": "Isolated CLI bridge edited and restored camera, pose and surface. Matched direct Python."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/praxis-motion-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Isolated CLI bridge edited and restored camera, pose and surface. Matched direct Python."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Both vertical edits accepted. In the separate compositing test the owner chose the translucent future hand A for clarity. This does not rank the Blender tools.",
+            "source": "docs/experiments/praxis-motion-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND",
+              "PNG"
+            ],
+            "timing": "Single probe only.",
+            "cost": "Local. Peak memory unknown."
+          },
+          "limitations": [
+            "Scoped runtime only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "hinge",
+            "motion"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "digitalkeed-blender": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "d0f7cc8932c359bc72f08ffbb42345fba65c5dc8b9f3d4668a9743c136788577",
+      "applications": [
+        {
+          "id": "digitalkeed-blender--night-city-digitalkeed-blender-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "two-scale-lighting-review"
+          ],
+          "version": "98ce7f7d / composition, lighting, review",
+          "scope": "Applied the written composition, lighting and review guides by hand. At thumbnail size the higher start revealed the skyline. At close range reduced bloom revealed more of the face behind the glass.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/night-city-digitalkeed-blender-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-digitalkeed-blender-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/night-city-digitalkeed-blender-20261216.md",
+              "provenance": "retained_report",
+              "note": "Applied the written composition, lighting and review guides by hand. At thumbnail size the higher start revealed the skyline. At close range reduced bloom revealed more of the face behind the glass."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-digitalkeed-blender-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-digitalkeed-blender-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-digitalkeed-blender-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Applied the written composition, lighting and review guides by hand. At thumbnail size the higher start revealed the skyline. At close range reduced bloom revealed more of the face behind the glass."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Retain the two-scale review before approving night exteriors. The owner accepted the combined review, with no tool-by-tool ranking.",
+            "source": "docs/experiments/night-city-digitalkeed-blender-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Two starting heights, 107 and 179 m. Glow checked again with the same camera.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Eight guides installed, three applied. No automatic evaluator, no isolated quality score. Geometry and lighting also changed between passes. Recheck at phone size and full frame."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender Agent Skills",
+            "two-scale-lighting-review",
+            "Night City",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "cc-blender-skill": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "469893d43b32d86a9822f5d750039253a93162026167f2f402a580bd2b2e5545",
+      "applications": []
+    },
+    "manfye-blender-film": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "99fdc7eb3321ef819e2aab5ea35b4e824a4235a536faae6af8ebeeeb51618e23",
+      "applications": [
+        {
+          "id": "manfye-blender-film--bmj-stage-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "stage-lighting"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-framing",
+            "lighting"
+          ],
+          "version": "ab6335b5",
+          "scope": "Filmkit lights, camera and geometry. Visual helpers only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/bmj-stage-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Grille visible at the reveal."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Camera and light change over 32 source frames."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Both safe rectangles passed."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Grille framing does not test occlusion or handle cropping."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Separate light target and camera. Five sampled panel states."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Filmkit lights, camera and geometry. Visual helpers only."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the landscape edit. Preferred the softer B panel light in the private transfer. No inference about voice localization.",
+            "source": "docs/experiments/bmj-stage-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND",
+              "PNG"
+            ],
+            "timing": "Not isolated.",
+            "cost": "Local. Peak memory unknown."
+          },
+          "limitations": [
+            "Source poses only, no occlusion check."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "lighting",
+            "camera",
+            "microphone"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "mromidev-blender": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "5a32599edc0283b31d7a0477a4819fcc4de37e19ef024eecbaf67cf444046949",
+      "applications": [
+        {
+          "id": "mromidev-blender--night-city-mromidev-blender-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-interpolation"
+          ],
+          "version": "567116bf / blender-film",
+          "scope": "Adapted interp_keys from 03_camera.py to control lateral offset, bank and lens. A separate descent curve leveled off at 18 m.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/night-city-mromidev-blender-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-mromidev-blender-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-mromidev-blender-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/night-city-mromidev-blender-20261216.md",
+              "provenance": "retained_report",
+              "note": "Adapted interp_keys from 03_camera.py to control lateral offset, bank and lens. A separate descent curve leveled off at 18 m."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-mromidev-blender-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-mromidev-blender-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Adapted interp_keys from 03_camera.py to control lateral offset, bank and lens. A separate descent curve leveled off at 18 m."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "The owner liked the combined flight. Retain the approach to a fixed target for Recovery.",
+            "source": "docs/experiments/night-city-mromidev-blender-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "10 seconds at 24 fps. 240 poses. 22 to 29 mm.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "Only the interpolation function was executed. The original chase simulation and the complete workflow were not tested. Recheck drift, roll and clearance for a new lens or camera route."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Claude Blender Skills",
+            "camera-interpolation",
+            "Night City",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "djeada-blender-mcp": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "3f5b8abc53e74df483d14c3ccfd82c10addfdb52bf272ced30f6f087cb20673c",
+      "applications": [
+        {
+          "id": "djeada-blender-mcp--night-city-djeada-blender-mcp-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "wet-street-layout"
+          ],
+          "version": "0.4.1 / 8fbb8984",
+          "scope": "Local stdio returned street-scene with 16 stages. Camera was third. Ran the street_block, building_facade and fog_volume recipes directly in Blender 5.3.0.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/night-city-djeada-blender-mcp-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/night-city-djeada-blender-mcp-20261216.md",
+              "provenance": "retained_report",
+              "note": "Local stdio returned street-scene with 16 stages. Camera was third. Ran the street_block, building_facade and fog_volume recipes directly in Blender 5.3.0."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-djeada-blender-mcp-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-djeada-blender-mcp-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-djeada-blender-mcp-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/night-city-djeada-blender-mcp-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Local stdio returned street-scene with 16 stages. Camera was third. Ran the street_block, building_facade and fog_volume recipes directly in Blender 5.3.0."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Reuse the road, curbs, lamps and shopfronts for scale before detailing the skyline.",
+            "source": "docs/experiments/night-city-djeada-blender-mcp-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "A 214 m street. One street block, two facade rows, one fog volume.",
+            "cost": "No paid generator calls. Total resource cost not measured."
+          },
+          "limitations": [
+            "The upper towers were custom geometry. The final Metal pass used distance haze. No end-to-end remote Blender execution or fidelity test of the native volume. Check physical scale and camera clearance on reuse."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender MCP Server",
+            "wet-street-layout",
+            "Night City",
+            "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "arjun988-blender": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "f3ab754cd3d3c5f50c75114925b330d67f7407e7ace7290a0aafdd2445b6b30c",
+      "applications": []
+    },
+    "ifbars-blender-agent-studio": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "e13386607f235b1f114fff2bb291b05025ce784e3f712f8bbeb70ad7b2ceb34b",
+      "applications": [
+        {
+          "id": "ifbars-blender-agent-studio--lid-transfer-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "motion-transfer"
+          ],
+          "version": "3f4fc0a2",
+          "scope": "Lathe helper and three-frame motion inspection only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/lid-transfer-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "retained_report",
+              "note": "Lathe helper and three-frame motion inspection only."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Lathe helper and three-frame motion inspection only."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the landscape film and motion B. The extra reversal in C felt unnatural. No ranking of the tools.",
+            "source": "docs/experiments/lid-transfer-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND",
+              "PNG"
+            ],
+            "timing": "Single probe only.",
+            "cost": "Local. Peak memory unknown."
+          },
+          "limitations": [
+            "Scoped runtime only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "hinge",
+            "motion"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "rust-blender-mcp": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "ca482bc47d2f415241b17a7bbf63f48f42fce321e4441b8601af20035a8fb706",
+      "applications": [
+        {
+          "id": "rust-blender-mcp--lid-transfer-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "motion-transfer"
+          ],
+          "version": "0.5.7",
+          "scope": "Three typed edits matched direct Python after reopening.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/lid-transfer-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "retained_report",
+              "note": "Three typed edits matched direct Python after reopening."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/lid-transfer-20261216.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed independently for this tool."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three typed edits matched direct Python after reopening."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the landscape film and motion B. The extra reversal in C felt unnatural. No ranking of the tools.",
+            "source": "docs/experiments/lid-transfer-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND",
+              "PNG"
+            ],
+            "timing": "Single probe only.",
+            "cost": "Local. Peak memory unknown."
+          },
+          "limitations": [
+            "Scoped runtime only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "hinge",
+            "motion"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "el4cteo-blender-skills": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "c6b75deb7b95ee7fe467d36422b07eefdd2bcfa7e90a7409ff5dc4074e258f33",
+      "applications": [
+        {
+          "id": "el4cteo-blender-skills--tennis-camera-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "technical-inspection"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-framing",
+            "safe-area"
+          ],
+          "version": "2.1.0",
+          "scope": "Safe bounds of a proxy orbit only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-tennis-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "Selected geometry stays inside margins at 20 mm."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "All 145 frames sampled."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "Both paths coincide in the reference projection."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "22 mm violates margins for 16 frames."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-tennis-20261216.md",
+              "provenance": "retained_report",
+              "note": "Changed lens only."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "20 mm proxy passed all 145 samples."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted Radar 02 as edited. No tool ranking inferred. Separate listening study yielded a weak preference for C with little perceived difference.",
+            "source": "docs/experiments/radar-tennis-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND"
+            ],
+            "timing": "Not isolated.",
+            "cost": "Local run. Peak memory unknown."
+          },
+          "limitations": [
+            "Framing checks cover proxy geometry only. Review labels and occlusion by eye. The audio preference is shot-specific."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "camera",
+            "tennis",
+            "orbit",
+            "Blender"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "el4cteo-blender-skills--bmj-stage-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "stage-lighting"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-framing",
+            "lighting"
+          ],
+          "version": "2.1.0",
+          "scope": "Reopened scene. 68 microphone grille objects across 32 frames.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/bmj-stage-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Grille visible at the reveal."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Camera and light change over 32 source frames."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Both safe rectangles passed."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Grille framing does not test occlusion or handle cropping."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/bmj-stage-20261216.md",
+              "provenance": "retained_report",
+              "note": "Separate light target and camera. Five sampled panel states."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Reopened scene. 68 microphone grille objects across 32 frames."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the landscape edit. Grille bounds checked on source poses only. No ranking of the tool.",
+            "source": "docs/experiments/bmj-stage-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "BLEND",
+              "PNG"
+            ],
+            "timing": "Not isolated.",
+            "cost": "Local. Peak memory unknown."
+          },
+          "limitations": [
+            "Source poses only, no occlusion check."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "lighting",
+            "camera",
+            "microphone"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "locally-uncensored": {
+      "tasks": [
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "4d76642a19f433042bfb3d50a4a3854e853b2c85a6ccedf1da1a2348483db975",
+      "applications": []
+    },
+    "trace-mushich": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "ee0ffc3a2d3d872cf5c48d11765713f59e0814baeddc701f963e564281208146",
+      "applications": [
+        {
+          "id": "trace-mushich--astra-trace-mushich-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "point-cloud-reconstruction"
+          ],
+          "version": "Web capture, revision unknown",
+          "scope": "Five source shots and one retry. The moving city produced 1,126,264 points. All 125 frames of the first restaurant export stayed at or below luma code 23. Both restaurant runs reported 55,496 points.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/astra-trace-mushich-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-trace-mushich-20261216.md",
+              "provenance": "retained_report",
+              "note": "Full cloud, point size 78 and density 100 changed together."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-trace-mushich-20261216.md",
+              "provenance": "retained_report",
+              "note": "The city windows remained legible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/astra-trace-mushich-20261216.md",
+              "provenance": "retained_report",
+              "note": "Jun moved against a nearly fixed background."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-trace-mushich-20261216.md",
+              "provenance": "retained_report",
+              "note": "The retry recovered a silhouette but lost facial structure."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/astra-trace-mushich-20261216.md",
+              "provenance": "retained_report",
+              "note": "The first export was effectively blank."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Five source shots and one retry. The moving city produced 1,126,264 points. All 125 frames of the first restaurant export stayed at or below luma code 23. Both restaurant runs reported 55,496 points."
+          },
+          "owner_evaluation": {
+            "status": "rejected",
+            "scope": "Cut both memory composites. Losing the face undermined the reaction.",
+            "source": "docs/experiments/astra-trace-mushich-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "3.4 to 7 second inputs.",
+            "cost": "No paid generation recorded. Total cost and peak memory unknown."
+          },
+          "limitations": [
+            "Reserve for moving architecture studies. Test a controlled camera move before attributing the failure to parallax."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Trace",
+            "point-cloud-reconstruction",
+            "Astra"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "afterlight-piscine": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "87cf0dbb1dcc53b484d951266c12afd6733ea9d7a3f310d507fef511284abc65",
+      "applications": [
+        {
+          "id": "afterlight-piscine--astra-afterlight-piscine-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "scene"
+          ],
+          "styles": [
+            "cold-cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "waterline-reflection"
+          ],
+          "version": "Browser demo, revision unknown",
+          "scope": "Recorded a walk, turn and light change in Piscine des Ormes. Built Transit independently in WebGL. The camera descends towards reflective water as cold light turns warm.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/astra-afterlight-piscine-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-afterlight-piscine-20261216.md",
+              "provenance": "retained_report",
+              "note": "Camera height and light blend are editable."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-afterlight-piscine-20261216.md",
+              "provenance": "retained_report",
+              "note": "The far door anchors the reflection."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/astra-afterlight-piscine-20261216.md",
+              "provenance": "retained_report",
+              "note": "The descent makes the water fill the frame."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-afterlight-piscine-20261216.md",
+              "provenance": "retained_report",
+              "note": "The doorway remains the reference throughout."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/astra-afterlight-piscine-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Recorded a walk, turn and light change in Piscine des Ormes. Built Transit independently in WebGL. The camera descends towards reflective water as cold light turns warm."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Keep the five-second corridor transition for editorial selection. The decision covers our shot only.",
+            "source": "docs/experiments/astra-afterlight-piscine-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WebGL",
+              "MP4"
+            ],
+            "timing": "5 seconds at 24 fps.",
+            "cost": "No paid generation recorded. Total cost and peak memory unknown."
+          },
+          "limitations": [
+            "Try a cut on the shared breath into the pool. The earlier fixed-camera lighting test is separate."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Afterlight",
+            "waterline-reflection",
+            "Astra"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "cloud-lab": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "2c6e8e61c099aacc3161a7f8501c395e3b4a44fea5c8b1800f65440a7b9ef890",
+      "applications": [
+        {
+          "id": "cloud-lab--astra-cloud-lab-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "code"
+          ],
+          "styles": [
+            "cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "volumetric-cloud-lighting"
+          ],
+          "version": "1.0.0",
+          "scope": "Eight upstream checks passed. Rendered 72 frames per light with the same cumulus path and seed at 960 x 540. The three Cycles stills used different geometry and lighting.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/astra-cloud-lab-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-cloud-lab-20261216.md",
+              "provenance": "retained_report",
+              "note": "High altitude, silver lining and moonlight share the path."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-cloud-lab-20261216.md",
+              "provenance": "retained_report",
+              "note": "Light changes the apparent depth."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/astra-cloud-lab-20261216.md",
+              "provenance": "retained_report",
+              "note": "Three passes repeat the same flight."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-cloud-lab-20261216.md",
+              "provenance": "retained_report",
+              "note": "The opening in the cloud is a visual reference across passes."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/astra-cloud-lab-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Eight upstream checks passed. Rendered 72 frames per light with the same cumulus path and seed at 960 x 540. The three Cycles stills used different geometry and lighting."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Keep the sky study. No preferred light or final scene placement was chosen.",
+            "source": "docs/experiments/astra-cloud-lab-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WebGL",
+              "MP4"
+            ],
+            "timing": "Three 3 second passes at 24 fps.",
+            "cost": "No paid generation recorded. Total cost and peak memory unknown."
+          },
+          "limitations": [
+            "Choose lighting against adjacent footage. Do not rank render speeds against the unmatched Cycles control."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Cloud Lab",
+            "volumetric-cloud-lighting",
+            "Astra"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "peach-blossom-spring": {
+      "tasks": [
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "5a6461d2fd185df49624f8d829b0180ee65b85a7f088dc58051ba17f4f706b10",
+      "applications": [
+        {
+          "id": "peach-blossom-spring--astra-peach-blossom-spring-20261216",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [
+            "cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "multi-style-comparison"
+          ],
+          "version": "Reference tree 0b37c5fa3cb9, live build unknown",
+          "scope": "Recorded real, petal and ink routes in the interactive demo. Applied independent ink and cyan machine-vision treatments to the same approved Recovery B opening. No external style engine was imported.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/astra-peach-blossom-spring-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-peach-blossom-spring-20261216.md",
+              "provenance": "retained_report",
+              "note": "Only the treatment changed in our comparison."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-peach-blossom-spring-20261216.md",
+              "provenance": "retained_report",
+              "note": "The reflection on glass lost priority."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/astra-peach-blossom-spring-20261216.md",
+              "provenance": "retained_report",
+              "note": "The same nine-second action repeats."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-peach-blossom-spring-20261216.md",
+              "provenance": "retained_report",
+              "note": "The framing follows the same source."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/astra-peach-blossom-spring-20261216.md",
+              "provenance": "retained_report",
+              "note": "Edge lines compete with the face."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Recorded real, petal and ink routes in the interactive demo. Applied independent ink and cyan machine-vision treatments to the same approved Recovery B opening. No external style engine was imported."
+          },
+          "owner_evaluation": {
+            "status": "rejected",
+            "scope": "Reject the new treatments. Preserve the previously accepted capsule opening B.",
+            "source": "docs/experiments/astra-peach-blossom-spring-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Three 9 second treatments.",
+            "cost": "No paid generation recorded. Total cost and peak memory unknown."
+          },
+          "limitations": [
+            "Use the original shot where a reflection carries the story. Test styling on a different subject only if needed."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Peach Blossom Spring",
+            "multi-style-comparison",
+            "Astra"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "sprite-stacking": {
+      "tasks": [
+        "graphics"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "854dd13db6b50440f20c939a41b5c086e6be307c0c485b8bae85a7e1aa270646",
+      "applications": [
+        {
+          "id": "sprite-stacking--astra-sprite-stacking-20261216",
+          "tasks": [
+            "graphics"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [
+            "arcade-pixel-editorial"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "sprite-stacking"
+          ],
+          "version": "4293acec55c9",
+          "scope": "Four drawn views produced 42 slices and 16 angles in steps of 22.5 degrees. Checked the 240 x 135 atlas and enlarged playback. No physical Cardputer test.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/astra-sprite-stacking-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-sprite-stacking-20261216.md",
+              "provenance": "retained_report",
+              "note": "View count and slice depth are explicit."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-sprite-stacking-20261216.md",
+              "provenance": "retained_report",
+              "note": "Silhouette readable, side details weak."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/astra-sprite-stacking-20261216.md",
+              "provenance": "retained_report",
+              "note": "Two turntable cycles show the side rails flickering."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-sprite-stacking-20261216.md",
+              "provenance": "retained_report",
+              "note": "The overall pod remains identifiable."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/astra-sprite-stacking-20261216.md",
+              "provenance": "retained_report",
+              "note": "Fine edges blink as the angle changes."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Four drawn views produced 42 slices and 16 angles in steps of 22.5 degrees. Checked the 240 x 135 atlas and enlarged playback. No physical Cardputer test."
+          },
+          "owner_evaluation": {
+            "status": "rejected",
+            "scope": "Reject this capsule for the series. The owner found the retro pixel animation too crude.",
+            "source": "docs/experiments/astra-sprite-stacking-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "PNG",
+              "MP4"
+            ],
+            "timing": "8 seconds, two cycles.",
+            "cost": "No paid generation recorded. Total cost and peak memory unknown."
+          },
+          "limitations": [
+            "Keep the atlas for device checks only. Simplify the rails before any hardware test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Sprite Stacking",
+            "sprite-stacking",
+            "Astra"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "lanternfall": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "a467938a6f0d544e771d25edba3ca43bce4bed8e13ad83b32151e904f87dcfd4",
+      "applications": [
+        {
+          "id": "lanternfall--astra-lanternfall-20261216",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "code"
+          ],
+          "styles": [
+            "cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "modular-scene-assembly"
+          ],
+          "version": "90edd94c03c8",
+          "scope": "Studied the production contract. Built an original Three.js scene with planet, station and star field modules. Four runs alternated serial and parallel loading in ABBA order. JPEG hashes matched at 0, 3.75, 7.5, 11.25 and 14.95 seconds.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/astra-lanternfall-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-lanternfall-20261216.md",
+              "provenance": "retained_report",
+              "note": "Modules share camera and scene coordinates."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-lanternfall-20261216.md",
+              "provenance": "retained_report",
+              "note": "The station is legible against the planet."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/astra-lanternfall-20261216.md",
+              "provenance": "retained_report",
+              "note": "Continuous 15 second approach."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-lanternfall-20261216.md",
+              "provenance": "retained_report",
+              "note": "All five sampled frames matched across four runs."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/astra-lanternfall-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Studied the production contract. Built an original Three.js scene with planet, station and star field modules. Four runs alternated serial and parallel loading in ABBA order. JPEG hashes matched at 0, 3.75, 7.5, 11.25 and 14.95 seconds."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Keep the orbital approach for editorial selection. No episode placement was approved.",
+            "source": "docs/experiments/astra-lanternfall-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WebGL",
+              "MP4"
+            ],
+            "timing": "15 seconds at 24 fps. First load about 2803 ms, subsequent loads 23 to 31 ms.",
+            "cost": "No paid generation recorded. Total cost and peak memory unknown."
+          },
+          "limitations": [
+            "Keep the shared scene interface. Cache state confounds timings. No team production comparison, token count or speed advantage was established."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Lanternfall",
+            "modular-scene-assembly",
+            "Astra"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "doorless-explainer-video": {
+      "tasks": [
+        "graphics"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "ccc32ee570041f3a6e69fabd4e538b3afb8c770631b95ee2b721d1311525a028",
+      "applications": [
+        {
+          "id": "doorless-explainer-video--astra-doorless-explainer-video-20261216",
+          "tasks": [
+            "graphics"
+          ],
+          "inputs": [
+            "data"
+          ],
+          "styles": [
+            "data-visualization"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "kinetic-data-poster"
+          ],
+          "version": "87e202fa6ffa",
+          "scope": "One illustrative weekly allowance with three 15 second layouts. A uses custom Canvas, B adapts Kinetic Data Poster type and camera, C combines stage typography with the studio palette. The same 60 point balance and three-day projection drive all three.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/astra-doorless-explainer-video-20261216.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-doorless-explainer-video-20261216.md",
+              "provenance": "retained_report",
+              "note": "The type and camera can be changed independently."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-doorless-explainer-video-20261216.md",
+              "provenance": "retained_report",
+              "note": "The 15 point shortfall is labelled."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/astra-doorless-explainer-video-20261216.md",
+              "provenance": "retained_report",
+              "note": "A shared 15 second timeline keeps the comparison aligned."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/astra-doorless-explainer-video-20261216.md",
+              "provenance": "retained_report",
+              "note": "The numbers are held constant."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/astra-doorless-explainer-video-20261216.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "One illustrative weekly allowance with three 15 second layouts. A uses custom Canvas, B adapts Kinetic Data Poster type and camera, C combines stage typography with the studio palette. The same 60 point balance and three-day projection drive all three."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Keep the editorial graphics workflow. No individual layout won. This was the review graphics test, not a series shot.",
+            "source": "docs/experiments/astra-doorless-explainer-video-20261216.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "HTML",
+              "MP4"
+            ],
+            "timing": "Three 15 second variants.",
+            "cost": "No paid generation recorded. Total cost and peak memory unknown."
+          },
+          "limitations": [
+            "Compare readability at delivery size on the next explainer. No claim about real Codex account limits or native portrait output."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Explainer Video",
+            "kinetic-data-poster",
+            "Astra"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "humanoit": {
+      "tasks": [
+        "3d",
+        "storyboard"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "6a80d98a6835cca3732167fec923e2b9a729617f61b8c99e650e04c938e8549f",
+      "applications": []
+    },
+    "physika": {
+      "tasks": [
+        "3d",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "6a09a2ac916a913b6540a3fc04a7989e5668fc6a33bd01f1afcb85942215c480",
+      "applications": []
+    },
+    "cinetic": {
+      "tasks": [
+        "graphics",
+        "video",
+        "media-review"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "8e57d14ad6e4c668a4463ed2553ae1a32ec06c65597ba571fa00ee5f844db51b",
+      "applications": []
+    },
+    "open-design": {
+      "tasks": [
+        "interface",
+        "graphics"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "c0b5bef61ec40d802777670e9432e9525b9ae7fb145f0727e0bfd22369984d2b",
+      "applications": []
+    },
+    "opendesign-tv": {
+      "tasks": [
+        "storyboard",
+        "editing",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "d80f90f41edc78be6e19c8816a6cd3f3d4f14961f0bb80732dba55f1e55c273f",
+      "applications": []
+    },
+    "o-viewport": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "612fa59d21d86a1f7bae5d2e999e307069963a318e231cd3e80402283855bd37",
+      "applications": []
+    },
+    "monody": {
+      "tasks": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "308b130be36f0b16157bf3fea6842c2416493e863612f52fb6819d46ef36da92",
+      "applications": []
     }
   },
   "application_contract": {

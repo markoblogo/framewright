@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -1821,6 +1821,108 @@
       "source": "docs/audits/studio-2026-12-16.md",
       "basis": "owner_reported_published",
       "index_note": "What Can You Build with $5 on AIAdapter? · https://youtu.be/RndRgdnwPJQ"
+    },
+    {
+      "id": "radar-tennis-20261216",
+      "source": "docs/experiments/radar-tennis-20261216.md",
+      "basis": "owner_reported_published",
+      "index_note": "One-camera tennis explanation · https://youtu.be/-1UOQQg06EQ"
+    },
+    {
+      "id": "bmj-metal-20261216",
+      "source": "docs/experiments/bmj-stage-20261216.md",
+      "basis": "owner_reported_published",
+      "index_note": "Heavy metal mortality and the drummer myth · https://youtu.be/LpaBLiupQPg · https://vt.tiktok.com/ZSGaavjsq/"
+    },
+    {
+      "id": "radar-lid-20261216",
+      "source": "docs/experiments/lid-transfer-20261216.md",
+      "basis": "completed_local_master",
+      "index_note": "MacBook lid angle · https://youtu.be/R7EE8KczGHg"
+    },
+    {
+      "id": "radar-praxis-20261216",
+      "source": "docs/experiments/praxis-motion-20261216.md",
+      "basis": "completed_local_master",
+      "index_note": "Praxis plan refill · https://youtube.com/shorts/PvLxtPOxU38 · https://www.tiktok.com/@lumierenoire.films/video/7719901414276943124 · Owner selected overlay A."
+    },
+    {
+      "id": "astra-eight-20261216",
+      "source": "docs/productions/astra-eight-20261216.md",
+      "basis": "completed_local_master",
+      "index_note": "Eight Astra studies · https://youtu.be/5y_ab0vxvkw · Cut 02, one horizontal film."
+    },
+    {
+      "id": "codefilm-six-20261216",
+      "source": "docs/productions/codefilm-six-20261216.md",
+      "basis": "completed_local_master",
+      "index_note": "One accepted horizontal review. https://youtu.be/XGNniZ-Glp8 · Promo and experiments included, no separate film counts."
+    },
+    {
+      "id": "night-city-20261216",
+      "source": "docs/productions/night-city-20261216.md",
+      "basis": "completed_local_master",
+      "index_note": "One accepted horizontal review. https://youtu.be/Cz0zQABRn5s · The inserted flight is part of the review."
+    },
+    {
+      "id": "drone-tree-20261216",
+      "source": "docs/productions/drone-tree-20261216.md",
+      "basis": "owner_reported_published",
+      "index_note": "One comedy edit. https://youtube.com/shorts/v1pT3ALkIJM · https://vt.tiktok.com/ZSGmxC7hH/"
+    },
+    {
+      "id": "one-click-20261216",
+      "source": "docs/productions/one-click-20261216.md",
+      "basis": "owner_reported_published",
+      "index_note": "One comedy edit. https://youtube.com/shorts/v-1-ucM1vlo · https://vt.tiktok.com/ZSGmCfS69/"
+    },
+    {
+      "id": "radar-friday-20261216",
+      "source": "docs/productions/radar-friday-20261216.md",
+      "basis": "completed_local_master",
+      "index_note": "Radar 05 horizontal Cut 02. Published on YouTube. https://youtu.be/_TVA9MXywFU"
+    },
+    {
+      "id": "radar-bill-20261216",
+      "source": "docs/productions/radar-bill-20261216.md",
+      "basis": "completed_local_master",
+      "index_note": "Radar 13 horizontal Cut 01. Published on YouTube. https://youtu.be/PoZxjfMHEsQ"
+    },
+    {
+      "id": "ai-bubble-20261216",
+      "source": "docs/productions/ai-bubble-20261216.md",
+      "basis": "completed_local_master",
+      "index_note": "AI bubble horizontal Cut 02. Published on YouTube. https://youtu.be/Od2iwycc9TE"
+    },
+    {
+      "id": "shopify-editions-20261217",
+      "source": "docs/productions/shopify-editions-20261217.md",
+      "basis": "completed_local_master",
+      "index_note": "Shopify Editions horizontal Cut 01. Published on YouTube. https://youtu.be/Da4Y-RfnbiM"
+    },
+    {
+      "id": "tonfeld-fw-20261218",
+      "source": "docs/productions/tonfeld-fw-20261218.md",
+      "basis": "completed_local_master",
+      "index_note": "Inside TONFELD · Cut 02 · https://youtu.be/YEk6wQTMyag"
+    },
+    {
+      "id": "titanic-astra-20261218",
+      "source": "docs/productions/titanic-astra-20261218.md",
+      "basis": "completed_local_master",
+      "index_note": "Astra Titanic walkthrough · https://youtu.be/4dyHGSs0PvQ"
+    },
+    {
+      "id": "robot-dogs-20261218",
+      "source": "docs/productions/robot-dogs-20261218.md",
+      "basis": "completed_local_master",
+      "index_note": "Wheeled robot dogs · Shorts and TikTok"
+    },
+    {
+      "id": "cybercab-20261218",
+      "source": "docs/productions/cybercab-20261218.md",
+      "basis": "completed_local_master",
+      "index_note": "Cybercab and cyclists · Shorts and TikTok"
     }
   ],
   "trials": [
@@ -3625,6 +3727,309 @@
         "blender"
       ],
       "index_note": "One digital repair and slicing comparison across three pairs of meshes."
+    },
+    {
+      "id": "tennis-camera-20261216",
+      "source": "docs/experiments/radar-tennis-20261216.md",
+      "tool_ids": [
+        "el4cteo-blender-skills",
+        "blender"
+      ],
+      "index_note": "Orbit margins checked at 145 frames. Slight preference for contact C, little perceived difference."
+    },
+    {
+      "id": "bmj-stage-20261216",
+      "source": "docs/experiments/bmj-stage-20261216.md",
+      "tool_ids": [
+        "manfye-blender-film",
+        "blender",
+        "el4cteo-blender-skills"
+      ],
+      "index_note": "One stage-light and framing suite. Owner preferred the gentle warm panel cue B."
+    },
+    {
+      "id": "lid-transfer-20261216",
+      "source": "docs/experiments/lid-transfer-20261216.md",
+      "tool_ids": [
+        "ifbars-blender-agent-studio",
+        "blender",
+        "rust-blender-mcp"
+      ],
+      "index_note": "Hinge rig, bridge comparison and input transfer."
+    },
+    {
+      "id": "praxis-motion-20261216",
+      "source": "docs/experiments/praxis-motion-20261216.md",
+      "tool_ids": [
+        "blender-lab-mcp",
+        "blender"
+      ],
+      "index_note": "Reversible Blender Lab MCP edit, prediction and paired timing."
+    },
+    {
+      "id": "astra-trace-mushich-20261216",
+      "source": "docs/experiments/astra-trace-mushich-20261216.md",
+      "tool_ids": [
+        "trace-mushich"
+      ],
+      "index_note": "Trace · Cut both memory composites. Losing the face undermined the reaction."
+    },
+    {
+      "id": "astra-afterlight-piscine-20261216",
+      "source": "docs/experiments/astra-afterlight-piscine-20261216.md",
+      "tool_ids": [
+        "afterlight-piscine"
+      ],
+      "index_note": "Afterlight · Keep the five-second corridor transition for editorial selection. The decision covers our shot only."
+    },
+    {
+      "id": "astra-cloud-lab-20261216",
+      "source": "docs/experiments/astra-cloud-lab-20261216.md",
+      "tool_ids": [
+        "cloud-lab"
+      ],
+      "index_note": "Cloud Lab · Keep the sky study. No preferred light or final scene placement was chosen."
+    },
+    {
+      "id": "astra-peach-blossom-spring-20261216",
+      "source": "docs/experiments/astra-peach-blossom-spring-20261216.md",
+      "tool_ids": [
+        "peach-blossom-spring"
+      ],
+      "index_note": "Peach Blossom Spring · Reject the new treatments. Preserve the previously accepted capsule opening B."
+    },
+    {
+      "id": "astra-langcore-live2d-studio-20261216",
+      "source": "docs/experiments/astra-langcore-live2d-studio-20261216.md",
+      "tool_ids": [
+        "langcore-live2d-studio"
+      ],
+      "index_note": "LangCore Live2D Studio · Reject this animation. The owner heard close mouth timing. Preserve the timing data for a different portrait."
+    },
+    {
+      "id": "astra-sprite-stacking-20261216",
+      "source": "docs/experiments/astra-sprite-stacking-20261216.md",
+      "tool_ids": [
+        "sprite-stacking"
+      ],
+      "index_note": "Sprite Stacking · Reject this capsule for the series. The owner found the retro pixel animation too crude."
+    },
+    {
+      "id": "astra-lanternfall-20261216",
+      "source": "docs/experiments/astra-lanternfall-20261216.md",
+      "tool_ids": [
+        "lanternfall"
+      ],
+      "index_note": "Lanternfall · Keep the orbital approach for editorial selection. No episode placement was approved."
+    },
+    {
+      "id": "astra-doorless-explainer-video-20261216",
+      "source": "docs/experiments/astra-doorless-explainer-video-20261216.md",
+      "tool_ids": [
+        "doorless-explainer-video"
+      ],
+      "index_note": "Explainer Video · Keep the editorial graphics workflow. No individual layout won. This was the review graphics test, not a series shot."
+    },
+    {
+      "id": "codefilm-make-the-film-20261216",
+      "source": "docs/experiments/codefilm-make-the-film-20261216.md",
+      "tool_ids": [
+        "make-the-film"
+      ],
+      "index_note": "Make the Film · Touch A won. The click lands at 7.50 s. Moving it to 5.20 s suggested foreknowledge."
+    },
+    {
+      "id": "codefilm-fframes-20261216",
+      "source": "docs/experiments/codefilm-fframes-20261216.md",
+      "tool_ids": [
+        "fframes"
+      ],
+      "index_note": "FFrames · No renderer winner selected. The accepted sensor scene uses a separate custom glass effect."
+    },
+    {
+      "id": "codefilm-papercraft-20261216",
+      "source": "docs/experiments/codefilm-papercraft-20261216.md",
+      "tool_ids": [
+        "papercraft"
+      ],
+      "index_note": "Papercraft · Metropolis A selected. Window at 10.70 s in the scene. B at 12.60 s retained as an alternate."
+    },
+    {
+      "id": "codefilm-openmotion-20261216",
+      "source": "docs/experiments/codefilm-openmotion-20261216.md",
+      "tool_ids": [
+        "openmotion"
+      ],
+      "index_note": "OpenMotion · Technical pass after recovery. No preference for the editor was recorded."
+    },
+    {
+      "id": "codefilm-video-shotcraft-20261216",
+      "source": "docs/experiments/codefilm-video-shotcraft-20261216.md",
+      "tool_ids": [
+        "video-shotcraft"
+      ],
+      "index_note": "Video Shotcraft · One Touch R2 approved as an in-film promo. C preferred for Recovery."
+    },
+    {
+      "id": "codefilm-ffmpeg-skill-20261216",
+      "source": "docs/experiments/codefilm-ffmpeg-skill-20261216.md",
+      "tool_ids": [
+        "ffmpeg-skill"
+      ],
+      "index_note": "FFmpeg Skill · The owner preferred C, combining the B sound bridge with revised memory panels. The measured A/B difference does not apply to C."
+    },
+    {
+      "id": "night-city-djeada-blender-mcp-20261216",
+      "source": "docs/experiments/night-city-djeada-blender-mcp-20261216.md",
+      "tool_ids": [
+        "djeada-blender-mcp"
+      ],
+      "index_note": "Blender MCP Server · Reuse the road, curbs, lamps and shopfronts for scale before detailing the skyline."
+    },
+    {
+      "id": "night-city-mromidev-blender-20261216",
+      "source": "docs/experiments/night-city-mromidev-blender-20261216.md",
+      "tool_ids": [
+        "mromidev-blender"
+      ],
+      "index_note": "Claude Blender Skills · The owner liked the combined flight. Retain the approach to a fixed target for Recovery."
+    },
+    {
+      "id": "night-city-digitalkeed-blender-20261216",
+      "source": "docs/experiments/night-city-digitalkeed-blender-20261216.md",
+      "tool_ids": [
+        "digitalkeed-blender"
+      ],
+      "index_note": "Blender Agent Skills · Retain the two-scale review before approving night exteriors. The owner accepted the combined review, with no tool-by-tool ranking."
+    },
+    {
+      "id": "radar-friday-motion-canvas-20261216",
+      "source": "docs/experiments/radar-friday-motion-canvas-20261216.md",
+      "tool_ids": [
+        "motion-canvas"
+      ],
+      "index_note": "Motion Canvas · Reuse the editable chart with a shared clock."
+    },
+    {
+      "id": "radar-friday-event-driven-narration-20261216",
+      "source": "docs/experiments/radar-friday-event-driven-narration-20261216.md",
+      "tool_ids": [
+        "event-driven-narration"
+      ],
+      "index_note": "Event-driven narration · Reuse prepared cues for the interruption at the glass."
+    },
+    {
+      "id": "radar-friday-parakeet-mlx-20261216",
+      "source": "docs/experiments/radar-friday-parakeet-mlx-20261216.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "Parakeet MLX · Keep authored captions and review cue timing manually."
+    },
+    {
+      "id": "radar-bill-banana3-25d-parallax-20261216",
+      "source": "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md",
+      "tool_ids": [
+        "banana3-25d-parallax"
+      ],
+      "index_note": "Maobao parallax · Retain as a subtle option for layered stills. The owner preferred the separate foreground wipe in C."
+    },
+    {
+      "id": "radar-bill-ffmpeg-20261216",
+      "source": "docs/experiments/radar-bill-ffmpeg-20261216.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "FFmpeg and local contour composite · Owner preferred C for the signature shot. A foreground post hides the change from the document to the ampoule."
+    },
+    {
+      "id": "radar-bill-blueprint-architecture-20261216",
+      "source": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+      "tool_ids": [
+        "blueprint-architecture",
+        "blender"
+      ],
+      "index_note": "Blueprint and Blender · Use for spatial checks only. Give the vial more room on the right."
+    },
+    {
+      "id": "ai-bubble-discrete-threshold-states-20261216",
+      "source": "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md",
+      "tool_ids": [
+        "motion-canvas"
+      ],
+      "index_note": "Motion Canvas · Keep the discrete state logic. Cut 02 uses new red and green graphics."
+    },
+    {
+      "id": "ai-bubble-closing-price-row-check-20261216",
+      "source": "docs/experiments/ai-bubble-closing-price-row-check-20261216.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "FFmpeg and browser capture · Cut 02 accepted for packaging. Retain the final frame check."
+    },
+    {
+      "id": "ai-bubble-voice-handoff-20261216",
+      "source": "docs/experiments/ai-bubble-voice-handoff-20261216.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "FFmpeg stereo and mono comparison · No preference recorded for the study."
+    },
+    {
+      "id": "shopify-editions-catalog-focus-20261217",
+      "source": "docs/experiments/shopify-editions-catalog-focus-20261217.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "FFmpeg and OpenCV screencast framing · Owner accepted the revised timing and framing in the review."
+    },
+    {
+      "id": "shopify-editions-memory-links-20261217",
+      "source": "docs/experiments/shopify-editions-memory-links-20261217.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Memory Links A and B · Owner preferred A. Preserve neighboring paths around the current association."
+    },
+    {
+      "id": "tonfeld-browser-0392-20261217",
+      "source": "docs/experiments/tonfeld-browser-0392-20261217.md",
+      "tool_ids": [
+        "tonfeld"
+      ],
+      "index_note": "TONFELD Browser 0.39.2 via tonfeld_browser_preview: anonymous public HTTPS read and tab PNG only. Example Domain read, nonempty PNG returned, stop and empty list confirmed."
+    },
+    {
+      "id": "tonfeld-fw-20261218",
+      "source": "docs/experiments/tonfeld-fw-20261218.md",
+      "tool_ids": [
+        "tonfeld"
+      ],
+      "index_note": "Local playback advanced during Studio frame seeks. Separate MCP inspection and 4–7 s export on Recovery B."
+    },
+    {
+      "id": "titanic-astra-20261218",
+      "source": "docs/experiments/titanic-astra-20261218.md",
+      "tool_ids": [
+        "tonfeld"
+      ],
+      "index_note": "Preserved deck indicators A through D and gate opening while shortening the lift passage from 24.2 to 16.2 seconds."
+    },
+    {
+      "id": "robot-dogs-20261218",
+      "source": "docs/experiments/robot-dogs-20261218.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Upper captions cleared the wheels in the detail cut."
+    },
+    {
+      "id": "cybercab-20261218",
+      "source": "docs/experiments/cybercab-20261218.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Timed the reversal after a foreground car cleared the riders."
     }
   ]
 }
