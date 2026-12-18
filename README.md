@@ -26,7 +26,7 @@ open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
 ## Current release · [v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0)
 
-Local Production Intelligence was published as an experimental prerelease on 13 December 2026. The [16 December studio audit](docs/audits/studio-2026-12-16.md) covers recent work and the remaining cross-production test for v0.16.0.
+Local Production Intelligence was published as an experimental prerelease on 13 December 2026. The [16 December studio audit](docs/audits/studio-2026-12-16.md) covers recent work and the accepted cross-production test for v0.16.0.
 
 A notification appeared for one frame in a deliberately mistimed export.
 [Step through the test](docs/productions/radar-redaction.md) and see how a

@@ -11,6 +11,16 @@ and compatible proposed chains,read [search](references/arsenal-search.md) and u
 Search/comparison alone never authorises execution. This skill selects and records;
 it does not replace rendering skills or confer permission to publish.
 
+For requested anonymous public web reads and tab PNGs, default to
+[TONFELD Browser 0.39.2](../../docs/experiments/tonfeld-browser-0392-20261217.md)
+via tonfeld_browser_preview. Verify the live schema first. Use a fresh space,
+openPublic and scoped read/screenshot. Always stop our space and confirm removal.
+Routine approval excludes recording, accounts and desktop capture.
+The one-off FW-BROWSER-0392 review is complete. For requested tab recordings,
+check [capture limits](../../docs/experiments/tonfeld-browser-0392-20261217.md)
+and [the Titanic recording](../../docs/experiments/titanic-astra-20261218.md).
+Confirm source readiness and inspect encoded dimensions before editing.
+
 For a new owner-selected production, check the [post-release work blocks](../../docs/post-release-validation.md)
 and run at least one relevant experiment on each production. Log the question, baseline, measured or observed result and reuse decision. Use a local fallback when access is blocked. Routine QA and unchanged reuse do not count. Do not
 make every film run all blocks or start a separate benchmark/budget automatically.

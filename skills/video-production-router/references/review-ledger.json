@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -304,7 +304,7 @@
       "id": "ffmpeg",
       "name": "FFmpeg",
       "url": "https://github.com/FFmpeg/FFmpeg",
-      "reviewed": "2026-12-02",
+      "reviewed": "2026-12-17",
       "review_basis": "Retained AssBench production/trial evidence plus previous scoped evidence;no fresh upstream audit.",
       "upstream_revision": null,
       "disposition": "supported_scoped",
@@ -385,7 +385,12 @@
         "docs/experiments/radar09-occlusion-20261213.md",
         "docs/experiments/music-lab-edit-20261214.md",
         "docs/experiments/chatcut-local-cut-20261214.md",
-        "docs/experiments/bepi-clocks-20261214.md"
+        "docs/experiments/bepi-clocks-20261214.md",
+        "docs/experiments/radar-bill-ffmpeg-20261216.md",
+        "docs/experiments/ai-bubble-closing-price-row-check-20261216.md",
+        "docs/experiments/ai-bubble-voice-handoff-20261216.md",
+        "docs/experiments/shopify-editions-catalog-focus-20261217.md",
+        "docs/experiments/shopify-editions-memory-links-20261217.md"
       ],
       "followup_reviews": [
         {
@@ -630,6 +635,55 @@
           "date": "2026-12-15",
           "scope": "Encoded three authored corridor edits and two platform masters. Geometry rendered by original WebGL code. FFmpeg handled encoding.",
           "evidence": "docs/experiments/radar-splat-2026-12-15.md"
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/radar-bill-ffmpeg-20261216.md",
+          "outcome": "The fixed outline averaged 10.4 pixels to the nearest bright contour, versus zero for a fresh outline from the same frame. OpenCV made the contours and FFmpeg encoded the comparison. Recovery tested the transition separately with three edits. Owner preferred C for the signature shot. A foreground post hides the change from the document to the ampoule.",
+          "next_trial_or_retest_condition": "The contour test measures self-consistency only. The preference concerns the wipe, not a quantitative tracking verdict."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/ai-bubble-closing-price-row-check-20261216.md",
+          "outcome": "Date selection hit a dividend row on SOXX. Matching the traded price and checking the decoded highlight corrected it. The revised frame keeps the trading date visible. Cut 02 accepted for packaging. Retain the final frame check.",
+          "next_trial_or_retest_condition": "The public event page failed certificate verification locally. Its outcome is an editorial graphic."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/ai-bubble-voice-handoff-20261216.md",
+          "outcome": "Same two voice lines and shot change. A switches during the pause and B during speech. A and B differ by 0.2 LU in each format. No preference recorded for the study.",
+          "next_trial_or_retest_condition": "Level matching alone does not establish intelligibility. Preserve separate listening review."
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/shopify-editions-catalog-focus-20261217.md",
+          "outcome": "The median highlighted Shopify Catalog rectangle grew from 162 by 34 pixels to 312 by 66 pixels when the camera followed the commentary. A color and shape filter located the rectangle in all 188 sampled frames per view. Owner accepted the revised timing and framing in the review.",
+          "next_trial_or_retest_condition": "This measures the label box. No comprehension or search speed was measured. Search was filmed separately and the return to the graph is a cut."
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/shopify-editions-memory-links-20261217.md",
+          "outcome": "Seven original memory plates connected Jun, the signature and the sealed ampoule. A retained adjacent memories. B dimmed the edges and moved closer. Owner preferred A. Preserve neighboring paths around the current association.",
+          "next_trial_or_retest_condition": "Brightness and camera distance changed together. The choice applies to the full treatment. No placement in the episode is locked."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/robot-dogs-20261218.md",
+          "outcome": "Caption placement compared across matched portrait exports.",
+          "next_trial_or_retest_condition": "Retest on a shot with a moving upper subject."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/cybercab-20261218.md",
+          "outcome": "Timed a punch-in after an obstruction without retiming footage.",
+          "next_trial_or_retest_condition": "Check reveal visibility on different foreground motion."
         }
       ],
       "followups": [
@@ -1084,7 +1138,7 @@
       "id": "parakeet-mlx",
       "name": "parakeet-mlx",
       "url": "https://github.com/senstella/parakeet-mlx",
-      "reviewed": "2026-12-04",
+      "reviewed": "2026-12-16",
       "review_basis": "Retained actual native execution and bounded source/QA comparison; owner review pending.",
       "upstream_revision": "parakeet-mlx0.8.0;mlx0.32.5;model ed2b7e8c15f9aaa0b5772e2efb986255eaef7e15",
       "disposition": "tested_scoped",
@@ -1094,7 +1148,8 @@
       "evidence": [
         "docs/tool-research.md",
         "docs/experiments/subtitle-trim-parakeet-2026-12-04.md",
-        "docs/productions/subtitle-trim.md"
+        "docs/productions/subtitle-trim.md",
+        "docs/experiments/radar-friday-parakeet-mlx-20261216.md"
       ],
       "followups": [
         {
@@ -1102,6 +1157,15 @@
           "kind": "subtitle_trim_accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/subtitle-trim.md",
           "outcome": "Owner accepted exact two12s pilots;204.967sEnglishfilm built with native results,real inserts,actual waveform,originalscore/canonicalending.Full-filmreviewpending;rawParakeet gate failure remains,no broad timing qualification."
+        }
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/radar-friday-parakeet-mlx-20261216.md",
+          "outcome": "12 of 14 first word pieces within 250 ms of amplitude onset at 0.012. Lines 3 and 14 were 290 and 310 ms early. Raw text confused buy with by and returned 5% points. Keep authored captions and review cue timing manually.",
+          "next_trial_or_retest_condition": "Amplitude is a proxy. Check more speakers before automatic alignment."
         }
       ]
     },
@@ -1380,7 +1444,8 @@
       "next_trial_or_retest_condition": "Inspect the existing profile and evidence first; test only the specific changed or missing requirement.",
       "evidence": [
         "skills/video-production-router/references/tools.json",
-        "docs/research/tool-intake-2026-12-11.md"
+        "docs/research/tool-intake-2026-12-11.md",
+        "docs/research/tool-intake-2026-12-16.md"
       ],
       "followup_reviews": [
         {
@@ -1389,6 +1454,13 @@
           "evidence": "docs/research/tool-intake-2026-12-11.md",
           "outcome": "Official Labs links Flow Music. Landing advertises Lyria 3.5, Producer, Veo, FX/stems and Spaces. Existing card retained; account, credits, commercial output rights and export untested. No reopening of MUSIC-CUE-01.",
           "next_trial_or_retest_condition": "Onlynewconcretemissingrequirement:own15–20smotif,oneinstrument/dynamicrevision,WAV/stems ifavailable,motifretention/peaks/listening. No generation orspendselected."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "source_followup_no_execution",
+          "evidence": "docs/research/tool-intake-2026-12-16.md",
+          "outcome": "Section and stem editing. Check preservation outside the selected section on cleared audio.",
+          "next_trial_or_retest_condition": "Section and stem editing. Check preservation outside the selected section on cleared audio."
         }
       ]
     },
@@ -1902,7 +1974,7 @@
       "id": "blender",
       "name": "Blender",
       "url": "https://github.com/blender/blender",
-      "reviewed": "2026-12-05",
+      "reviewed": "2026-12-16",
       "review_basis": "Primary-source documentation and licence review only; no installation, model download, voice upload, generation or paid call",
       "upstream_revision": "2858241a2b1fa67e173d4af6b3ff4f7fbd5a9ec2",
       "disposition": "partial",
@@ -1936,7 +2008,12 @@
         "docs/experiments/radar08-previs-20261213.md",
         "docs/experiments/recovery-lighting-20261213.md",
         "docs/productions/recovery-render.md",
-        "docs/experiments/ai-mesh-fixer-20261215.md"
+        "docs/experiments/ai-mesh-fixer-20261215.md",
+        "docs/experiments/radar-tennis-20261216.md",
+        "docs/experiments/bmj-stage-20261216.md",
+        "docs/experiments/lid-transfer-20261216.md",
+        "docs/experiments/praxis-motion-20261216.md",
+        "docs/experiments/radar-bill-blueprint-architecture-20261216.md"
       ],
       "followup_reviews": [
         {
@@ -2074,6 +2151,34 @@
           "date": "2026-12-15",
           "scope": "Three matched CPU frames at 32 samples. Reference views only. Different blending and timing scope.",
           "evidence": "docs/experiments/radar-splat-2026-12-15.md"
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "stage_light_probe",
+          "evidence": "docs/experiments/bmj-stage-20261216.md",
+          "outcome": "Cycles stage and five lighting states on existing geometry. Owner accepted the landscape edit. Preferred the softer B panel light in the private transfer. No inference about voice localization.",
+          "next_trial_or_retest_condition": "Isolate timing or inspect occlusion on a new shot."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "lid_motion_probe",
+          "evidence": "docs/experiments/lid-transfer-20261216.md",
+          "outcome": "Cycles hinge and canopy pose libraries, one repeat image matched. Owner accepted the landscape film and motion B. The extra reversal in C felt unnatural. No ranking of the tools.",
+          "next_trial_or_retest_condition": "Rebuild a second prop with independent validation."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "predictive_motion_probe",
+          "evidence": "docs/experiments/praxis-motion-20261216.md",
+          "outcome": "Rendered 61 articulated poses. Reversible parameter check matched MCP. Both vertical edits accepted. In the separate compositing test the owner chose the translucent future hand A for clarity. This does not rank the Blender tools.",
+          "next_trial_or_retest_condition": "Rebuild a second prop with independent validation."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+          "outcome": "Simplified table rebuilt with bkit helpers. Assigning the scene root resolved the first run failure. Hand proxy, file and vial centers stayed in frame after changing the reverse light.",
+          "next_trial_or_retest_condition": "No full clinic rebuild, actor performance or occlusion validation."
         }
       ],
       "followups": [
@@ -2130,7 +2235,7 @@
       "id": "motion-canvas",
       "name": "Motion Canvas",
       "url": "https://github.com/motion-canvas/motion-canvas",
-      "reviewed": "2026-12-03",
+      "reviewed": "2026-12-16",
       "review_basis": "Primary-source review and bounded native local pilot;owner creative/listening judgement pending.",
       "upstream_revision": "7b91435c301d530351dcf5ebb91dd139c002e405",
       "disposition": "tested_scoped",
@@ -2149,7 +2254,9 @@
         "docs/experiments/lightbeam-light-map-masks-20261208.md",
         "docs/experiments/motion-input-player-20261209.md",
         "docs/experiments/hemam-editorial-tracking-2026-12-11.md",
-        "docs/experiments/radar09-mask-20261213.md"
+        "docs/experiments/radar09-mask-20261213.md",
+        "docs/experiments/radar-friday-motion-canvas-20261216.md",
+        "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md"
       ],
       "followup_reviews": [
         {
@@ -2218,6 +2325,20 @@
           "kind": "owner_first_delivery_publication_acceptance",
           "evidence": "docs/productions/exsak-hemam-art-review.md",
           "outcome": "Owner supplied https://youtu.be/477USY-AjmY and explicitly no corrections;exact art-review v1 picture/sound and embedded tracked labels accepted by owner_report. Zero owner-requested revision rounds;not zero internal QA fixes or a standalone comparative rating. Rankings unchanged."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/radar-friday-motion-canvas-20261216.md",
+          "outcome": "Three curves show 5 and 15 points per day and a revised Wednesday. Native render completed despite Vite metadata timeouts. Reuse the editable chart with a shared clock.",
+          "next_trial_or_retest_condition": "Verify metadata persistence before relying on editor saves. Keep live action around the graph."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/ai-bubble-discrete-threshold-states-20261216.md",
+          "outcome": "The first cut showed daily snapshots separately from a persistent event result. Two, three and one of three tracked prices crossed thresholds across three closes. Keep the discrete state logic. Cut 02 uses new red and green graphics.",
+          "next_trial_or_retest_condition": "The earlier look was returned as too dry. Do not treat the first cut as visually approved."
         }
       ]
     },
@@ -3007,16 +3128,26 @@
       "id": "event-driven-narration",
       "name": "Event-driven narration method",
       "url": "https://www.youtube.com/watch?v=eA9_Q6d2H-g",
-      "reviewed": "2026-10-26",
-      "upstream_revision": null,
-      "disposition": "candidate",
-      "review_basis": "Developer-video transcript and official THE FINALS PRIME TIME notes reviewed; owner-selected bounded method trial, no execution",
-      "scope_and_findings": "Selected game events drive contextual commentary mixed with prepared lines in reference game. Retain independent post-capture method: timestamped verified event ->short line ->one cleared voice ->timeline placement. Reference materials expose no separate reusable Embark tool/API; no general video understanding, live latency or voice-copy rights inferred. Existing project journal/timeline reused, no executable provider added.",
+      "reviewed": "2026-12-16",
+      "upstream_revision": "Framewright local events.py 2026-12-16",
+      "disposition": "partial",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "scope_and_findings": "Known words in timed narration drive the curves, screen replay and effects. The local test covers this direction only. Reuse prepared cues for the interruption at the glass.",
       "licence_note": "Independent narration workflow inspired by public developer explanation; no reusable Embark tool/API or licence to game voices/code/assets established by inspected materials. Use authorised footage and a cleared voice/TTS route, with separate source/output/service rights and cost checks. Retention grants no generation, cloning, upload, spending or publication authority.",
-      "next_trial_or_retest_condition": "Choose authorised30-45s clip with three verified events and one cleared voice. Check factual accuracy, timing against encoded picture, pronunciation/naturalness and absence of unnecessary chatter. Retain event evidence, line/audio placement, source/output revisions, settings, manual effort and cost; owner preference separate. Start offline after capture; live mode needs separate test.",
+      "next_trial_or_retest_condition": "Check against unprepared speech separately. No automatic direction or scene choice was tested.",
       "evidence": [
         "docs/research/event-driven-narration.md",
-        "docs/experiment-queue.md"
+        "docs/experiment-queue.md",
+        "docs/experiments/radar-friday-event-driven-narration-20261216.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/radar-friday-event-driven-narration-20261216.md",
+          "outcome": "Known words in timed narration drive the curves, screen replay and effects. The local test covers this direction only. Reuse prepared cues for the interruption at the glass.",
+          "next_trial_or_retest_condition": "Check against unprepared speech separately. No automatic direction or scene choice was tested."
+        }
       ]
     },
     {
@@ -3816,7 +3947,8 @@
         "docs/experiment-queue.md",
         "docs/experiments/sand3d-microcontroland-map-2026-12-03.md",
         "docs/productions/microcontroland.md",
-        "docs/experiments/sand3d-reef-wave-phase-2026-12-09.md"
+        "docs/experiments/sand3d-reef-wave-phase-2026-12-09.md",
+        "docs/research/tool-intake-2026-12-16.md"
       ],
       "followup_reviews": [
         {
@@ -3836,6 +3968,13 @@
           "kind": "native_wave_phase_cutaway",
           "evidence": "docs/experiments/sand3d-reef-wave-phase-2026-12-09.md",
           "outcome": "Finite phase/wavelength field, repeated frame and cold 13041-vertex reopen passed. Native540p24 insert reused in reef full-v1; owner-reported publication https://youtu.be/NKNzPMeytEg accepts its use in that film only. No standalone tool preference, fluid-physics or ranking promotion."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "source_followup_no_execution",
+          "evidence": "docs/research/tool-intake-2026-12-16.md",
+          "outcome": "Review object provenance and scale against a simple controlled part.",
+          "next_trial_or_retest_condition": "Review object provenance and scale against a simple controlled part."
         }
       ]
     },
@@ -5011,7 +5150,7 @@
       "id": "openmotion",
       "name": "OpenMotion",
       "url": "https://github.com/nexu-io/openmotion",
-      "reviewed": "2026-12-08",
+      "reviewed": "2026-12-16",
       "review_basis": "Pinned source review plus local native MCP authoring/import/revision and bounded export attempt;see case for terminal outcome",
       "upstream_revision": "fcbaa2b0296167b0f14f47aa6c414f5bdd41316f",
       "disposition": "supported_scoped",
@@ -5024,7 +5163,8 @@
         "docs/research/tool-intake-2026-12-05.md",
         "docs/experiments/openmotion-overlay-timing-2026-12-05.md",
         "docs/productions/partial-render-review.md",
-        "docs/experiments/openmotion-panel-ui-2026-12-08.md"
+        "docs/experiments/openmotion-panel-ui-2026-12-08.md",
+        "docs/experiments/codefilm-openmotion-20261216.md"
       ],
       "followup_reviews": [
         {
@@ -5069,7 +5209,27 @@
           "kind": "owner_reported_full_film_publication",
           "evidence": "docs/productions/ai-cut-audit.md",
           "outcome": "Owner link https://youtu.be/pxvPatcIsg8 accepts delivered full-v2 creative/listening as used. No independent remote identity/metrics or general tool adoption;native limits unchanged."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/codefilm-openmotion-20261216.md",
+          "outcome": "Saved and reopened versions 2 and 3 of the original town. Moved the window from 2.45 to 4.35 s. Preview conflict interrupted polling. A concurrent request returned EXPORT_BUSY. Both jobs passed after checking the first output and resubmitting the saved revision. Technical pass after recovery. No preference for the editor was recorded.",
+          "next_trial_or_retest_condition": "Queue exports sequentially, inspect actual job files, and verify revision before retry. The later metropolis cut used direct browser rendering at 24 fps. No claim about manual Studio editing."
+        },
+        {
+          "date": "2026-12-18",
+          "source": "docs/research/tool-intake-2026-12-18.md",
+          "basis": "documentation_only",
+          "evidence": "docs/research/tool-intake-2026-12-18.md",
+          "upstream_revision": "8f550c3a371f972ac4987dd47ed0456ebde275cf",
+          "finding": "Current README documents a fixed version MP4 and editable HTML with media. Prior scoped trials remain tied to their tested builds.",
+          "probe": "Only if a new handoff warrants it, check serialized export and unchanged frames after one revision."
         }
+      ],
+      "source_urls": [
+        "https://github.com/nexu-io/openmotion",
+        "https://github.com/nexu-io/openmotion/tree/8f550c3a371f972ac4987dd47ed0456ebde275cf"
       ]
     },
     {
@@ -6147,7 +6307,17 @@
       "next_trial_or_retest_condition": "Ветка существующего PARAM-SHOT/video-guided-rig:пин версии,копия своей сцены,read-onlyинспекция,одна правка/undo/save/reopen,проверка неизменённых объектов. Не устанавливать через прочитанный installer автоматически.",
       "evidence": [
         "docs/research/tool-intake-2026-12-02-b.md",
-        "docs/research/video-guided-rig-animation.md"
+        "docs/research/video-guided-rig-animation.md",
+        "docs/research/tool-intake-2026-12-16.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "source_followup_no_execution",
+          "evidence": "docs/research/tool-intake-2026-12-16.md",
+          "outcome": "Reference for bridge comparison on an isolated scene.",
+          "next_trial_or_retest_condition": "Reference for bridge comparison on an isolated scene."
+        }
       ]
     },
     {
@@ -6285,7 +6455,7 @@
       "id": "blueprint-architecture",
       "name": "Blueprint procedural architecture recipe",
       "url": "https://github.com/Nyxera0x/blueprint",
-      "reviewed": "2026-12-02",
+      "reviewed": "2026-12-16",
       "review_basis": "Primary README/docs/licence plus pinned metadata review;no install,model execution,account grant,upload or paid call. Blender version check separately recorded.",
       "upstream_revision": "2d3463e42de902bef64157fdfb0dc1d09790b740",
       "disposition": "partial",
@@ -6294,7 +6464,8 @@
       "next_trial_or_retest_condition": "Review retained short probe for actual scene fit;do not rerun unchanged. Full upstream pipeline/models/asset integration and higher quality require a separate concrete need.",
       "evidence": [
         "docs/research/tool-intake-2026-12-02-b.md",
-        "docs/experiments/blueprint-clinic-previs-2026-12-02.md"
+        "docs/experiments/blueprint-clinic-previs-2026-12-02.md",
+        "docs/experiments/radar-bill-blueprint-architecture-20261216.md"
       ],
       "followup_reviews": [
         {
@@ -6302,6 +6473,13 @@
           "kind": "bounded_episode_preparation_trial",
           "evidence": "docs/experiments/blueprint-clinic-previs-2026-12-02.md",
           "outcome": "Blueprint primitives: cold clinic spatial animatic. See counted case for exact scope,corrections,technical checks and pending owner appraisal;no full production approval."
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+          "outcome": "Simplified table rebuilt with bkit helpers. Assigning the scene root resolved the first run failure. Hand proxy, file and vial centers stayed in frame after changing the reverse light. Use for spatial checks only. Give the vial more room on the right.",
+          "next_trial_or_retest_condition": "No full clinic rebuild, actor performance or occlusion validation."
         }
       ]
     },
@@ -8055,25 +8233,35 @@
       "id": "fframes",
       "name": "fframes",
       "url": "https://github.com/dmtrKovalenko/fframes",
-      "reviewed": "2026-12-06",
-      "review_basis": "Pinned primary README,metadata,licence/manifests and selected linked instructions;documentation only. No installation,execution,model download,account grant or paid call.",
-      "upstream_revision": "4dbf1e8a88f74ac539e7cbfd4ead6896bd3f62c3",
-      "disposition": "conditional",
-      "scope_and_findings": "Отдельный Rust/SVG video renderer с покадровым render_frame, Skia GPU/Metal, CPU-вариантом и собственным preview. Это не HTML-обёртка. Короткие титры, диаграммы и процедурные сцены, если подтвердится удобство экспорта.",
+      "reviewed": "2026-12-16",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "upstream_revision": "1.5.0 Cargo registry, CPU debug",
+      "disposition": "partial",
+      "scope_and_findings": "Identical drawing instructions through FFrames, Three.js and OpenCV. All hit frame 96. For the FFrames color revision the first 96 decoded frames matched. A 4–6 s render returned 48 frames, mean absolute channel difference 1.406 out of 255 versus the full edit. No renderer winner selected. The accepted sensor scene uses a separate custom glass effect.",
       "licence_note": "MIT код; FFmpeg/кодеки, Skia, шрифты и медиа отдельно.",
-      "next_trial_or_retest_condition": "После отдельного допуска сборки: 8 секунд, SVG/текст и один видеослой, MP4, диапазон кадров и одна правка. Замерять на нашем Mac; не переносить авторское faster.",
+      "next_trial_or_retest_condition": "Check the encoder first. This build fell back to MPEG-4 Part 2 and required a separate H.264 preview. The initial Git checkout failed. Timings under variable I/O do not establish a speed ranking.",
       "stack_admission": {
-        "basis": "documentation_only",
-        "current_host": "Existing AppleSilicon/macOS studio;this source review does not install or qualify a runtime.",
-        "current_status": "Rust; системные codec/build зависимости. Prebuilt Skia/FFmpeg поддерживаются не для всех feature-комбинаций; возможна большая сборка. CPU-проект не включает preview. Brew/npx из подборки не запускались.",
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Identical drawing instructions through FFrames, Three.js and OpenCV. All hit frame 96. For the FFrames color revision the first 96 decoded frames matched. A 4–6 s render returned 48 frames, mean absolute channel difference 1.406 out of 255 versus the full edit.",
         "alternative_targets": [
           "Only a documented compatible host/account after scoped admission"
         ],
-        "requirements_and_unknowns": "Exact selected version,resources,provider terms andsource/output rights remain per-trial checks. No quality/speed advantage established.",
-        "recheck_trigger": "После отдельного допуска сборки: 8 секунд, SVG/текст и один видеослой, MP4, диапазон кадров и одна правка. Замерять на нашем Mac; не переносить авторское faster."
+        "requirements_and_unknowns": "Check the encoder first. This build fell back to MPEG-4 Part 2 and required a separate H.264 preview. The initial Git checkout failed. Timings under variable I/O do not establish a speed ranking.",
+        "recheck_trigger": "Check the encoder first. This build fell back to MPEG-4 Part 2 and required a separate H.264 preview. The initial Git checkout failed. Timings under variable I/O do not establish a speed ranking."
       },
       "evidence": [
-        "docs/research/tool-intake-2026-12-06.md"
+        "docs/research/tool-intake-2026-12-06.md",
+        "docs/experiments/codefilm-fframes-20261216.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/codefilm-fframes-20261216.md",
+          "outcome": "Identical drawing instructions through FFrames, Three.js and OpenCV. All hit frame 96. For the FFrames color revision the first 96 decoded frames matched. A 4–6 s render returned 48 frames, mean absolute channel difference 1.406 out of 255 versus the full edit. No renderer winner selected. The accepted sensor scene uses a separate custom glass effect.",
+          "next_trial_or_retest_condition": "Check the encoder first. This build fell back to MPEG-4 Part 2 and required a separate H.264 preview. The initial Git checkout failed. Timings under variable I/O do not establish a speed ranking."
+        }
       ]
     },
     {
@@ -8155,26 +8343,36 @@
       "id": "papercraft",
       "name": "Papercraft",
       "url": "https://github.com/xikhar/papercraft",
-      "reviewed": "2026-12-07",
-      "review_basis": "Pinnedsource review plusboundednativeexecution;initialfailuresandcorrectionsretained.",
-      "upstream_revision": "30e9aaff8aa244e2237f3ea8921952dcd2e8cda8",
-      "disposition": "partial",
-      "scope_and_findings": "One authoredfoldedisland,nativeexportanddeterministicseek;ownervisualpending.",
+      "reviewed": "2026-12-16",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "upstream_revision": "30e9aaff",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Used paperkit-2d for seeded textures and original canvas art. The pitched-roof town contradicted the story world. Rebuilt the skyline with flat roofs, bridges and high rises, preserving the paper and the window timing comparison. Metropolis A selected. Window at 10.70 s in the scene. B at 12.60 s retained as an alternate.",
       "licence_note": "MIT skill; референсы, изображения и vendored части имеют отдельные условия.",
-      "next_trial_or_retest_condition": "Ownerreviewofretainedscope;newscene/soundrequireseparateadmission. Nounchangedautomaticretry.",
+      "next_trial_or_retest_condition": "Check skyline and silhouette against the series before polishing motion. This test covers a layered illustration only.",
       "stack_admission": {
-        "basis": "bounded_execution",
-        "current_host": "Existing AppleSilicon/macOS studio;this source review does not install or qualify a runtime.",
-        "current_status": "One authoredfoldedisland,nativeexportanddeterministicseek;ownervisualpending.",
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Used paperkit-2d for seeded textures and original canvas art. The pitched-roof town contradicted the story world. Rebuilt the skyline with flat roofs, bridges and high rises, preserving the paper and the window timing comparison.",
         "alternative_targets": [
           "Only a documented compatible host/account after scoped admission"
         ],
-        "requirements_and_unknowns": "Exact selected version,resources,provider terms andsource/output rights remain per-trial checks. No quality/speed advantage established.",
-        "recheck_trigger": "6–8 секунд: три здания раскрываются по очереди, затем камера меняет угол; проверить пересечения, тени и повтор кадра."
+        "requirements_and_unknowns": "Check skyline and silhouette against the series before polishing motion. This test covers a layered illustration only.",
+        "recheck_trigger": "Check skyline and silhouette against the series before polishing motion. This test covers a layered illustration only."
       },
       "evidence": [
         "docs/research/tool-intake-2026-12-06.md",
-        "docs/experiments/papercraft-sentinel-2026-12-07.md"
+        "docs/experiments/papercraft-sentinel-2026-12-07.md",
+        "docs/experiments/codefilm-papercraft-20261216.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/codefilm-papercraft-20261216.md",
+          "outcome": "Used paperkit-2d for seeded textures and original canvas art. The pitched-roof town contradicted the story world. Rebuilt the skyline with flat roofs, bridges and high rises, preserving the paper and the window timing comparison. Metropolis A selected. Window at 10.70 s in the scene. B at 12.60 s retained as an alternate.",
+          "next_trial_or_retest_condition": "Check skyline and silhouette against the series before polishing motion. This test covers a layered illustration only."
+        }
       ]
     },
     {
@@ -8231,25 +8429,35 @@
       "id": "make-the-film",
       "name": "Make the Film",
       "url": "https://github.com/JamesDimachkie/make-the-film",
-      "reviewed": "2026-12-06",
-      "review_basis": "Pinned primary README,metadata,licence/manifests and selected linked instructions;documentation only. No installation,execution,model download,account grant or paid call.",
-      "upstream_revision": "1a0c9f5ebdb0f764bab5ee059024b8811416ac34",
-      "disposition": "conditional",
-      "scope_and_findings": "Компактный метод от открытого brief к workprint, собственному renderer, звуку на одном clock и финальной проверке. Это инструкции, не готовый движок. Полезны workprint и общий clock, которые можно применять в существующем маршруте.",
+      "reviewed": "2026-12-16",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "upstream_revision": "04f6df49",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Used the directing guide with a custom procedural glass insert, existing dialogue and two timing passes. A rough cut placed the speaker under Jun’s question. Held on the glass until the answer and removed a repeated head turn. Touch A won. The click lands at 7.50 s. Moving it to 5.20 s suggested foreknowledge.",
       "licence_note": "Apache-2.0 skill; зависимости и активы отдельно.",
-      "next_trial_or_retest_condition": "Одно новое требование на 6–8 секундах; не писать новый движок ради повторения уже работающего монтажа.",
+      "next_trial_or_retest_condition": "Use a voiced workprint to decide who appears to be speaking. Keep anticipation only for a deliberate story change. The guide itself did not render the film.",
       "stack_admission": {
-        "basis": "documentation_only",
-        "current_host": "Existing AppleSilicon/macOS studio;this source review does not install or qualify a runtime.",
-        "current_status": "Низкоуровневые библиотеки по задаче; автор рекомендует сильный NVIDIA/EGL/CUDA host для показательных тяжёлых примеров. Отдельной нашей проверки нет.",
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Used the directing guide with a custom procedural glass insert, existing dialogue and two timing passes. A rough cut placed the speaker under Jun’s question. Held on the glass until the answer and removed a repeated head turn.",
         "alternative_targets": [
           "Only a documented compatible host/account after scoped admission"
         ],
-        "requirements_and_unknowns": "Exact selected version,resources,provider terms andsource/output rights remain per-trial checks. No quality/speed advantage established.",
-        "recheck_trigger": "Одно новое требование на 6–8 секундах; не писать новый движок ради повторения уже работающего монтажа."
+        "requirements_and_unknowns": "Use a voiced workprint to decide who appears to be speaking. Keep anticipation only for a deliberate story change. The guide itself did not render the film.",
+        "recheck_trigger": "Use a voiced workprint to decide who appears to be speaking. Keep anticipation only for a deliberate story change. The guide itself did not render the film."
       },
       "evidence": [
-        "docs/research/tool-intake-2026-12-06.md"
+        "docs/research/tool-intake-2026-12-06.md",
+        "docs/experiments/codefilm-make-the-film-20261216.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/codefilm-make-the-film-20261216.md",
+          "outcome": "Used the directing guide with a custom procedural glass insert, existing dialogue and two timing passes. A rough cut placed the speaker under Jun’s question. Held on the glass until the answer and removed a repeated head turn. Touch A won. The click lands at 7.50 s. Moving it to 5.20 s suggested foreknowledge.",
+          "next_trial_or_retest_condition": "Use a voiced workprint to decide who appears to be speaking. Keep anticipation only for a deliberate story change. The guide itself did not render the film."
+        }
       ]
     },
     {
@@ -8306,50 +8514,70 @@
       "id": "video-shotcraft",
       "name": "Video Shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft",
-      "reviewed": "2026-12-06",
-      "review_basis": "Pinned primary README,metadata,licence/manifests and selected linked instructions;documentation only. No installation,execution,model download,account grant or paid call.",
-      "upstream_revision": "4f563b92a0faa6d401ed67249c369609cc304c60",
-      "disposition": "conditional",
-      "scope_and_findings": "Shot recipes, реальные page captures, Remotion, beat/sound design, Motion Workbench; заявлен editable JianYing draft. Карточки планов и редактируемая передача монтажа, если поможет обзорам устройств.",
+      "reviewed": "2026-12-16",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "upstream_revision": "16e66b02 + Remotion 4.0.535",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Tested a text mask, split panels, circular transition and wordmark. Reframed Jun inside the right panel. Replaced the timed-out headless shell with installed Chrome. Adapted the panel idea in a separate OpenCV composite for Recovery. One Touch R2 approved as an in-film promo. C preferred for Recovery.",
       "licence_note": "Apache-2.0 skill; Remotion eligibility, media и providers отдельно.",
-      "next_trial_or_retest_condition": "8–10 секунд из своих кадров: одна правка в workbench и независимое открытие проекта; MP4 и timeline handoff проверять отдельно.",
+      "next_trial_or_retest_condition": "Check each face at the narrowest crop. Clear the panels before the empty chair becomes the focus. Preserve the regular FW ident at the end of the long review.",
       "stack_admission": {
-        "basis": "documentation_only",
-        "current_host": "Existing AppleSilicon/macOS studio;this source review does not install or qualify a runtime.",
-        "current_status": "Remotion/Node route; документация называет проверку JianYing Pro 11.2 macOS, это не наш CapCut handoff. Referral/generation routes не запускались.",
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Tested a text mask, split panels, circular transition and wordmark. Reframed Jun inside the right panel. Replaced the timed-out headless shell with installed Chrome. Adapted the panel idea in a separate OpenCV composite for Recovery.",
         "alternative_targets": [
           "Only a documented compatible host/account after scoped admission"
         ],
-        "requirements_and_unknowns": "Exact selected version,resources,provider terms andsource/output rights remain per-trial checks. No quality/speed advantage established.",
-        "recheck_trigger": "8–10 секунд из своих кадров: одна правка в workbench и независимое открытие проекта; MP4 и timeline handoff проверять отдельно."
+        "requirements_and_unknowns": "Check each face at the narrowest crop. Clear the panels before the empty chair becomes the focus. Preserve the regular FW ident at the end of the long review.",
+        "recheck_trigger": "Check each face at the narrowest crop. Clear the panels before the empty chair becomes the focus. Preserve the regular FW ident at the end of the long review."
       },
       "evidence": [
-        "docs/research/tool-intake-2026-12-06.md"
+        "docs/research/tool-intake-2026-12-06.md",
+        "docs/experiments/codefilm-video-shotcraft-20261216.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/codefilm-video-shotcraft-20261216.md",
+          "outcome": "Tested a text mask, split panels, circular transition and wordmark. Reframed Jun inside the right panel. Replaced the timed-out headless shell with installed Chrome. Adapted the panel idea in a separate OpenCV composite for Recovery. One Touch R2 approved as an in-film promo. C preferred for Recovery.",
+          "next_trial_or_retest_condition": "Check each face at the narrowest crop. Clear the panels before the empty chair becomes the focus. Preserve the regular FW ident at the end of the long review."
+        }
       ]
     },
     {
       "id": "ffmpeg-skill",
       "name": "FFmpeg Skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "reviewed": "2026-12-06",
-      "review_basis": "Pinned primary README,metadata,licence/manifests and selected linked instructions;documentation only. No installation,execution,model download,account grant or paid call.",
-      "upstream_revision": "7d7c17b031631308c8a0aaefbd5b3e3211b62930",
-      "disposition": "conditional",
-      "scope_and_findings": "Локальная Python-standard-library обёртка с machine-readable контрактом, CLI/MCP и 41 инструментом; README выделяет 12 stable. Упрощение одной типовой операции или передачи монтажной задачи.",
+      "reviewed": "2026-12-16",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "upstream_revision": "041d3f3a + FFmpeg 9.1",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Used probe, cut, join and check. Allowed 1.25 s overlap for the J-cut. Reused the same AAC stream for A and B after custom leveling. The check found 30 changed frames from 8.25 to 9.50 s, no unexpected interval and no detected audio change. Compressed audio hashes also matched. The owner preferred C, combining the B sound bridge with revised memory panels. The measured A/B difference does not apply to C.",
       "licence_note": "MIT wrapper; лицензия конкретного FFmpeg build и права на медиа отдельно.",
-      "next_trial_or_retest_condition": "Наш файл: reframe/normalize и одна controlled revision, точные границы и PCM; сравнить с сохранённой прямой FFmpeg-командой.",
+      "next_trial_or_retest_condition": "Use a shared audio master for controlled tests. Distinguish intentional similarity warnings from failures. Keep loudness and caption checks for the delivery itself.",
       "stack_admission": {
-        "basis": "documentation_only",
-        "current_host": "Existing AppleSilicon/macOS studio;this source review does not install or qualify a runtime.",
-        "current_status": "Нужны установленный FFmpeg/ffprobe и Python. Не следует считать все 41 операции одинаково проверенными или менять наш стандарт preview.",
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Used probe, cut, join and check. Allowed 1.25 s overlap for the J-cut. Reused the same AAC stream for A and B after custom leveling. The check found 30 changed frames from 8.25 to 9.50 s, no unexpected interval and no detected audio change. Compressed audio hashes also matched.",
         "alternative_targets": [
           "Only a documented compatible host/account after scoped admission"
         ],
-        "requirements_and_unknowns": "Exact selected version,resources,provider terms andsource/output rights remain per-trial checks. No quality/speed advantage established.",
-        "recheck_trigger": "Наш файл: reframe/normalize и одна controlled revision, точные границы и PCM; сравнить с сохранённой прямой FFmpeg-командой."
+        "requirements_and_unknowns": "Use a shared audio master for controlled tests. Distinguish intentional similarity warnings from failures. Keep loudness and caption checks for the delivery itself.",
+        "recheck_trigger": "Use a shared audio master for controlled tests. Distinguish intentional similarity warnings from failures. Keep loudness and caption checks for the delivery itself."
       },
       "evidence": [
-        "docs/research/tool-intake-2026-12-06.md"
+        "docs/research/tool-intake-2026-12-06.md",
+        "docs/experiments/codefilm-ffmpeg-skill-20261216.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/codefilm-ffmpeg-skill-20261216.md",
+          "outcome": "Used probe, cut, join and check. Allowed 1.25 s overlap for the J-cut. Reused the same AAC stream for A and B after custom leveling. The check found 30 changed frames from 8.25 to 9.50 s, no unexpected interval and no detected audio change. Compressed audio hashes also matched. The owner preferred C, combining the B sound bridge with revised memory panels. The measured A/B difference does not apply to C.",
+          "next_trial_or_retest_condition": "Use a shared audio master for controlled tests. Distinguish intentional similarity warnings from failures. Keep loudness and caption checks for the delivery itself."
+        }
       ]
     },
     {
@@ -9256,17 +9484,17 @@
       "id": "tonfeld",
       "name": "TONFELD / STUDIO",
       "url": "https://github.com/markoblogo/TONFELD",
-      "reviewed": "2026-12-12",
+      "reviewed": "2026-12-17",
       "review_basis": "Retained 0.13.0 failure and independent 0.13.1 retest, extended by packaged 0.14.0 A/B acceptance on real media and a preserved-profile clone.",
       "upstream_revision": "Private Preview0.18.2 application ZIP c7290c83e0e9169600e68baa0ab12015c49539e4b291515adabacb57ec2599ff; prior0.14and0.18.0 evidence retained",
       "disposition": "tested_scoped",
-      "scope_and_findings": "Private0.18.2 cumulative0.15–0.18block ACCEPTED FOR RETAINED SCOPE after supplied36PASS evidence review and fresh targeted FW checks. Runtime/signature/120manifest entries;L08 21originals/10sessions/13notes/twoQuits;review1/review2/inspection resend byte-idempotent;review2 afterrestart;interrupted recovery;native UHD fullscreen/Escape and X/CmdQ code0. Prior exact-media oracles/FW-LOCAL-2 retained. Single post-crash blank PLAYER remains INCONCLUSIVE;normal restart passed. Historical uninventoried development profile remains UNKNOWN.",
+      "scope_and_findings": "Private0.18.2 cumulative0.15–0.18block ACCEPTED FOR RETAINED SCOPE after supplied36PASS evidence review and fresh targeted FW checks. Runtime/signature/120manifest entries;L08 21originals/10sessions/13notes/twoQuits;review1/review2/inspection resend byte-idempotent;review2 afterrestart;interrupted recovery;native UHD fullscreen/Escape and X/CmdQ code0. Prior exact-media oracles/FW-LOCAL-2 retained. Single post-crash blank PLAYER remains INCONCLUSIVE;normal restart passed. Historical uninventoried development profile remains UNKNOWN. TONFELD Browser 0.39.2 via tonfeld_browser_preview: anonymous public HTTPS read and tab PNG only. Example Domain read, nonempty PNG returned, stop and empty list confirmed.",
       "licence_note": "Source app declares MIT; dependencies and media retain their licences. This tested local Preview is unreleased,ad-hoc signed and not Apple-notarized; no redistribution or cross-platform qualification inferred.",
       "next_trial_or_retest_condition": "Use source-bound sampled frame inspection on a suitable ordinary production when selected;reproduce startup-loader only if it recurs. New build/contract affecting source,pins,timing,persistence or exchange requires targeted retest. No new feature/public release authorised.",
       "stack_admission": {
         "basis": "bounded_local_execution",
         "current_host": "AppleSiliconMac16GiB/macOS27.2.1",
-        "current_status": "Exact private0.18.2 retained local scope accepted;technical sample-pack/A-B/media/lifecycle capabilities only. No universal production/platform/performance admission.",
+        "current_status": "Exact private0.18.2 retained local scope accepted;technical sample-pack/A-B/media/lifecycle capabilities only. No universal production/platform/performance admission. Owner adopted anonymous public reading and tab screenshots for Framewright. Browser 0.39.2 only.",
         "alternative_targets": [
           "Otherplatforms andHDR/4K notqualified"
         ],
@@ -9274,7 +9502,8 @@
         "recheck_trigger": "Use source-bound sampled frame inspection on a suitable ordinary production when selected;reproduce startup-loader only if it recurs. New build/contract affecting source,pins,timing,persistence or exchange requires targeted retest. No new feature/public release authorised."
       },
       "evidence": [
-        "docs/experiments/tonfeld-studio-acceptance-2026-12-11.md"
+        "docs/experiments/tonfeld-studio-acceptance-2026-12-11.md",
+        "docs/experiments/tonfeld-browser-0392-20261217.md"
       ],
       "followup_reviews": [
         {
@@ -9294,6 +9523,27 @@
           "kind": "independent_0.18.2_cumulative_approval",
           "evidence": "docs/experiments/tonfeld-studio-acceptance-2026-12-11.md",
           "outcome": "Private0.18.2 cumulative0.15–0.18block ACCEPTED FOR RETAINED SCOPE after supplied36PASS evidence review and fresh targeted FW checks. Runtime/signature/120manifest entries;L08 21originals/10sessions/13notes/twoQuits;review1/review2/inspection resend byte-idempotent;review2 afterrestart;interrupted recovery;native UHD fullscreen/Escape and X/CmdQ code0. Prior exact-media oracles/FW-LOCAL-2 retained. Single post-crash blank PLAYER remains INCONCLUSIVE;normal restart passed. Historical uninventoried development profile remains UNKNOWN."
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/tonfeld-browser-0392-20261217.md",
+          "outcome": "TONFELD Browser 0.39.2 via tonfeld_browser_preview: anonymous public HTTPS read and tab PNG only. Example Domain read, nonempty PNG returned, stop and empty list confirmed. Owner adopted anonymous public reading and tab screenshots for Framewright.",
+          "next_trial_or_retest_condition": "Focus UNKNOWN. No recording approval. Recheck live schema after connection changes."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/tonfeld-fw-20261218.md",
+          "outcome": "Playback continued across Studio seeks. MCP inspection and range export returned the requested Recovery B materials.",
+          "next_trial_or_retest_condition": "Test simultaneous Browser recording separately if required."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/titanic-astra-20261218.md",
+          "outcome": "Preserved deck indicators A through D and gate opening while shortening the lift passage from 24.2 to 16.2 seconds.",
+          "next_trial_or_retest_condition": "Check source readiness before input on the next interactive capture."
         }
       ]
     },
@@ -9526,15 +9776,16 @@
       "source_urls": [
         "https://github.com/maobao-ai/banana3-25d-parallax"
       ],
-      "reviewed": "2026-12-12",
-      "review_basis": "Primary-source documentation/code/archive inspection only; no installation, runtime trial, generation, account grant or paid call. Author measurements are not local results.",
-      "upstream_revision": "Read file blob 99addd71285bc334214941a29d187d759ebfd8cb; not a repository commit or executed revision.",
-      "disposition": "candidate",
-      "scope_and_findings": "Generative RGBA layer extraction/inpainting followed by local Python/Pillow/NumPy/OpenCV/FFmpeg plane rendering. Default 8 s at 60 fps is configuration, not measured speed. Antigravity image-generator adapter is not a Codex entitlement. Prepared layers can separate renderer evaluation from model generation. Small parallax, not character articulation or complete 3D.",
+      "reviewed": "2026-12-16",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "upstream_revision": "renderer 1e34d09fa821a5b791c1f8525cf58d950e469c9f",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Three original planes rendered. Automatic zoom rose to 1.1166. Three decoded frames matched on repeated seeks. The episode uses the projection helper. Recovery B uses the native render. Retain as a subtle option for layered stills. The owner preferred the separate foreground wipe in C.",
       "licence_note": "MIT code. Input/output/model terms remain separate. Layer extraction and hidden-background reconstruction are generative; no face-identity guarantee or byte-exact pixel preservation. Do not remove attribution/watermarks from third-party art.",
-      "next_trial_or_retest_condition": "MOTION-COMPONENT-01 / PREVIS-01: own prepared 3-layer fixture, 8 s 1080p60, modest push/orbit versus retained native plane baseline; inspect face/alpha/holes, exact frame count, repeated seeks and loop seam. Generative extraction only later after adapter/access/quote checks.",
+      "next_trial_or_retest_condition": "No broader editor test. Avoid a second copy of the signature during transitions.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-12.md"
+        "docs/research/tool-intake-2026-12-12.md",
+        "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md"
       ],
       "stack_admission": {
         "basis": "documentation_only",
@@ -9551,6 +9802,13 @@
           "date": "2026-12-15",
           "scope": "Silent Earth owner selected B. Local three-plane push and dry-to-speaker edit, limited to retained material.",
           "evidence": "docs/experiments/silent-earth-2026-12-15.md"
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md",
+          "outcome": "Three original planes rendered. Automatic zoom rose to 1.1166. Three decoded frames matched on repeated seeks. The episode uses the projection helper. Recovery B uses the native render. Retain as a subtle option for layered stills. The owner preferred the separate foreground wipe in C.",
+          "next_trial_or_retest_condition": "No broader editor test. Avoid a second copy of the signature during transitions."
         }
       ]
     },
@@ -9712,26 +9970,36 @@
         "https://github.com/Misakago/langcore-live2d-studio",
         "https://langcore-live2d-studio.togetherconsider.workers.dev/"
       ],
-      "reviewed": "2026-12-12",
-      "review_basis": "Primary-source documentation/code/archive inspection only; no installation, runtime trial, generation, account grant or paid call. Author measurements are not local results.",
-      "upstream_revision": "Read file blob 11755c60bc291535a8c987da2397cd2280b92c7e; not a repository commit or executed revision.",
-      "disposition": "conditional",
-      "scope_and_findings": "Own WebGL2 2D rig engine with FFD, masks, hierarchy and secondary physics; NB3-derived multi-part character workflow. Browser candidate for original stylised portraits/NPCs; camera/mic tracking optional. Desktop pet is documented for Windows, not qualified on Mac. MP4/.moc3 export not verified.",
+      "reviewed": "2026-12-16",
+      "review_basis": "Published review and bounded study. Recorded local trial.",
+      "upstream_revision": "eb433788158f",
+      "disposition": "partial",
+      "scope_and_findings": "Connected local speech analysis and English viseme timing to an original vector portrait using the existing Recovery line. The first word starts after a short lead-in. No camera, microphone or full 47-layer character import. Reject this animation. The owner heard close mouth timing. Preserve the timing data for a different portrait.",
       "licence_note": "AGPL-3.0-only code; separate ASSETS_LICENSE restricts bundled assets to CC BY-NC-ND 4.0. Use original/licensed character parts, not bundled mascots in commercial FW films; code obligations remain distinct. No camera/mic permissions granted.",
-      "next_trial_or_retest_condition": "MOTION-COMPONENT-01 / PREVIS-01: small original rig and 5–8 s parameter curve without camera/mic; eye/mouth/neck seams and capture test before considering a large generative decomposition. Not full-body squad/action solution.",
+      "next_trial_or_retest_condition": "Retest the same line with a stronger portrait and independently directed eye and shoulder motion. Do not promote the full rig.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-12.md"
+        "docs/research/tool-intake-2026-12-12.md",
+        "docs/experiments/astra-langcore-live2d-studio-20261216.md"
       ],
       "stack_admission": {
-        "basis": "documentation_only",
-        "current_host": "Existing Apple Silicon macOS studio; external production storage.",
-        "current_status": "React/Vite/WebGL2; MediaPipe available locally for optional tracking. Mac browser support/render cost unknown; Windows desktop features not assumed transferable.",
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Reject this animation. The owner heard close mouth timing. Preserve the timing data for a different portrait.",
         "alternative_targets": [
-          "Selected compatible local or hosted route only after current access, resource and rights checks."
+          "Separate host assessment required."
         ],
-        "requirements_and_unknowns": "React/Vite/WebGL2; MediaPipe available locally for optional tracking. Mac browser support/render cost unknown; Windows desktop features not assumed transferable.",
-        "recheck_trigger": "MOTION-COMPONENT-01 / PREVIS-01: small original rig and 5–8 s parameter curve without camera/mic; eye/mouth/neck seams and capture test before considering a large generative decomposition. Not full-body squad/action solution."
-      }
+        "requirements_and_unknowns": "Retest the same line with a stronger portrait and independently directed eye and shoulder motion. Do not promote the full rig.",
+        "recheck_trigger": "Retest the same line with a stronger portrait and independently directed eye and shoulder motion. Do not promote the full rig."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "speech_timing_probe",
+          "evidence": "docs/experiments/astra-langcore-live2d-studio-20261216.md",
+          "outcome": "Connected local speech analysis and English viseme timing to an original vector portrait using the existing Recovery line. The first word starts after a short lead-in. No camera, microphone or full 47-layer character import. Reject this animation. The owner heard close mouth timing. Preserve the timing data for a different portrait.",
+          "next_trial_or_retest_condition": "Retest the same line with a stronger portrait and independently directed eye and shoulder motion. Do not promote the full rig."
+        }
+      ]
     },
     {
       "id": "visual-skills",
@@ -10282,6 +10550,893 @@
         ],
         "requirements_and_unknowns": "Retest on a copy after version, geometry or profile changes. No physical print or animation transfer verified.",
         "recheck_trigger": "Version, asset or profile change."
+      }
+    },
+    {
+      "id": "irodori-cpu",
+      "name": "Irodori CPU",
+      "url": "https://github.com/nyosegawa/irodori-cpu",
+      "source_urls": [
+        "https://github.com/nyosegawa/irodori-cpu"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "Documentation as of 2026-12-16",
+      "disposition": "candidate",
+      "scope_and_findings": "Japanese CPU speech on Apple Silicon. Compare timing and diction of a short approved Japanese line.",
+      "licence_note": "Check model, runtime and speaker rights separately.",
+      "next_trial_or_retest_condition": "Japanese CPU speech on Apple Silicon. Compare timing and diction of a short approved Japanese line.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only at intake.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Local runtime, resources and quality unverified at intake.",
+        "recheck_trigger": "Japanese CPU speech on Apple Silicon. Compare timing and diction of a short approved Japanese line."
+      }
+    },
+    {
+      "id": "eleven-dubbing",
+      "name": "ElevenLabs Dubbing 2.5",
+      "url": "https://elevenlabs.io",
+      "source_urls": [
+        "https://elevenlabs.io",
+        "https://x.com/ElevenLabs/status/2132868153466384695",
+        "https://elevenlabs.io/blog/eleven-lipsync",
+        "https://x.com/ElevenLabs/status/2133598182601072837"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "Documentation as of 2026-12-16",
+      "disposition": "candidate",
+      "scope_and_findings": "Check two voices, pauses and scene timing in a cleared dialogue. Confirm credits first.",
+      "licence_note": "Service terms, voice consents and upload approval required.",
+      "next_trial_or_retest_condition": "Check two voices, pauses and scene timing in a cleared dialogue. Confirm credits first.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only at intake.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Local runtime, resources and quality unverified at intake.",
+        "recheck_trigger": "Check two voices, pauses and scene timing in a cleared dialogue. Confirm credits first."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-18",
+          "source": "docs/research/tool-intake-2026-12-18.md",
+          "basis": "documentation_only",
+          "evidence": "docs/research/tool-intake-2026-12-18.md",
+          "upstream_revision": "Eleven Lipsync 2026-12-17",
+          "finding": "Eleven Lipsync adds mouth retiming to the localization workflow. Preserving the silent listener is a vendor claim.",
+          "probe": "With approved upload and credits, check a two-shot with speaker change, reaction and silence against source."
+        }
+      ]
+    },
+    {
+      "id": "sandflow-dust",
+      "name": "Sandflow Dust",
+      "url": "https://huggingface.co/collections/Sandflow/dust",
+      "source_urls": [
+        "https://huggingface.co/collections/Sandflow/dust",
+        "https://arxiv.org/abs/2612.20963",
+        "https://github.com/Sandflow-ai/comfyui-dust"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "Documentation as of 2026-12-16",
+      "disposition": "candidate",
+      "scope_and_findings": "Editable Sand3D code to GLB. Defer until compatible hardware and permitted scope. Check bores and dimensions.",
+      "licence_note": "Weights CC BY-NC 4.0. ComfyUI integration Apache-2.0. macOS untested upstream.",
+      "next_trial_or_retest_condition": "Editable Sand3D code to GLB. Defer until compatible hardware and permitted scope. Check bores and dimensions.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only at intake.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Local runtime, resources and quality unverified at intake.",
+        "recheck_trigger": "Editable Sand3D code to GLB. Defer until compatible hardware and permitted scope. Check bores and dimensions."
+      }
+    },
+    {
+      "id": "blender-lab-mcp",
+      "name": "Blender Lab MCP",
+      "url": "https://projects.blender.org/lab/blender_mcp",
+      "source_urls": [
+        "https://projects.blender.org/lab/blender_mcp"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Local Blender runtime check",
+      "upstream_revision": "1.0.2",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Isolated CLI bridge edited and restored camera, pose and surface. Matched direct Python.",
+      "licence_note": "Check upstream code and scene rights. Isolated environment required for studio evaluation.",
+      "next_trial_or_retest_condition": "Rebuild and compare a second prop.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md",
+        "docs/experiments/praxis-motion-20261216.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Isolated CLI bridge edited and restored camera, pose and surface. Matched direct Python.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Full workflow and sustained throughput unverified.",
+        "recheck_trigger": "Next independent rebuild."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "predictive_motion_probe",
+          "evidence": "docs/experiments/praxis-motion-20261216.md",
+          "outcome": "Isolated CLI bridge edited and restored camera, pose and surface. Matched direct Python. Both vertical edits accepted. In the separate compositing test the owner chose the translucent future hand A for clarity. This does not rank the Blender tools.",
+          "next_trial_or_retest_condition": "Rebuild a second prop with independent validation."
+        }
+      ]
+    },
+    {
+      "id": "digitalkeed-blender",
+      "name": "digitalkeed Blender Agent Skills",
+      "url": "https://github.com/digitalkeed/blender-agent-skills",
+      "source_urls": [
+        "https://github.com/digitalkeed/blender-agent-skills"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "upstream_revision": "98ce7f7d / composition, lighting, review",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Applied the written composition, lighting and review guides by hand. At thumbnail size the higher start revealed the skyline. At close range reduced bloom revealed more of the face behind the glass. Retain the two-scale review before approving night exteriors. The owner accepted the combined review, with no tool-by-tool ranking.",
+      "licence_note": "Review licence and third-party portfolio assets before reuse.",
+      "next_trial_or_retest_condition": "Eight guides installed, three applied. No automatic evaluator, no isolated quality score. Geometry and lighting also changed between passes. Recheck at phone size and full frame.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md",
+        "docs/experiments/night-city-digitalkeed-blender-20261216.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Applied the written composition, lighting and review guides by hand. At thumbnail size the higher start revealed the skyline. At close range reduced bloom revealed more of the face behind the glass.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Eight guides installed, three applied. No automatic evaluator, no isolated quality score. Geometry and lighting also changed between passes. Recheck at phone size and full frame.",
+        "recheck_trigger": "Eight guides installed, three applied. No automatic evaluator, no isolated quality score. Geometry and lighting also changed between passes. Recheck at phone size and full frame."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/night-city-digitalkeed-blender-20261216.md",
+          "outcome": "Applied the written composition, lighting and review guides by hand. At thumbnail size the higher start revealed the skyline. At close range reduced bloom revealed more of the face behind the glass. Retain the two-scale review before approving night exteriors. The owner accepted the combined review, with no tool-by-tool ranking.",
+          "next_trial_or_retest_condition": "Eight guides installed, three applied. No automatic evaluator, no isolated quality score. Geometry and lighting also changed between passes. Recheck at phone size and full frame."
+        }
+      ]
+    },
+    {
+      "id": "cc-blender-skill",
+      "name": "RobLe3 CC Blender Skill",
+      "url": "https://github.com/RobLe3/cc-blender-skill",
+      "source_urls": [
+        "https://github.com/RobLe3/cc-blender-skill"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "Documentation as of 2026-12-16",
+      "disposition": "candidate",
+      "scope_and_findings": "Test one reversible material edit through a compatible bridge.",
+      "licence_note": "MIT code. Asset terms separate.",
+      "next_trial_or_retest_condition": "Test one reversible material edit through a compatible bridge.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only at intake.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Local runtime, resources and quality unverified at intake.",
+        "recheck_trigger": "Test one reversible material edit through a compatible bridge."
+      }
+    },
+    {
+      "id": "manfye-blender-film",
+      "name": "manfye Blender Film Making",
+      "url": "https://github.com/manfye/blender-film-making",
+      "source_urls": [
+        "https://github.com/manfye/blender-film-making"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Local Blender Python visual probe",
+      "upstream_revision": "ab6335b5",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Filmkit lights, camera and geometry. Visual helpers only.",
+      "licence_note": "MIT. Visual workflow only.",
+      "next_trial_or_retest_condition": "Keep B on this insert. If timing needs isolation, compare at matched peak energy.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md",
+        "docs/experiments/bmj-stage-20261216.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Filmkit lights, camera and geometry. Visual helpers only.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Other workflows, speed comparison and production quality unverified.",
+        "recheck_trigger": "Keep B on this insert. If timing needs isolation, compare at matched peak energy."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "stage_light_probe",
+          "evidence": "docs/experiments/bmj-stage-20261216.md",
+          "outcome": "Filmkit lights, camera and geometry. Visual helpers only. Owner accepted the landscape edit. Preferred the softer B panel light in the private transfer. No inference about voice localization.",
+          "next_trial_or_retest_condition": "Isolate timing or inspect occlusion on a new shot."
+        }
+      ]
+    },
+    {
+      "id": "mromidev-blender",
+      "name": "mromidev Claude Blender Skills",
+      "url": "https://github.com/mromidev/claude-blender-skills",
+      "source_urls": [
+        "https://github.com/mromidev/claude-blender-skills"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "upstream_revision": "567116bf / blender-film",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Adapted interp_keys from 03_camera.py to control lateral offset, bank and lens. A separate descent curve leveled off at 18 m. The owner liked the combined flight. Retain the approach to a fixed target for Recovery.",
+      "licence_note": "Verify script and example asset rights before use.",
+      "next_trial_or_retest_condition": "Only the interpolation function was executed. The original chase simulation and the complete workflow were not tested. Recheck drift, roll and clearance for a new lens or camera route.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md",
+        "docs/experiments/night-city-mromidev-blender-20261216.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Adapted interp_keys from 03_camera.py to control lateral offset, bank and lens. A separate descent curve leveled off at 18 m.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Only the interpolation function was executed. The original chase simulation and the complete workflow were not tested. Recheck drift, roll and clearance for a new lens or camera route.",
+        "recheck_trigger": "Only the interpolation function was executed. The original chase simulation and the complete workflow were not tested. Recheck drift, roll and clearance for a new lens or camera route."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/night-city-mromidev-blender-20261216.md",
+          "outcome": "Adapted interp_keys from 03_camera.py to control lateral offset, bank and lens. A separate descent curve leveled off at 18 m. The owner liked the combined flight. Retain the approach to a fixed target for Recovery.",
+          "next_trial_or_retest_condition": "Only the interpolation function was executed. The original chase simulation and the complete workflow were not tested. Recheck drift, roll and clearance for a new lens or camera route."
+        }
+      ]
+    },
+    {
+      "id": "djeada-blender-mcp",
+      "name": "djeada Blender MCP Server",
+      "url": "https://github.com/djeada/blender-mcp-server",
+      "source_urls": [
+        "https://github.com/djeada/blender-mcp-server"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Local production trial, bounded to the documented case.",
+      "upstream_revision": "0.4.1 / 8fbb8984",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Local stdio returned street-scene with 16 stages. Camera was third. Ran the street_block, building_facade and fog_volume recipes directly in Blender 5.3.0. Reuse the road, curbs, lamps and shopfronts for scale before detailing the skyline.",
+      "licence_note": "MIT. External assets require separate checks.",
+      "next_trial_or_retest_condition": "The upper towers were custom geometry. The final Metal pass used distance haze. No end-to-end remote Blender execution or fidelity test of the native volume. Check physical scale and camera clearance on reuse.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md",
+        "docs/experiments/night-city-djeada-blender-mcp-20261216.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Local stdio returned street-scene with 16 stages. Camera was third. Ran the street_block, building_facade and fog_volume recipes directly in Blender 5.3.0.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "The upper towers were custom geometry. The final Metal pass used distance haze. No end-to-end remote Blender execution or fidelity test of the native volume. Check physical scale and camera clearance on reuse.",
+        "recheck_trigger": "The upper towers were custom geometry. The final Metal pass used distance haze. No end-to-end remote Blender execution or fidelity test of the native volume. Check physical scale and camera clearance on reuse."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/night-city-djeada-blender-mcp-20261216.md",
+          "outcome": "Local stdio returned street-scene with 16 stages. Camera was third. Ran the street_block, building_facade and fog_volume recipes directly in Blender 5.3.0. Reuse the road, curbs, lamps and shopfronts for scale before detailing the skyline.",
+          "next_trial_or_retest_condition": "The upper towers were custom geometry. The final Metal pass used distance haze. No end-to-end remote Blender execution or fidelity test of the native volume. Check physical scale and camera clearance on reuse."
+        }
+      ]
+    },
+    {
+      "id": "arjun988-blender",
+      "name": "arjun988 Blender Skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "source_urls": [
+        "https://github.com/arjun988/blender-skills"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "Documentation as of 2026-12-16",
+      "disposition": "candidate",
+      "scope_and_findings": "Try one environment recipe after a baseline exists.",
+      "licence_note": "MIT. Review individual references and assets.",
+      "next_trial_or_retest_condition": "Try one environment recipe after a baseline exists.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only at intake.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Local runtime, resources and quality unverified at intake.",
+        "recheck_trigger": "Try one environment recipe after a baseline exists."
+      }
+    },
+    {
+      "id": "ifbars-blender-agent-studio",
+      "name": "ifBars Blender Agent Studio",
+      "url": "https://github.com/ifBars/blender-agent-studio",
+      "source_urls": [
+        "https://github.com/ifBars/blender-agent-studio"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Local Blender runtime check",
+      "upstream_revision": "3f4fc0a2",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Lathe helper and three-frame motion inspection only.",
+      "licence_note": "MIT. External media and connectors separate.",
+      "next_trial_or_retest_condition": "Rebuild and compare a second prop.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md",
+        "docs/experiments/lid-transfer-20261216.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Lathe helper and three-frame motion inspection only.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Full workflow and sustained throughput unverified.",
+        "recheck_trigger": "Next independent rebuild."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "lid_motion_probe",
+          "evidence": "docs/experiments/lid-transfer-20261216.md",
+          "outcome": "Lathe helper and three-frame motion inspection only. Owner accepted the landscape film and motion B. The extra reversal in C felt unnatural. No ranking of the tools.",
+          "next_trial_or_retest_condition": "Rebuild a second prop with independent validation."
+        }
+      ]
+    },
+    {
+      "id": "rust-blender-mcp",
+      "name": "EL4CTEO Rust Blender MCP",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "source_urls": [
+        "https://github.com/EL4CTEO/rust-blender-mcp"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Local Blender runtime check",
+      "upstream_revision": "0.5.7",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Three typed edits matched direct Python after reopening.",
+      "licence_note": "Apache-2.0. Disable arbitrary execution during comparison.",
+      "next_trial_or_retest_condition": "Rebuild and compare a second prop.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md",
+        "docs/experiments/lid-transfer-20261216.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Three typed edits matched direct Python after reopening.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Full workflow and sustained throughput unverified.",
+        "recheck_trigger": "Next independent rebuild."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "lid_motion_probe",
+          "evidence": "docs/experiments/lid-transfer-20261216.md",
+          "outcome": "Three typed edits matched direct Python after reopening. Owner accepted the landscape film and motion B. The extra reversal in C felt unnatural. No ranking of the tools.",
+          "next_trial_or_retest_condition": "Rebuild a second prop with independent validation."
+        }
+      ]
+    },
+    {
+      "id": "el4cteo-blender-skills",
+      "name": "EL4CTEO Blender Skills",
+      "url": "https://github.com/EL4CTEO/blender-skills",
+      "source_urls": [
+        "https://github.com/EL4CTEO/blender-skills"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Camera framing script only",
+      "upstream_revision": "1c54784c5d8fa96e542fa0d570c0db1124cf7073",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "145-frame orbit. 16 failures at 22 mm, zero at 20 mm.",
+      "licence_note": "MIT scripts. Preserve licence. Studio-owned geometry.",
+      "next_trial_or_retest_condition": "Retest on a shot with an occluding foreground object.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md",
+        "docs/experiments/radar-tennis-20261216.md",
+        "docs/experiments/bmj-stage-20261216.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Camera framing script passed on a 20 mm proxy orbit.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Other tools, visual occlusion and speed not evaluated.",
+        "recheck_trigger": "Test camera framing across a moving shot under explicit margins."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-16",
+          "kind": "stage_light_probe",
+          "evidence": "docs/experiments/bmj-stage-20261216.md",
+          "outcome": "Reopened scene. 68 microphone grille objects across 32 frames. Owner accepted the landscape edit. Grille bounds checked on source poses only. No ranking of the tool.",
+          "next_trial_or_retest_condition": "Isolate timing or inspect occlusion on a new shot."
+        }
+      ]
+    },
+    {
+      "id": "locally-uncensored",
+      "name": "Locally Uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "source_urls": [
+        "https://github.com/PurpleDoubleD/locally-uncensored"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "Documentation as of 2026-12-16",
+      "disposition": "candidate",
+      "scope_and_findings": "Apple Silicon beta. Defer heavy testing until storage and memory budget are known.",
+      "licence_note": "AGPL-3.0 application. Check weights separately. No cloud access assumed.",
+      "next_trial_or_retest_condition": "Apple Silicon beta. Defer heavy testing until storage and memory budget are known.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-16.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only at intake.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Local runtime, resources and quality unverified at intake.",
+        "recheck_trigger": "Apple Silicon beta. Defer heavy testing until storage and memory budget are known."
+      }
+    },
+    {
+      "id": "trace-mushich",
+      "name": "Trace",
+      "url": "https://amirmushich.com/lab/trace/tool/",
+      "source_urls": [
+        "https://amirmushich.com/lab/trace/tool/"
+      ],
+      "licence_note": "Web tool and output permissions need separate review. Use cleared inputs.",
+      "evidence": [
+        "docs/experiments/astra-trace-mushich-20261216.md"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Published review and bounded study. Recorded local trial.",
+      "upstream_revision": "Web capture, revision unknown",
+      "disposition": "not_adopted",
+      "scope_and_findings": "Five source shots and one retry. The moving city produced 1,126,264 points. All 125 frames of the first restaurant export stayed at or below luma code 23. Both restaurant runs reported 55,496 points. Cut both memory composites. Losing the face undermined the reaction.",
+      "next_trial_or_retest_condition": "Reserve for moving architecture studies. Test a controlled camera move before attributing the failure to parallax.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Cut both memory composites. Losing the face undermined the reaction.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Reserve for moving architecture studies. Test a controlled camera move before attributing the failure to parallax.",
+        "recheck_trigger": "Reserve for moving architecture studies. Test a controlled camera move before attributing the failure to parallax."
+      }
+    },
+    {
+      "id": "afterlight-piscine",
+      "name": "Afterlight",
+      "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+      "source_urls": [
+        "https://afterlight-piscine-des-ormes.openai.chatgpt.site/"
+      ],
+      "licence_note": "Reference only. No rights to reuse the original pool geometry or redistribute the demo assumed.",
+      "evidence": [
+        "docs/experiments/astra-afterlight-piscine-20261216.md"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Published review and bounded study. Reference transfer only.",
+      "upstream_revision": "Browser demo, revision unknown",
+      "disposition": "reference_only",
+      "scope_and_findings": "Recorded a walk, turn and light change in Piscine des Ormes. Built Transit independently in WebGL. The camera descends towards reflective water as cold light turns warm. Keep the five-second corridor transition for editorial selection. The decision covers our shot only.",
+      "next_trial_or_retest_condition": "Try a cut on the shared breath into the pool. The earlier fixed-camera lighting test is separate.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Keep the five-second corridor transition for editorial selection. The decision covers our shot only.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Try a cut on the shared breath into the pool. The earlier fixed-camera lighting test is separate.",
+        "recheck_trigger": "Try a cut on the shared breath into the pool. The earlier fixed-camera lighting test is separate."
+      }
+    },
+    {
+      "id": "cloud-lab",
+      "name": "Cloud Lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "source_urls": [
+        "https://github.com/lovisdotio/cloud-lab"
+      ],
+      "licence_note": "MIT code by Lovis Odin. Retain notice when distributing code.",
+      "evidence": [
+        "docs/experiments/astra-cloud-lab-20261216.md"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Published review and bounded study. Recorded local trial.",
+      "upstream_revision": "1.0.0",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Eight upstream checks passed. Rendered 72 frames per light with the same cumulus path and seed at 960 x 540. The three Cycles stills used different geometry and lighting. Keep the sky study. No preferred light or final scene placement was chosen.",
+      "next_trial_or_retest_condition": "Choose lighting against adjacent footage. Do not rank render speeds against the unmatched Cycles control.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Keep the sky study. No preferred light or final scene placement was chosen.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Choose lighting against adjacent footage. Do not rank render speeds against the unmatched Cycles control.",
+        "recheck_trigger": "Choose lighting against adjacent footage. Do not rank render speeds against the unmatched Cycles control."
+      }
+    },
+    {
+      "id": "peach-blossom-spring",
+      "name": "Peach Blossom Spring",
+      "url": "https://github.com/JimLiu/taohuayuan",
+      "source_urls": [
+        "https://github.com/JimLiu/taohuayuan"
+      ],
+      "licence_note": "No blanket reuse permission established for demo assets, type, recordings or music.",
+      "evidence": [
+        "docs/experiments/astra-peach-blossom-spring-20261216.md"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Published review and bounded study. Reference transfer only.",
+      "upstream_revision": "Reference tree 0b37c5fa3cb9, live build unknown",
+      "disposition": "reference_only",
+      "scope_and_findings": "Recorded real, petal and ink routes in the interactive demo. Applied independent ink and cyan machine-vision treatments to the same approved Recovery B opening. No external style engine was imported. Reject the new treatments. Preserve the previously accepted capsule opening B.",
+      "next_trial_or_retest_condition": "Use the original shot where a reflection carries the story. Test styling on a different subject only if needed.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Reject the new treatments. Preserve the previously accepted capsule opening B.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Use the original shot where a reflection carries the story. Test styling on a different subject only if needed.",
+        "recheck_trigger": "Use the original shot where a reflection carries the story. Test styling on a different subject only if needed."
+      }
+    },
+    {
+      "id": "sprite-stacking",
+      "name": "Sprite Stacking",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "source_urls": [
+        "https://github.com/danielwh2/sprite-stacking"
+      ],
+      "licence_note": "MIT code by Daniel White. Original capsule art.",
+      "evidence": [
+        "docs/experiments/astra-sprite-stacking-20261216.md"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Published review and bounded study. Recorded local trial.",
+      "upstream_revision": "4293acec55c9",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Four drawn views produced 42 slices and 16 angles in steps of 22.5 degrees. Checked the 240 x 135 atlas and enlarged playback. No physical Cardputer test. Reject this capsule for the series. The owner found the retro pixel animation too crude.",
+      "next_trial_or_retest_condition": "Keep the atlas for device checks only. Simplify the rails before any hardware test.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Reject this capsule for the series. The owner found the retro pixel animation too crude.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Keep the atlas for device checks only. Simplify the rails before any hardware test.",
+        "recheck_trigger": "Keep the atlas for device checks only. Simplify the rails before any hardware test."
+      }
+    },
+    {
+      "id": "lanternfall",
+      "name": "Lanternfall",
+      "url": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall",
+      "source_urls": [
+        "https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"
+      ],
+      "licence_note": "Reference contract only. The original film has no confirmed redistribution license.",
+      "evidence": [
+        "docs/experiments/astra-lanternfall-20261216.md"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Published review and bounded study. Reference transfer only.",
+      "upstream_revision": "90edd94c03c8",
+      "disposition": "reference_only",
+      "scope_and_findings": "Studied the production contract. Built an original Three.js scene with planet, station and star field modules. Four runs alternated serial and parallel loading in ABBA order. JPEG hashes matched at 0, 3.75, 7.5, 11.25 and 14.95 seconds. Keep the orbital approach for editorial selection. No episode placement was approved.",
+      "next_trial_or_retest_condition": "Keep the shared scene interface. Cache state confounds timings. No team production comparison, token count or speed advantage was established.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Keep the orbital approach for editorial selection. No episode placement was approved.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Keep the shared scene interface. Cache state confounds timings. No team production comparison, token count or speed advantage was established.",
+        "recheck_trigger": "Keep the shared scene interface. Cache state confounds timings. No team production comparison, token count or speed advantage was established."
+      }
+    },
+    {
+      "id": "doorless-explainer-video",
+      "name": "Explainer Video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "source_urls": [
+        "https://github.com/doorlessai/explainer-video"
+      ],
+      "licence_note": "MIT code by Crazy Mei. Verify embedded assets independently.",
+      "evidence": [
+        "docs/experiments/astra-doorless-explainer-video-20261216.md"
+      ],
+      "reviewed": "2026-12-16",
+      "review_basis": "Published review and bounded study. Recorded local trial.",
+      "upstream_revision": "87e202fa6ffa",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "One illustrative weekly allowance with three 15 second layouts. A uses custom Canvas, B adapts Kinetic Data Poster type and camera, C combines stage typography with the studio palette. The same 60 point balance and three-day projection drive all three. Keep the editorial graphics workflow. No individual layout won. This was the review graphics test, not a series shot.",
+      "next_trial_or_retest_condition": "Compare readability at delivery size on the next explainer. No claim about real Codex account limits or native portrait output.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Keep the editorial graphics workflow. No individual layout won. This was the review graphics test, not a series shot.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Compare readability at delivery size on the next explainer. No claim about real Codex account limits or native portrait output.",
+        "recheck_trigger": "Compare readability at delivery size on the next explainer. No claim about real Codex account limits or native portrait output."
+      }
+    },
+    {
+      "id": "humanoit",
+      "name": "Humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "source_urls": [
+        "https://github.com/azakhary/humanoit",
+        "https://humanoit.dev/",
+        "https://github.com/azakhary/humanoit/blob/main/docs/browser-and-mcp.md",
+        "https://x.com/azakhary/status/2133222828396724334"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "577032eaa47d7a0e7d3e17f314a07f1b88553ba8",
+      "disposition": "candidate",
+      "scope_and_findings": "Browser character editor and local companion. MCP head triptych, editable project and GLB export. Procedural grooming and garment construction via MCP remain future work.",
+      "licence_note": "MIT original code. Check character data, textures, models and third-party assets independently.",
+      "next_trial_or_retest_condition": "Check front, profile and three-quarter face landmarks across save, reopen and GLB import in Blender.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Browser character editor and local companion. MCP head triptych, editable project and GLB export. Procedural grooming and garment construction via MCP remain future work.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime and output quality unverified. MIT original code. Check character data, textures, models and third-party assets independently.",
+        "recheck_trigger": "Check front, profile and three-quarter face landmarks across save, reopen and GLB import in Blender."
+      }
+    },
+    {
+      "id": "physika",
+      "name": "Physika",
+      "url": "https://github.com/voyager-so/physika",
+      "source_urls": [
+        "https://github.com/voyager-so/physika"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "3839fdf5ff4355f6e8565391acdcc2ee122d8af1",
+      "disposition": "candidate",
+      "scope_and_findings": "CPU rigid bodies, fracture, debris and dust. Apple Silicon documented. Linux benchmarks need local controls.",
+      "licence_note": "MIT or Apache-2.0 engine, GPL-3.0-or-later Blender add-on, MIT examples.",
+      "next_trial_or_retest_condition": "Compare one impact with native Blender. Log initial drift, bake time, penetration and playback after reopening with caches.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. CPU rigid bodies, fracture, debris and dust. Apple Silicon documented. Linux benchmarks need local controls.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime and output quality unverified. MIT or Apache-2.0 engine, GPL-3.0-or-later Blender add-on, MIT examples.",
+        "recheck_trigger": "Compare one impact with native Blender. Log initial drift, bake time, penetration and playback after reopening with caches."
+      }
+    },
+    {
+      "id": "cinetic",
+      "name": "Cinetic Studio",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "source_urls": [
+        "https://github.com/Leonxlnx/cinetic"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "ba59853731b5c1a8053fcdc979120f62921ce040",
+      "disposition": "candidate",
+      "scope_and_findings": "Local tools for motion typography, compositing, pace and export checks with Python and FFmpeg.",
+      "licence_note": "MIT skill. Example film and sound sources require separate review.",
+      "next_trial_or_retest_condition": "Change one label in an original silent eight-second spot. Check adjacent frames and re-export cost against OpenMotion.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Local tools for motion typography, compositing, pace and export checks with Python and FFmpeg.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime and output quality unverified. MIT skill. Example film and sound sources require separate review.",
+        "recheck_trigger": "Change one label in an original silent eight-second spot. Check adjacent frames and re-export cost against OpenMotion."
+      }
+    },
+    {
+      "id": "open-design",
+      "name": "OpenDesign",
+      "url": "https://github.com/nexu-io/open-design",
+      "source_urls": [
+        "https://github.com/nexu-io/open-design"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "cf58d3857424853f2307c92566c48cdd314c2c12",
+      "disposition": "candidate",
+      "scope_and_findings": "Design workspace with DESIGN.md, HTML artifacts and an OpenMotion handoff.",
+      "licence_note": "Apache-2.0 repository. Check templates, plugins and connected providers separately.",
+      "next_trial_or_retest_condition": "Test whether one approved palette and type pair survive a local handoff and a single revision.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Design workspace with DESIGN.md, HTML artifacts and an OpenMotion handoff.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime and output quality unverified. Apache-2.0 repository. Check templates, plugins and connected providers separately.",
+        "recheck_trigger": "Test whether one approved palette and type pair survive a local handoff and a single revision."
+      }
+    },
+    {
+      "id": "opendesign-tv",
+      "name": "OpenDesign TV",
+      "url": "https://github.com/nexu-io/opendesign-tv",
+      "source_urls": [
+        "https://github.com/nexu-io/opendesign-tv",
+        "https://x.com/tuturetom/status/2133163979937661242"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "a39c4275717d45f6f5db6bcef1682f9f44013dee",
+      "disposition": "candidate",
+      "scope_and_findings": "Episode canvas, shot dependencies and timeline. Local shell does not establish offline generation or cost.",
+      "licence_note": "Apache-2.0 repository. Templates, examples, remote models and outputs have independent terms.",
+      "next_trial_or_retest_condition": "Reorder three owned clips with providers disabled. Check IDs, audio offsets and reopen. Stop if remote generation is required.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Episode canvas, shot dependencies and timeline. Local shell does not establish offline generation or cost.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime and output quality unverified. Apache-2.0 repository. Templates, examples, remote models and outputs have independent terms.",
+        "recheck_trigger": "Reorder three owned clips with providers disabled. Check IDs, audio offsets and reopen. Stop if remote generation is required."
+      }
+    },
+    {
+      "id": "o-viewport",
+      "name": "O_Viewport",
+      "url": "https://www.patreon.com/OmarLeyva/posts/o-viewport-v0-10-178513742",
+      "source_urls": [
+        "https://www.patreon.com/OmarLeyva/posts/o-viewport-v0-10-178513742",
+        "https://www.patreon.com/cw/OmarLeyva"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "Public page as of 2026-12-18",
+      "disposition": "candidate",
+      "scope_and_findings": "Windows 11 and 3ds Max 2026 or 2027 required. No native Mac route established.",
+      "licence_note": "Creator distribution terms require review. Check 3ds Max entitlement separately.",
+      "next_trial_or_retest_condition": "Only on an available Windows host compare viewport lighting with the final frame.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Windows 11 and 3ds Max 2026 or 2027 required. No native Mac route established.",
+        "alternative_targets": [
+          "Windows 11 with 3ds Max 2026 or 2027."
+        ],
+        "requirements_and_unknowns": "Runtime and output quality unverified. Creator distribution terms require review. Check 3ds Max entitlement separately.",
+        "recheck_trigger": "Only on an available Windows host compare viewport lighting with the final frame."
+      }
+    },
+    {
+      "id": "monody",
+      "name": "monody",
+      "url": "https://monody.ai/",
+      "source_urls": [
+        "https://monody.ai/",
+        "https://x.com/semrebayrak/status/2133351746105938101"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Primary documentation review",
+      "upstream_revision": "Public page as of 2026-12-18",
+      "disposition": "candidate",
+      "scope_and_findings": "Audio workstation. Channel reconstruction is a promotional claim.",
+      "licence_note": "Check service terms and input permissions. No media submitted.",
+      "next_trial_or_retest_condition": "Defer. For an editing need compare timing and channel alignment on supplied isolated stems only.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Audio workstation. Channel reconstruction is a promotional claim.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime and output quality unverified. Check service terms and input permissions. No media submitted.",
+        "recheck_trigger": "Defer. For an editing need compare timing and channel alignment on supplied isolated stems only."
       }
     }
   ]

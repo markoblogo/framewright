@@ -1,5 +1,27 @@
 # Experiment queue — priorities reconciled 12 December 2026
 
+**FW-BROWSER-0392 · 17 December · review slot used, partial result.** [Evidence Required](experiments/tonfeld-browser-0392-20261217.md). No duplicate. Recheck fixed dimensions on a fresh 0.39.3 connection before further recording. No routine recording approval.
+
+[Radar 13 · 16 December](productions/radar-bill-20261216.md) · MOTION-COMPONENT-01 Maobao rendered three planes. PARAM-SHOT-01 contour comparison and PREVIS-01 reverse angle executed at bounded scope. Recovery R5 signature C preferred.
+
+[Radar 05 · 16 December](productions/radar-friday-20261216.md) · MOTION-COMPONENT-01 rendered three curves. Event-driven narration used 15 prepared cues. ASR-PARAKEET-01 remains partial at 12/14 onsets. Recovery C selected without a timer.
+
+[Night City · three completed trials](productions/night-city-20261216.md) · Reuse street recipes, camera easing and a two-scale light check. Full agent-driven scene generation remains untested.
+
+[Code Film · six completed trials](productions/codefilm-six-20261216.md) · Retain contact timing, flat-roof paper skylines and J-cut panels. Check FFrames codecs and serialize OpenMotion exports.
+
+[Eight Astra trials](productions/astra-eight-20261216.md) · Keep the waterline transition, repeatable sky, orbital assembly and graphics workflow. Reuse only the speech timing from the portrait. The point-cloud composite, capsule treatments and pixel turntable were rejected.
+
+[Praxis motion](experiments/praxis-motion-20261216.md) · Blender Lab MCP edit and restore checked. Owner selected A, the translucent future pose, for this shot.
+
+[Lid movement](experiments/lid-transfer-20261216.md) · Studio lathe and sampling scripts, Rust bridge edits and recorded motion transfer. Owner selected measured motion B. Next check independent rebuilds.
+
+[Stage to panel](experiments/bmj-stage-20261216.md) · Filmkit visual probe and microphone framing executed. Owner selected B for the panel insert. If a later shot needs timing evidence, match peak brightness first.
+
+[Radar 02 · review outcome](experiments/radar-tennis-20261216.md) · Film accepted for packaging. Keep the 145-frame camera check on moving layouts. Contact C is a weak, shot-specific preference. Check in sequence before changing any other cue.
+
+[16 December intake](research/tool-intake-2026-12-16.md) · [Framing probe](experiments/radar-tennis-20261216.md) executed. Next compare a reversible sensor edit in Blender Python, isolated Blender Lab, Rust and Agent Studio. Separate tool latency from rendering. Voice localisation requires cleared dialogue and approved spend. Dust and local video stacks deferred.
+
 [Phosphene](research/phosphene-2026-12-14.md) · Deferred by owner until a new external drive is available. No install or weight downloads before then. After that, compare one short Recovery insert against local editing. No model installed.
 
 14 December 2026 · [BepiColombo clocks](experiments/bepi-clocks-20261214.md) · B accepted for Recovery. Show both full dates.
@@ -73,6 +95,17 @@ Shortlist means selected next work,not five concurrent executions. Only one subs
 [Agreed warm-up format](studio-strengthening-plan-2026-11-26.md#agreed-working-format--small-warm-ups):small queue probes between productions,and as many distinct necessary preparatory probes as a selected review needs. Reserve candidates remain reserve until selected/access-checked;this rule adds no trial families or active tasks.
 
 ## Production opportunity check
+
+### 18 December 2026 · Queued for matching productions
+
+Choose the first relevant opportunity from the [18 December review](research/tool-intake-2026-12-18.md). These four probes run inside other videos only. Skip unrelated entries and keep them queued. Existing production pauses remain in force.
+
+| Priority | Tool | Production cue | Comparison and decision |
+|---|---|---|---|
+| 1 | Humanoit | A recurring character needs consistent reference views | Capture three views of an original face, change the expression, reopen and import GLB in Blender. Compare the eyes, jaw and profile at matched camera settings. Record which details survive. |
+| 2 | Physika | An impact or breaking wall appears in an action shot | Compare 120 frames with native Blender using the same wall, impact and camera. Check drift before impact, intersections, bake time and cache playback after reopening. |
+| 3 | Cinetic | A promo or explainer needs animated typography | Revise one word in an eight-second title. Compare with OpenMotion for legibility, render time and changes outside the edit. |
+| 4 | OpenDesign TV | A narrative or comic sequence needs a shot revision | Reorder three local shots and replace the middle one. Compare with the existing edit after reopening. Verify shot IDs and audio offsets with remote generation disabled. |
 
 Owner update, 12 December 2026. Every new production, including short vertical edits, must run at least one relevant experiment that broadens or deepens a technique, tool or production decision. In the existing brief identify the unknown, control or reference and a checkable criterion. Start with the existing queue. If access fails, choose an affordable local comparison on the same material. For example compare two sound entrances or change one camera parameter. No new spend or installation follows from this rule.
 

@@ -111,6 +111,8 @@ Owner 12 December 2026 — ZERO CENSUS II. Inspect each 3D insert at delivery si
 
 Owner6December2026 — [ZERO CENSUS EpisodeII trailer](productions/zero-census-episode02-trailer.md#owner-correction-6december2026--v2):for this mixed-aspect fiction trailer,the owner rejected small square/portrait clips on blurred or empty fields in either final aspect. Audit the entire edit,not only attached timestamps. Choose subject-safe full-canvas crops,meaningful paired/triptych material or deliberate parallel views;do not stretch faces or fill space with unrelated clips. Keep the local story understandable without revealing its answer. Co-brand marks need matched visible size/axes and a cross centred between them. This is scoped to the trailer;it does not prohibit requested background defocus in real-footage/family films or impose a fixed panel count.
 
+**Landscape edits · 18 December 2026.** Fill the 16:9 frame throughout, including flash cuts. Never centre a vertical or square insert on empty, dark or blurred side fields. Use a proportional crop that preserves the subject and action, extend the scene to landscape with an approved generator, or replace the shot. Check the first, middle and last frames in sequence for clipped faces, hands, props and shifts of scale. Keep a designed multi-panel scene only when the panels tell a shared story.
+
 **Rule:** place overlays and reframe each requested output so they do not obscure
 the relevant body, object or action. For ordinary footage reframing, enlarge proportionally and crop to fill; do not infer nonuniform deformation from “stretch” or “fill the screen”. Review the actual vertical result even if it
 is a crop of a landscape master.
@@ -273,6 +275,8 @@ and footage where they fit. For generated stills intended to read as photos,
 inspect lighting, texture and plausible physical details at delivery size.
 
 ### Rotate stock cutaways
+
+Owner correction 16 December 2026 · AI bubble Cut 02. Check the last three horizontal edits across Radar and science before selecting any stock, including project-local material outside the active index. Check the recurring person, location and server aisle across clips. Count revisions once each, including returned first cuts. Log source, cut and date when rendering. Keep the retired stock history with the library. For a surprise news story, let the performance and the opening action sell the claim, then use a visual reversal and legible primary evidence to challenge it.
 
 The reusable photo and footage library lives in the external studio's
 `tools/b-roll/`, with source, author, licence, subject and actual uses in
