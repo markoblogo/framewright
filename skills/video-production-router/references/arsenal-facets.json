@@ -5917,6 +5917,164 @@
       "licence_note_sha256": "d0953705187c885f542ac3af5332eb8b72c9d70b8278c88fdba6feaccbee6933",
       "applications": [
         {
+          "id": "ffmpeg--droid-flips",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "reaction-crop"
+          ],
+          "version": "Unknown",
+          "scope": "The robot by the charger",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/droid-flips.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/droid-flips.md",
+              "provenance": "retained_report",
+              "note": "Two reaction crops isolated the seated figures."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/droid-flips.md",
+              "provenance": "retained_report",
+              "note": "Separate shots kept the battery labels on one subject each."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/droid-flips.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/droid-flips.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/droid-flips.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Compare the full shot with individual reaction crops at 10.17 and 12.03 seconds. The moving robot crosses the seated pair. The close views keep the battery reading attached to one subject at a time."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/droid-flips.md",
+            "scope": "Film acceptance only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One story across two vertical editions."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "The robot by the charger",
+            "reaction-crop"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--tiny-armor",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "tracking-crop"
+          ],
+          "version": "Unknown",
+          "scope": "A helmet for a compact knight",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/tiny-armor.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/tiny-armor.md",
+              "provenance": "retained_report",
+              "note": "The crop centre followed the walking subject."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/tiny-armor.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/tiny-armor.md",
+              "provenance": "retained_report",
+              "note": "The moving window kept the stride in view."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/tiny-armor.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/tiny-armor.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Compare a fixed centre crop with a moving portrait window. A 405 px crop of the 940 px frame starts near x=267. The walking subject begins near x=279. Tracking keeps the stride visible after a 36-frame helmet detail."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/tiny-armor.md",
+            "scope": "Film acceptance only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One story across two vertical editions."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "A helmet for a compact knight",
+            "tracking-crop"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
           "id": "ffmpeg--florida-fullscreen-portrait",
           "tasks": [
             "video",
@@ -17108,6 +17266,325 @@
             "portrait",
             "foreground wipe",
             "Cybercab"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--quadlab-walkthrough",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "paired-rotation"
+          ],
+          "version": "Local FFmpeg with Pillow",
+          "scope": "Base and smooth OBJ comparison",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/quadlab-walkthrough.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/quadlab-walkthrough.md",
+              "provenance": "retained_report",
+              "note": "Both meshes share the same angle."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/quadlab-walkthrough.md",
+              "provenance": "retained_report",
+              "note": "Labels distinguish 30 and 480 faces."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/quadlab-walkthrough.md",
+              "provenance": "retained_report",
+              "note": "Synchronized rotation shows the rim."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/quadlab-walkthrough.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/quadlab-walkthrough.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "720p25 decode and Chromium package check"
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the combined film.",
+            "source": "docs/experiments/quadlab-walkthrough.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "90.56 seconds of film",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No audience evaluation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "QuadLab",
+            "mesh",
+            "OBJ"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar-nobel-family",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "projected-graph"
+          ],
+          "version": "Local FFmpeg with Pillow",
+          "scope": "Two six-node views of a teaching network",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-nobel-family.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-nobel-family.md",
+              "provenance": "retained_report",
+              "note": "Projected labels checked against frame bounds."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-nobel-family.md",
+              "provenance": "retained_report",
+              "note": "Fixed 28 px labels retain names."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-nobel-family.md",
+              "provenance": "retained_report",
+              "note": "Rotation reveals branch convergence."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-nobel-family.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-nobel-family.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "720p24 decode and Chromium package check"
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the combined film.",
+            "source": "docs/experiments/radar-nobel-family.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "147.17 seconds of film",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No audience evaluation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "academic genealogy",
+            "graph",
+            "labels"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--radar-cortex-172k",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "tensor-trace"
+          ],
+          "version": "Local FFmpeg with Pillow",
+          "scope": "Schematic grid and indexed tensor plot",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-cortex-172k.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-cortex-172k.md",
+              "provenance": "retained_report",
+              "note": "Cursor position follows index."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-cortex-172k.md",
+              "provenance": "retained_report",
+              "note": "Full chart fits within margins."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-cortex-172k.md",
+              "provenance": "retained_report",
+              "note": "Cursor advances across 896 samples."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-cortex-172k.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/radar-cortex-172k.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "720p24 decode and Chromium package check"
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the combined film.",
+            "source": "docs/experiments/radar-cortex-172k.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "98.97 seconds of film",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No audience evaluation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "tensor",
+            "weight inspection"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--vending-bench-20261218",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "photographic-cutaways"
+          ],
+          "version": "Local FFmpeg with Pillow",
+          "scope": "Landscape explainer with 14 photographic cutaways",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/vending-bench-20261218.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/vending-bench-20261218.md",
+              "provenance": "retained_report",
+              "note": "Cutaways used the original timing."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/vending-bench-20261218.md",
+              "provenance": "retained_report",
+              "note": "Shelves and keypad give scale."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/vending-bench-20261218.md",
+              "provenance": "retained_report",
+              "note": "Moving crops filled the frame."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/vending-bench-20261218.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/vending-bench-20261218.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "1080p24 master decoded and package checked."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted the combined film.",
+            "source": "docs/experiments/vending-bench-20261218.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "148.3 seconds",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No audience evaluation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "vending machine",
+            "photographic cutaways",
+            "scale"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -36675,11 +37152,92 @@
     "gemini-live": {
       "tasks": [
         "audio",
-        "translation"
+        "translation",
+        "media-review"
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "acfecd58ade7b5b8e653aa620cbcd56271fed926b4e736785a114c8fdedb2169",
-      "applications": []
+      "applications": [
+        {
+          "id": "gemini-live--blender-live-observers",
+          "tasks": [
+            "media-review"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "window-capture"
+          ],
+          "version": "Unknown",
+          "scope": "Watching six changes in Blender",
+          "evidence": "failed",
+          "sources": [
+            "docs/experiments/blender-live-observers.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "retained_report",
+              "note": "A common screen feed could not be established across both sessions."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "The GPT session produced spoken responses to a changing scene. The second session timed out with screen delivery unconfirmed. Both window checks showed transformed thumbnails. Compare the shared window against a direct source recording before using the replay."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/blender-live-observers.md",
+            "scope": "Film acceptance only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No valid latency comparison or winner."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Watching six changes in Blender",
+            "window-capture"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "reshoot-4d": {
       "tasks": [
@@ -45784,6 +46342,638 @@
       "rights_class": "conditional",
       "licence_note_sha256": "308b130be36f0b16157bf3fea6842c2416493e863612f52fb6819d46ef36da92",
       "applications": []
+    },
+    "moss-tts-2-pro": {
+      "tasks": [
+        "media-review"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "2a4538551b20136d51cd0c40eabaae39b72f080ca2599218b0dd33d1f2a44f58",
+      "applications": []
+    },
+    "pascal-editor": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "3c226fbea083677d2d75fb57eb403093a456f3b52c94472a7f300aeb5e913646",
+      "applications": []
+    },
+    "humanorbit": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "725ab92eb1a03ead688e2a03af3a9d1680ca281920da1e24f5a0d0f49b0401e8",
+      "applications": []
+    },
+    "minimax-h3-orbit": {
+      "tasks": [
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "01b9494cf822182c94ae24122a05a9ee90ab60d6c66c78c3ed1fb7b30aeb6b17",
+      "applications": []
+    },
+    "gpt-live-1-2": {
+      "tasks": [
+        "media-review"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "101914175ebca7787fe399a7866373a3ed767362d19e05c60a47edd2f352a269",
+      "applications": [
+        {
+          "id": "gpt-live-1-2--blender-live-observers",
+          "tasks": [
+            "media-review"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "window-capture"
+          ],
+          "version": "Unknown",
+          "scope": "Watching six changes in Blender",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/blender-live-observers.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "retained_report",
+              "note": "A common screen feed could not be established across both sessions."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/blender-live-observers.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "The GPT session produced spoken responses to a changing scene. The second session timed out with screen delivery unconfirmed. Both window checks showed transformed thumbnails. Compare the shared window against a direct source recording before using the replay."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/blender-live-observers.md",
+            "scope": "Film acceptance only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No valid latency comparison or winner."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Watching six changes in Blender",
+            "window-capture"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "gemini-mac": {
+      "tasks": [
+        "media-review"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "9c88ab5ad659254c79776ec726e94e7704dd1f67de3295232e12f43297214088",
+      "applications": []
+    },
+    "comfy-tatami": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "0d0f422ffbb14f7ff005a1e0d6cc8b983bd3fbefc910380aa3ccf9dff1411c98",
+      "applications": []
+    },
+    "blender-anything": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "b4e8fa3e9f4eb621681fddd0b689264b7def0f03acb2d1eb89ec58f271725fa5",
+      "applications": []
+    },
+    "tempu": {
+      "tasks": [
+        "editing"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "c7d4ef7f89e5477cde89f251e96501e2b9d9c76616e385c5eb57c798f96527fb",
+      "applications": [
+        {
+          "id": "tempu--music-lab-voice",
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "dialogue-mix"
+          ],
+          "version": "Unknown",
+          "scope": "Music Lab · keeping speech clear",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-voice.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "retained_report",
+              "note": "Two round trips reproduced the same 264-sample offset."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-voice.md",
+            "scope": "Film acceptance only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One listening preference cannot rank all tracks."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Music Lab · keeping speech clear",
+            "dialogue-mix"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "logic-pro-mcp": {
+      "tasks": [
+        "editing"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "b81e2fb1bc5c0426e22c928d62f0d1b14d30582ada56b42eafa54e2c95055ae1",
+      "applications": []
+    },
+    "owoevan-music-skill": {
+      "tasks": [
+        "music"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "e26eff16e55e3d927112073fa84a64f0e47176bded6a1478471c554859e5be32",
+      "applications": []
+    },
+    "python-audio-separator": {
+      "tasks": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "0b4af4d93528dc866fd3747ae3620775cfa72a93cee192fef005cca656986810",
+      "applications": [
+        {
+          "id": "python-audio-separator--music-lab-voice",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "dialogue-mix"
+          ],
+          "version": "Unknown",
+          "scope": "Music Lab · keeping speech clear",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-voice.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "retained_report",
+              "note": "The extracted drum stem changed timing choices across all three excerpts."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-voice.md",
+            "scope": "Film acceptance only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One listening preference cannot rank all tracks."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Music Lab · keeping speech clear",
+            "dialogue-mix"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "spotify-basic-pitch": {
+      "tasks": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "b211b0ef160b385796f3fe93e39d852d2eabd9d6f01e78fc862c0a4eef403112",
+      "applications": []
+    },
+    "spotify-pedalboard": {
+      "tasks": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "6a2a0b83e2b1186f9e6270d4e1729db33e96c4cfb24aa6fa495171186c1e6f3c",
+      "applications": [
+        {
+          "id": "spotify-pedalboard--music-lab-voice",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "dialogue-mix"
+          ],
+          "version": "Unknown",
+          "scope": "Music Lab · keeping speech clear",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-voice.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "retained_report",
+              "note": "The speech-triggered pass applied a presence-band cut."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-voice.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-voice.md",
+            "scope": "Film acceptance only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One listening preference cannot rank all tracks."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Music Lab · keeping speech clear",
+            "dialogue-mix"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "rekordbox-mcp": {
+      "tasks": [
+        "research"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "4e5d23042a782b21ac7889ec04d3b8e919ec3ebe93f950870802f580b9da1b64",
+      "applications": []
+    },
+    "rea-audio": {
+      "tasks": [
+        "analysis"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "306a8dc1b1e2f4820a25e6289ab773082f55b27db640f721a5d8286868c8fecc",
+      "applications": []
+    },
+    "wavesurfer-js": {
+      "tasks": [
+        "interface"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "0b9a34b3d6a0df9a7cd4f9c238de1fd083e6690ca15dacf4e15d293f59925c6d",
+      "applications": []
+    },
+    "texture-to-filament": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "86ca36b0870141694140fe464f93aa2aecfcbe6a4512d884f057d680bf784d92",
+      "applications": [
+        {
+          "id": "texture-to-filament--jun-filament",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "palette-budget"
+          ],
+          "version": "1.0.0",
+          "scope": "Colour budgets for a digital figure",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/jun-filament.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-filament.md",
+              "provenance": "retained_report",
+              "note": "Four palette budgets yielded 2, 4, 7 and 12 slots."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jun-filament.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jun-filament.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jun-filament.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jun-filament.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "An eight-colour control produced 2, 4, 7 and 12 slots at budgets of 2, 4, 8 and 16. Compare dark rings with the small green detail before reducing the palette."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/jun-filament.md",
+            "scope": "Film acceptance only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Digital exports only. No physical print."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Colour budgets for a digital figure",
+            "palette-budget"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "print-fix": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "86ca36b0870141694140fe464f93aa2aecfcbe6a4512d884f057d680bf784d92",
+      "applications": [
+        {
+          "id": "print-fix--print-fix-prep",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "repair-control"
+          ],
+          "version": "1.4.1",
+          "scope": "Checking a repair before slicing",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/print-fix-prep.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/print-fix-prep.md",
+              "provenance": "retained_report",
+              "note": "Changing the threshold changed the flag count without changing plate geometry."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/print-fix-prep.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/print-fix-prep.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/print-fix-prep.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/print-fix-prep.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "A housing with four boundary edges gained one face after repair. The slicer found one manifold part. On a separate 0.45 mm plate, changing the threshold from 0.8 to 0.4 mm changed the flagged count from two to zero."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/print-fix-prep.md",
+            "scope": "Film acceptance only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Threshold flags cannot establish physical print quality."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Checking a repair before slicing",
+            "repair-control"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     }
   },
   "application_contract": {

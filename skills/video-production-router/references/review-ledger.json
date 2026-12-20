@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -679,11 +679,53 @@
           "next_trial_or_retest_condition": "Retest on a shot with a moving upper subject."
         },
         {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/quadlab-walkthrough.md",
+          "outcome": "Paired rotation showed edge density in both exports simultaneously.",
+          "next_trial_or_retest_condition": "Check line visibility on denser meshes."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/radar-nobel-family.md",
+          "outcome": "Two projected views preserved the split and convergence with fixed label sizes.",
+          "next_trial_or_retest_condition": "Check overlap on denser paths before reuse."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/radar-cortex-172k.md",
+          "outcome": "The indexed trace showed the outlier and the full chart fit retained both edges.",
+          "next_trial_or_retest_condition": "Recheck the linear scale for tensors with wider ranges."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/vending-bench-20261218.md",
+          "outcome": "Fourteen photographic cutaways established physical scale in the animated explainer.",
+          "next_trial_or_retest_condition": "Recheck the moving crop when a different machine or frame shape is used."
+        },
+        {
           "date": "2026-12-18",
           "kind": "production_trial",
           "evidence": "docs/experiments/cybercab-20261218.md",
           "outcome": "Timed a punch-in after an obstruction without retiming footage.",
           "next_trial_or_retest_condition": "Check reveal visibility on different foreground motion."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/droid-flips.md",
+          "outcome": "Compare the full shot with individual reaction crops at 10.17 and 12.03 seconds. The moving robot crosses the seated pair. The close views keep the battery reading attached to one subject at a time.",
+          "next_trial_or_retest_condition": "Check label attachment when subjects cross."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/tiny-armor.md",
+          "outcome": "Compare a fixed centre crop with a moving portrait window. A 405 px crop of the 940 px frame starts near x=267. The walking subject begins near x=279. Tracking keeps the stride visible after a 36-frame helmet detail.",
+          "next_trial_or_retest_condition": "Recheck leading space for a change in direction."
         }
       ],
       "followups": [
@@ -7056,6 +7098,19 @@
           "kind": "source_recheck_no_run",
           "evidence": "docs/research/tool-intake-2026-12-04.md",
           "outcome": "Existing record refreshed;no duplicate ID,no runtime trial. H3same revision/territorial and storageconditions retained;GeminiAIStudiolinks do not verify account access."
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "documentation_followup",
+          "evidence": "docs/research/tool-intake-2026-12-18-b.md",
+          "outcome": "Live 1 is stable. Duplex 1 uses v1beta and is optimized for English. AI Studio session unverified. Use identical English cues, interruptions and a silent visual change for the GPT Live comparison."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/blender-live-observers.md",
+          "outcome": "The GPT session produced spoken responses to a changing scene. The second session timed out with screen delivery unconfirmed. Both window checks showed transformed thumbnails. Compare the shared window against a direct source recording before using the replay.",
+          "next_trial_or_retest_condition": "Confirm identical delivered frames and prompts before scoring."
         }
       ]
     },
@@ -9360,7 +9415,15 @@
         ],
         "requirements_and_unknowns": "Retained visual-continuity suite only;retest Comic/Cinematic when actually visible. Check uploaded-reference success,hero/prop/geography,revision/export,real action and narration separately. No upgrade or purchase selected.",
         "recheck_trigger": "Retained visual-continuity suite only;retest Comic/Cinematic when actually visible. Check uploaded-reference success,hero/prop/geography,revision/export,real action and narration separately. No upgrade or purchase selected."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-18",
+          "kind": "documentation_followup",
+          "evidence": "docs/research/tool-intake-2026-12-18-b.md",
+          "outcome": "Immersive Audio Overviews beta adds audio staging. X post unavailable. Compare factual accuracy of a short spoken brief with the same source in the classic format."
+        }
+      ]
     },
     {
       "id": "left-to-solve",
@@ -10165,7 +10228,15 @@
         ],
         "requirements_and_unknowns": "About13GB weights plus environment/cache. M5Max memory figures are not M4 guarantees;4bitLM does not quantize DiT/decoder. Exact local peak,latency and audio quality unknown.",
         "recheck_trigger": "Concrete selected music task,pinned release,external installation layout and system-memory/disk headroom;no automatic download."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "documentation_followup",
+          "evidence": "docs/research/music-mac-2026-12-20.md",
+          "outcome": "Mac desktop release documented. Apple Silicon performance on this workstation remains untested. Apache-2.0 repository. Separate Flash Community License for weights."
+        }
+      ]
     },
     {
       "id": "korg-kaossilator-android",
@@ -11322,7 +11393,15 @@
         ],
         "requirements_and_unknowns": "Runtime and output quality unverified. MIT skill. Example film and sound sources require separate review.",
         "recheck_trigger": "Change one label in an original silent eight-second spot. Check adjacent frames and re-export cost against OpenMotion."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-18",
+          "kind": "documentation_followup",
+          "evidence": "docs/research/tool-intake-2026-12-18-b.md",
+          "outcome": "Studio v3 uses a Python graphics stack. The existing Remotion kit is a separate route. Reuse the queued eight-second title edit with cinetic-studio."
+        }
+      ]
     },
     {
       "id": "open-design",
@@ -11438,6 +11517,579 @@
         "requirements_and_unknowns": "Runtime and output quality unverified. Check service terms and input permissions. No media submitted.",
         "recheck_trigger": "Defer. For an editing need compare timing and channel alignment on supplied isolated stems only."
       }
+    },
+    {
+      "id": "moss-tts-2-pro",
+      "name": "MOSS-TTS-2.0-Pro-Preview",
+      "url": "https://artificialanalysis.ai/text-to-speech/models/moss-tts-2-0-pro-preview",
+      "source_urls": [
+        "https://artificialanalysis.ai/text-to-speech/models/moss-tts-2-0-pro-preview",
+        "https://artificialanalysis.ai/text-to-speech/leaderboard/controlled-voice",
+        "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Published documentation and reference review",
+      "disposition": "candidate",
+      "scope_and_findings": "Controlled Voice uses eight cloned US/UK voices. MOSS ranks second at 1248 ±17, overlapping QwenAudio4 at 1263 ±17. Listed $2.99 per million characters. Provider Voice uses native voices and a separate scale.",
+      "licence_note": "Verify provider terms, voice consent and actual billing.",
+      "next_trial_or_retest_condition": "Blind compare an English interrogation and quiet dialogue with the accepted Jun track. Rate identity, pauses and emotion separately.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Controlled Voice uses eight cloned US/UK voices. MOSS ranks second at 1248 ±17, overlapping QwenAudio4 at 1263 ±17. Listed $2.99 per million characters. Provider Voice uses native voices and a separate scale.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Verify provider terms, voice consent and actual billing.",
+        "recheck_trigger": "Blind compare an English interrogation and quiet dialogue with the accepted Jun track. Rate identity, pauses and emotion separately."
+      }
+    },
+    {
+      "id": "pascal-editor",
+      "name": "Pascal Editor",
+      "url": "https://editor.pascal.app/",
+      "source_urls": [
+        "https://editor.pascal.app/",
+        "https://pimenov.ai/knowledge/pascal-editor-3d-redaktor-zdaniy-v-brauzere/"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Published documentation and reference review",
+      "disposition": "candidate",
+      "scope_and_findings": "Editable semantic building layout from a scaled plan. Local CLI and MCP documented. Secondary write-up describes GLB export.",
+      "licence_note": "MIT editor. Verify assets and hosted services separately.",
+      "next_trial_or_retest_condition": "Build a pool corridor, export to Blender and compare two reverse angles, door positions and scale.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Editable semantic building layout from a scaled plan. Local CLI and MCP documented. Secondary write-up describes GLB export.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT editor. Verify assets and hosted services separately.",
+        "recheck_trigger": "Build a pool corridor, export to Blender and compare two reverse angles, door positions and scale."
+      }
+    },
+    {
+      "id": "humanorbit",
+      "name": "HumanOrbit",
+      "url": "https://github.com/otiek/HumanOrbit",
+      "source_urls": [
+        "https://github.com/otiek/HumanOrbit",
+        "https://pastebin.com/LkfckCFN",
+        "https://x.com/alexfredo87/status/2133458006109040979"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Published documentation and reference review",
+      "disposition": "candidate",
+      "scope_and_findings": "The raw Pastebin prompt starts with an existing orbit. Reconstruction uses VGGT, NormalCrafter and continuous remeshing to textured PLY. The >48 GB VRAM statement concerns generation. X inaccessible.",
+      "licence_note": "Check component and weight licences and GPU compatibility before use.",
+      "next_trial_or_retest_condition": "Render a known bust through 360 degrees. Compare recovered profile, ears and back against the original. Check mesh closure before any print work.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. The raw Pastebin prompt starts with an existing orbit. Reconstruction uses VGGT, NormalCrafter and continuous remeshing to textured PLY. The >48 GB VRAM statement concerns generation. X inaccessible.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Check component and weight licences and GPU compatibility before use.",
+        "recheck_trigger": "Render a known bust through 360 degrees. Compare recovered profile, ears and back against the original. Check mesh closure before any print work."
+      }
+    },
+    {
+      "id": "minimax-h3-orbit",
+      "name": "MiniMax H3 360 Orbit LoRA",
+      "url": "https://huggingface.co/pablodawson/MiniMax-H3-360-Orbit-LoRA",
+      "source_urls": [
+        "https://huggingface.co/pablodawson/MiniMax-H3-360-Orbit-LoRA"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Published documentation and reference review",
+      "disposition": "candidate",
+      "scope_and_findings": "FL2VA with identical endpoints. Card example uses 73 frames at 24 fps. Unseen surfaces are inferred.",
+      "licence_note": "Verify base and adapter terms plus compute access.",
+      "next_trial_or_retest_condition": "Compare the 90, 180 and 270 degree views of the same bust with known renders.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. FL2VA with identical endpoints. Card example uses 73 frames at 24 fps. Unseen surfaces are inferred.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Verify base and adapter terms plus compute access.",
+        "recheck_trigger": "Compare the 90, 180 and 270 degree views of the same bust with known renders."
+      }
+    },
+    {
+      "id": "gpt-live-1-2",
+      "name": "GPT-Live-1.2",
+      "url": "https://openai.com/ru-RU/index/introducing-gpt-live-1-2/",
+      "source_urls": [
+        "https://openai.com/ru-RU/index/introducing-gpt-live-1-2/"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Published documentation and reference review",
+      "disposition": "partial",
+      "scope_and_findings": "Full-duplex audiovisual conversation and screen sharing.",
+      "licence_note": "Check account availability and limit shared content to a clean test window.",
+      "next_trial_or_retest_condition": "Measure missed cues and false interventions during a scripted Blender demonstration.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18-b.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "The GPT session produced spoken responses to a changing scene. The second session timed out with screen delivery unconfirmed. Both window checks showed transformed thumbnails. Compare the shared window against a direct source recording before using the replay. No valid latency comparison or winner.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Check account availability and limit shared content to a clean test window.",
+        "recheck_trigger": "Confirm identical delivered frames and prompts before scoring."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/blender-live-observers.md",
+          "outcome": "The GPT session produced spoken responses to a changing scene. The second session timed out with screen delivery unconfirmed. Both window checks showed transformed thumbnails. Compare the shared window against a direct source recording before using the replay.",
+          "next_trial_or_retest_condition": "Confirm identical delivered frames and prompts before scoring."
+        }
+      ]
+    },
+    {
+      "id": "gemini-mac",
+      "name": "Gemini for Mac",
+      "url": "https://gemini.google/mac",
+      "source_urls": [
+        "https://gemini.google/mac"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Published documentation and reference review",
+      "disposition": "candidate",
+      "scope_and_findings": "Desktop companion invoked with Option + Space.",
+      "licence_note": "Verify macOS, account eligibility and screen permissions.",
+      "next_trial_or_retest_condition": "Check whether the overlay appears in the recorded window.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Desktop companion invoked with Option + Space.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Verify macOS, account eligibility and screen permissions.",
+        "recheck_trigger": "Check whether the overlay appears in the recorded window."
+      }
+    },
+    {
+      "id": "comfy-tatami",
+      "name": "Comfy Tatami",
+      "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+      "source_urls": [
+        "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+        "https://huggingface.co/Comfy-Org/Comfy-Tatami"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Published documentation and reference review",
+      "disposition": "candidate",
+      "scope_and_findings": "Estimates base color, normals, height, roughness and ambient occlusion from a texture. Tiling uses separate nodes.",
+      "licence_note": "Apache 2.0 weights. Verify source textures and dependencies.",
+      "next_trial_or_retest_condition": "Compare an owned tile texture against derived maps under moving grazing light. Check repeated seams and baked shadows.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Estimates base color, normals, height, roughness and ambient occlusion from a texture. Tiling uses separate nodes.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Apache 2.0 weights. Verify source textures and dependencies.",
+        "recheck_trigger": "Compare an owned tile texture against derived maps under moving grazing light. Check repeated seams and baked shadows."
+      }
+    },
+    {
+      "id": "blender-anything",
+      "name": "Blender Anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "source_urls": [
+        "https://github.com/TiElixir/blender-anything"
+      ],
+      "reviewed": "2026-12-18",
+      "review_basis": "Published documentation and reference review",
+      "disposition": "candidate",
+      "scope_and_findings": "Reconstructs a filmed location in Blender. A known dimension anchors scale.",
+      "licence_note": "MIT code. Check dependency terms and location permissions.",
+      "next_trial_or_retest_condition": "Use one measured doorway for scale and a second independent measurement for error. Check camera drift.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-18-b.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Reconstructs a filmed location in Blender. A known dimension anchors scale.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT code. Check dependency terms and location permissions.",
+        "recheck_trigger": "Use one measured doorway for scale and a second independent measurement for error. Check camera drift."
+      }
+    },
+    {
+      "id": "tempu",
+      "name": "TEMPU",
+      "url": "https://github.com/ethanplusai/tempu",
+      "source_urls": [
+        "https://github.com/ethanplusai/tempu"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Primary documentation review",
+      "disposition": "partial",
+      "scope_and_findings": "Mac multitrack editor with local audio engine, agent options, reusable sessions and selection export at 48 kHz / 24 bit.",
+      "licence_note": "MIT. Verify sample and cloud access terms separately.",
+      "next_trial_or_retest_condition": "Import dialogue and two aligned stems. Reopen, export one range and measure offset and tails.",
+      "evidence": [
+        "docs/research/music-mac-2026-12-20.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz. One listening preference cannot rank all tracks.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT. Verify sample and cloud access terms separately.",
+        "recheck_trigger": "Check alignment before comparing edits on a new excerpt."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-voice.md",
+          "outcome": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz.",
+          "next_trial_or_retest_condition": "Check alignment before comparing edits on a new excerpt."
+        }
+      ]
+    },
+    {
+      "id": "logic-pro-mcp",
+      "name": "Logic Pro MCP",
+      "url": "https://github.com/MongLong0214/logic-pro-mcp",
+      "source_urls": [
+        "https://github.com/MongLong0214/logic-pro-mcp"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "Local Logic Pro control with project readback. Requires Logic and macOS Accessibility and Automation.",
+      "licence_note": "MIT. Check permissions and Logic version.",
+      "next_trial_or_retest_condition": "Only with Logic available, change one track level in a disposable copy and verify readback and undo.",
+      "evidence": [
+        "docs/research/music-mac-2026-12-20.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Local Logic Pro control with project readback. Requires Logic and macOS Accessibility and Automation.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT. Check permissions and Logic version.",
+        "recheck_trigger": "Only with Logic available, change one track level in a disposable copy and verify readback and undo."
+      }
+    },
+    {
+      "id": "owoevan-music-skill",
+      "name": "Music Skill",
+      "url": "https://github.com/owoevan-dev/music-skill",
+      "source_urls": [
+        "https://github.com/owoevan-dev/music-skill"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "Editable note workflow with FluidSynth and analysis of section levels, spectrum and stereo balance.",
+      "licence_note": "MIT code. SoundFonts and sample banks carry separate terms.",
+      "next_trial_or_retest_condition": "Inspect analysis on an existing authorized excerpt if it adds coverage beyond rea-audio.",
+      "evidence": [
+        "docs/research/music-mac-2026-12-20.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Editable note workflow with FluidSynth and analysis of section levels, spectrum and stereo balance.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT code. SoundFonts and sample banks carry separate terms.",
+        "recheck_trigger": "Inspect analysis on an existing authorized excerpt if it adds coverage beyond rea-audio."
+      }
+    },
+    {
+      "id": "python-audio-separator",
+      "name": "Audio Separator",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator",
+      "source_urls": [
+        "https://github.com/nomadkaraoke/python-audio-separator"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Primary documentation review",
+      "disposition": "partial",
+      "scope_and_findings": "Source separation CLI and Python API. Apple Silicon acceleration documented via CoreML and MPS for compatible backends.",
+      "licence_note": "MIT code. Check each checkpoint and source recording.",
+      "next_trial_or_retest_condition": "Use one short known multitrack mix. Compare extracted drums with the original drum track and full-mix cut timing.",
+      "evidence": [
+        "docs/research/music-mac-2026-12-20.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz. One listening preference cannot rank all tracks.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT code. Check each checkpoint and source recording.",
+        "recheck_trigger": "Check alignment before comparing edits on a new excerpt."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-voice.md",
+          "outcome": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz.",
+          "next_trial_or_retest_condition": "Check alignment before comparing edits on a new excerpt."
+        }
+      ]
+    },
+    {
+      "id": "spotify-basic-pitch",
+      "name": "Basic Pitch",
+      "url": "https://github.com/spotify/basic-pitch",
+      "source_urls": [
+        "https://github.com/spotify/basic-pitch"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "Audio to polyphonic MIDI with pitch bends. Best with one instrument at a time.",
+      "licence_note": "Apache-2.0. Transcription requires a suitable source.",
+      "next_trial_or_retest_condition": "Measure missed notes and false attacks on one isolated instrument and its full mix.",
+      "evidence": [
+        "docs/research/music-mac-2026-12-20.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Audio to polyphonic MIDI with pitch bends. Best with one instrument at a time.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Apache-2.0. Transcription requires a suitable source.",
+        "recheck_trigger": "Measure missed notes and false attacks on one isolated instrument and its full mix."
+      }
+    },
+    {
+      "id": "spotify-pedalboard",
+      "name": "Pedalboard",
+      "url": "https://github.com/spotify/pedalboard",
+      "source_urls": [
+        "https://github.com/spotify/pedalboard"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Primary documentation review",
+      "disposition": "partial",
+      "scope_and_findings": "Python audio effects with AU and VST3 hosting on macOS.",
+      "licence_note": "GPL-3.0. Review distribution and third-party plugin licences before integration.",
+      "next_trial_or_retest_condition": "Compare level automation alone with EQ and compression at matched loudness underneath dialogue.",
+      "evidence": [
+        "docs/research/music-mac-2026-12-20.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz. One listening preference cannot rank all tracks.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. GPL-3.0. Review distribution and third-party plugin licences before integration.",
+        "recheck_trigger": "Check alignment before comparing edits on a new excerpt."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-voice.md",
+          "outcome": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz.",
+          "next_trial_or_retest_condition": "Check alignment before comparing edits on a new excerpt."
+        }
+      ]
+    },
+    {
+      "id": "rekordbox-mcp",
+      "name": "Rekordbox MCP",
+      "url": "https://github.com/davehenke/rekordbox-mcp",
+      "source_urls": [
+        "https://github.com/davehenke/rekordbox-mcp"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Public repository metadata",
+      "disposition": "candidate",
+      "scope_and_findings": "Indexed GitHub overview describes a DJ bridge. API and raw README returned 404 during intake.",
+      "licence_note": "Indexed MIT label only. Recheck availability and source.",
+      "next_trial_or_retest_condition": "Defer until source is accessible and an isolated DJ library is available.",
+      "evidence": [
+        "docs/research/music-mac-2026-12-20.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Indexed GitHub overview describes a DJ bridge. API and raw README returned 404 during intake.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Indexed MIT label only. Recheck availability and source.",
+        "recheck_trigger": "Defer until source is accessible and an isolated DJ library is available."
+      }
+    },
+    {
+      "id": "rea-audio",
+      "name": "rea-audio",
+      "url": "https://github.com/TerraByte-Dev/rea-audio",
+      "source_urls": [
+        "https://github.com/TerraByte-Dev/rea-audio"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "Proof compares loudness, true peak, spectral balance and other differences. Optional stem backends and MIDI export.",
+      "licence_note": "Apache-2.0 code. Optional models have separate terms. Reports may embed audio.",
+      "next_trial_or_retest_condition": "Compare two dialogue mixes with proof and a blind listening pass. Record meter results and preference independently.",
+      "evidence": [
+        "docs/research/music-mac-2026-12-20.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Proof compares loudness, true peak, spectral balance and other differences. Optional stem backends and MIDI export.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Apache-2.0 code. Optional models have separate terms. Reports may embed audio.",
+        "recheck_trigger": "Compare two dialogue mixes with proof and a blind listening pass. Record meter results and preference independently."
+      }
+    },
+    {
+      "id": "wavesurfer-js",
+      "name": "WaveSurfer.js",
+      "url": "https://github.com/katspaugh/wavesurfer.js",
+      "source_urls": [
+        "https://github.com/katspaugh/wavesurfer.js"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "Waveform and region controls. Long recordings benefit from precomputed peaks and duration.",
+      "licence_note": "BSD-3-Clause. Check dependencies before bundling.",
+      "next_trial_or_retest_condition": "TONFELD feature request only. Compare marker precision after zoom and seek against a 30 fps timeline.",
+      "evidence": [
+        "docs/research/music-mac-2026-12-20.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Waveform and region controls. Long recordings benefit from precomputed peaks and duration.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. BSD-3-Clause. Check dependencies before bundling.",
+        "recheck_trigger": "TONFELD feature request only. Compare marker precision after zoom and seek against a 30 fps timeline."
+      }
+    },
+    {
+      "id": "texture-to-filament",
+      "name": "Texture to Filament Colors",
+      "url": "https://sonneblomdigitaal.gumroad.com/l/texture-to-filament",
+      "source_urls": [
+        "https://sonneblomdigitaal.gumroad.com/l/texture-to-filament"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Blender 5.3 local trial",
+      "disposition": "partial",
+      "scope_and_findings": "An eight-colour control produced 2, 4, 7 and 12 slots at budgets of 2, 4, 8 and 16. Compare dark rings with the small green detail before reducing the palette.",
+      "licence_note": "Add-on manifest lists GPL-3.0-or-later. Check assets and bundle components separately.",
+      "next_trial_or_retest_condition": "Repeat on a different textured mesh.",
+      "evidence": [
+        "docs/experiments/jun-filament.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "Digital exports only. No physical print.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Add-on manifest lists GPL-3.0-or-later. Check assets and bundle components separately.",
+        "recheck_trigger": "Repeat on a different textured mesh."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/jun-filament.md",
+          "outcome": "An eight-colour control produced 2, 4, 7 and 12 slots at budgets of 2, 4, 8 and 16. Compare dark rings with the small green detail before reducing the palette.",
+          "next_trial_or_retest_condition": "Repeat on a different textured mesh."
+        }
+      ]
+    },
+    {
+      "id": "print-fix",
+      "name": "Print Fix",
+      "url": "https://sonneblomdigitaal.gumroad.com/l/print-fix-prep-bundle",
+      "source_urls": [
+        "https://sonneblomdigitaal.gumroad.com/l/print-fix-prep-bundle"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Blender 5.3 local trial",
+      "disposition": "partial",
+      "scope_and_findings": "A housing with four boundary edges gained one face after repair. The slicer found one manifold part. On a separate 0.45 mm plate, changing the threshold from 0.8 to 0.4 mm changed the flagged count from two to zero.",
+      "licence_note": "Add-on manifest lists GPL-3.0-or-later. Check assets and bundle components separately.",
+      "next_trial_or_retest_condition": "Retain the original and change one threshold at a time.",
+      "evidence": [
+        "docs/experiments/print-fix-prep.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "Threshold flags cannot establish physical print quality.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Add-on manifest lists GPL-3.0-or-later. Check assets and bundle components separately.",
+        "recheck_trigger": "Retain the original and change one threshold at a time."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/print-fix-prep.md",
+          "outcome": "A housing with four boundary edges gained one face after repair. The slicer found one manifold part. On a separate 0.45 mm plate, changing the threshold from 0.8 to 0.4 mm changed the flagged count from two to zero.",
+          "next_trial_or_retest_condition": "Retain the original and change one threshold at a time."
+        }
+      ]
     }
   ]
 }

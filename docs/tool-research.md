@@ -1,5 +1,9 @@
 # Tool review and test inventory
 
+[Music on Mac · 20 December](research/music-mac-2026-12-20.md) · Nine new entries and one ACE follow-up. Rekordbox source pending verification.
+
+[3D, voice and live interaction](research/tool-intake-2026-12-18-b.md) · 20 links, eight new cards and three follow-ups. Documentation only.
+
 [18 декабря · персонажи, физика и монтаж](research/tool-intake-2026-12-18.md) · 14 ссылок, семь новых карточек, два повторных обзора и одна демонстрация. Без запусков.
 
 [Radar 13 · 16 December](productions/radar-bill-20261216.md) · MOTION-COMPONENT-01 Maobao rendered three planes. PARAM-SHOT-01 contour comparison and PREVIS-01 reverse angle executed at bounded scope. Recovery R5 signature C preferred.

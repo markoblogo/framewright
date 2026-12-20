@@ -1,5 +1,7 @@
 # Start / continue / correct
 
+For an interactive introduction to mesh topology, [play QuadLab](https://markoblogo.github.io/framewright/quadlab/) or read the [five-level guide](quadlab.md).
+
 Choose the task below. [Production and research direction](next-cycle.md) tracks the public methods programme;
 [roadmap](roadmap.md) governs priorities and release gates. Production records belong
 in a private project folder; example files are demonstrations, not your live project.

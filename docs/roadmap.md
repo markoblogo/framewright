@@ -1,7 +1,7 @@
 # Framewright roadmap
 
-Updated 18 December 2026. [Published v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0) ·
-[Readiness](release-readiness-0.15.0-2026-12-13.md) ·
+Updated 20 December 2026. [Published v0.16.0](https://github.com/markoblogo/framewright/releases/tag/v0.16.0) ·
+[Readiness](release-readiness-0.16.0-2026-12-18.md) ·
 [Published builds](https://github.com/markoblogo/framewright/releases).
 
 [Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
@@ -92,7 +92,11 @@ No sale, third-party release or change in repository visibility is required.
 
 ## Next release goal
 
-### Published baseline · v0.15.0 · Local Production Intelligence
+### v0.17.0 · Commercial Studio
+
+[Studio audit](audits/studio-2026-12-20.md) · [Work plan and evidence checklist](plan-0.17.md). Start with a dated brief and a forecast. Compare the delivered scope, revisions, labour, charges and usage terms in a documented pilot before release review.
+
+### Earlier baseline · v0.15.0 · Local Production Intelligence
 
 [Review evidence](release-readiness-0.15.0-2026-12-13.md) covers inspection on
 working edits, preventive checks, the contribution of individual experiments
@@ -100,7 +104,7 @@ and a timeline breakdown. Count each accepted interval once. Track reused
 footage, new generation, active labour and direct spend separately. Leave
 unmeasured inputs unknown. Published as an experimental prerelease on 13 December 2026.
 
-### v0.16.0 · Creative Production Engine
+### Published baseline · v0.16.0 · Creative Production Engine
 
 [16 December audit](audits/studio-2026-12-16.md) · Production criterion met. The owner accepted the Keytremor dissolve on Radar 15 with a new anchor. [Candidate scope](release-notes-0.16.0.md) · [Readiness](release-readiness-0.16.0-2026-12-18.md). Publication pending.
 

@@ -1,4 +1,12 @@
-# Experiment queue — priorities reconciled 12 December 2026
+# Experiment queue — reviewed 20 December 2026
+
+**WEIGHT-RANGE-01 · scoped reuse.** [Safetensors](https://huggingface.co/Qwen/Qwen2.5-0.5B) metadata and one tensor for technical diagrams. A local range probe read 34,080 payload bytes including 896 BF16 values. Next compare a pinned sharded checkpoint against its index, verify offsets and byte counts and stop if range requests are ignored. No inference claim.
+
+**SKILL-TRANSFER-01 · research backlog.** [CORTEX v47](https://github.com/jacksonjp0311-gif/cortex-artificial-cognition/blob/main/data/v47_cross_arch_organ_transfer.json). Review socket supervision, compute and licensing before a trial. Compare frozen base, matched adapter and frozen core with trained socket on unseen sign chains and changed phrasing. Track accuracy and training cost separately. No replication yet.
+
+[Music Lab](experiments/music-lab-voice.md) · The three-excerpt test is complete. For a different track, check time alignment before a blind listening comparison. The first excerpt has a recorded preference. The other tracks remain open.
+
+[3D and voice intake](research/tool-intake-2026-12-18-b.md) · Next matching productions only. Try Pascal reverse angles for a recurring location, Tatami on one owned material and a blind MOSS voice comparison if available. Reuse the Cinetic slot below with Studio v3. Hold orbit reconstruction for GPU and licence checks.
 
 **FW-BROWSER-0392 · 17 December · review slot used, partial result.** [Evidence Required](experiments/tonfeld-browser-0392-20261217.md). No duplicate. Recheck fixed dimensions on a fresh 0.39.3 connection before further recording. No routine recording approval.
 

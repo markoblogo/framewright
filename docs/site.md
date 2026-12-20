@@ -7,6 +7,12 @@ AMI-like video carousel and contact. No analytics or background update schedule.
 
 The 12 December positioning presents research-driven production, selective AI and cost control. The three service cards group product demonstrations with explainers, alongside cinematic production and production R&D. Keep profile, static metadata, structured data and fallback snapshot aligned.
 
+## QuadLab
+
+The [landing card](https://markoblogo.github.io/framewright/#quadlab) opens [QuadLab](https://markoblogo.github.io/framewright/quadlab/). The live files are in the [gh-pages branch](https://github.com/markoblogo/framewright/tree/gh-pages/quadlab). Preserve the card, its styles and the entire quadlab directory during site regeneration. The map thumbnail comes from the game. Best scores use the browser storage key `fw.quadlab.stars.v1`.
+
+After deployment, follow the card at desktop and mobile widths, solve a level, switch Base and Smooth, check the OBJ download and reload to confirm the best score. [Game guide and test scope](quadlab.md).
+
 ## One source for the facts
 
 - [Public profile](public-profile.json): editable project headline, description,
@@ -45,7 +51,7 @@ film cases. This is a dated observation, not a replacement for live registry rea
 
 ## 16 December 2026 snapshot
 
-The [studio audit](audits/studio-2026-12-16.md) reconciles the catalogue. The fallback release points to the verified v0.15.0 prerelease. A snapshot update does not issue a new release.
+The [studio audit](audits/studio-2026-12-16.md) reconciles the catalogue. That dated snapshot used the v0.15.0 prerelease. A snapshot update does not issue a new release.
 
 ## TONFELD section
 

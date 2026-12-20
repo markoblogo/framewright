@@ -2,7 +2,11 @@
 
 ## Unreleased
 
-## 0.16.0 — Creative Production Engine · experimental prerelease candidate
+- Add [QuadLab](docs/quadlab.md), a five-level browser puzzle with OBJ export, and its walkthrough.
+- Reconcile recent production cases and record the [Commercial Studio plan](docs/plan-0.17.md).
+- Compare initial estimates with usage and adjusted settlements separately in each cost unit. Incomplete comparisons stay unknown.
+
+## 0.16.0 — Creative Production Engine · experimental prerelease · 18 December 2026
 
 - Transfer a registered dissolve between two productions. [Reproduce the comparison](docs/release-notes-0.16.0.md#try-the-transfer) with a new anchor and a displaced control.
 - Preserve deck labels in a shorter browser walkthrough and keep portrait captions clear of a moving subject.
