@@ -165,3 +165,8 @@ footer .social-links{margin-left:auto}
 .field-update h2+p{max-width:65ch;color:#b9c1bc;font-size:16px;line-height:1.55}
 .field-update div{display:flex;gap:14px 28px;flex-wrap:wrap;margin-top:18px}
 .field-update a{font-size:14px;color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+
+#quadlab{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:4%;padding-block:36px;border-block:1px solid var(--line);margin-top:42px}
+#quadlab .field-update{margin:0;padding:0;border:0;grid-area:1/1}
+#quadlab img{display:block;width:100%;height:auto;border-radius:14px}
+@media(max-width:740px){#quadlab{grid-template-columns:1fr;gap:22px;padding-block:24px}}
