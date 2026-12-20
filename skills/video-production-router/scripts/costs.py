@@ -66,10 +66,12 @@ def report(data):
 
 def _report(data):
  validate_stored(data)
- limits={};ops={}
+ limits={};ops={};baselines={}
  for e in data.get('costs',{}).get('events',[]):
   n=amount(e['amount'],e['kind']=='adjust');unit=e['unit']
   if e['kind']=='limit':limits[unit]=n;continue
+  # A retrospective estimate cannot stand in for the plan before execution.
+  baselines.setdefault(e['operation'],n if e['kind']=='estimate' else None)
   o=ops.setdefault(e['operation'],{'unit':unit,'estimate':None,'reserve':None,'usage':None,'settle':None,'adjust':Decimal(0),'unknown':False,'released':False})
   if o['unit']!=unit:raise ValueError('An operation cannot mix units')
   kind=e['kind']
@@ -95,6 +97,14 @@ def _report(data):
     if o['unknown'] and o['reserve'] is None:unbounded=True
   cap=limits.get(unit)
   units[unit]={'approved':str(cap) if cap is not None else None,'reserved':str(reserved),'observed':str(observed),'settled':str(settled),'adjustments':str(adjusted),'known_exposure':str(exposure),'unknown_operations':unknown,'remaining':str(cap-exposure) if cap is not None and not unbounded else None,'over_cap':cap is not None and exposure>cap,'estimated':None if any(o['estimate'] is None for o in values) else str(sum((o['estimate'] for o in values),Decimal(0)))}
+  # Suppress partial comparisons and keep usage distinct from invoice evidence.
+  planned=[baselines[k] for k,o in ops.items() if o['unit']==unit]
+  baseline=sum(planned,Decimal(0)) if planned and None not in planned else None
+  complete=baseline is not None and not unknown
+  units[unit].update(
+   baseline_estimate=str(baseline) if baseline is not None else None,
+   usage_variance=str(observed-baseline) if complete and all(o['usage'] is not None for o in values) else None,
+   settlement_variance=str(settled+adjusted-baseline) if complete and all(o['settle'] is not None for o in values) else None)
  return {'schema':'framewright-project-cost-report-v1','units':units,'execution_authorized':False,'scope':'Recorded caps/usage/bills are separate; columns are not additive. Unknown exposure blocks admission. No FX conversion,provider enforcement or permission to spend.'}
 
 

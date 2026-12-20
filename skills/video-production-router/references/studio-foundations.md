@@ -133,3 +133,14 @@ This worker-supervision scope does not add a remote queue or managed worker for
 the synchronous revision-comparison helper. Corrected settlements must also
 cover all existing adjustments; negative net billing evidence is rejected until
 explicit reconciliation, rather than inflating the available ledger balance.
+
+
+## Comparing an estimate with execution
+
+Record an estimate as the first event for each operation. Limits apply to units. A later estimate may revise the forecast but cannot replace the original baseline. The report retains the latest estimate in `estimated` and adds three fields per unit.
+
+- `baseline_estimate` sums first estimates when every operation has one.
+- `usage_variance` subtracts the baseline from observed usage.
+- `settlement_variance` subtracts the baseline from settled amounts including signed adjustments.
+
+An absent baseline, unresolved operation or missing observation for the selected comparison yields null. A limit alone supplies no baseline. Read comparisons independently. Do not combine money, credits and time or add usage to settlement. Ledger order cannot prove when work began. Retain the dated brief separately.

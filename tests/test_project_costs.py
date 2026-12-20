@@ -73,4 +73,25 @@ class ProjectCostsTest(unittest.TestCase):
   loaded['costs']['events'][0]['amount']='999';self.path.write_text(json.dumps(loaded))
   with self.assertRaises(ValueError):P['load'](self.path)
 
+ def test_variance_preserves_first_estimate_and_uses_net_settlement(self):
+  self.add('estimate','10.00');self.add('estimate','12');self.add('usage','11')
+  r=self.report()['units']['USD']
+  self.assertEqual(r['baseline_estimate'],'10.00')
+  self.assertEqual(r['usage_variance'],'1.00')
+  self.assertIsNone(r['settlement_variance'])
+  self.add('settle','10.75',receipt='bill');self.add('adjust','-1.25',receipt='credit')
+  self.assertEqual(self.report()['units']['USD']['settlement_variance'],'-0.50')
+
+ def test_late_estimate_partial_and_unknown_have_no_variance(self):
+  self.add('usage','3');self.add('estimate','2')
+  self.assertIsNone(self.report()['units']['USD']['baseline_estimate'])
+  self.add('estimate','4',unit='minutes',op='edit');self.add('usage','4',unit='minutes',op='edit')
+  self.assertEqual(self.report()['units']['minutes']['usage_variance'],'0')
+  self.add('estimate','2',unit='minutes',op='review')
+  self.assertIsNone(self.report()['units']['minutes']['usage_variance'])
+  self.add('usage',None,unit='minutes',op='review')
+  self.assertIsNone(self.report()['units']['minutes']['usage_variance'])
+  self.add('limit','10',unit='credits')
+  self.assertIsNone(self.report()['units']['credits']['baseline_estimate'])
+
 if __name__=='__main__':unittest.main()
