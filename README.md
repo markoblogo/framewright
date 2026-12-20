@@ -24,11 +24,13 @@ Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
 open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
-## Release candidate · [v0.16.0 · Creative Production Engine](docs/release-notes-0.16.0.md)
+## Current release · [v0.16.0 · Creative Production Engine](https://github.com/markoblogo/framewright/releases/tag/v0.16.0)
+
+Published as an experimental prerelease on 18 December 2026. [Release notes](docs/release-notes-0.16.0.md) · [Studio audit](docs/audits/studio-2026-12-20.md) · [Plan for 0.17 · Commercial Studio](docs/plan-0.17.md)
 
 A moving photograph becomes an illustration. Can the same camera move hold a machined part and its drawing in alignment? The [second production](docs/audits/studio-2026-12-16.md) changes the anchor and checks the resulting edges against a displaced control. [Readiness record](docs/release-readiness-0.16.0-2026-12-18.md).
 
-## Current release · [v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0)
+## Previous release · [v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0)
 
 Local Production Intelligence was published as an experimental prerelease on 13 December 2026. The [16 December studio audit](docs/audits/studio-2026-12-16.md) covers recent work and the accepted cross-production test for v0.16.0.
 
@@ -77,6 +79,12 @@ Start with a [production plan](docs/start-here.md#start-a-film), a
 or the [task/style/tool search](skills/video-production-router/references/arsenal-search.md).
 The [public scope](docs/public-scope.md) separates these methods from private
 studio administration.
+
+## Play QuadLab
+
+[Play the five islands](https://markoblogo.github.io/framewright/quadlab/) · [Rules and OBJ workflow](docs/quadlab.md) · [Watch the full walkthrough](https://youtu.be/LZKcmRCQ7EI)
+
+Turn ten vertices into four quads in three cuts. Rotate the result, compare the base mesh with a smoothed surface and take either version into Blender. The browser game runs locally after loading and saves best scores on the device.
 
 ## See the work and what it taught us
 

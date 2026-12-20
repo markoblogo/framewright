@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -1923,6 +1923,66 @@
       "source": "docs/productions/cybercab-20261218.md",
       "basis": "completed_local_master",
       "index_note": "Cybercab and cyclists · Shorts and TikTok"
+    },
+    {
+      "id": "quadlab-walkthrough",
+      "source": "docs/productions/quadlab-walkthrough.md",
+      "basis": "completed_local_master",
+      "index_note": "QuadLab five-island walkthrough"
+    },
+    {
+      "id": "radar-nobel-family",
+      "source": "docs/productions/radar-nobel-family.md",
+      "basis": "completed_local_master",
+      "index_note": "Nobel family · English landscape film"
+    },
+    {
+      "id": "radar-cortex-172k",
+      "source": "docs/productions/radar-cortex-172k.md",
+      "basis": "completed_local_master",
+      "index_note": "Radar CORTEX v2"
+    },
+    {
+      "id": "vending-bench-20261218",
+      "source": "docs/productions/vending-bench-20261218.md",
+      "basis": "completed_local_master",
+      "index_note": "Vending-Bench 2 · YouTube explainer"
+    },
+    {
+      "id": "jun-filament",
+      "source": "docs/productions/jun-filament.md",
+      "basis": "completed_local_master",
+      "index_note": "Colour budgets for a digital figure"
+    },
+    {
+      "id": "print-fix-prep",
+      "source": "docs/productions/print-fix-prep.md",
+      "basis": "completed_local_master",
+      "index_note": "Checking a repair before slicing"
+    },
+    {
+      "id": "blender-live-observers",
+      "source": "docs/productions/blender-live-observers.md",
+      "basis": "completed_local_master",
+      "index_note": "Watching six changes in Blender"
+    },
+    {
+      "id": "music-lab-voice",
+      "source": "docs/productions/music-lab-voice.md",
+      "basis": "completed_local_master",
+      "index_note": "Music Lab · keeping speech clear"
+    },
+    {
+      "id": "droid-flips",
+      "source": "docs/productions/droid-flips.md",
+      "basis": "completed_local_master",
+      "index_note": "The robot by the charger"
+    },
+    {
+      "id": "tiny-armor",
+      "source": "docs/productions/tiny-armor.md",
+      "basis": "completed_local_master",
+      "index_note": "A helmet for a compact knight"
     }
   ],
   "trials": [
@@ -4030,6 +4090,89 @@
         "ffmpeg"
       ],
       "index_note": "Timed the reversal after a foreground car cleared the riders."
+    },
+    {
+      "id": "quadlab-walkthrough",
+      "source": "docs/experiments/quadlab-walkthrough.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "In-game toggle versus synchronized OBJ views."
+    },
+    {
+      "id": "radar-nobel-family",
+      "source": "docs/experiments/radar-nobel-family.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Full branch versus two projected teaching paths."
+    },
+    {
+      "id": "radar-cortex-172k",
+      "source": "docs/experiments/radar-cortex-172k.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "File map versus measured tensor trace"
+    },
+    {
+      "id": "vending-bench-20261218",
+      "source": "docs/experiments/vending-bench-20261218.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Compared graphics with photographic cutaways for physical scale."
+    },
+    {
+      "id": "jun-filament",
+      "source": "docs/experiments/jun-filament.md",
+      "tool_ids": [
+        "texture-to-filament"
+      ],
+      "index_note": "Colour budgets for a digital figure comparison"
+    },
+    {
+      "id": "print-fix-prep",
+      "source": "docs/experiments/print-fix-prep.md",
+      "tool_ids": [
+        "print-fix"
+      ],
+      "index_note": "Checking a repair before slicing comparison"
+    },
+    {
+      "id": "blender-live-observers",
+      "source": "docs/experiments/blender-live-observers.md",
+      "tool_ids": [
+        "gpt-live-1-2",
+        "gemini-live"
+      ],
+      "index_note": "Watching six changes in Blender comparison"
+    },
+    {
+      "id": "music-lab-voice",
+      "source": "docs/experiments/music-lab-voice.md",
+      "tool_ids": [
+        "spotify-pedalboard",
+        "python-audio-separator",
+        "tempu"
+      ],
+      "index_note": "Music Lab · keeping speech clear comparison"
+    },
+    {
+      "id": "droid-flips",
+      "source": "docs/experiments/droid-flips.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "The robot by the charger comparison"
+    },
+    {
+      "id": "tiny-armor",
+      "source": "docs/experiments/tiny-armor.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "A helmet for a compact knight comparison"
     }
   ]
 }

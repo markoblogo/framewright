@@ -1,6 +1,6 @@
 # Framewright 0.16.0 · Creative Production Engine
 
-Experimental prerelease candidate · [Readiness](release-readiness-0.16.0-2026-12-18.md) · [Published builds](https://github.com/markoblogo/framewright/releases)
+[Experimental prerelease published 18 December 2026](https://github.com/markoblogo/framewright/releases/tag/v0.16.0) · [Readiness](release-readiness-0.16.0-2026-12-18.md) · [Published builds](https://github.com/markoblogo/framewright/releases)
 
 A part turns into its line drawing while the camera moves closer. If the two crops drift apart, a single rim briefly becomes two. This release documents how a transition from [Keytremor](experiments/keytremor-match-20261215.md) survived a change of subject on [Radar 15](audits/studio-2026-12-16.md).
 
