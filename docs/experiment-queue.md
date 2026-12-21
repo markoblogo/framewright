@@ -1,5 +1,26 @@
 # Experiment queue — reviewed 21 December 2026
 
+## What People Made · scoped follow-ups
+
+21 December · [Coded spot](experiments/fw-spot.md), [SFX Kit marker](experiments/fw-sync.md), [poster and loop](experiments/fw-hero.md) and [Caption News](experiments/fw-news.md) executed locally. Preserve the controls. Remaining scope below.
+
+- [SFX Kit](https://github.com/wyzowl/sfx-kit) and [silent edit](https://www.whatpeoplemade.com/i/sound-design-for-a-muted-video-made-by-a-coding-agent-wi-671129.html) · 20 min. Compare cue metadata against hand-placed synthesized audio on one owned 10 s cut. Measure offsets and revision time. Marker shift measured. Synthesis comparison pending.
+- [Launch spot](https://www.whatpeoplemade.com/i/a-launch-video-where-every-frame-and-sound-is-code-from-723099.html) · 30 min. Use Claude Code if already available, or a local JS timeline. Local 12 s CTA revision done. Retest only for another authoring route.
+- [Template pass](https://www.whatpeoplemade.com/i/a-talking-head-video-upgraded-with-ai-motion-graphics-in-761531.html) · 25 min. Use an original layout and a cleared talking-head clip. Compare two manual overlays against reusable timestamp cues. Check occlusion and correction time.
+- [Video-led page](https://www.whatpeoplemade.com/i/a-video-led-landing-page-for-flow-pouches-built-with-see-744839.html) · 30 min. Local pass complete. Next compare on a real phone over a constrained connection. No paid Seedance generation.
+
+**Motion studies · proposed, untested.** Pick one relevant comparison per production. Local, original or cleared assets only. Stop at the stated limit and keep a control, timing and reuse decision.
+
+- [FILTR](https://antlii.work/filtr-tool) · 25 min. Compare a masked subjective shot with the same shot processed in FILTR. Check readable faces, repeatable preset and export terms before reuse.
+- [Cel Boil](experiments/wpm-radar.md) · local diagram tested. Character transfer remains open. [Reference](https://github.com/Vincentwei1021/mg-styles-15) · 40 min. Compare still ink with subtle line motion on identical original panels. Reject distracting facial jitter.
+- [pdoom-video](https://github.com/mexicat/pdoom-video) · 60 min. Compare 30 seconds of an existing music edit with stem-driven cuts. Count missed accents and preserve intentional pauses.
+- [BOB](https://github.com/Bndrwe/bob) · 60 min. Two forts and one drone. Compare GLB scale and playback in Blender and Three.js. Stop if substantial virtualization is required.
+- [Higgsfield Anime Studio](https://higgsfield.ai/blog/meet-higgsfield-anime-studio) · 30 min. Compare one step against a 64-panel pass and existing video. Check identity and foot contact. Requires approved uploads and explicit credit allowance.
+- [Lemo](https://github.com/lemomo-ai/lemo-opuscar) · 40 min. Caption News compared at 320 px. Time a second text revision if commissioned. Check separate terms for code and text before use.
+- [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) · up to two hours. Compare one original character gesture against manual poses. Check silhouette and second-pose edit cost after rights review.
+
+Discovery only · [Yihui](https://github.com/yihui-dev/awesome-opus5-5-videos), [Opus prompts](https://github.com/joeseesun/opus-video-prompts), [Athemeroy](https://github.com/athemeroy/awesome-claude-5-5-videos), [video skills](https://github.com/zhuyansen/awesome-claude-video-skills). Deduplicate against the prompt library before selecting an example. No installs.
+
 [Jun DJ](experiments/jun-dj-zero-protocol.md) · Short gestures worked for the two reference shots. Cut to the beat in the edit and check hand contact on reuse.
 
 [Zero Protocol](experiments/music-lab-zero-protocol.md) · Composition trial complete. Verify browser timing and internal audio on reuse.
@@ -12,7 +33,7 @@
 
 [Music Lab](experiments/music-lab-voice.md) · The three-excerpt test is complete. For a different track, check time alignment before a blind listening comparison. The first excerpt has a recorded preference. The other tracks remain open.
 
-[3D and voice intake](research/tool-intake-2026-12-18-b.md) · Next matching productions only. Try Pascal reverse angles for a recurring location, Tatami on one owned material and a blind MOSS voice comparison if available. Reuse the Cinetic slot below with Studio v3. Hold orbit reconstruction for GPU and licence checks.
+[3D and voice intake](research/tool-intake-2026-12-18-b.md) · Next matching productions only. Try Pascal reverse angles for a recurring location, Tatami on one owned material and a blind MOSS voice comparison if available. See the [Studio v3 result](experiments/type-duel.md). Hold orbit reconstruction for GPU and licence checks.
 
 **FW-BROWSER-0392 · 17 December · review slot used, partial result.** [Evidence Required](experiments/tonfeld-browser-0392-20261217.md). No duplicate. Recheck fixed dimensions on a fresh 0.39.3 connection before further recording. No routine recording approval.
 
@@ -74,6 +95,12 @@ This is the current lifecycle view of the existing queue, not permission to exec
 
 ## Fiction warm-ups in priority order
 
+[Humanoit and Blender](experiments/jun-humanoit.md) · Two tests completed in one film. Keep for blocking. Revisit only for a different expression export path or a controlled portrait comparison.
+
+[Physika vs Blender](experiments/physika-wall.md) · Paired drop completed. Prefer the longer throw in Physika or the higher Blender rebound for this stack. Check pre-impact drift. Retest only on a changed setup.
+
+[Cinetic Studio and OpenMotion](experiments/type-duel.md) · Completed. A longer word shortened the reel hold by five frames. Keep split timing for fixed cues or normalize letter delays. Follow-ups completed on [music timing](experiments/type-beat.md) and a [QuadLab spot](experiments/type-quadlab.md).
+
 12 December 2026. Run one bounded question at a time. Active means shortlisted. Keep the prior result column intact until new evidence exists. Use an applicable shot in the next production and keep its editable source. If the scene is unrelated, use the normal [production opportunity check](#production-opportunity-check).
 
 1. **PREVIS-01** — adapt the [clinic set](experiments/blueprint-clinic-previs-2026-12-02.md) to an eye-level reverse angle. Check sightline, hand visibility and continuity after a lighting revision and reopen.
@@ -112,14 +139,11 @@ Shortlist means selected next work,not five concurrent executions. Only one subs
 
 ### 18 December 2026 · Queued for matching productions
 
-Choose the first relevant opportunity from the [18 December review](research/tool-intake-2026-12-18.md). These four probes run inside other videos only. Skip unrelated entries and keep them queued. Existing production pauses remain in force.
+Choose the first relevant opportunity from the [18 December review](research/tool-intake-2026-12-18.md). The remaining probe runs inside a related video only. Existing production pauses remain in force.
 
 | Priority | Tool | Production cue | Comparison and decision |
 |---|---|---|---|
-| 1 | Humanoit | A recurring character needs consistent reference views | Capture three views of an original face, change the expression, reopen and import GLB in Blender. Compare the eyes, jaw and profile at matched camera settings. Record which details survive. |
-| 2 | Physika | An impact or breaking wall appears in an action shot | Compare 120 frames with native Blender using the same wall, impact and camera. Check drift before impact, intersections, bake time and cache playback after reopening. |
-| 3 | Cinetic | A promo or explainer needs animated typography | Revise one word in an eight-second title. Compare with OpenMotion for legibility, render time and changes outside the edit. |
-| 4 | OpenDesign TV | A narrative or comic sequence needs a shot revision | Reorder three local shots and replace the middle one. Compare with the existing edit after reopening. Verify shot IDs and audio offsets with remote generation disabled. |
+| 1 | OpenDesign TV | A narrative or comic sequence needs a shot revision | Reorder three local shots and replace the middle one. Compare with the existing edit after reopening. Verify shot IDs and audio offsets with remote generation disabled. |
 
 Owner update, 12 December 2026. Every new production, including short vertical edits, must run at least one relevant experiment that broadens or deepens a technique, tool or production decision. In the existing brief identify the unknown, control or reference and a checkable criterion. Start with the existing queue. If access fails, choose an affordable local comparison on the same material. For example compare two sound entrances or change one camera parameter. No new spend or installation follows from this rule.
 

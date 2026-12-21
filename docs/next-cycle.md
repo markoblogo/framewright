@@ -4,7 +4,7 @@ Updated 21 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.m
 
 ## Current baseline
 
-[v0.16.0](release-notes-0.16.0.md) is the published Creative Production Engine prerelease. Follow the [0.17 pilot plan](plan-0.17.md). See the [16 December audit](audits/studio-2026-12-16.md) for the accepted Keytremor transfer to Radar 15.
+[Commercial Studio](release-notes-0.17.0.md) documents the completed internal pilot. Follow the [Studio Assets criterion](roadmap.md#next-release-goal). See the [16 December audit](audits/studio-2026-12-16.md) for the accepted Keytremor transfer to Radar 15.
 [GitHub releases](https://github.com/markoblogo/framewright/releases) show published builds.
 The [Radar synthesis](audits/radar-2026-12-13.md) separates accepted edits from
 methods that still need a second production. The [v0.16.0 release](release-notes-0.16.0.md) meets the production criterion with a registered dissolve on a second film. Camera travel and voice continuity still need their own evidence.
@@ -13,7 +13,7 @@ methods that still need a second production. The [v0.16.0 release](release-notes
 
 [Music Lab on Android and Mac](productions/music-lab-ai-logic.md) compared edits of one track. [Zero Protocol](productions/music-lab-zero-protocol.md) followed a new composition from the first rhythm to the finished track. [Jun DJ](productions/jun-dj-zero-protocol.md) used the stems to time the picture edit.
 
-[The Elite](productions/zero-census-episode-04.md) documents how pacing, comic panels and character references changed across cuts. These films provide production examples. The Commercial Studio pilot still needs a forecast recorded before work starts.
+[The Elite](productions/zero-census-episode-04.md) documents how pacing, comic panels and character references changed across cuts. These films provide production examples. Retain the original forecast alongside any change requests.
 
 ## What to try next
 

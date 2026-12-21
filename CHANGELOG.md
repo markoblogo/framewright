@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.17.0 — Commercial Studio · experimental prerelease · 21 December 2026
+
+- Document the [internal pilot and timed revision](docs/release-notes-0.17.0.md) with separate machine checks and usage limits.
+- Extend the production catalogue and retention guidance. Refresh the tested arsenal search example.
+
 - Add [QuadLab](docs/quadlab.md), a five-level browser puzzle with OBJ export, and its walkthrough.
 - Reconcile recent production cases and record the [Commercial Studio plan](docs/plan-0.17.md).
 - Compare initial estimates with usage and adjusted settlements separately in each cost unit. Incomplete comparisons stay unknown.

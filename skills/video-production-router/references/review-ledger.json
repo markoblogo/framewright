@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -390,7 +390,12 @@
         "docs/experiments/ai-bubble-closing-price-row-check-20261216.md",
         "docs/experiments/ai-bubble-voice-handoff-20261216.md",
         "docs/experiments/shopify-editions-catalog-focus-20261217.md",
-        "docs/experiments/shopify-editions-memory-links-20261217.md"
+        "docs/experiments/shopify-editions-memory-links-20261217.md",
+        "docs/experiments/wpm-radar.md",
+        "docs/experiments/fw-spot.md",
+        "docs/experiments/fw-sync.md",
+        "docs/experiments/fw-hero.md",
+        "docs/experiments/fw-news.md"
       ],
       "followup_reviews": [
         {
@@ -2062,7 +2067,10 @@
         "docs/experiments/bmj-stage-20261216.md",
         "docs/experiments/lid-transfer-20261216.md",
         "docs/experiments/praxis-motion-20261216.md",
-        "docs/experiments/radar-bill-blueprint-architecture-20261216.md"
+        "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
+        "docs/experiments/jun-humanoit.md",
+        "docs/experiments/jun-blender-fit.md",
+        "docs/experiments/physika-wall.md"
       ],
       "followup_reviews": [
         {
@@ -5213,7 +5221,10 @@
         "docs/experiments/openmotion-overlay-timing-2026-12-05.md",
         "docs/productions/partial-render-review.md",
         "docs/experiments/openmotion-panel-ui-2026-12-08.md",
-        "docs/experiments/codefilm-openmotion-20261216.md"
+        "docs/experiments/codefilm-openmotion-20261216.md",
+        "docs/experiments/type-duel.md",
+        "docs/experiments/type-beat.md",
+        "docs/experiments/type-quadlab.md"
       ],
       "followup_reviews": [
         {
@@ -5495,7 +5506,9 @@
       "next_trial_or_retest_condition": "Owner adopted as additional tool. Reuse for a suitable selected3D scene with font-ready guard;no repeat of unchanged fixture or automatic primary-route replacement.",
       "evidence": [
         "docs/experiments/video-explainer-12s-2026-11-26.md",
-        "docs/research/yumina-openrouter-video-explainer-2026-11-26.md"
+        "docs/research/yumina-openrouter-video-explainer-2026-11-26.md",
+        "docs/experiments/wheel-explainers.md",
+        "docs/experiments/launchpoint-radar.md"
       ],
       "proposed_trial_id": "VIDEO-EXPLAINER-01",
       "stack_admission": {
@@ -6991,7 +7004,8 @@
       "licence_note": "Code MIT; demo-media CC BY4.0 с отдельными исключениями. Docs CC BY-NC4.0 имеют дополнительный grant для создания своих, включая коммерческие/клиентские фильмы; перепродажа/встраивание библиотеки в сервис не покрываются автоматически. Чужие assets/voice tracks отдельно.",
       "next_trial_or_retest_condition": "Owner review of retained8s adapted nativeCRT;another style needs a distinct bounded question,not unchanged rerender.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-02-d.md"
+        "docs/research/tool-intake-2026-12-02-d.md",
+        "docs/experiments/fw-news.md"
       ],
       "stack_admission": {
         "basis": "scoped_runtime_check",
@@ -11347,25 +11361,26 @@
         "https://github.com/azakhary/humanoit/blob/main/docs/browser-and-mcp.md",
         "https://x.com/azakhary/status/2133222828396724334"
       ],
-      "reviewed": "2026-12-18",
-      "review_basis": "Primary documentation review",
+      "reviewed": "2026-12-21",
+      "review_basis": "Editor and GLB test with Jun. Local guide revision 7c9c898, hosted build unverified.",
       "upstream_revision": "577032eaa47d7a0e7d3e17f314a07f1b88553ba8",
-      "disposition": "candidate",
-      "scope_and_findings": "Browser character editor and local companion. MCP head triptych, editable project and GLB export. Procedural grooming and garment construction via MCP remain future work.",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Three views and Concern in browser. Owner rejected likeness. Rig imported without facial morph targets in this GLB.",
       "licence_note": "MIT original code. Check character data, textures, models and third-party assets independently.",
-      "next_trial_or_retest_condition": "Check front, profile and three-quarter face landmarks across save, reopen and GLB import in Blender.",
+      "next_trial_or_retest_condition": "Different facial export path or controlled hair-hidden comparison.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-18.md"
+        "docs/research/tool-intake-2026-12-18.md",
+        "docs/experiments/jun-humanoit.md"
       ],
       "stack_admission": {
-        "basis": "documentation_only",
+        "basis": "scoped_runtime_check",
         "current_host": "macOS arm64",
-        "current_status": "Research only. Browser character editor and local companion. MCP head triptych, editable project and GLB export. Procedural grooming and garment construction via MCP remain future work.",
+        "current_status": "Browser portrait and posed GLB checked for blocking only.",
         "alternative_targets": [
           "Separate host assessment required."
         ],
-        "requirements_and_unknowns": "Runtime and output quality unverified. MIT original code. Check character data, textures, models and third-party assets independently.",
-        "recheck_trigger": "Check front, profile and three-quarter face landmarks across save, reopen and GLB import in Blender."
+        "requirements_and_unknowns": "Character assets and export terms separate. No animation transfer check.",
+        "recheck_trigger": "Different facial export path or controlled hair-hidden comparison."
       }
     },
     {
@@ -11375,25 +11390,26 @@
       "source_urls": [
         "https://github.com/voyager-so/physika"
       ],
-      "reviewed": "2026-12-18",
-      "review_basis": "Primary documentation review",
-      "upstream_revision": "3839fdf5ff4355f6e8565391acdcc2ee122d8af1",
-      "disposition": "candidate",
-      "scope_and_findings": "CPU rigid bodies, fracture, debris and dust. Apple Silicon documented. Linux benchmarks need local controls.",
+      "reviewed": "2026-12-21",
+      "review_basis": "Executed 120-frame standalone rigid body drop with native Blender control.",
+      "upstream_revision": "0.3.0",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Less early drift and longer maximum displacement in one loose stack. Reopened cache matched. No speed ranking.",
       "licence_note": "MIT or Apache-2.0 engine, GPL-3.0-or-later Blender add-on, MIT examples.",
-      "next_trial_or_retest_condition": "Compare one impact with native Blender. Log initial drift, bake time, penetration and playback after reopening with caches.",
+      "next_trial_or_retest_condition": "Changed support, mass or bonding. Test add-on separately.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-18.md"
+        "docs/research/tool-intake-2026-12-18.md",
+        "docs/experiments/physika-wall.md"
       ],
       "stack_admission": {
-        "basis": "documentation_only",
+        "basis": "scoped_runtime_check",
         "current_host": "macOS arm64",
-        "current_status": "Research only. CPU rigid bodies, fracture, debris and dust. Apple Silicon documented. Linux benchmarks need local controls.",
+        "current_status": "macOS arm64 standalone cache replayed in Blender.",
         "alternative_targets": [
           "Separate host assessment required."
         ],
-        "requirements_and_unknowns": "Runtime and output quality unverified. MIT or Apache-2.0 engine, GPL-3.0-or-later Blender add-on, MIT examples.",
-        "recheck_trigger": "Compare one impact with native Blender. Log initial drift, bake time, penetration and playback after reopening with caches."
+        "requirements_and_unknowns": "Python with NumPy and standalone wheel. No add-on, fracture or dust qualification.",
+        "recheck_trigger": "Changed support, mass or bonding. Test add-on separately."
       }
     },
     {
@@ -11403,25 +11419,28 @@
       "source_urls": [
         "https://github.com/Leonxlnx/cinetic"
       ],
-      "reviewed": "2026-12-18",
-      "review_basis": "Primary documentation review",
-      "upstream_revision": "ba59853731b5c1a8053fcdc979120f62921ce040",
-      "disposition": "candidate",
-      "scope_and_findings": "Local tools for motion typography, compositing, pace and export checks with Python and FFmpeg.",
+      "reviewed": "2026-12-21",
+      "review_basis": "Executed Python Studio lettering and split on macOS arm64.",
+      "upstream_revision": "3f7836b",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Eight-second split title retained the same settled duration after lengthening the word.",
       "licence_note": "MIT skill. Example film and sound sources require separate review.",
-      "next_trial_or_retest_condition": "Change one label in an original silent eight-second spot. Check adjacent frames and re-export cost against OpenMotion.",
+      "next_trial_or_retest_condition": "Check different scripts or an audio-locked cue.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-18.md"
+        "docs/research/tool-intake-2026-12-18.md",
+        "docs/experiments/type-duel.md",
+        "docs/experiments/type-beat.md",
+        "docs/experiments/type-quadlab.md"
       ],
       "stack_admission": {
-        "basis": "documentation_only",
+        "basis": "scoped_runtime_check",
         "current_host": "macOS arm64",
-        "current_status": "Research only. Local tools for motion typography, compositing, pace and export checks with Python and FFmpeg.",
+        "current_status": "Skia and HarfBuzz title plus divide tested.",
         "alternative_targets": [
           "Separate host assessment required."
         ],
-        "requirements_and_unknowns": "Runtime and output quality unverified. MIT skill. Example film and sound sources require separate review.",
-        "recheck_trigger": "Change one label in an original silent eight-second spot. Check adjacent frames and re-export cost against OpenMotion."
+        "requirements_and_unknowns": "Local Python 3.12 and FFmpeg. Remotion route untested.",
+        "recheck_trigger": "Check different scripts or an audio-locked cue."
       },
       "followup_reviews": [
         {
@@ -12456,6 +12475,48 @@
           "outcome": "The owner chose the resonant low-pass lead for C3. Three further phrases answered it in the long arrangement.",
           "next_trial_or_retest_condition": "Keep MIDI and filter settings. Synchronize separate sound to the silent editor capture."
         }
+      ]
+    },
+    {
+      "id": "explainroo",
+      "name": "Explainroo",
+      "url": "https://github.com/vincentsch/explainroo",
+      "reviewed": "2026-12-21",
+      "review_basis": "Executed local Engine and Stage in two authored landscape studies and a Radar film.",
+      "upstream_revision": "0.6.2",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Paper annotations and staged construction worked with local Chromium and FFmpeg. CLI and audio routes untested.",
+      "licence_note": "MIT package code. Check dependency, font, voice and asset rights separately.",
+      "next_trial_or_retest_condition": "Retest on a new typography or independent export requirement.",
+      "evidence": [
+        "docs/experiments/wheel-explainers.md",
+        "docs/experiments/launchpoint-radar.md"
+      ],
+      "proposed_trial_id": "EXPLAINROO-01",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "Apple Silicon Mac with Node, local Chromium and FFmpeg.",
+        "current_status": "Stage and Engine used locally with RoughJS ESM mapping.",
+        "alternative_targets": [
+          "Browser/cloud or portable Node/Python host as documented"
+        ],
+        "requirements_and_unknowns": "Browser canvas and RoughJS module resolution required. CLI portability unknown.",
+        "recheck_trigger": "Package upgrade or new browser."
+      }
+    },
+    {
+      "id": "sfx-kit",
+      "name": "SFX Kit",
+      "url": "https://github.com/wyzowl/sfx-kit",
+      "reviewed": "2026-12-21",
+      "review_basis": "Downloaded selected WAVs and read sync metadata.",
+      "upstream_revision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+      "disposition": "candidate",
+      "scope_and_findings": "Measured one whoosh against a picture cut in a local mix.",
+      "licence_note": "CC0 sound kit. Verify selected files and retain the release manifest.",
+      "next_trial_or_retest_condition": "Compare a hand-synthesized cue on another scene.",
+      "evidence": [
+        "docs/experiments/fw-sync.md"
       ]
     }
   ]

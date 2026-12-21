@@ -1,7 +1,7 @@
 # Framewright roadmap
 
-Updated 21 December 2026. [Published v0.16.0](https://github.com/markoblogo/framewright/releases/tag/v0.16.0) ·
-[Readiness](release-readiness-0.16.0-2026-12-18.md) ·
+Updated 21 December 2026. [Commercial Studio v0.17.0](https://github.com/markoblogo/framewright/releases/tag/v0.17.0) ·
+[Pilot results](release-notes-0.17.0.md) ·
 [Published builds](https://github.com/markoblogo/framewright/releases).
 
 [Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
@@ -83,7 +83,7 @@ connects these milestones to existing work. Versions describe scope, not dates o
 | --- | --- | --- |
 | 0.15 · Local Production Intelligence | Find and inspect exact media, detect weak cuts early and measure effort. | One independently verified local capability used on an ordinary edit, a traceable cost breakdown with unknowns, pre-review decisions, and a shareable case. |
 | 0.16 · Creative Production Engine | Reuse editable 3D, photographic motion, sound and continuity techniques. | Change a documented parameter on a different production, review the result and record dependencies and rights. A second render of the same shot is insufficient. |
-| 0.17 · Commercial Studio | Scope a demonstration, explainer, cinematic sequence or production test from a brief. | Compare an estimate with an executed scope, include revisions, deliverables and usage terms. Identify any internal pilot as such. Commercial preparation starts now. |
+| 0.17 · Commercial Studio | Scope a demonstration, explainer, cinematic sequence or production test from a brief. | Compare an estimate with an executed scope, include revisions, deliverables and usage terms. Identify any internal pilot as such. |
 | 0.18 · Studio Assets | Identify what can be reused, licensed or transferred. | Trace a selected component to its source, licence, dependencies and replacement route. Separate original work, restricted media and account-bound access. |
 
 Start recording rights and labour now. Defer broad semantic search until basic
@@ -92,9 +92,13 @@ No sale, third-party release or change in repository visibility is required.
 
 ## Next release goal
 
+### v0.18.0 · Studio Assets
+
+Trace one reusable component through source, licence, dependencies and a tested replacement. Keep media permissions separate from the MIT methods.
+
 ### v0.17.0 · Commercial Studio
 
-[Studio audit](audits/studio-2026-12-20.md) · [Work plan and evidence checklist](plan-0.17.md). Start with a dated brief and a forecast. Compare the delivered scope, revisions, labour, charges and usage terms in a documented pilot before release review.
+[Studio audit](audits/studio-2026-12-20.md) · [Work plan and evidence checklist](plan-0.17.md). [Completed internal pilot](release-notes-0.17.0.md) with a separately timed revision.
 
 ### Earlier baseline · v0.15.0 · Local Production Intelligence
 
