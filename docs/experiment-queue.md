@@ -1,8 +1,14 @@
-# Experiment queue — reviewed 20 December 2026
+# Experiment queue — reviewed 21 December 2026
+
+[Jun DJ](experiments/jun-dj-zero-protocol.md) · Short gestures worked for the two reference shots. Cut to the beat in the edit and check hand contact on reuse.
+
+[Zero Protocol](experiments/music-lab-zero-protocol.md) · Composition trial complete. Verify browser timing and internal audio on reuse.
 
 **WEIGHT-RANGE-01 · scoped reuse.** [Safetensors](https://huggingface.co/Qwen/Qwen2.5-0.5B) metadata and one tensor for technical diagrams. A local range probe read 34,080 payload bytes including 896 BF16 values. Next compare a pinned sharded checkpoint against its index, verify offsets and byte counts and stop if range requests are ignored. No inference claim.
 
 **SKILL-TRANSFER-01 · research backlog.** [CORTEX v47](https://github.com/jacksonjp0311-gif/cortex-artificial-cognition/blob/main/data/v47_cross_arch_organ_transfer.json). Review socket supervision, compute and licensing before a trial. Compare frozen base, matched adapter and frozen core with trained socket on unseen sign chains and changed phrasing. Track accuracy and training cost separately. No replication yet.
+
+[Music Lab · Android and Mac](experiments/music-lab-ai-logic.md) · Completed. Reuse the aligned delay comparison. Verify Koala pad assignment and Zenbeats Mac stability before a new performance test.
 
 [Music Lab](experiments/music-lab-voice.md) · The three-excerpt test is complete. For a different track, check time alignment before a blind listening comparison. The first excerpt has a recorded preference. The other tracks remain open.
 

@@ -1,6 +1,6 @@
 # Production and research direction
 
-Updated 20 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.md).
+Updated 21 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.md).
 
 ## Current baseline
 
@@ -8,6 +8,12 @@ Updated 20 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.m
 [GitHub releases](https://github.com/markoblogo/framewright/releases) show published builds.
 The [Radar synthesis](audits/radar-2026-12-13.md) separates accepted edits from
 methods that still need a second production. The [v0.16.0 release](release-notes-0.16.0.md) meets the production criterion with a registered dissolve on a second film. Camera travel and voice continuity still need their own evidence.
+
+## Recent production evidence
+
+[Music Lab on Android and Mac](productions/music-lab-ai-logic.md) compared edits of one track. [Zero Protocol](productions/music-lab-zero-protocol.md) followed a new composition from the first rhythm to the finished track. [Jun DJ](productions/jun-dj-zero-protocol.md) used the stems to time the picture edit.
+
+[The Elite](productions/zero-census-episode-04.md) documents how pacing, comic panels and character references changed across cuts. These films provide production examples. The Commercial Studio pilot still needs a forecast recorded before work starts.
 
 ## What to try next
 

@@ -517,6 +517,92 @@
             "nonverbal choice"
           ],
           "granularity": "scoped production application"
+        },
+        {
+          "id": "zopia--zero-census-iv",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "text",
+            "image"
+          ],
+          "styles": [
+            "cold-cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "image-to-video"
+          ],
+          "version": "Vidu Q3 Pro",
+          "scope": "Locker room and guard reaction in The Elite",
+          "evidence": "tested",
+          "sources": [
+            "docs/productions/zero-census-episode-04.md"
+          ],
+          "examples": [
+            {
+              "path": "docs/productions/zero-census-episode-04.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Locker room exchange reads in context.",
+              "source": "docs/productions/zero-census-episode-04.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Shoulder gesture retained.",
+              "source": "docs/productions/zero-census-episode-04.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Jun likeness varies across shots.",
+              "source": "docs/productions/zero-census-episode-04.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Distressed guard expression led to removal.",
+              "source": "docs/productions/zero-census-episode-04.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Choose the intended expression in the reference.",
+              "source": "docs/productions/zero-census-episode-04.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "720p edit, full 1080p delivery decode passed."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted locker room pair and edited film, rejected frightened guards."
+          },
+          "resources": {
+            "hardware": "Hosted service;existing Mac/browser/Work for export and QA",
+            "formats": "Image references and MP4",
+            "timing": "Operator effort unknown",
+            "cost": "Hosted credits, monetary equivalent unknown"
+          },
+          "limitations": [
+            "Expression and likeness vary by reference."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun",
+            "The Elite",
+            "guard reaction"
+          ]
         }
       ]
     },
@@ -17585,6 +17671,87 @@
             "vending machine",
             "photographic cutaways",
             "scale"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--music-lab-ai-logic",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "audio-mixing",
+            "pitch-shift"
+          ],
+          "version": "Unknown",
+          "scope": "Whole-track playback at 80% lengthened the excerpt. A vocal at 75% sample rate with compensating tempo and echo retained backing timing.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-ai-logic.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "Whole-track playback at 80% lengthened the excerpt. A vocal at 75% sample rate with compensating tempo and echo retained backing timing."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Whole-track playback at 80% lengthened the excerpt. A vocal at 75% sample rate with compensating tempo and echo retained backing timing."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-ai-logic.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Keep the dry backing for picture sync."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "FFmpeg",
+            "AI-logic",
+            "audio comparison"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -38674,6 +38841,92 @@
             "manga animation",
             "Nereo"
           ]
+        },
+        {
+          "id": "nereo--jun-dj-zero-protocol",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "text",
+            "image"
+          ],
+          "styles": [
+            "cold-cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "image-to-video"
+          ],
+          "version": "Seedance 2.6 Flash",
+          "scope": "DJ and dancer, two landscape references",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/jun-dj-zero-protocol.md",
+            "docs/productions/jun-dj-zero-protocol.md"
+          ],
+          "examples": [
+            {
+              "path": "docs/experiments/jun-dj-zero-protocol.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Hands and dancer profile readable.",
+              "source": "docs/experiments/jun-dj-zero-protocol.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Head turns and console gestures observed.",
+              "source": "docs/experiments/jun-dj-zero-protocol.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Clothing and framing consistent in samples.",
+              "source": "docs/experiments/jun-dj-zero-protocol.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Individual finger contacts not assessed throughout.",
+              "source": "docs/experiments/jun-dj-zero-protocol.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Precise sync came from editing.",
+              "source": "docs/experiments/jun-dj-zero-protocol.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Two 720p MP4 clips, checked four edit boundaries and full master decode."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "V4 accepted. Owner reported publication of the film with the Framewright × Nereo end card."
+          },
+          "resources": {
+            "hardware": "Hosted service;existing Mac/browser/Work for export and QA",
+            "formats": "PNG, 720p MP4",
+            "timing": "Operator effort unknown",
+            "cost": "Hosted credits, monetary equivalent unknown"
+          },
+          "limitations": [
+            "No frame-accurate motion guarantee."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun DJ",
+            "club performance"
+          ]
         }
       ],
       "inputs": [
@@ -43734,6 +43987,166 @@
             "project save"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "korg-kaossilator-android--music-lab-ai-logic",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "touch-performance"
+          ],
+          "version": "Unknown",
+          "scope": "User Loops accepted a WAV on Moto G15. Two opposing XY sweeps changed the sound. An early edit muted the return sweep because the fade ran on source timestamps.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-ai-logic.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "User Loops accepted a WAV on Moto G15. Two opposing XY sweeps changed the sound. An early edit muted the return sweep because the fade ran on source timestamps."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "User Loops accepted a WAV on Moto G15. Two opposing XY sweeps changed the sound. An early edit muted the return sweep because the fade ran on source timestamps."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "User Loops accepted a WAV on Moto G15. Two opposing XY sweeps changed the sound. An early edit muted the return sweep because the fade ran on source timestamps."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-ai-logic.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "Moto G15",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Trim, reset timestamps, then fade. Verify every second of the return in the master."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Kaossilator",
+            "AI-logic",
+            "audio comparison"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "korg-kaossilator-android--music-lab-zero-protocol",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "touch-performance"
+          ],
+          "version": "Unknown",
+          "scope": "Three BitterBeep XY gestures captured on an Android tablet supplied short transitions, including reversed tails.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-zero-protocol.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "retained_report",
+              "note": "Three BitterBeep XY gestures captured on an Android tablet supplied short transitions, including reversed tails."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Three BitterBeep XY gestures captured on an Android tablet supplied short transitions, including reversed tails."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-zero-protocol.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "Android tablet",
+            "formats": [
+              "MKV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Check internal audio per take. No phone accuracy comparison."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "KORG Kaossilator",
+            "Zero Protocol",
+            "sequencing"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -46772,6 +47185,86 @@
             "dialogue-mix"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "spotify-pedalboard--music-lab-zero-protocol",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "loudness-matching"
+          ],
+          "version": "Unknown",
+          "scope": "Hosted the Surge XT VST3 on Mac and rendered the sequenced notes at 44.1 kHz.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-zero-protocol.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "retained_report",
+              "note": "Hosted the Surge XT VST3 on Mac and rendered the sequenced notes at 44.1 kHz."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Hosted the Surge XT VST3 on Mac and rendered the sequenced notes at 44.1 kHz."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-zero-protocol.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Retain plugin version, note events and rendered audio. Recheck loading on a new host."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Pedalboard",
+            "Zero Protocol",
+            "sequencing"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -46970,6 +47463,927 @@
           "search_terms": [
             "Checking a repair before slicing",
             "repair-control"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "bandlab-android": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7af32f4154146864cdb1c87224230c55e286c8581758e79d5f55304f115bc510",
+      "applications": [
+        {
+          "id": "bandlab-android--music-lab-ai-logic",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "audio-mix",
+            "stereo-delay"
+          ],
+          "version": "Unknown",
+          "scope": "Both delay routes were captured from playback. A short vocal preset check also exposed near-full-scale peaks.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-ai-logic.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "Both delay routes were captured from playback. A short vocal preset check also exposed near-full-scale peaks."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Both delay routes were captured from playback. A short vocal preset check also exposed near-full-scale peaks."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-ai-logic.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "Moto G15",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Leave headroom and compare the same phrase."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "BandLab",
+            "AI-logic",
+            "audio comparison"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "groovebox-android": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7af32f4154146864cdb1c87224230c55e286c8581758e79d5f55304f115bc510",
+      "applications": [
+        {
+          "id": "groovebox-android--music-lab-ai-logic",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "internal-audio-capture",
+            "pitch-shift"
+          ],
+          "version": "Unknown",
+          "scope": "Kick pitch control worked. My Samples showed Premium.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-ai-logic.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "Kick pitch control worked. My Samples showed Premium."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Kick pitch control worked. My Samples showed Premium."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-ai-logic.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "Moto G15",
+            "formats": [
+              "MKV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Keep for factory sound demonstrations."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Groovebox",
+            "AI-logic",
+            "audio comparison"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "remixlive-android": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7af32f4154146864cdb1c87224230c55e286c8581758e79d5f55304f115bc510",
+      "applications": [
+        {
+          "id": "remixlive-android--music-lab-ai-logic",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "internal-audio-capture"
+          ],
+          "version": "Unknown",
+          "scope": "The import action opened a purchase prompt. Duplicated playback was silent. Output capture retained a brief clap at −43.8 dBFS peak.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-ai-logic.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "The import action opened a purchase prompt. Duplicated playback was silent. Output capture retained a brief clap at −43.8 dBFS peak."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "The import action opened a purchase prompt. Duplicated playback was silent. Output capture retained a brief clap at −43.8 dBFS peak."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The import action opened a purchase prompt. Duplicated playback was silent. Output capture retained a brief clap at −43.8 dBFS peak."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-ai-logic.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "Moto G15",
+            "formats": [
+              "MKV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Check audio before recording a full take. Import remains unverified."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Remixlive",
+            "AI-logic",
+            "audio comparison"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "roland-zenbeats": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7af32f4154146864cdb1c87224230c55e286c8581758e79d5f55304f115bc510",
+      "applications": [
+        {
+          "id": "roland-zenbeats--music-lab-ai-logic",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "internal-audio-capture"
+          ],
+          "version": "3.1.12 (Android)",
+          "scope": "Android 3.1.12 guest ZR1 pads produced distinct hits. The Mac process became unresponsive with sustained high CPU.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-ai-logic.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "Android 3.1.12 guest ZR1 pads produced distinct hits. The Mac process became unresponsive with sustained high CPU."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "Android 3.1.12 guest ZR1 pads produced distinct hits. The Mac process became unresponsive with sustained high CPU."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Android 3.1.12 guest ZR1 pads produced distinct hits. The Mac process became unresponsive with sustained high CPU."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-ai-logic.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "Moto G15 and macOS arm64",
+            "formats": [
+              "MKV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Defer a paired run until a short Mac stability check passes."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Zenbeats",
+            "AI-logic",
+            "audio comparison"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "koala-sampler": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7af32f4154146864cdb1c87224230c55e286c8581758e79d5f55304f115bc510",
+      "applications": [
+        {
+          "id": "koala-sampler--music-lab-ai-logic",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "sample-preview",
+            "internal-audio-capture"
+          ],
+          "version": "Unknown",
+          "scope": "The Mac sample browser auditioned the mix and isolated vocal. Automated dragging did not populate pads.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-ai-logic.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "The Mac sample browser auditioned the mix and isolated vocal. Automated dragging did not populate pads."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The Mac sample browser auditioned the mix and isolated vocal. Automated dragging did not populate pads."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-ai-logic.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Browser preview only. Verify assignment manually before relying on performance capture."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Koala",
+            "AI-logic",
+            "audio comparison"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "garageband": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7af32f4154146864cdb1c87224230c55e286c8581758e79d5f55304f115bc510",
+      "applications": [
+        {
+          "id": "garageband--music-lab-ai-logic",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "blind-audio-comparison",
+            "loudness-matching"
+          ],
+          "version": "Unknown",
+          "scope": "60s Vocal Phaser, Telephone Vocal and Dance Vocal measured −28.4, −16.7 and −16.8 LUFS in the raw takes. Two captures exceeded 0 dBTP.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-ai-logic.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "60s Vocal Phaser, Telephone Vocal and Dance Vocal measured −28.4, −16.7 and −16.8 LUFS in the raw takes. Two captures exceeded 0 dBTP."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-ai-logic.md",
+              "provenance": "retained_report",
+              "note": "60s Vocal Phaser, Telephone Vocal and Dance Vocal measured −28.4, −16.7 and −16.8 LUFS in the raw takes. Two captures exceeded 0 dBTP."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "60s Vocal Phaser, Telephone Vocal and Dance Vocal measured −28.4, −16.7 and −16.8 LUFS in the raw takes. Two captures exceeded 0 dBTP."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-ai-logic.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MOV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Lower the input before effects. Level matching to roughly −23 LUFS cannot repair prior clipping."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "GarageBand",
+            "AI-logic",
+            "audio comparison"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "garageband--music-lab-zero-protocol",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "internal-audio-capture"
+          ],
+          "version": "Unknown",
+          "scope": "A twelve-note Steinway recording was sliced into attacks and resequenced around the bass.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-zero-protocol.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "retained_report",
+              "note": "A twelve-note Steinway recording was sliced into attacks and resequenced around the bass."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "A twelve-note Steinway recording was sliced into attacks and resequenced around the bass."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-zero-protocol.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MOV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Preserve MIDI and the complete audio take. Check that the first note survives capture startup."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "GarageBand",
+            "Zero Protocol",
+            "sequencing"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "incredibox": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7af32f4154146864cdb1c87224230c55e286c8581758e79d5f55304f115bc510",
+      "applications": [
+        {
+          "id": "incredibox--music-lab-zero-protocol",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "touch-performance"
+          ],
+          "version": "1.0.0",
+          "scope": "Dystopia V8 sustained the initial rhythm as the arrangement grew from four parts to six.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-zero-protocol.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "retained_report",
+              "note": "Dystopia V8 sustained the initial rhythm as the arrangement grew from four parts to six."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Dystopia V8 sustained the initial rhythm as the arrangement grew from four parts to six."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/productions/music-lab-zero-protocol.md",
+            "scope": "Private preparation only. No individual acceptance."
+          },
+          "resources": {
+            "hardware": "Android tablet",
+            "formats": [
+              "MKV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Private preparation only. Keep the layering exercise. Exclude its samples from the song and check commercial terms separately."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Incredibox",
+            "Zero Protocol",
+            "sequencing"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "strudel": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7af32f4154146864cdb1c87224230c55e286c8581758e79d5f55304f115bc510",
+      "applications": [
+        {
+          "id": "strudel--music-lab-zero-protocol",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "loudness-matching"
+          ],
+          "version": "1.4.0",
+          "scope": "The local browser page initially animated with a closed audio context. Keeping the session alive and correcting the scheduler yielded 100 ms steps.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-zero-protocol.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "retained_report",
+              "note": "The local browser page initially animated with a closed audio context. Keeping the session alive and correcting the scheduler yielded 100 ms steps."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "retained_report",
+              "note": "The local browser page initially animated with a closed audio context. Keeping the session alive and correcting the scheduler yielded 100 ms steps."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The local browser page initially animated with a closed audio context. Keeping the session alive and correcting the scheduler yielded 100 ms steps."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-zero-protocol.md",
+            "scope": "Film acceptance only. No individual tool preference."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Check waveform and onset spacing. The local timing multiplier depends on the scheduler."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Strudel",
+            "Zero Protocol",
+            "sequencing"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "surge-xt": {
+      "tasks": [
+        "music",
+        "audio"
+      ],
+      "inputs": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "7af32f4154146864cdb1c87224230c55e286c8581758e79d5f55304f115bc510",
+      "applications": [
+        {
+          "id": "surge-xt--music-lab-zero-protocol",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "loudness-matching"
+          ],
+          "version": "1.3.4",
+          "scope": "The owner chose the resonant low-pass lead for C3. Three further phrases answered it in the long arrangement.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/music-lab-zero-protocol.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "retained_report",
+              "note": "The owner chose the resonant low-pass lead for C3. Three further phrases answered it in the long arrangement."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/music-lab-zero-protocol.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The owner chose the resonant low-pass lead for C3. Three further phrases answered it in the long arrangement."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/music-lab-zero-protocol.md",
+            "scope": "C3 selected for this composition."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Keep MIDI and filter settings. Synchronize separate sound to the silent editor capture."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Surge XT",
+            "Zero Protocol",
+            "sequencing"
           ],
           "granularity": "specific_bounded_trial"
         }

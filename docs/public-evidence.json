@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -1983,6 +1983,30 @@
       "source": "docs/productions/tiny-armor.md",
       "basis": "completed_local_master",
       "index_note": "A helmet for a compact knight"
+    },
+    {
+      "id": "music-lab-ai-logic",
+      "source": "docs/productions/music-lab-ai-logic.md",
+      "basis": "completed_local_master",
+      "index_note": "Music Lab · Android and Mac by ear"
+    },
+    {
+      "id": "music-lab-zero-protocol",
+      "source": "docs/productions/music-lab-zero-protocol.md",
+      "basis": "completed_local_master",
+      "index_note": "Music Lab · Zero Protocol"
+    },
+    {
+      "id": "jun-dj-zero-protocol",
+      "source": "docs/productions/jun-dj-zero-protocol.md",
+      "basis": "completed_local_master",
+      "index_note": "Jun DJ · Zero Protocol"
+    },
+    {
+      "id": "zero-census-episode-04",
+      "source": "docs/productions/zero-census-episode-04.md",
+      "basis": "completed_local_master",
+      "index_note": "The Elite · owner reported https://youtu.be/Pn0KpbroUgk"
     }
   ],
   "trials": [
@@ -4173,6 +4197,42 @@
         "ffmpeg"
       ],
       "index_note": "A helmet for a compact knight comparison"
+    },
+    {
+      "id": "music-lab-ai-logic",
+      "source": "docs/experiments/music-lab-ai-logic.md",
+      "tool_ids": [
+        "korg-kaossilator-android",
+        "bandlab-android",
+        "groovebox-android",
+        "remixlive-android",
+        "roland-zenbeats",
+        "koala-sampler",
+        "garageband",
+        "ffmpeg"
+      ],
+      "index_note": "Music Lab · Android and Mac by ear comparison"
+    },
+    {
+      "id": "music-lab-zero-protocol",
+      "source": "docs/experiments/music-lab-zero-protocol.md",
+      "tool_ids": [
+        "incredibox",
+        "korg-kaossilator-android",
+        "garageband",
+        "strudel",
+        "surge-xt",
+        "spotify-pedalboard"
+      ],
+      "index_note": "Music Lab · Zero Protocol comparison"
+    },
+    {
+      "id": "jun-dj-zero-protocol",
+      "source": "docs/experiments/jun-dj-zero-protocol.md",
+      "tool_ids": [
+        "nereo"
+      ],
+      "index_note": "Jun DJ · performance motion"
     }
   ]
 }
