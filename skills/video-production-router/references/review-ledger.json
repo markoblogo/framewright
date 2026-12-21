@@ -726,6 +726,13 @@
           "evidence": "docs/experiments/tiny-armor.md",
           "outcome": "Compare a fixed centre crop with a moving portrait window. A 405 px crop of the 940 px frame starts near x=267. The walking subject begins near x=279. Tracking keeps the stride visible after a 36-frame helmet detail.",
           "next_trial_or_retest_condition": "Recheck leading space for a change in direction."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-ai-logic.md",
+          "outcome": "Whole-track playback at 80% lengthened the excerpt. A vocal at 75% sample rate with compensating tempo and echo retained backing timing.",
+          "next_trial_or_retest_condition": "Keep the dry backing for picture sync."
         }
       ],
       "followups": [
@@ -7933,6 +7940,12 @@
           "kind": "assembly_revision_not_new_trial",
           "evidence": "docs/productions/zero-census-episode02-trailer.md",
           "outcome": "RawG1/G2remainowneraccepted;fulltrailerV1rejectedforframing/clarity/brandlayout. V2reframeswithparallelstock andclarifiedstory,matchingmarkheights. No newproviderjob orrawmodelqualityqualification;fullV2ownerpending."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/jun-dj-zero-protocol.md",
+          "outcome": "Two short Seedance 2.6 Flash reference performances cut to a beat grid. V4 accepted as a film."
         }
       ]
     },
@@ -10253,6 +10266,22 @@
         "docs/experiments/kaossilator-android-2026-12-12.md",
         "docs/productions/korg-kaossilator.md",
         "docs/productions/glass-transit.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-ai-logic.md",
+          "outcome": "User Loops accepted a WAV on Moto G15. Two opposing XY sweeps changed the sound. An early edit muted the return sweep because the fade ran on source timestamps.",
+          "next_trial_or_retest_condition": "Trim, reset timestamps, then fade. Verify every second of the return in the master."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-zero-protocol.md",
+          "outcome": "Three BitterBeep XY gestures captured on an Android tablet supplied short transitions, including reversed tails.",
+          "next_trial_or_retest_condition": "Check internal audio per take. No phone accuracy comparison."
+        }
       ]
     },
     {
@@ -11935,6 +11964,13 @@
           "evidence": "docs/experiments/music-lab-voice.md",
           "outcome": "Compare fixed level with speech-triggered attenuation and a presence-band cut. The owner preferred B on the first excerpt. Stem versus mix timing changed 4, 2 and 11 of 14 cuts across three excerpts. Two TEMPU round trips showed a 264-sample offset at 44.1 kHz.",
           "next_trial_or_retest_condition": "Check alignment before comparing edits on a new excerpt."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-zero-protocol.md",
+          "outcome": "Hosted the Surge XT VST3 on Mac and rendered the sequenced notes at 44.1 kHz.",
+          "next_trial_or_retest_condition": "Retain plugin version, note events and rendered audio. Recheck loading on a new host."
         }
       ]
     },
@@ -12088,6 +12124,337 @@
           "evidence": "docs/experiments/print-fix-prep.md",
           "outcome": "A housing with four boundary edges gained one face after repair. The slicer found one manifold part. On a separate 0.45 mm plate, changing the threshold from 0.8 to 0.4 mm changed the flagged count from two to zero.",
           "next_trial_or_retest_condition": "Retain the original and change one threshold at a time."
+        }
+      ]
+    },
+    {
+      "id": "bandlab-android",
+      "name": "BandLab",
+      "url": "https://play.google.com/store/apps/details?id=com.bandlab.bandlab",
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.bandlab.bandlab"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Direct local audio trial",
+      "disposition": "partial",
+      "scope_and_findings": "Both delay routes were captured from playback. A short vocal preset check also exposed near-full-scale peaks.",
+      "licence_note": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+      "next_trial_or_retest_condition": "Leave headroom and compare the same phrase.",
+      "evidence": [
+        "docs/experiments/music-lab-ai-logic.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "Moto G15",
+        "current_status": "Both delay routes were captured from playback. A short vocal preset check also exposed near-full-scale peaks.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+        "recheck_trigger": "Leave headroom and compare the same phrase."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-ai-logic.md",
+          "outcome": "Both delay routes were captured from playback. A short vocal preset check also exposed near-full-scale peaks.",
+          "next_trial_or_retest_condition": "Leave headroom and compare the same phrase."
+        }
+      ]
+    },
+    {
+      "id": "groovebox-android",
+      "name": "Groovebox",
+      "url": "https://play.google.com/store/apps/details?id=co.seqvence.seqvence2.pad.free",
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=co.seqvence.seqvence2.pad.free"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Direct local audio trial",
+      "disposition": "partial",
+      "scope_and_findings": "Kick pitch control worked. My Samples showed Premium.",
+      "licence_note": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+      "next_trial_or_retest_condition": "Keep for factory sound demonstrations.",
+      "evidence": [
+        "docs/experiments/music-lab-ai-logic.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "Moto G15",
+        "current_status": "Kick pitch control worked. My Samples showed Premium.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+        "recheck_trigger": "Keep for factory sound demonstrations."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-ai-logic.md",
+          "outcome": "Kick pitch control worked. My Samples showed Premium.",
+          "next_trial_or_retest_condition": "Keep for factory sound demonstrations."
+        }
+      ]
+    },
+    {
+      "id": "remixlive-android",
+      "name": "Remixlive",
+      "url": "https://play.google.com/store/apps/details?id=com.mixvibes.remixlive",
+      "source_urls": [
+        "https://play.google.com/store/apps/details?id=com.mixvibes.remixlive"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Direct local audio trial",
+      "disposition": "partial",
+      "scope_and_findings": "The import action opened a purchase prompt. Duplicated playback was silent. Output capture retained a brief clap at −43.8 dBFS peak.",
+      "licence_note": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+      "next_trial_or_retest_condition": "Check audio before recording a full take. Import remains unverified.",
+      "evidence": [
+        "docs/experiments/music-lab-ai-logic.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "Moto G15",
+        "current_status": "The import action opened a purchase prompt. Duplicated playback was silent. Output capture retained a brief clap at −43.8 dBFS peak.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+        "recheck_trigger": "Check audio before recording a full take. Import remains unverified."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-ai-logic.md",
+          "outcome": "The import action opened a purchase prompt. Duplicated playback was silent. Output capture retained a brief clap at −43.8 dBFS peak.",
+          "next_trial_or_retest_condition": "Check audio before recording a full take. Import remains unverified."
+        }
+      ]
+    },
+    {
+      "id": "roland-zenbeats",
+      "name": "Zenbeats",
+      "url": "https://www.roland.com/global/products/rc_zenbeats/",
+      "source_urls": [
+        "https://www.roland.com/global/products/rc_zenbeats/"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Direct local audio trial",
+      "disposition": "partial",
+      "scope_and_findings": "Android 3.1.12 guest ZR1 pads produced distinct hits. The Mac process became unresponsive with sustained high CPU.",
+      "licence_note": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+      "next_trial_or_retest_condition": "Defer a paired run until a short Mac stability check passes.",
+      "evidence": [
+        "docs/experiments/music-lab-ai-logic.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "Moto G15 and macOS arm64",
+        "current_status": "Android 3.1.12 guest ZR1 pads produced distinct hits. The Mac process became unresponsive with sustained high CPU.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+        "recheck_trigger": "Defer a paired run until a short Mac stability check passes."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-ai-logic.md",
+          "outcome": "Android 3.1.12 guest ZR1 pads produced distinct hits. The Mac process became unresponsive with sustained high CPU.",
+          "next_trial_or_retest_condition": "Defer a paired run until a short Mac stability check passes."
+        }
+      ]
+    },
+    {
+      "id": "koala-sampler",
+      "name": "Koala",
+      "url": "https://www.koalasampler.com/",
+      "source_urls": [
+        "https://www.koalasampler.com/"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Direct local audio trial",
+      "disposition": "partial",
+      "scope_and_findings": "The Mac sample browser auditioned the mix and isolated vocal. Automated dragging did not populate pads.",
+      "licence_note": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+      "next_trial_or_retest_condition": "Browser preview only. Verify assignment manually before relying on performance capture.",
+      "evidence": [
+        "docs/experiments/music-lab-ai-logic.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "The Mac sample browser auditioned the mix and isolated vocal. Automated dragging did not populate pads.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+        "recheck_trigger": "Browser preview only. Verify assignment manually before relying on performance capture."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-ai-logic.md",
+          "outcome": "The Mac sample browser auditioned the mix and isolated vocal. Automated dragging did not populate pads.",
+          "next_trial_or_retest_condition": "Browser preview only. Verify assignment manually before relying on performance capture."
+        }
+      ]
+    },
+    {
+      "id": "garageband",
+      "name": "GarageBand",
+      "url": "https://www.apple.com/mac/garageband/",
+      "source_urls": [
+        "https://www.apple.com/mac/garageband/"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Direct local audio trial",
+      "disposition": "partial",
+      "scope_and_findings": "60s Vocal Phaser, Telephone Vocal and Dance Vocal measured −28.4, −16.7 and −16.8 LUFS in the raw takes. Two captures exceeded 0 dBTP.",
+      "licence_note": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+      "next_trial_or_retest_condition": "Lower the input before effects. Level matching to roughly −23 LUFS cannot repair prior clipping.",
+      "evidence": [
+        "docs/experiments/music-lab-ai-logic.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "60s Vocal Phaser, Telephone Vocal and Dance Vocal measured −28.4, −16.7 and −16.8 LUFS in the raw takes. Two captures exceeded 0 dBTP.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+        "recheck_trigger": "Lower the input before effects. Level matching to roughly −23 LUFS cannot repair prior clipping."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-ai-logic.md",
+          "outcome": "60s Vocal Phaser, Telephone Vocal and Dance Vocal measured −28.4, −16.7 and −16.8 LUFS in the raw takes. Two captures exceeded 0 dBTP.",
+          "next_trial_or_retest_condition": "Lower the input before effects. Level matching to roughly −23 LUFS cannot repair prior clipping."
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-zero-protocol.md",
+          "outcome": "A twelve-note Steinway recording was sliced into attacks and resequenced around the bass.",
+          "next_trial_or_retest_condition": "Preserve MIDI and the complete audio take. Check that the first note survives capture startup."
+        }
+      ]
+    },
+    {
+      "id": "incredibox",
+      "name": "Incredibox",
+      "url": "https://www.incredibox.com/info/faq",
+      "source_urls": [
+        "https://www.incredibox.com/info/faq"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Direct local audio trial",
+      "disposition": "partial",
+      "scope_and_findings": "Dystopia V8 sustained the initial rhythm as the arrangement grew from four parts to six.",
+      "licence_note": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+      "next_trial_or_retest_condition": "Private preparation only. Keep the layering exercise. Exclude its samples from the song and check commercial terms separately.",
+      "evidence": [
+        "docs/experiments/music-lab-zero-protocol.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "Android tablet",
+        "current_status": "Dystopia V8 sustained the initial rhythm as the arrangement grew from four parts to six.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+        "recheck_trigger": "Private preparation only. Keep the layering exercise. Exclude its samples from the song and check commercial terms separately."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-zero-protocol.md",
+          "outcome": "Dystopia V8 sustained the initial rhythm as the arrangement grew from four parts to six.",
+          "next_trial_or_retest_condition": "Private preparation only. Keep the layering exercise. Exclude its samples from the song and check commercial terms separately."
+        }
+      ]
+    },
+    {
+      "id": "strudel",
+      "name": "Strudel",
+      "url": "https://strudel.cc/learn/synths/",
+      "source_urls": [
+        "https://strudel.cc/learn/synths/"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Direct local audio trial",
+      "disposition": "partial",
+      "scope_and_findings": "The local browser page initially animated with a closed audio context. Keeping the session alive and correcting the scheduler yielded 100 ms steps.",
+      "licence_note": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+      "next_trial_or_retest_condition": "Check waveform and onset spacing. The local timing multiplier depends on the scheduler.",
+      "evidence": [
+        "docs/experiments/music-lab-zero-protocol.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "The local browser page initially animated with a closed audio context. Keeping the session alive and correcting the scheduler yielded 100 ms steps.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+        "recheck_trigger": "Check waveform and onset spacing. The local timing multiplier depends on the scheduler."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-zero-protocol.md",
+          "outcome": "The local browser page initially animated with a closed audio context. Keeping the session alive and correcting the scheduler yielded 100 ms steps.",
+          "next_trial_or_retest_condition": "Check waveform and onset spacing. The local timing multiplier depends on the scheduler."
+        }
+      ]
+    },
+    {
+      "id": "surge-xt",
+      "name": "Surge XT",
+      "url": "https://surge-synth-team.org/surge-xt/",
+      "source_urls": [
+        "https://surge-synth-team.org/surge-xt/"
+      ],
+      "reviewed": "2026-12-20",
+      "review_basis": "Direct local audio trial",
+      "disposition": "partial",
+      "scope_and_findings": "The owner chose the resonant low-pass lead for C3. Three further phrases answered it in the long arrangement.",
+      "licence_note": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+      "next_trial_or_retest_condition": "Keep MIDI and filter settings. Synchronize separate sound to the silent editor capture.",
+      "evidence": [
+        "docs/experiments/music-lab-zero-protocol.md"
+      ],
+      "stack_admission": {
+        "basis": "bounded_execution",
+        "current_host": "macOS arm64",
+        "current_status": "The owner chose the resonant low-pass lead for C3. Three further phrases answered it in the long arrangement.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Check app access, sample rights and capture permissions per use. No bundled content clearance inferred.",
+        "recheck_trigger": "Keep MIDI and filter settings. Synchronize separate sound to the silent editor capture."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-20",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/music-lab-zero-protocol.md",
+          "outcome": "The owner chose the resonant low-pass lead for C3. Three further phrases answered it in the long arrangement.",
+          "next_trial_or_retest_condition": "Keep MIDI and filter settings. Synchronize separate sound to the silent editor capture."
         }
       ]
     }

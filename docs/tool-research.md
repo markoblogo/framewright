@@ -1,5 +1,11 @@
 # Tool review and test inventory
 
+[Jun DJ](experiments/jun-dj-zero-protocol.md) · Short gestures worked for the two reference shots. Cut to the beat in the edit and check hand contact on reuse.
+
+[Zero Protocol](experiments/music-lab-zero-protocol.md) · Composition trial complete. Verify browser timing and internal audio on reuse.
+
+[Music Lab · Android and Mac](experiments/music-lab-ai-logic.md) · One listening comparison across eight tools. Check the return sweep and measure raw peaks before matching levels.
+
 [Music on Mac · 20 December](research/music-mac-2026-12-20.md) · Nine new entries and one ACE follow-up. Rekordbox source pending verification.
 
 [3D, voice and live interaction](research/tool-intake-2026-12-18-b.md) · 20 links, eight new cards and three follow-ups. Documentation only.
