@@ -2,7 +2,7 @@
 
 [Audit](audits/studio-2026-12-20.md) · [Roadmap](roadmap.md#release-sequence) · [Published baseline](https://github.com/markoblogo/framewright/releases/tag/v0.16.0)
 
-**Status: planning.** A release decision needs one traceable comparison between a brief estimated in advance and the work actually delivered. A clearly labelled internal pilot qualifies. A sale, a new paid service and another machine are unnecessary.
+**Completed · [Internal pilot and control results](release-notes-0.17.0.md).** A release decision needs one traceable comparison between a brief estimated in advance and the work actually delivered. A clearly labelled internal pilot qualifies. A sale, a new paid service and another machine are unnecessary.
 
 ## Sequence and acceptance
 

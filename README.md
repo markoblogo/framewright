@@ -24,13 +24,17 @@ Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
 open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
-## Current release · [v0.16.0 · Creative Production Engine](https://github.com/markoblogo/framewright/releases/tag/v0.16.0)
+## Current release · [v0.17.0 · Commercial Studio](https://github.com/markoblogo/framewright/releases/tag/v0.17.0)
 
-Published as an experimental prerelease on 18 December 2026. [Release notes](docs/release-notes-0.16.0.md) · [Studio audit](docs/audits/studio-2026-12-20.md) · [Plan for 0.17 · Commercial Studio](docs/plan-0.17.md)
+Experimental prerelease · 21 December 2026. Follow a [QuadLab internal pilot](docs/release-notes-0.17.0.md) from a dated estimate through a requested change and checked delivery. Reuse the [worksheet](docs/plan-0.17.md).
+
+## Previous release · [v0.16.0 · Creative Production Engine](https://github.com/markoblogo/framewright/releases/tag/v0.16.0)
+
+Published as an experimental prerelease on 18 December 2026. [Release notes](docs/release-notes-0.16.0.md) · [Studio audit](docs/audits/studio-2026-12-20.md)
 
 A moving photograph becomes an illustration. Can the same camera move hold a machined part and its drawing in alignment? The [second production](docs/audits/studio-2026-12-16.md) changes the anchor and checks the resulting edges against a displaced control. [Readiness record](docs/release-readiness-0.16.0-2026-12-18.md).
 
-## Previous release · [v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0)
+## Earlier release · [v0.15.0](https://github.com/markoblogo/framewright/releases/tag/v0.15.0)
 
 Local Production Intelligence was published as an experimental prerelease on 13 December 2026. The [16 December studio audit](docs/audits/studio-2026-12-16.md) covers recent work and the accepted cross-production test for v0.16.0.
 

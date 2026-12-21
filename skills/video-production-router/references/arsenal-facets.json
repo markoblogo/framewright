@@ -2599,6 +2599,244 @@
             "Recovery"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "openmotion--type-duel",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "kinetic-type"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "letter-reel"
+          ],
+          "version": "fcbaa2b",
+          "evidence": "tested",
+          "scope": "One English title revision, 960x540 at 30 fps.",
+          "sources": [
+            "docs/experiments/type-duel.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Both words fit at full size. Bounding the stagger restored four of five lost hold frames in the replacement title.",
+              "source": "docs/experiments/type-duel.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sequential letter entry.",
+              "source": "docs/experiments/type-duel.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "86 then 81 settled frames.",
+              "source": "docs/experiments/type-duel.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Pre-roll overlap fixed.",
+              "source": "docs/experiments/type-duel.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Single word edit kept footer placement.",
+              "source": "docs/experiments/type-duel.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Both 240-frame exports decoded. Protected strips checked."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the combined Type Lab 01 film only. No individual design preference inferred.",
+            "source": "docs/experiments/type-duel.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "12.47 and 7.81 s request through polling.",
+            "cost": "No new paid operations. Total unknown."
+          },
+          "limitations": [
+            "No general speed ranking or human reading test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "type",
+            "title",
+            "reveal"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "openmotion--type-beat",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "kinetic-type"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "beat-cues"
+          ],
+          "version": "fcbaa2b",
+          "evidence": "tested",
+          "scope": "Shared bass cues and moving text.",
+          "sources": [
+            "docs/experiments/type-beat.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Repeated text favors movement.",
+              "source": "docs/experiments/type-beat.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Pulse follows supplied events.",
+              "source": "docs/experiments/type-beat.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "16 marker transitions matched.",
+              "source": "docs/experiments/type-beat.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Reduced scale to separate repeats.",
+              "source": "docs/experiments/type-beat.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Cue list retained.",
+              "source": "docs/experiments/type-beat.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "240 frames decoded. Matched decoded audio within pair."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the combined Type Lab 01 film only. No individual design preference inferred.",
+            "source": "docs/experiments/type-beat.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "48.99 seconds, request through completion polling",
+            "cost": "No new paid operations. Total unknown."
+          },
+          "limitations": [
+            "Authored motion only. No native beat detection, OBJ import or speed ranking."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "type-beat",
+            "type"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "openmotion--type-quadlab",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "kinetic-type"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "mesh-projection"
+          ],
+          "version": "fcbaa2b",
+          "evidence": "tested",
+          "scope": "QuadLab spot with rotating exported geometry.",
+          "sources": [
+            "docs/experiments/type-quadlab.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Legible verbs and mesh occupy separate regions.",
+              "source": "docs/experiments/type-quadlab.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Both densities rotate.",
+              "source": "docs/experiments/type-quadlab.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "CTA background sampled on 89 frames.",
+              "source": "docs/experiments/type-quadlab.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Words enter from left before holding.",
+              "source": "docs/experiments/type-quadlab.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Shared rotation and editable copy.",
+              "source": "docs/experiments/type-quadlab.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "240 frames decoded. Matched decoded audio within pair."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the combined Type Lab 01 film only. No individual design preference inferred.",
+            "source": "docs/experiments/type-quadlab.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "44.37 seconds, request through completion polling",
+            "cost": "No new paid operations. Total unknown."
+          },
+          "limitations": [
+            "Authored motion only. No native beat detection, OBJ import or speed ranking."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "type-quadlab",
+            "type"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -17754,6 +17992,402 @@
             "audio comparison"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--wpm-radar",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "encoded-frame-inspection"
+          ],
+          "version": "9.1",
+          "scope": "Compare fixed and moving leaf contours at reduced size.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/wpm-radar.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/wpm-radar.md",
+              "provenance": "retained_report",
+              "note": "Seeded two-pixel offsets."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/wpm-radar.md",
+              "provenance": "retained_report",
+              "note": "Six updates per second."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/wpm-radar.md",
+              "provenance": "retained_report",
+              "note": "Fruit centres fixed."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/wpm-radar.md",
+              "provenance": "retained_report",
+              "note": "Subtle at 160 pixels."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/wpm-radar.md",
+              "provenance": "retained_report",
+              "note": "Labels held still."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Two 36-frame controls, decoded crops and full film decode."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/experiments/wpm-radar.md",
+            "scope": "Radar 01 picture and sound accepted. No separate preference for the contour technique."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Shared session",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No face or audience test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "FFmpeg",
+            "cel boil",
+            "diagram"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--fw-spot",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "encoded-frame-inspection"
+          ],
+          "version": "9.1",
+          "scope": "Cut 76.92 s of owned gameplay into four 72-frame sections. Change Learn more to Play level one and export again. The action and first three timings hold. Decoded hashes of the first nine seconds differ across H.264 exports. Keep the timing template, never promise byte equality. Local Python timeline rather than an agent generation test.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/fw-spot.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/fw-spot.md",
+              "provenance": "retained_report",
+              "note": "Keep the timing template, never promise byte equality"
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-spot.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-spot.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-spot.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-spot.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Cut 76.92 s of owned gameplay into four 72-frame sections. Change Learn more to Play level one and export again. The action and first three timings hold. Decoded hashes of the first nine seconds differ across H.264 exports. Keep the timing template, never promise byte equality. Local Python timeline rather than an agent generation test."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/experiments/fw-spot.md",
+            "scope": "Radar 01 picture and sound accepted. No individual tool verdict."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Shared pilot",
+            "cost": "No purchases, labour unknown"
+          },
+          "limitations": [
+            "One internal sample."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ffmpeg",
+            "QuadLab · A revision to a coded spot"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--fw-sync",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "timed-audio-cues"
+          ],
+          "version": "9.1",
+          "scope": "Place the medium whoosh at the cut, then start it 209 ms earlier per SFX Kit metadata. The largest absolute PCM sample in the two-second window moved from +212.4 to +3.4 ms at 48 kHz. Keep cue metadata. Peak alignment alone cannot establish listener preference.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/fw-sync.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "retained_report",
+              "note": "Keep cue metadata"
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Place the medium whoosh at the cut, then start it 209 ms earlier per SFX Kit metadata. The largest absolute PCM sample in the two-second window moved from +212.4 to +3.4 ms at 48 kHz. Keep cue metadata. Peak alignment alone cannot establish listener preference."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/experiments/fw-sync.md",
+            "scope": "Radar 01 picture and sound accepted. No individual tool verdict."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Shared pilot",
+            "cost": "No purchases, labour unknown"
+          },
+          "limitations": [
+            "One internal sample."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ffmpeg",
+            "QuadLab · Align the transition"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--fw-hero",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "encoded-frame-inspection"
+          ],
+          "version": "9.1",
+          "scope": "Compare a 28047-byte poster and a muted 768 × 432 loop adding 328488 bytes. Chromium on localhost at 1280 and 390 CSS pixels played the loop. Reduced motion at 390 fetched only the poster with manual playback available. Check requests rather than drawing speed conclusions from single local loads.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/fw-hero.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/fw-hero.md",
+              "provenance": "retained_report",
+              "note": "Reduced motion at 390 fetched only the poster with manual playback available"
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-hero.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-hero.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-hero.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-hero.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Compare a 28047-byte poster and a muted 768 × 432 loop adding 328488 bytes. Chromium on localhost at 1280 and 390 CSS pixels played the loop. Reduced motion at 390 fetched only the poster with manual playback available. Check requests rather than drawing speed conclusions from single local loads."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/experiments/fw-hero.md",
+            "scope": "Radar 01 picture and sound accepted. No individual tool verdict."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Shared pilot",
+            "cost": "No purchases, labour unknown"
+          },
+          "limitations": [
+            "One internal sample."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ffmpeg",
+            "QuadLab · Poster and optional loop"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--fw-news",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "encoded-frame-inspection"
+          ],
+          "version": "9.1",
+          "scope": "Same three-second shot and copy. Compare a static CTA with a yellow highlight entering after six frames. Both read at 320 pixels. The contrast separates the target from the verb. Keep for short calls to action. Original local treatment informed by Lemo, no bundled demo code or footage. Upstream code MIT, Markdown CC BY-NC 4.0, demo media CC BY 4.0. No upstream text reused.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/fw-news.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "retained_report",
+              "note": "Upstream code MIT, Markdown CC BY-NC 4.0, demo media CC BY 4.0"
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "retained_report",
+              "note": "Upstream code MIT, Markdown CC BY-NC 4.0, demo media CC BY 4.0"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Same three-second shot and copy. Compare a static CTA with a yellow highlight entering after six frames. Both read at 320 pixels. The contrast separates the target from the verb. Keep for short calls to action. Original local treatment informed by Lemo, no bundled demo code or footage. Upstream code MIT, Markdown CC BY-NC 4.0, demo media CC BY 4.0. No upstream text reused."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/experiments/fw-news.md",
+            "scope": "Radar 01 picture and sound accepted. No individual tool verdict."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Shared pilot",
+            "cost": "No purchases, labour unknown"
+          },
+          "limitations": [
+            "One internal sample."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "ffmpeg",
+            "QuadLab · Caption News study"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -25480,6 +26114,248 @@
             "clinic-reverse-angle",
             "Radar 13",
             "Recovery"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--jun-humanoit-export",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "character-study"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "portrait-turnaround",
+            "glb-transfer"
+          ],
+          "version": "5.3",
+          "evidence": "tested",
+          "scope": "Browser portrait and rig import.",
+          "sources": [
+            "docs/experiments/jun-humanoit.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Front view benefits from bob.",
+              "source": "docs/experiments/jun-humanoit.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Turn obscures one eye.",
+              "source": "docs/experiments/jun-humanoit.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Hair flares in profile.",
+              "source": "docs/experiments/jun-humanoit.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Concern slider absent from GLB.",
+              "source": "docs/experiments/jun-humanoit.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Editable project and rig retained.",
+              "source": "docs/experiments/jun-humanoit.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Ten meshes, one skeleton, zero facial morph targets in imported GLB."
+          },
+          "owner_evaluation": {
+            "status": "rejected",
+            "scope": "Owner rejected browser likeness.",
+            "source": "docs/experiments/jun-humanoit.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Active effort unknown.",
+            "cost": "Full cost unknown."
+          },
+          "limitations": [
+            "Blocking only. No facial animation transfer or close-up qualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun",
+            "portrait",
+            "jun-humanoit-export"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--jun-blender-fit",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "character-study"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "landmark-fit",
+            "shape-keys"
+          ],
+          "version": "5.3",
+          "evidence": "tested",
+          "scope": "Manual portrait fit on imported geometry.",
+          "sources": [
+            "docs/experiments/jun-blender-fit.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Eyes remain stylized.",
+              "source": "docs/experiments/jun-blender-fit.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Rotation reveals crown.",
+              "source": "docs/experiments/jun-blender-fit.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Coverage improved after adjustment.",
+              "source": "docs/experiments/jun-blender-fit.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "First fit exposed scalp.",
+              "source": "docs/experiments/jun-blender-fit.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Jun_fit controls adjustment.",
+              "source": "docs/experiments/jun-blender-fit.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Saved Blender scene reopened and rendered."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Film accepted only. No separate portrait verdict.",
+            "source": "docs/experiments/jun-blender-fit.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Active effort unknown.",
+            "cost": "Full cost unknown."
+          },
+          "limitations": [
+            "Blocking only. No facial animation transfer or close-up qualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun",
+            "portrait",
+            "jun-blender-fit"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--physika-wall",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "physics-demonstration"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "rigid-body-drop",
+            "overhead-tracking"
+          ],
+          "version": "5.3",
+          "evidence": "tested",
+          "scope": "90 loose blocks, 65 kg free drop. Higher first rebound.",
+          "sources": [
+            "docs/experiments/physika-wall.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Overhead view reveals hidden blocks.",
+              "source": "docs/experiments/physika-wall.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "First rebound resolved in slow motion.",
+              "source": "docs/experiments/physika-wall.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Reopened positions matched every frame.",
+              "source": "docs/experiments/physika-wall.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Pre-contact drift and sampled overlaps measured. Wider camera corrected clipping.",
+              "source": "docs/experiments/physika-wall.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Mass, offset and support editable before rebake.",
+              "source": "docs/experiments/physika-wall.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "92 objects across 120 frames. Reopen, full film decode and player passed."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "First film cut accepted without changes. No engine preference inferred.",
+            "source": "docs/experiments/physika-wall.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Three repeat bake calls logged. Active labour unknown.",
+            "cost": "No new paid operations. Power and overhead unknown."
+          },
+          "limitations": [
+            "No speed, bonded fracture, realism or Blender add-on qualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "wall",
+            "impact",
+            "debris",
+            "rebound"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -34313,6 +35189,164 @@
             "local silent rig"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "video-explainer--wheel-explainers",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "spatial-explainer"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "procedural-3d"
+          ],
+          "version": "be2f729",
+          "scope": "Independent wheel studies after shared layout rejection. Stage seek and custom Three.js scene.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/wheel-explainers.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Degree labels legible after encoding repair.",
+              "source": "docs/experiments/wheel-explainers.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Camera movement visible in sampled sequence.",
+              "source": "docs/experiments/wheel-explainers.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled outlines held shape.",
+              "source": "docs/experiments/wheel-explainers.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Initial palette variants too similar.",
+              "source": "docs/experiments/wheel-explainers.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Authored timing and geometry editable.",
+              "source": "docs/experiments/wheel-explainers.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three revised 720-frame exports decoded with matched AAC."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner preferred R2 over R1 without a route winner.",
+            "source": "docs/experiments/wheel-explainers.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64, Chromium and FFmpeg.",
+            "time": "Independent active effort unknown.",
+            "cost": "No paid calls. Labour and power unknown."
+          },
+          "limitations": [
+            "No native CLI benchmark or audience measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "wheel-explainers",
+            "explainer"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "video-explainer--launchpoint-radar",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "spatial-explainer"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "procedural-3d"
+          ],
+          "version": "be2f729",
+          "scope": "Radar 01 hybrid film. Stage seek and custom Three.js scene.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/launchpoint-radar.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Numbered cards preserve counts.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Camera movement visible in sampled sequence.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled outlines held shape.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Misleading grid replaced.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Authored timing and geometry editable.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full master decode and Chromium player passed."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted combined Radar 01 picture and sound.",
+            "source": "docs/experiments/launchpoint-radar.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64, Chromium and FFmpeg.",
+            "time": "Independent active effort unknown.",
+            "cost": "No paid calls. Labour and power unknown."
+          },
+          "limitations": [
+            "No native CLI benchmark or audience measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "launchpoint-radar",
+            "explainer"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ],
       "inputs": [
@@ -37293,6 +38327,85 @@
             "glyph-grid",
             "native-webgl2-crt",
             "editable-status"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "lemo-opuscar--fw-news",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "encoded-frame-inspection"
+          ],
+          "version": "439b98a · reference only",
+          "scope": "Same three-second shot and copy. Compare a static CTA with a yellow highlight entering after six frames. Both read at 320 pixels. The contrast separates the target from the verb. Keep for short calls to action. Original local treatment informed by Lemo, no bundled demo code or footage. Upstream code MIT, Markdown CC BY-NC 4.0, demo media CC BY 4.0. No upstream text reused.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/fw-news.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "retained_report",
+              "note": "Upstream code MIT, Markdown CC BY-NC 4.0, demo media CC BY 4.0"
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "retained_report",
+              "note": "Upstream code MIT, Markdown CC BY-NC 4.0, demo media CC BY 4.0"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-news.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Same three-second shot and copy. Compare a static CTA with a yellow highlight entering after six frames. Both read at 320 pixels. The contrast separates the target from the verb. Keep for short calls to action. Original local treatment informed by Lemo, no bundled demo code or footage. Upstream code MIT, Markdown CC BY-NC 4.0, demo media CC BY 4.0. No upstream text reused."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/experiments/fw-news.md",
+            "scope": "Radar 01 picture and sound accepted. No individual tool verdict."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Shared pilot",
+            "cost": "No purchases, labour unknown"
+          },
+          "limitations": [
+            "One internal sample."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "lemo-opuscar",
+            "QuadLab · Caption News study"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -46700,7 +47813,88 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "6a80d98a6835cca3732167fec923e2b9a729617f61b8c99e650e04c938e8549f",
-      "applications": []
+      "applications": [
+        {
+          "id": "humanoit--jun-humanoit-export",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [
+            "character-study"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "portrait-turnaround",
+            "glb-transfer"
+          ],
+          "version": "Browser 1.2, hosted commit unknown",
+          "evidence": "tested",
+          "scope": "Browser portrait and rig import.",
+          "sources": [
+            "docs/experiments/jun-humanoit.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Front view benefits from bob.",
+              "source": "docs/experiments/jun-humanoit.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Turn obscures one eye.",
+              "source": "docs/experiments/jun-humanoit.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Hair flares in profile.",
+              "source": "docs/experiments/jun-humanoit.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Concern slider absent from GLB.",
+              "source": "docs/experiments/jun-humanoit.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Editable project and rig retained.",
+              "source": "docs/experiments/jun-humanoit.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Ten meshes, one skeleton, zero facial morph targets in imported GLB."
+          },
+          "owner_evaluation": {
+            "status": "rejected",
+            "scope": "Owner rejected browser likeness.",
+            "source": "docs/experiments/jun-humanoit.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Active effort unknown.",
+            "cost": "Full cost unknown."
+          },
+          "limitations": [
+            "Blocking only. No facial animation transfer or close-up qualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun",
+            "portrait",
+            "jun-humanoit-export"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "physika": {
       "tasks": [
@@ -46709,7 +47903,90 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "6a09a2ac916a913b6540a3fc04a7989e5668fc6a33bd01f1afcb85942215c480",
-      "applications": []
+      "applications": [
+        {
+          "id": "physika--physika-wall",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "physics-demonstration"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "rigid-body-drop",
+            "overhead-tracking"
+          ],
+          "version": "0.3.0 standalone",
+          "evidence": "tested",
+          "scope": "90 loose blocks, 65 kg free drop. Longest final offset.",
+          "sources": [
+            "docs/experiments/physika-wall.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Overhead view reveals hidden blocks.",
+              "source": "docs/experiments/physika-wall.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "First rebound resolved in slow motion.",
+              "source": "docs/experiments/physika-wall.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Reopened positions matched every frame.",
+              "source": "docs/experiments/physika-wall.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Pre-contact drift and sampled overlaps measured. Wider camera corrected clipping.",
+              "source": "docs/experiments/physika-wall.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Mass, offset and support editable before rebake.",
+              "source": "docs/experiments/physika-wall.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "92 objects across 120 frames. Reopen, full film decode and player passed."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "First film cut accepted without changes. No engine preference inferred.",
+            "source": "docs/experiments/physika-wall.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Three repeat bake calls logged. Active labour unknown.",
+            "cost": "No new paid operations. Power and overhead unknown."
+          },
+          "limitations": [
+            "No speed, bonded fracture, realism or Blender add-on qualification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "wall",
+            "impact",
+            "debris",
+            "rebound"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "cinetic": {
       "tasks": [
@@ -46719,7 +47996,246 @@
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "8e57d14ad6e4c668a4463ed2553ae1a32ec06c65597ba571fa00ee5f844db51b",
-      "applications": []
+      "applications": [
+        {
+          "id": "cinetic--type-duel",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "kinetic-type"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "split-reveal"
+          ],
+          "version": "3f7836b",
+          "evidence": "tested",
+          "scope": "One English title revision, 960x540 at 30 fps.",
+          "sources": [
+            "docs/experiments/type-duel.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Both words fit at full size.",
+              "source": "docs/experiments/type-duel.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "One horizontal seam.",
+              "source": "docs/experiments/type-duel.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "96 settled frames for both.",
+              "source": "docs/experiments/type-duel.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Heavy face rejected.",
+              "source": "docs/experiments/type-duel.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Single word edit kept footer placement.",
+              "source": "docs/experiments/type-duel.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Both 240-frame exports decoded. Protected strips checked."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the combined Type Lab 01 film only. No individual design preference inferred.",
+            "source": "docs/experiments/type-duel.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "0.537 and 0.364 s layout through encode.",
+            "cost": "No new paid operations. Total unknown."
+          },
+          "limitations": [
+            "No general speed ranking or human reading test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "type",
+            "title",
+            "reveal"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "cinetic--type-beat",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "kinetic-type"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "beat-cues"
+          ],
+          "version": "3f7836b",
+          "evidence": "tested",
+          "scope": "Shared bass cues and moving text.",
+          "sources": [
+            "docs/experiments/type-beat.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Isolated center words.",
+              "source": "docs/experiments/type-beat.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Pulse follows supplied events.",
+              "source": "docs/experiments/type-beat.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "16 marker transitions matched.",
+              "source": "docs/experiments/type-beat.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Local outline fix preserved spaces.",
+              "source": "docs/experiments/type-beat.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Cue list retained.",
+              "source": "docs/experiments/type-beat.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "240 frames decoded. Matched decoded audio within pair."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the combined Type Lab 01 film only. No individual design preference inferred.",
+            "source": "docs/experiments/type-beat.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "0.781 seconds, layout through encoder exit",
+            "cost": "No new paid operations. Total unknown."
+          },
+          "limitations": [
+            "Authored motion only. No native beat detection, OBJ import or speed ranking."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "type-beat",
+            "type"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "cinetic--type-quadlab",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "kinetic-type"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "mesh-projection"
+          ],
+          "version": "3f7836b",
+          "evidence": "tested",
+          "scope": "QuadLab spot with rotating exported geometry.",
+          "sources": [
+            "docs/experiments/type-quadlab.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Legible verbs and mesh occupy separate regions.",
+              "source": "docs/experiments/type-quadlab.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Both densities rotate.",
+              "source": "docs/experiments/type-quadlab.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "CTA background sampled on 100 frames.",
+              "source": "docs/experiments/type-quadlab.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Individual outlines corrected space handling.",
+              "source": "docs/experiments/type-quadlab.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Shared rotation and editable copy.",
+              "source": "docs/experiments/type-quadlab.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "240 frames decoded. Matched decoded audio within pair."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner accepted the combined Type Lab 01 film only. No individual design preference inferred.",
+            "source": "docs/experiments/type-quadlab.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "0.91 seconds, layout through encoder exit",
+            "cost": "No new paid operations. Total unknown."
+          },
+          "limitations": [
+            "Authored motion only. No native beat detection, OBJ import or speed ranking."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "type-quadlab",
+            "type"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
     },
     "open-design": {
       "tasks": [
@@ -48384,6 +49900,265 @@
             "Surge XT",
             "Zero Protocol",
             "sequencing"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "explainroo": {
+      "tasks": [
+        "graphics",
+        "video"
+      ],
+      "inputs": [
+        "composition"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "1a47dca6023c7d83b363b2c30470aee5eefbd191b940a26a28665e7295ffe1df",
+      "applications": [
+        {
+          "id": "explainroo--wheel-explainers",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "paper-annotations"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "drawn-emphasis"
+          ],
+          "version": "0.6.2",
+          "scope": "Independent wheel studies after shared layout rejection. Explainroo Stage annotations.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/wheel-explainers.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Degree labels legible after encoding repair.",
+              "source": "docs/experiments/wheel-explainers.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Stroke reveal visible in sampled sequence.",
+              "source": "docs/experiments/wheel-explainers.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled outlines held shape.",
+              "source": "docs/experiments/wheel-explainers.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Initial palette variants too similar.",
+              "source": "docs/experiments/wheel-explainers.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Authored timing and geometry editable.",
+              "source": "docs/experiments/wheel-explainers.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three revised 720-frame exports decoded with matched AAC."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner preferred R2 over R1 without a route winner.",
+            "source": "docs/experiments/wheel-explainers.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64, Chromium and FFmpeg.",
+            "time": "Independent active effort unknown.",
+            "cost": "No paid calls. Labour and power unknown."
+          },
+          "limitations": [
+            "No native CLI benchmark or audience measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "wheel-explainers",
+            "explainer"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "explainroo--launchpoint-radar",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "paper-annotations"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "drawn-emphasis"
+          ],
+          "version": "0.6.2",
+          "scope": "Radar 01 hybrid film. Explainroo Stage annotations.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/launchpoint-radar.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Numbered cards preserve counts.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Stroke reveal visible in sampled sequence.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled outlines held shape.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Misleading grid replaced.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Authored timing and geometry editable.",
+              "source": "docs/experiments/launchpoint-radar.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Full master decode and Chromium player passed."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Owner accepted combined Radar 01 picture and sound.",
+            "source": "docs/experiments/launchpoint-radar.md"
+          },
+          "resources": {
+            "hardware": "macOS arm64, Chromium and FFmpeg.",
+            "time": "Independent active effort unknown.",
+            "cost": "No paid calls. Labour and power unknown."
+          },
+          "limitations": [
+            "No native CLI benchmark or audience measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "launchpoint-radar",
+            "explainer"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "sfx-kit": {
+      "tasks": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "62baab86a27524c1a6fc888843421b55c4430025fc1abedfe4aa5d9fbac8efe1",
+      "applications": [
+        {
+          "id": "sfx-kit--fw-sync",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "timed-audio-cues"
+          ],
+          "version": "1.0.0",
+          "scope": "Place the medium whoosh at the cut, then start it 209 ms earlier per SFX Kit metadata. The largest absolute PCM sample in the two-second window moved from +212.4 to +3.4 ms at 48 kHz. Keep cue metadata. Peak alignment alone cannot establish listener preference.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/fw-sync.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "retained_report",
+              "note": "Keep cue metadata"
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fw-sync.md",
+              "provenance": "not_assessed",
+              "note": "No separate assessment."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Place the medium whoosh at the cut, then start it 209 ms earlier per SFX Kit metadata. The largest absolute PCM sample in the two-second window moved from +212.4 to +3.4 ms at 48 kHz. Keep cue metadata. Peak alignment alone cannot establish listener preference."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/experiments/fw-sync.md",
+            "scope": "Radar 01 picture and sound accepted. No individual tool verdict."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "WAV"
+            ],
+            "timing": "Shared pilot",
+            "cost": "No purchases, labour unknown"
+          },
+          "limitations": [
+            "One internal sample."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "sfx-kit",
+            "QuadLab · Align the transition"
           ],
           "granularity": "specific_bounded_trial"
         }

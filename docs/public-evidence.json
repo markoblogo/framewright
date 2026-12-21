@@ -23,6 +23,12 @@
   },
   "films": [
     {
+      "id": "type-lab-01",
+      "source": "docs/experiments/type-duel.md",
+      "basis": "completed_local_master",
+      "index_note": "English comparison across replacement titles, beat typography and QuadLab. Owner accepted the film. Owner-reported publication https://youtu.be/UEegFGJbiRE"
+    },
+    {
       "id": "nexwise-flying-robot-dog-short",
       "source": "docs/productions/nexwise-flying-robot-dog-short.md",
       "basis": "registered_finished_export",
@@ -2007,6 +2013,36 @@
       "source": "docs/productions/zero-census-episode-04.md",
       "basis": "completed_local_master",
       "index_note": "The Elite · owner reported https://youtu.be/Pn0KpbroUgk"
+    },
+    {
+      "id": "launchpoint-radar",
+      "source": "docs/experiments/launchpoint-radar.md",
+      "basis": "completed_local_master",
+      "index_note": "Radar 01 · owner reported https://youtu.be/HnDgc_Of_S8"
+    },
+    {
+      "id": "jun-humanoit",
+      "source": "docs/experiments/jun-humanoit.md",
+      "basis": "completed_local_master",
+      "index_note": "Cut 02. Owner reported publication https://youtu.be/_wdtdleWiBI"
+    },
+    {
+      "id": "physika-wall",
+      "source": "docs/experiments/physika-wall.md",
+      "basis": "completed_local_master",
+      "index_note": "Blender Lab 01 accepted. Owner-reported publication https://youtu.be/Ns_p8FI8r5s"
+    },
+    {
+      "id": "wpm-radar",
+      "source": "docs/experiments/wpm-radar.md",
+      "basis": "completed_local_master",
+      "index_note": "Radar 01 accepted. Owner-reported publication https://youtu.be/iTfPF0DKdv4"
+    },
+    {
+      "id": "fw-offers",
+      "source": "docs/experiments/fw-spot.md",
+      "basis": "completed_local_master",
+      "index_note": "Owner accepted Radar 01 and reported publication https://youtu.be/4yTo3lHJ-Mo"
     }
   ],
   "trials": [
@@ -4233,6 +4269,119 @@
         "nereo"
       ],
       "index_note": "Jun DJ · performance motion"
+    },
+    {
+      "id": "wheel-explainers",
+      "source": "docs/experiments/wheel-explainers.md",
+      "tool_ids": [
+        "explainroo",
+        "video-explainer"
+      ],
+      "index_note": "Wheel study including both revisions"
+    },
+    {
+      "id": "launchpoint-radar",
+      "source": "docs/experiments/launchpoint-radar.md",
+      "tool_ids": [
+        "explainroo",
+        "video-explainer"
+      ],
+      "index_note": "Radar transfer and denominator revision"
+    },
+    {
+      "id": "jun-humanoit-export",
+      "source": "docs/experiments/jun-humanoit.md",
+      "tool_ids": [
+        "humanoit",
+        "blender"
+      ],
+      "index_note": "Browser portrait and rig import."
+    },
+    {
+      "id": "jun-blender-fit",
+      "source": "docs/experiments/jun-blender-fit.md",
+      "tool_ids": [
+        "blender"
+      ],
+      "index_note": "Manual portrait fit on imported geometry."
+    },
+    {
+      "id": "physika-wall",
+      "source": "docs/experiments/physika-wall.md",
+      "tool_ids": [
+        "physika",
+        "blender"
+      ],
+      "index_note": "Paired loose block drop with cache replay and repeat checks"
+    },
+    {
+      "id": "type-duel",
+      "source": "docs/experiments/type-duel.md",
+      "tool_ids": [
+        "cinetic",
+        "openmotion"
+      ],
+      "index_note": "Eight-second title revision and settled-frame checks"
+    },
+    {
+      "id": "type-beat",
+      "source": "docs/experiments/type-beat.md",
+      "tool_ids": [
+        "cinetic",
+        "openmotion"
+      ],
+      "index_note": "Shared bass cues and moving text."
+    },
+    {
+      "id": "type-quadlab",
+      "source": "docs/experiments/type-quadlab.md",
+      "tool_ids": [
+        "cinetic",
+        "openmotion"
+      ],
+      "index_note": "QuadLab spot with rotating exported geometry."
+    },
+    {
+      "id": "wpm-radar",
+      "source": "docs/experiments/wpm-radar.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Fixed versus moving diagram lines."
+    },
+    {
+      "id": "fw-spot",
+      "source": "docs/experiments/fw-spot.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "QuadLab · A revision to a coded spot"
+    },
+    {
+      "id": "fw-sync",
+      "source": "docs/experiments/fw-sync.md",
+      "tool_ids": [
+        "sfx-kit",
+        "ffmpeg"
+      ],
+      "index_note": "QuadLab · Align the transition"
+    },
+    {
+      "id": "fw-hero",
+      "source": "docs/experiments/fw-hero.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "QuadLab · Poster and optional loop"
+    },
+    {
+      "id": "fw-news",
+      "source": "docs/experiments/fw-news.md",
+      "tool_ids": [
+        "lemo-opuscar",
+        "ffmpeg"
+      ],
+      "index_note": "QuadLab · Caption News study"
     }
   ]
 }

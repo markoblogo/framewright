@@ -28,14 +28,37 @@ outside the studio cleanup scope. Do not reorganize them as incidental cleanup.
 
 ## Keep the result and the knowledge
 
-At production closeout keep one accepted master per requested aspect/language,
+Until publication keep one accepted master per requested aspect/language,
 the selected cover, metadata/subtitles, rights/provenance, decision and failure
 notes, and the final editable recipe/scene with indispensable source assets.
 Check the selected recipe's input references before classifying frames or assets
 as cache. Retiring historical frame sources is an explicit availability decision;
 it must not be described as preserving a fully rebuildable historical production.
 Keep expensive-to-recreate source clips only when needed for reuse or correction.
-Published YouTube copies do not replace the local accepted master.
+After publication apply the policy below. Keep the accepted master by default.
+A platform copy cannot restore the original master. Record any explicit owner
+decision to retire a master separately from routine cleanup.
+
+## After publication
+
+Effective 21 December 2026. On receipt of a publication link, match it to the
+accepted revision and platform. Keep the URL, delivery manifest, cover, copy,
+captions, rights, recipe, QA and decisions. Check pending edits, other platforms,
+shared assets and planned reuse before removing anything. Apply all relevant
+rows and preserve an asset whenever any applicable row requires it.
+
+| Production | Closeout action |
+| --- | --- |
+| One-off reviews and science explainers | Check reuse first. Remove spent source footage, intermediate versions and heavy renders once no remaining work needs them. |
+| Shorts and TikTok | Keep documentation and publication links. Remove one-use material after all planned platform deliveries that depend on it are complete. |
+| ZERO | Preserve unique generations, character assets, references and scripts across episodes and music videos. Check series dependencies before pruning duplicates or caches. |
+| Music Lab | Keep compositions, editable projects, required stems, samples, settings and dependency versions. Verify the project can still open and reproduce the selected result. |
+| Commercial and partner work | Check handoff, retention, deletion, licensing and revision obligations first. Record any deadlines in the private project record. Resolve conflicts before cleanup. |
+
+Use the existing project record to list retained assets, exact retired paths,
+bytes reclaimed, reasons, remaining dependencies and any loss of rebuildability.
+Verify retained files and free space after cleanup. For a published backlog,
+review one project at a time. A directory size alone never establishes eligibility.
 
 Remove superseded full-film exports, intermediate cuts, per-frame render caches,
 failed previews, duplicate delivery ZIPs when their verified contents are kept,
