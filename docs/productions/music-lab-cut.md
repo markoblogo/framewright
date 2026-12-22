@@ -1,0 +1,3 @@
+# Music Lab · Can You Hear the Cut?
+
+A landscape English review cut opens with two sounds on the same QuadLab edit. The reveal follows the timing test. The second half compares the same Jun DJ track under two city edits. [Sound replacement](../experiments/fw-sync.md) and [drum analysis](../experiments/jun-drum-cuts.md) are existing cases. The new [listening comparison](../experiments/music-lab-cut.md) isolates the kit before playing the full break. Separate English captions. The owner accepted the r2 picture and sound. The owner reported [publication on YouTube](https://youtu.be/ZQU316EukGs). The 3:32 review master includes the studio sound ident. Full decode and browser playback checks passed. Programme loudness measured −16.3 LUFS.

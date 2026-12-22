@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.18.0 — Studio Assets · experimental prerelease · 22 December 2026
+
+- [Trace and replace a QuadLab sound](docs/release-notes-0.18.0.md). Record the rights and dependencies of each output and verify the isolated rebuild.
+- Compare drum cues with editorial cuts, solo playback with a full mix, and two ways to frame browser games.
+- Add four films, five trials and one reviewed tool to the evidence catalogue.
+
 ## 0.17.0 — Commercial Studio · experimental prerelease · 21 December 2026
 
 - Document the [internal pilot and timed revision](docs/release-notes-0.17.0.md) with separate machine checks and usage limits.

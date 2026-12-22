@@ -24,11 +24,15 @@ Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
 open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
-## Current release · [v0.17.0 · Commercial Studio](https://github.com/markoblogo/framewright/releases/tag/v0.17.0)
+## Current release · [v0.18.0 · Studio Assets](https://github.com/markoblogo/framewright/releases/tag/v0.18.0)
+
+Experimental prerelease · 22 December 2026. [Watch the blind test](https://youtu.be/ZQU316EukGs) and [follow the rebuild](docs/release-notes-0.18.0.md) of one sound effect without the original library.
+
+## Previous release · [v0.17.0 · Commercial Studio](https://github.com/markoblogo/framewright/releases/tag/v0.17.0)
 
 Experimental prerelease · 21 December 2026. Follow a [QuadLab internal pilot](docs/release-notes-0.17.0.md) from a dated estimate through a requested change and checked delivery. Reuse the [worksheet](docs/plan-0.17.md).
 
-## Previous release · [v0.16.0 · Creative Production Engine](https://github.com/markoblogo/framewright/releases/tag/v0.16.0)
+## Earlier release · [v0.16.0 · Creative Production Engine](https://github.com/markoblogo/framewright/releases/tag/v0.16.0)
 
 Published as an experimental prerelease on 18 December 2026. [Release notes](docs/release-notes-0.16.0.md) · [Studio audit](docs/audits/studio-2026-12-20.md)
 

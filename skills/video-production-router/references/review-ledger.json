@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -395,7 +395,12 @@
         "docs/experiments/fw-spot.md",
         "docs/experiments/fw-sync.md",
         "docs/experiments/fw-hero.md",
-        "docs/experiments/fw-news.md"
+        "docs/experiments/fw-news.md",
+        "docs/experiments/btr-04-click.md",
+        "docs/experiments/horror-house-fit.md",
+        "docs/experiments/open-house-inset.md",
+        "docs/experiments/jun-drum-cuts.md",
+        "docs/experiments/music-lab-cut.md"
       ],
       "followup_reviews": [
         {
@@ -12508,15 +12513,30 @@
       "id": "sfx-kit",
       "name": "SFX Kit",
       "url": "https://github.com/wyzowl/sfx-kit",
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-22",
       "review_basis": "Downloaded selected WAVs and read sync metadata.",
       "upstream_revision": "92780e7ab0cdfb557497a988089c47f46e8c7412",
       "disposition": "candidate",
-      "scope_and_findings": "Measured one whoosh against a picture cut in a local mix.",
+      "scope_and_findings": "Four sounds and catalogue byte-matched. Local substitute reproduced independently.",
       "licence_note": "CC0 sound kit. Verify selected files and retain the release manifest.",
-      "next_trial_or_retest_condition": "Compare a hand-synthesized cue on another scene.",
+      "next_trial_or_retest_condition": "Recheck terms when source or release changes.",
       "evidence": [
         "docs/experiments/fw-sync.md"
+      ]
+    },
+    {
+      "id": "pdoom-video",
+      "name": "pdoom-video",
+      "url": "https://github.com/mexicat/pdoom-video",
+      "reviewed": "2026-12-22",
+      "review_basis": "Executed drum analysis functions on a reconstructed studio stem.",
+      "upstream_revision": "fa164b74fd0b26a99375715b619c55b4a0fb3d05",
+      "disposition": "candidate",
+      "scope_and_findings": "Drum suggestions only. Two locally authored punch-ins and four verified boundaries. Keep the intentional break.",
+      "licence_note": "Internal analysis only. Upstream redistribution and song rights unverified.",
+      "next_trial_or_retest_condition": "Only when a new track lacks an edit grid.",
+      "evidence": [
+        "docs/experiments/jun-drum-cuts.md"
       ]
     }
   ]

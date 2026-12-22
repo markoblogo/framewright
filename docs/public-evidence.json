@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -2043,6 +2043,30 @@
       "source": "docs/experiments/fw-spot.md",
       "basis": "completed_local_master",
       "index_note": "Owner accepted Radar 01 and reported publication https://youtu.be/4yTo3lHJ-Mo"
+    },
+    {
+      "id": "btr-04-click",
+      "source": "docs/experiments/btr-04-click.md",
+      "basis": "owner_reported_published",
+      "index_note": "What Goes Into a 12-Second Ad? The Last Three Seconds | Beyond the Render #4 · https://youtu.be/WCnlzTk1sr8"
+    },
+    {
+      "id": "horror-house-fit",
+      "source": "docs/experiments/horror-house-fit.md",
+      "basis": "owner_reported_published",
+      "index_note": "Sacrament · portrait framing · https://youtu.be/vvA2fKr4340"
+    },
+    {
+      "id": "open-house-inset",
+      "source": "docs/experiments/open-house-inset.md",
+      "basis": "owner_reported_published",
+      "index_note": "The Open House · reading the listing · https://youtu.be/_GDIkdSKTMM"
+    },
+    {
+      "id": "music-lab-cut",
+      "source": "docs/productions/music-lab-cut.md",
+      "basis": "owner_reported_published",
+      "index_note": "Music Lab · Can You Hear the Cut? Owner reported r2 on YouTube https://youtu.be/ZQU316EukGs"
     }
   ],
   "trials": [
@@ -4364,7 +4388,7 @@
         "sfx-kit",
         "ffmpeg"
       ],
-      "index_note": "QuadLab · Align the transition"
+      "index_note": "QuadLab · Align and replace one transition"
     },
     {
       "id": "fw-hero",
@@ -4382,6 +4406,47 @@
         "ffmpeg"
       ],
       "index_note": "QuadLab · Caption News study"
+    },
+    {
+      "id": "btr-04-click",
+      "source": "docs/experiments/btr-04-click.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Beyond the Render IV · The Last Three Seconds"
+    },
+    {
+      "id": "horror-house-fit",
+      "source": "docs/experiments/horror-house-fit.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Sacrament · portrait framing"
+    },
+    {
+      "id": "open-house-inset",
+      "source": "docs/experiments/open-house-inset.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "The Open House · reading the listing"
+    },
+    {
+      "id": "jun-drum-cuts",
+      "source": "docs/experiments/jun-drum-cuts.md",
+      "tool_ids": [
+        "pdoom-video",
+        "ffmpeg"
+      ],
+      "index_note": "Jun DJ · Drum cues and two city punch-ins"
+    },
+    {
+      "id": "music-lab-cut",
+      "source": "docs/experiments/music-lab-cut.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Music Lab · Isolated drums before the full break"
     }
   ]
 }
