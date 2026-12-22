@@ -1,10 +1,10 @@
 # Production and research direction
 
-Updated 21 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.md).
+Updated 22 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.md).
 
 ## Current baseline
 
-[Commercial Studio](release-notes-0.17.0.md) documents the completed internal pilot. Follow the [Studio Assets criterion](roadmap.md#next-release-goal). See the [16 December audit](audits/studio-2026-12-16.md) for the accepted Keytremor transfer to Radar 15.
+[Commercial Studio](release-notes-0.17.0.md) documents the completed internal pilot. [Studio Assets](release-notes-0.18.0.md) verifies a replacement sound on the same spot. See the [16 December audit](audits/studio-2026-12-16.md) for the accepted Keytremor transfer to Radar 15.
 [GitHub releases](https://github.com/markoblogo/framewright/releases) show published builds.
 The [Radar synthesis](audits/radar-2026-12-13.md) separates accepted edits from
 methods that still need a second production. The [v0.16.0 release](release-notes-0.16.0.md) meets the production criterion with a registered dissolve on a second film. Camera travel and voice continuity still need their own evidence.

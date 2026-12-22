@@ -1,7 +1,7 @@
 # Framewright roadmap
 
-Updated 21 December 2026. [Commercial Studio v0.17.0](https://github.com/markoblogo/framewright/releases/tag/v0.17.0) ·
-[Pilot results](release-notes-0.17.0.md) ·
+Updated 22 December 2026. [Studio Assets v0.18.0](https://github.com/markoblogo/framewright/releases/tag/v0.18.0) ·
+[Pilot results](release-notes-0.18.0.md) ·
 [Published builds](https://github.com/markoblogo/framewright/releases).
 
 [Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
@@ -92,9 +92,11 @@ No sale, third-party release or change in repository visibility is required.
 
 ## Next release goal
 
+The [Studio Assets pilot](release-notes-0.18.0.md) met the one-component criterion. The next milestone awaits owner selection.
+
 ### v0.18.0 · Studio Assets
 
-Trace one reusable component through source, licence, dependencies and a tested replacement. Keep media permissions separate from the MIT methods.
+[Work plan and evidence checklist](plan-0.18.md). Trace one reusable component through source, licence, dependencies and a tested replacement. Keep media permissions separate from the MIT methods.
 
 ### v0.17.0 · Commercial Studio
 

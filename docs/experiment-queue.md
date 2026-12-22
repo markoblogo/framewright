@@ -1,19 +1,19 @@
-# Experiment queue — reviewed 21 December 2026
+# Experiment queue — reviewed 22 December 2026
 
 ## What People Made · scoped follow-ups
 
 21 December · [Coded spot](experiments/fw-spot.md), [SFX Kit marker](experiments/fw-sync.md), [poster and loop](experiments/fw-hero.md) and [Caption News](experiments/fw-news.md) executed locally. Preserve the controls. Remaining scope below.
 
-- [SFX Kit](https://github.com/wyzowl/sfx-kit) and [silent edit](https://www.whatpeoplemade.com/i/sound-design-for-a-muted-video-made-by-a-coding-agent-wi-671129.html) · 20 min. Compare cue metadata against hand-placed synthesized audio on one owned 10 s cut. Measure offsets and revision time. Marker shift measured. Synthesis comparison pending.
+- [SFX Kit](https://github.com/wyzowl/sfx-kit) and [silent edit](https://www.whatpeoplemade.com/i/sound-design-for-a-muted-video-made-by-a-coding-agent-wi-671129.html) · 20 min. Compare cue metadata against hand-placed synthesized audio on one owned 10 s cut. Measure offsets and revision time. [Isolated replacement tested](experiments/fw-sync.md). Revisit for a new source only.
 - [Launch spot](https://www.whatpeoplemade.com/i/a-launch-video-where-every-frame-and-sound-is-code-from-723099.html) · 30 min. Use Claude Code if already available, or a local JS timeline. Local 12 s CTA revision done. Retest only for another authoring route.
 - [Template pass](https://www.whatpeoplemade.com/i/a-talking-head-video-upgraded-with-ai-motion-graphics-in-761531.html) · 25 min. Use an original layout and a cleared talking-head clip. Compare two manual overlays against reusable timestamp cues. Check occlusion and correction time.
 - [Video-led page](https://www.whatpeoplemade.com/i/a-video-led-landing-page-for-flow-pouches-built-with-see-744839.html) · 30 min. Local pass complete. Next compare on a real phone over a constrained connection. No paid Seedance generation.
 
-**Motion studies · proposed, untested.** Pick one relevant comparison per production. Local, original or cleared assets only. Stop at the stated limit and keep a control, timing and reuse decision.
+**Motion studies · see individual status.** Pick one relevant comparison per production. Local, original or cleared assets only. Stop at the stated limit and keep a control, timing and reuse decision.
 
 - [FILTR](https://antlii.work/filtr-tool) · 25 min. Compare a masked subjective shot with the same shot processed in FILTR. Check readable faces, repeatable preset and export terms before reuse.
 - [Cel Boil](experiments/wpm-radar.md) · local diagram tested. Character transfer remains open. [Reference](https://github.com/Vincentwei1021/mg-styles-15) · 40 min. Compare still ink with subtle line motion on identical original panels. Reject distracting facial jitter.
-- [pdoom-video](https://github.com/mexicat/pdoom-video) · 60 min. Compare 30 seconds of an existing music edit with stem-driven cuts. Count missed accents and preserve intentional pauses.
+- [pdoom-video](https://github.com/mexicat/pdoom-video) · [Drum analysis tested on Jun DJ](experiments/jun-drum-cuts.md). Retain as cue suggestions. Renderer untested.
 - [BOB](https://github.com/Bndrwe/bob) · 60 min. Two forts and one drone. Compare GLB scale and playback in Blender and Three.js. Stop if substantial virtualization is required.
 - [Higgsfield Anime Studio](https://higgsfield.ai/blog/meet-higgsfield-anime-studio) · 30 min. Compare one step against a 64-panel pass and existing video. Check identity and foot contact. Requires approved uploads and explicit credit allowance.
 - [Lemo](https://github.com/lemomo-ai/lemo-opuscar) · 40 min. Caption News compared at 320 px. Time a second text revision if commissioned. Check separate terms for code and text before use.
