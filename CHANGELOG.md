@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.19.0 — Mobile Video Delivery · experimental prerelease · 26 December 2026
+
+- [Compare autoplay and manual playback](docs/release-notes-0.19.0.md) on a physical phone, including failed media requests and recovery.
+- Align publication fields with YouTube upload order and include the TikTok first comment.
+- Add four optional studio skills and expand the searchable production examples. Keep the standalone router package separate.
+
 ## 0.18.0 — Studio Assets · experimental prerelease · 22 December 2026
 
 - [Trace and replace a QuadLab sound](docs/release-notes-0.18.0.md). Record the rights and dependencies of each output and verify the isolated rebuild.

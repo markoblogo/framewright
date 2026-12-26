@@ -214,11 +214,53 @@ class DeliveryTests(unittest.TestCase):
         variant['files']['cover'] = 'cover.png'
         variant['publication'] = {'titles':['Instrumental'], 'description':'Original instrumental test.', 'tags':['instrumental']}
         variant['publication_length_exception'] = 'Subtitle-policy fixture with intentionally short publication copy.'
-        self.run_build()
+        with self.assertRaisesRegex(ValueError, 'playlist'):
+            self.run_build()
+        variant['playlist'] = {'name': 'Music & Sound', 'id': 'PLVQfcDpcqetw'}
+        receipt = self.run_build()
+        self.assertEqual(receipt['publication_checks'][0]['playlist'], variant['playlist'])
+        page = (self.root/'review.html').read_text()
+        self.assertIn('Music &amp; Sound', page)
+        for width, height in [(1280, 720), (720, 1280)]:
+            if height > width:
+                variant.update(format='shorts')
+                variant['publication']['titles'] = ['Instrumental #Piano #Music #Solo']
+            self.run_build(width, height)
+            page = (self.root/'review.html').read_text()
+            labels = ['Primary title', 'Description', 'Playlist', 'Tags']
+            offsets = [page.index(f'data-field="{label}"') for label in labels]
+            self.assertEqual(offsets, sorted(offsets))
+            block = page[offsets[2]:offsets[3]]
+            self.assertIn('<strong class="playlist-name">Music &amp; Sound</strong>', block)
+            self.assertNotIn('data-copy=', block)
+            self.assertNotIn('Playlist URL', page)
+            self.assertNotIn('PLVQfcDpcqetw', page)
+
+    def test_final_tiktok_requires_distinct_first_comment(self):
+        v = self.data['variants'][0]
+        v.update(platform='tiktok', required_files=['video'])
+        self.data['state'] = 'final'
+        for copy in ({}, {'caption':'Hook'}, {'caption':'Hook','first_comment':'  '},
+                     {'caption':'Hook','first_comment':'HOOK'}, {'first_comment':'Question?'}):
+            v['publication'] = copy
+            with self.assertRaisesRegex(ValueError, 'distinct first comment'):
+                self.run_build(720,1280)
+        v['publication'] = {'caption':'Hook', 'first_comment':'Question?'}
+        self.run_build(720,1280)
+        page = (self.root/'review.html').read_text()
+        self.assertLess(page.index('data-field="Caption"'), page.index('data-field="First comment"'))
+        self.assertIn('data-copy="copy-tiktok-1"', page)
+
+    def test_playlist_rejects_ambiguous_or_empty_instructions(self):
+        for plan in [{'name':'  ', 'create':True}, {'name':'Film','id':'PLbad&other'},
+                     {'name':'Film','create':False}, {'name':'Film','id':'PLVQfcDpcqetw','create':True}]:
+            with self.assertRaises(ValueError):
+                delivery.playlist_fields(plan)
 
     def test_explicit_final_scope_and_extra_download(self):
         self.data['state'] = 'final'
         self.data['variants'][0]['required_files'] = ['video', 'copy']
+        self.data['variants'][0]['playlist'] = {'name':'New series', 'create':True}
         self.data['variants'][0]['publication'] = {'titles':['Instrumental'], 'description':'Original soundtrack.', 'tags':['instrumental']}
         self.data['variants'][0]['publication_length_exception'] = 'File-scope fixture with intentionally short publication copy.'
         (self.root/'music.wav').write_bytes(b'music fixture')
@@ -226,6 +268,8 @@ class DeliveryTests(unittest.TestCase):
         receipt = self.run_build()
         page = (self.root/'review.html').read_text()
         self.assertNotIn('Download cover', page)
+        self.assertIn('Playlist to create', page)
+        self.assertIn('<strong class="playlist-name">New series</strong>', page)
         self.assertIn('Soundtrack &lt;mix&gt;', page)
         self.assertEqual(receipt['files'][-1]['role'], 'extra')
         self.data['variants'][0]['required_files'].append('cover')

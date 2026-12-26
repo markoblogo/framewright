@@ -18,17 +18,21 @@ Some films need no new generated video. For each scene we consider the desired
 effect, the available material and the cost of making a revision.
 
 [Production methods and evidence](docs/audits/studio-capabilities-2026-12-12.md) ·
-[Release plan through v0.18](docs/roadmap.md#release-sequence)
+[Release plan through v0.19](docs/roadmap.md#release-sequence)
 
 Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
 open under MIT; external-user deployment is not a release requirement.
 [Current strategy and next release goal](docs/roadmap.md#next-release-goal).
-## Current release · [v0.18.0 · Studio Assets](https://github.com/markoblogo/framewright/releases/tag/v0.18.0)
+## Current release · [v0.19.0 · Mobile Video Delivery](https://github.com/markoblogo/framewright/releases/tag/v0.19.0)
+
+Experimental prerelease · 26 December 2026. [Watch the phone test](https://youtu.be/5t_wIcpYdA0). A poster with manual playback cut initial response bytes by 91.3% on one constrained QuadLab test. [Repeat the comparison](docs/release-notes-0.19.0.md).
+
+## Previous release · [v0.18.0 · Studio Assets](https://github.com/markoblogo/framewright/releases/tag/v0.18.0)
 
 Experimental prerelease · 22 December 2026. [Watch the blind test](https://youtu.be/ZQU316EukGs) and [follow the rebuild](docs/release-notes-0.18.0.md) of one sound effect without the original library.
 
-## Previous release · [v0.17.0 · Commercial Studio](https://github.com/markoblogo/framewright/releases/tag/v0.17.0)
+## Earlier release · [v0.17.0 · Commercial Studio](https://github.com/markoblogo/framewright/releases/tag/v0.17.0)
 
 Experimental prerelease · 21 December 2026. Follow a [QuadLab internal pilot](docs/release-notes-0.17.0.md) from a dated estimate through a requested change and checked delivery. Reuse the [worksheet](docs/plan-0.17.md).
 

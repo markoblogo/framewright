@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -22,6 +22,114 @@
     ]
   },
   "films": [
+    {
+      "id": "robot-crusher",
+      "source": "docs/productions/robot-crusher.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube Shorts T6YwVW83hk0 and TikTok 7723660677386194197. One story."
+    },
+    {
+      "id": "quadlab-autoplay",
+      "source": "docs/productions/quadlab-autoplay.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication at https://youtu.be/5t_wIcpYdA0"
+    },
+    {
+      "id": "zero-video-trust",
+      "source": "docs/productions/zero-video-trust.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication at https://youtu.be/FN1F60Saevc"
+    },
+    {
+      "id": "abvx-channel-trailer",
+      "source": "docs/productions/abvx-channel-trailer.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication at https://youtu.be/7y7wp3V7-gE"
+    },
+    {
+      "id": "jobs32",
+      "source": "docs/productions/jobs32.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication at https://youtu.be/eUJhzutUWFM"
+    },
+    {
+      "id": "timpani",
+      "source": "docs/productions/timpani.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication at https://youtu.be/KI745UYp2Cg"
+    },
+    {
+      "id": "skills3",
+      "source": "docs/productions/skills3.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of accepted v2 at https://youtu.be/8xqMx7s9Ino"
+    },
+    {
+      "id": "iapr-film",
+      "source": "docs/productions/iapr-film.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of accepted v1 at https://youtu.be/Dt7spGvR3fI"
+    },
+    {
+      "id": "jepa100",
+      "source": "docs/productions/jepa100.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of accepted v1 at https://youtu.be/65S99hvONdw"
+    },
+    {
+      "id": "worlds",
+      "source": "docs/productions/worlds.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of accepted v1 at https://youtu.be/to3UhEyMpyg"
+    },
+    {
+      "id": "maker",
+      "source": "docs/productions/maker.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of accepted v2 at https://youtu.be/hdlZutdBkNY"
+    },
+    {
+      "id": "cyberfirm",
+      "source": "docs/productions/cyberfirm.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of accepted v3 at https://youtu.be/Nm1e6QGwVGQ"
+    },
+    {
+      "id": "coital",
+      "source": "docs/productions/coital.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of corrected v2 at https://youtu.be/q3xM-9p0fR0"
+    },
+    {
+      "id": "thaw",
+      "source": "docs/productions/thaw.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of accepted Radar v2 at https://youtu.be/1za9-n8S3Ts."
+    },
+    {
+      "id": "b-noodle",
+      "source": "docs/productions/b-noodle.md",
+      "basis": "documented_completed_film",
+      "index_note": "Landscape science explainer. Owner reported YouTube publication of accepted v1 (fAKDkkGxsuM)."
+    },
+    {
+      "id": "bk-caviar",
+      "source": "docs/productions/bk-caviar.md",
+      "basis": "documented_completed_film",
+      "index_note": "Landscape personal lunch report. Owner reported YouTube publication of accepted v1 (MbtmIkoL1Yo)."
+    },
+    {
+      "id": "ateve-search-film",
+      "source": "docs/productions/ateve-search.md",
+      "basis": "documented_completed_film",
+      "index_note": "English landscape search comparison. Owner reported YouTube publication of accepted v1 (7iIhsCfJlrU)."
+    },
+    {
+      "id": "friend-pendant",
+      "source": "docs/productions/friend-pendant.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of the accepted v1 film at https://youtu.be/SX8czusnc9o."
+    },
     {
       "id": "type-lab-01",
       "source": "docs/experiments/type-duel.md",
@@ -1516,6 +1624,12 @@
       "index_note": "Owner-reported publication https://youtu.be/477USY-AjmY; exact Englishv1 picture/sound accepted on first delivery with zero owner-requested corrections. Local technical checks retained;remote visibility/bytes/metrics not independently confirmed."
     },
     {
+      "id": "elephant-walk-audio-review",
+      "source": "docs/productions/elephant-walk-audio.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner-reported v2 publication https://youtu.be/hj2chaxV4wY. Separate audio follow-up."
+    },
+    {
       "id": "elephant-walk-review-20261211",
       "source": "docs/productions/elephant-walk-review.md",
       "basis": "documented_completed_film",
@@ -2067,9 +2181,276 @@
       "source": "docs/productions/music-lab-cut.md",
       "basis": "owner_reported_published",
       "index_note": "Music Lab · Can You Hear the Cut? Owner reported r2 on YouTube https://youtu.be/ZQU316EukGs"
+    },
+    {
+      "id": "lego11",
+      "source": "docs/productions/lego11.md",
+      "basis": "owner_reported_published",
+      "index_note": "Radar 02 · LEGO counting · https://youtu.be/YXu9wUbmAZ4"
+    },
+    {
+      "id": "violet",
+      "source": "docs/productions/violet.md",
+      "basis": "owner_reported_published",
+      "index_note": "Radar 01 · Violet Phone · https://youtu.be/9I8a8W5zYJc"
+    },
+    {
+      "id": "eim1",
+      "source": "docs/productions/eim1.md",
+      "basis": "owner_reported_published",
+      "index_note": "Radar 05 · The Wedding Inside OpenAI · https://youtu.be/RPotsBCVXIg"
+    },
+    {
+      "id": "jun-gnm-film",
+      "source": "docs/productions/jun-gnm.md",
+      "basis": "owner_reported_published",
+      "index_note": "Jun · GNM and Humanoit · Radar 01 · https://youtu.be/4mCTIuA2Uio"
     }
   ],
   "trials": [
+    {
+      "id": "robot-crusher",
+      "source": "docs/experiments/robot-crusher.md",
+      "tool_ids": ["ffmpeg"],
+      "index_note": "Bright armour proxy missed dark helmet. Inspect the moving subject."
+    },
+    {
+      "id": "jepa100-asr",
+      "source": "docs/experiments/jepa100-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "The transcript alternated between JEPA and Jeppa. Keep authored spelling. No pronunciation error established."
+    },
+    {
+      "id": "jepa100-demand",
+      "source": "docs/experiments/jepa100-demand.md",
+      "tool_ids": [],
+      "index_note": "Checked rack counts at three frames under hypothetical demand scenarios. No model benchmark."
+    },
+    {
+      "id": "jobs32-asr",
+      "source": "docs/experiments/jobs32-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "The full pass missed 128 and 89. A 14-second excerpt recovered all three figures."
+    },
+    {
+      "id": "jobs32-chart",
+      "source": "docs/experiments/jobs32-chart.md",
+      "tool_ids": [
+        "manim-community"
+      ],
+      "index_note": "At 320 × 180 both charts retained signs and zero. SVG separated negative labels from job names more clearly."
+    },
+    {
+      "id": "jobs32-hiring",
+      "source": "docs/experiments/jobs32-hiring.md",
+      "tool_ids": [],
+      "index_note": "Simulated certificate restrictions and baseline sizes changed hiring outcomes."
+    },
+    {
+      "id": "timpani-preferences",
+      "source": "docs/experiments/timpani-preferences.md",
+      "tool_ids": [],
+      "index_note": "A simulated 98 of 100 granted requests concealed one person receiving zero of two."
+    },
+    {
+      "id": "timpani-roster",
+      "source": "docs/experiments/timpani-roster.md",
+      "tool_ids": [],
+      "index_note": "Only two of 924 balanced fictional calendars avoided consecutive days with fixed pairs."
+    },
+    {
+      "id": "worlds-asr",
+      "source": "docs/experiments/worlds-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "Six names matched after case normalization. Retain the script for capitalization."
+    },
+    {
+      "id": "worlds-camera",
+      "source": "docs/experiments/worlds-camera.md",
+      "tool_ids": [
+        "three-js"
+      ],
+      "index_note": "Compared two elevations on five glyphs. Frontal view preserved openings. All corners stayed in frame across 450 frames."
+    },
+    {
+      "id": "amtb-01",
+      "source": "docs/experiments/ai-model-tool-benchmark.md",
+      "tool_ids": [],
+      "index_note": "Six archived decisions and a numeric replay. Both reviewers passed 12 checks."
+    },
+    {
+      "id": "afbe-01",
+      "source": "docs/experiments/ai-film-budget-estimator.md",
+      "tool_ids": [],
+      "index_note": "Four archive scopes and 22 matched operations. Both reviewers passed all ten checks."
+    },
+    {
+      "id": "ccm-01",
+      "source": "docs/experiments/character-continuity-manager.md",
+      "tool_ids": [],
+      "index_note": "Blind archive triage on 60 frames. Identical decisions with and without the skill. Time target missed."
+    },
+    {
+      "id": "iapr-01",
+      "source": "docs/experiments/independent-ai-product-review.md",
+      "tool_ids": [],
+      "index_note": "Historical editorial comparison. Scope decisions tied and the time target was missed."
+    },
+    {
+      "id": "open-maker-latch",
+      "source": "docs/experiments/open-maker.md",
+      "tool_ids": [
+        "open-maker",
+        "blender"
+      ],
+      "index_note": "Paired latch build and STL transfer. Reopened two animated projects."
+    },
+    {
+      "id": "cyberfirm-model",
+      "source": "docs/experiments/cyberfirm-model.md",
+      "tool_ids": [],
+      "index_note": "A one-point change in assumed cancellations reverses the preferred plan."
+    },
+    {
+      "id": "cyberfirm-motion",
+      "source": "docs/experiments/cyberfirm-motion.md",
+      "tool_ids": [
+        "three-js"
+      ],
+      "index_note": "A rotating prop looked like the AI. A two-lane conveyor showed the experiment."
+    },
+    {
+      "id": "cyberfirm-chart",
+      "source": "docs/experiments/cyberfirm-chart.md",
+      "tool_ids": [
+        "manim-community"
+      ],
+      "index_note": "One verified chart, two local renders. The fixed source row survived the edit."
+    },
+    {
+      "id": "coital-asr",
+      "source": "docs/experiments/coital-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "Recognition missed two spoken counts."
+    },
+    {
+      "id": "coital-motion",
+      "source": "docs/experiments/coital-motion.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Separated labels from titles and showed two cycles per second."
+    },
+    {
+      "id": "coital-wedge",
+      "source": "docs/experiments/coital-wedge.md",
+      "tool_ids": [],
+      "index_note": "A shallow rotation preserved the wedge silhouette."
+    },
+    {
+      "id": "coital-threshold",
+      "source": "docs/experiments/coital-threshold.md",
+      "tool_ids": [],
+      "index_note": "Matched the original ranking and changed only the amplitude threshold."
+    },
+    {
+      "id": "thaw-style",
+      "source": "docs/experiments/thaw-style.md",
+      "tool_ids": [
+        "kokoro",
+        "ffmpeg"
+      ],
+      "index_note": "Owner selected Heart and projected graphics for Radar."
+    },
+    {
+      "id": "thaw-asr",
+      "source": "docs/experiments/thaw-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "Check names against the script."
+    },
+    {
+      "id": "thaw-camera",
+      "source": "docs/experiments/thaw-camera.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Preserve full team panels."
+    },
+    {
+      "id": "thaw-run",
+      "source": "docs/experiments/thaw-run.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "First Supply completed at tick 1156."
+    },
+    {
+      "id": "noodle-asr",
+      "source": "docs/experiments/noodle-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "Mix lost closing passage in transcription."
+    },
+    {
+      "id": "noodle-lens",
+      "source": "docs/experiments/noodle-lens.md",
+      "tool_ids": [
+        "framelens-ai",
+        "ffmpeg"
+      ],
+      "index_note": "FrameLens found hard cut only."
+    },
+    {
+      "id": "bk-room",
+      "source": "docs/experiments/bk-room.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "High-pass reduced handling peak by 2.9 dB. Use selected ambience instead."
+    },
+    {
+      "id": "bk-frame",
+      "source": "docs/experiments/bk-frame.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Portrait panel keeps hand and lid. Centre crop isolates roe."
+    },
+    {
+      "id": "friend-rim",
+      "source": "docs/experiments/friend-rim.md",
+      "tool_ids": [
+        "blender"
+      ],
+      "index_note": "Original illustrative prop. Manual timing comparison open."
+    },
+    {
+      "id": "ateve-search",
+      "source": "docs/experiments/ateve-search.md",
+      "tool_ids": [
+        "ateve"
+      ],
+      "index_note": "Three web sourcing queries. Video endpoint blocked."
+    },
+    {
+      "id": "friend-prices",
+      "source": "docs/experiments/friend-prices.md",
+      "tool_ids": [
+        "hyperframes"
+      ],
+      "index_note": "Local price card composition. Hosted Studio and repair timing open."
+    },
     {
       "id": "inkworks-mechanism-20261129",
       "source": "docs/experiments/inkworks-mechanism-2026-11-29.md",
@@ -3493,6 +3874,14 @@
       "index_note": "One native editorial tracking suite,exact settled frames,unchanged artwork181/181;twofilm inserts,ownerpending."
     },
     {
+      "id": "elephant-walk-audio",
+      "source": "docs/experiments/elephant-walk-audio.md",
+      "tool_ids": [
+        "elephant-walk"
+      ],
+      "index_note": "One paired playback test including retries. Listener confirmed audio on Redmi."
+    },
+    {
       "id": "elephant-walk-local-20261211",
       "source": "docs/experiments/elephant-walk-local-2026-12-11.md",
       "tool_ids": [
@@ -4447,6 +4836,71 @@
         "ffmpeg"
       ],
       "index_note": "Music Lab · Isolated drums before the full break"
+    },
+    {
+      "id": "lego-bridge",
+      "source": "docs/experiments/lego-bridge.md",
+      "tool_ids": [
+        "three-js"
+      ],
+      "index_note": "PREVIS-01 · Reading the bridge"
+    },
+    {
+      "id": "lego-turn",
+      "source": "docs/experiments/lego-turn.md",
+      "tool_ids": [
+        "three-js"
+      ],
+      "index_note": "PARAM-SHOT-01 · Half-turn symmetry"
+    },
+    {
+      "id": "violet-shield",
+      "source": "docs/experiments/violet-shield.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "PREVIS-01 · Two screens and a warning"
+    },
+    {
+      "id": "violet-asr",
+      "source": "docs/experiments/violet-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "ASR-PARAKEET-01 · Product names in narration"
+    },
+    {
+      "id": "eim1-key",
+      "source": "docs/experiments/eim1-key.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "PREVIS-01 · Reading a poem in fabric"
+    },
+    {
+      "id": "eim1-reveal",
+      "source": "docs/experiments/eim1-reveal.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "MOTION-COMPONENT-01 · Reading order and moving highlights"
+    },
+    {
+      "id": "jun-gnm",
+      "source": "docs/experiments/jun-gnm.md",
+      "tool_ids": [
+        "google-gnm",
+        "blender"
+      ],
+      "index_note": "Jun · GNM neutral head comparison"
+    },
+    {
+      "id": "jun-vertex",
+      "source": "docs/experiments/jun-vertex.md",
+      "tool_ids": [
+        "google-gnm"
+      ],
+      "index_note": "Following the nose across GNM estimates"
     }
   ]
 }

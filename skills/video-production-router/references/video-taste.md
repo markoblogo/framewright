@@ -72,6 +72,8 @@ Do not replace an accepted master or reopen paused productions to apply new defa
 
 ## Check before showing the next result
 
+For every overlay check plate against footage, then type against plate. Inspect the first, middle and last frames at reduced size. Separate captions from document text with clear space. If the plate disappears into the source, change the fill, add an edge or reframe before delivery. See the Three Skills correction at 01:47 in docs/video-taste.md.
+
 Apply the selected rules before the owner reviews the candidate. Retain the file,
 range/viewing size and verifier or observation that supports each checked item.
 A successful render, checklist tick or still cannot establish sustained motion,

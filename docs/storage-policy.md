@@ -78,6 +78,8 @@ When the owner explicitly chooses a replenishable stock,keep one external source
 
 After acceptance,retire actually consumed stock according to that owner's instruction,keeping the master,recipe,provenance and compact use/retirement map. Record lost input availability honestly;do not promise full historical rebuildability after removing required inputs. A rejected edit or unused planned shot does not establish consumption. Check current file/hash/dependencies before each cleanup;new unlisted incoming files remain untouched. This is a production/intake closeout step,not a blind scheduled deletion job.
 
+Standing owner instruction for studio media intake on Mac: after sorting a batch and transferring it to Work, always remove the local originals listed in that batch. Verify the retained Work file against each source by size and SHA-256, including duplicates. Keep the receipt on Work. Leave changed, unmatched and unprocessed files in place. Never empty Downloads indiscriminately.
+
 ## Internal disk is temporary
 
 Prefer external storage for all media, downloads, test environments and model

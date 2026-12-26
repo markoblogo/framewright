@@ -67,6 +67,126 @@
     "media-review": []
   },
   "tools": {
+    "nvlabs-nanolize": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "82fb528c7dc64f3db854668a52c412d169f374e3ed0a703fa6efa4be066461fa",
+      "applications": []
+    },
+    "helix-gtm": {
+      "tasks": [
+        "research"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "04ae91c94055e435701dcf5fdacf0bf56652039694a812e458ecec8f0745717d",
+      "applications": []
+    },
+    "googlecl-gemjam": {
+      "tasks": [
+        "music"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "82fb528c7dc64f3db854668a52c412d169f374e3ed0a703fa6efa4be066461fa",
+      "applications": []
+    },
+    "luma-build": {
+      "tasks": [
+        "preproduction"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "04ae91c94055e435701dcf5fdacf0bf56652039694a812e458ecec8f0745717d",
+      "applications": []
+    },
+    "openai-sound": {
+      "tasks": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "04ae91c94055e435701dcf5fdacf0bf56652039694a812e458ecec8f0745717d",
+      "applications": []
+    },
+    "openai-voyager-animation": {
+      "tasks": [
+        "research"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "04ae91c94055e435701dcf5fdacf0bf56652039694a812e458ecec8f0745717d",
+      "applications": []
+    },
+    "octopus-lab": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "8a83b31c16d53246d9f04999d0d3957dd20af17211a7ecd9773a19c2c5d96595",
+      "applications": []
+    },
+    "liquid-h3-alpha": {
+      "tasks": [
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "04ae91c94055e435701dcf5fdacf0bf56652039694a812e458ecec8f0745717d",
+      "applications": []
+    },
+    "pyckamil-skyfall": {
+      "tasks": [
+        "software"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "4ae5a53df4a23170e165ad1b294b63956a675c7a2cf8d58b3f3518cf66c11ccd",
+      "applications": []
+    },
+    "banana-relight-card": {
+      "tasks": [
+        "graphics"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "8a83b31c16d53246d9f04999d0d3957dd20af17211a7ecd9773a19c2c5d96595",
+      "applications": []
+    },
+    "img2live2d-skill": {
+      "tasks": [
+        "illustration"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "27e440cfe8042ecf45491f7a0e672be4f5bcba684e338269f212d0229a8854ff",
+      "applications": []
+    },
+    "banana3-3d-poster": {
+      "tasks": [
+        "graphics"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "8a83b31c16d53246d9f04999d0d3957dd20af17211a7ecd9773a19c2c5d96595",
+      "applications": []
+    },
+    "vibe-puppet": {
+      "tasks": [
+        "illustration"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "8a83b31c16d53246d9f04999d0d3957dd20af17211a7ecd9773a19c2c5d96595",
+      "applications": []
+    },
+    "nb3-pixel-scene-craft": {
+      "tasks": [
+        "illustration"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "d7ee9aa8e19a2111e8808e0c0ae80eccc5721c27fd18626d363dedaace8cb84b",
+      "applications": []
+    },
+    "egebese-lightstage": {
+      "tasks": [
+        "image"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "8a83b31c16d53246d9f04999d0d3957dd20af17211a7ecd9773a19c2c5d96595",
+      "applications": []
+    },
     "anime-js": {
       "tasks": [
         "graphics",
@@ -988,6 +1108,83 @@
       "rights_class": "conditional",
       "licence_note_sha256": "499384aa3e901a81d694e6926f37f6e146e20c41e1a541fedb5a5f9f36f17e99",
       "applications": [
+        {
+          "id": "framelens-ai--noodle-lens",
+          "tasks": [
+            "analysis"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "shot-detection"
+          ],
+          "version": "cf9dc8c",
+          "scope": "FrameLens found hard cut only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/noodle-lens.md",
+            "docs/productions/b-noodle.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Cut time readable",
+              "source": "docs/experiments/noodle-lens.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Dissolve missed",
+              "source": "docs/experiments/noodle-lens.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No drawing tested",
+              "source": "docs/experiments/noodle-lens.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Static label on blend",
+              "source": "docs/experiments/noodle-lens.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Manual blend check",
+              "source": "docs/experiments/noodle-lens.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "FrameLens found hard cut only."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Pending review",
+            "source": "docs/productions/b-noodle.md"
+          },
+          "resources": {
+            "hardware": "Mac",
+            "formats": "MP4",
+            "timing": "Labour and memory unknown",
+            "cost": "Local compute unpriced"
+          },
+          "limitations": [
+            "Single comparison"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "science"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
         {
           "id": "framelens-ai--adaptive-review-fixture",
           "tasks": [
@@ -2930,6 +3127,84 @@
       "rights_class": "conditional",
       "licence_note_sha256": "5ee4e2ee7e0c907f379793e52699546a96c0878ba8495bde71c3dfa089ea12d0",
       "applications": [
+        {
+          "id": "hyperframes--friend-prices",
+          "tasks": [
+            "graphics",
+            "video"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "headline-reflow"
+          ],
+          "version": "0.9.7",
+          "scope": "Local price card composition. Hosted Studio and repair timing open.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/friend-prices.md",
+            "docs/productions/friend-pendant.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "partial",
+            "scope": "No relative cue drift. Local price card composition. Hosted Studio and repair timing open."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/friend-pendant.md",
+            "scope": "Owner accepted the film picture and sound only."
+          },
+          "resources": {
+            "hardware": "Mac, peak memory unknown",
+            "time": "12 s sequence. Repair time unknown.",
+            "cost": "Local compute and labour unpriced"
+          },
+          "limitations": [
+            "Local price card composition. Hosted Studio and repair timing open."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Friend",
+            "headline-reflow"
+          ],
+          "granularity": "specific_bounded_trial",
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/friend-prices.md",
+              "provenance": "operator_observation",
+              "note": "One line at 130 px."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/friend-prices.md",
+              "provenance": "operator_observation",
+              "note": "Price changes at 120 and 240."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/friend-prices.md",
+              "provenance": "operator_observation",
+              "note": "No relative cue drift."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/friend-prices.md",
+              "provenance": "operator_observation",
+              "note": "Long headline at 168 px intruded into footer."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/friend-prices.md",
+              "provenance": "operator_observation",
+              "note": "Type size corrected without moving cues."
+            }
+          }
+        },
         {
           "id": "hyperframes--retained-scope",
           "tasks": [
@@ -6153,6 +6428,87 @@
             }
           },
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "editorial"
+          ],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "kokoro--thaw-style",
+          "techniques": [
+            "voice-comparison"
+          ],
+          "version": "Unknown",
+          "scope": "Heart at 1.02 replaced George in a retimed Radar cut.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/thaw-style.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "retained_report",
+              "note": "Heart at 1.02 replaced George in a retimed Radar cut."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Heart at 1.02 replaced George in a retimed Radar cut."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/thaw.md",
+            "scope": "Finished edit only. No separate rating for this trial."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Voice, framing and graphics changed together."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "thaw-style",
+            "voice-comparison"
+          ]
         }
       ]
     },
@@ -6240,6 +6596,239 @@
       "rights_class": "conditional",
       "licence_note_sha256": "d0953705187c885f542ac3af5332eb8b72c9d70b8278c88fdba6feaccbee6933",
       "applications": [
+        {
+          "id": "ffmpeg--noodle-lens",
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "shot-detection"
+          ],
+          "version": "local build",
+          "scope": "FrameLens found hard cut only.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/noodle-lens.md",
+            "docs/productions/b-noodle.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Cut time readable",
+              "source": "docs/experiments/noodle-lens.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Dissolve missed",
+              "source": "docs/experiments/noodle-lens.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No drawing tested",
+              "source": "docs/experiments/noodle-lens.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Static label on blend",
+              "source": "docs/experiments/noodle-lens.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Manual blend check",
+              "source": "docs/experiments/noodle-lens.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "FrameLens found hard cut only."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Pending review",
+            "source": "docs/productions/b-noodle.md"
+          },
+          "resources": {
+            "hardware": "Mac",
+            "formats": "MP4",
+            "timing": "Labour and memory unknown",
+            "cost": "Local compute unpriced"
+          },
+          "limitations": [
+            "Single comparison"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "science"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--bk-room",
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "audio-mix"
+          ],
+          "version": "9.1",
+          "scope": "High-pass reduced handling peak by 2.9 dB. Use selected ambience instead.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/bk-room.md",
+            "docs/productions/bk-caviar.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Room bed selected under speech.",
+              "source": "docs/experiments/bk-room.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No picture comparison.",
+              "source": "docs/experiments/bk-room.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No drawing assessment.",
+              "source": "docs/experiments/bk-room.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Residual handling spike.",
+              "source": "docs/experiments/bk-room.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Trimmed around transients.",
+              "source": "docs/experiments/bk-room.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "High-pass reduced handling peak by 2.9 dB. Use selected ambience instead."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Pending review",
+            "source": "docs/productions/bk-caviar.md"
+          },
+          "resources": {
+            "hardware": "Mac",
+            "formats": "Mono WAV",
+            "timing": "Labour and memory unknown",
+            "cost": "Local compute unpriced"
+          },
+          "limitations": [
+            "Single lunch shoot"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "food",
+            "restaurant"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--bk-frame",
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "reaction-crop"
+          ],
+          "version": "9.1",
+          "scope": "Portrait panel keeps hand and lid. Centre crop isolates roe.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/bk-frame.md",
+            "docs/productions/bk-caviar.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Lid readable in panel.",
+              "source": "docs/experiments/bk-frame.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No movement comparison.",
+              "source": "docs/experiments/bk-frame.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Original photos only.",
+              "source": "docs/experiments/bk-frame.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Wide crop cuts the lid.",
+              "source": "docs/experiments/bk-frame.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Choose centre crop or panel.",
+              "source": "docs/experiments/bk-frame.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Portrait panel keeps hand and lid. Centre crop isolates roe."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Pending review",
+            "source": "docs/productions/bk-caviar.md"
+          },
+          "resources": {
+            "hardware": "Mac",
+            "formats": "JPEG to PNG",
+            "timing": "Labour and memory unknown",
+            "cost": "Local compute unpriced"
+          },
+          "limitations": [
+            "Single lunch shoot"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "food",
+            "restaurant"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
         {
           "id": "ffmpeg--droid-flips",
           "tasks": [
@@ -18245,7 +18834,7 @@
             "encoded-frame-inspection"
           ],
           "version": "9.1",
-          "scope": "Compare a 28047-byte poster and a muted 768 × 432 loop adding 328488 bytes. Chromium on localhost at 1280 and 390 CSS pixels played the loop. Reduced motion at 390 fetched only the poster with manual playback available. Check requests rather than drawing speed conclusions from single local loads.",
+          "scope": "Compare a 28047-byte poster and a muted 768 × 432 loop adding 328488 bytes. Chromium on localhost at 1280 and 390 CSS pixels played the loop. Reduced motion at 390 fetched only the poster with manual playback available. Moto G15 Chrome, three loads per route at 1 Mbit/s plus 150 ms per response. Manual play deferred 328488 bytes by 5 s. Median poster render was 784 vs 896 ms with autoplay. Median tap to frame was 655 ms. The game opened after a video 404.",
           "evidence": "tested",
           "sources": [
             "docs/experiments/fw-hero.md"
@@ -18285,7 +18874,7 @@
           },
           "technical": {
             "status": "recorded_execution",
-            "scope": "Compare a 28047-byte poster and a muted 768 × 432 loop adding 328488 bytes. Chromium on localhost at 1280 and 390 CSS pixels played the loop. Reduced motion at 390 fetched only the poster with manual playback available. Check requests rather than drawing speed conclusions from single local loads."
+            "scope": "Compare a 28047-byte poster and a muted 768 × 432 loop adding 328488 bytes. Chromium on localhost at 1280 and 390 CSS pixels played the loop. Reduced motion at 390 fetched only the poster with manual playback available. Moto G15 Chrome, three loads per route at 1 Mbit/s plus 150 ms per response. Manual play deferred 328488 bytes by 5 s. Median poster render was 784 vs 896 ms with autoplay. Median tap to frame was 655 ms. The game opened after a video 404."
           },
           "owner_evaluation": {
             "status": "accepted_retained_scope",
@@ -18788,6 +19377,638 @@
             "listening comparison"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--violet-shield",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "paired-screen-crop"
+          ],
+          "version": "Unknown",
+          "scope": "Can a close view explain the developer demo without losing context? We compared the full composite with two adjacent crops from the same recording at frames 38 and 190 of the sequence. FFmpeg decoded and encoded at 24 fps. Pillow placed the crops. The wide view kept the logs visible. The tighter view made the phone pairing clear, but the warning still needed a label. Open wide, then isolate both screens and label the outcome.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/violet-shield.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/violet-shield.md",
+              "provenance": "retained_report",
+              "note": "Separate crop rectangles preserved both displays."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/violet-shield.md",
+              "provenance": "retained_report",
+              "note": "The small banner still needed a callout."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/violet-shield.md",
+              "provenance": "retained_report",
+              "note": "Both phones remained in view across the cut."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/violet-shield.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/violet-shield.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Can a close view explain the developer demo without losing context? We compared the full composite with two adjacent crops from the same recording at frames 38 and 190 of the sequence. FFmpeg decoded and encoded at 24 fps. Pillow placed the crops. The wide view kept the logs visible. The tighter view made the phone pairing clear, but the warning still needed a label. Open wide, then isolate both screens and label the outcome."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/violet.md",
+            "scope": "Finished film only."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "[Developer footage](https://github.com/Immortal-Protocols/VioletOS/blob/main/docs/violet-shield-devices.mp4). Editorial assessment only. No comprehension test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Violet Phone",
+            "paired-screen-crop"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--eim1-key",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "fabric-color-key"
+          ],
+          "version": "Unknown",
+          "scope": "Can the key survive a 384 × 216 preview? Thin stripes nearly disappeared. Wider embroidered bands separated the colors. Numbering clarified reading order in the study. Keep broad bands and align the labels with the fabric. The final film uses words and narration to reinforce color.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/eim1-key.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-key.md",
+              "provenance": "retained_report",
+              "note": "Band width could be adjusted independently."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-key.md",
+              "provenance": "retained_report",
+              "note": "Broad rows survived reduction."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-key.md",
+              "provenance": "retained_report",
+              "note": "Still comparison only."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-key.md",
+              "provenance": "retained_report",
+              "note": "Separate rows stayed distinct."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-key.md",
+              "provenance": "retained_report",
+              "note": "Thin lines nearly vanished."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "24 fps output and full master decode."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/eim1.md",
+            "scope": "Finished film only."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Editorial comparison only. No audience test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "EIM1",
+            "fabric-color-key"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--eim1-reveal",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "staged-text-reveal"
+          ],
+          "version": "Unknown",
+          "scope": "Does the text appear before the viewer has a chance to decode it? Simultaneous labels exposed the whole poem. Sequential band reveals allowed a pause before the final phrase. In the report inserts, replace a fixed page with a moving crop and timed underline. Two wrapped excerpts needed a wider frame to retain both ends. Use the full line range when framing.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/eim1-reveal.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-reveal.md",
+              "provenance": "retained_report",
+              "note": "Timing follows the spoken cues."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-reveal.md",
+              "provenance": "retained_report",
+              "note": "Wide framing kept wrapped text visible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-reveal.md",
+              "provenance": "retained_report",
+              "note": "Sequential highlights delayed the answer."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-reveal.md",
+              "provenance": "retained_report",
+              "note": "Browser text rectangles anchored the highlight."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/eim1-reveal.md",
+              "provenance": "retained_report",
+              "note": "Tight crops risk clipping wrapped lines."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "24 fps output and full master decode."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/eim1.md",
+            "scope": "Finished film only."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Editorial comparison only. No audience test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "EIM1",
+            "staged-text-reveal"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--robot-crusher",
+          "techniques": [
+            "moving-title-placement"
+          ],
+          "version": "Unknown",
+          "scope": "A dark helmet crossed a low-brightness strip. Keep the setup low and raise the punchline at 7.2 s.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/robot-crusher.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/robot-crusher.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/robot-crusher.md",
+              "provenance": "retained_report",
+              "note": "A dark helmet crossed a low-brightness strip. Keep the setup low and raise the punchline at 7.2 s."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/robot-crusher.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/robot-crusher.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/robot-crusher.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "A dark helmet crossed a low-brightness strip. Keep the setup low and raise the punchline at 7.2 s."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/robot-crusher.md",
+            "scope": "Finished edit only. No separate rating for this trial."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Inspect the whole moving subject before placing titles."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "robot-crusher",
+            "moving-title-placement"
+          ]
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--coital-motion",
+          "techniques": [
+            "cadence-qa"
+          ],
+          "version": "Unknown",
+          "scope": "V2 replaced unrelated stretching footage with two cycles on a one-second axis.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/coital-motion.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/coital-motion.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/coital-motion.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/coital-motion.md",
+              "provenance": "retained_report",
+              "note": "V2 replaced unrelated stretching footage with two cycles on a one-second axis."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/coital-motion.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/coital-motion.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "V2 replaced unrelated stretching footage with two cycles on a one-second axis."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/coital.md",
+            "scope": "Finished edit only. No separate rating for this trial."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Nine phone-size frames checked for chart layout."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "coital-motion",
+            "cadence-qa"
+          ]
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--thaw-style",
+          "techniques": [
+            "label-width"
+          ],
+          "version": "Unknown",
+          "scope": "The revised layout sized plates to both lines and checked 28 variants.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/thaw-style.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "retained_report",
+              "note": "The revised layout sized plates to both lines and checked 28 variants."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-style.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The revised layout sized plates to both lines and checked 28 variants."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/thaw.md",
+            "scope": "Finished edit only. No separate rating for this trial."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Voice and graphics changed together."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "thaw-style",
+            "label-width"
+          ]
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--thaw-camera",
+          "techniques": [
+            "replay-framing"
+          ],
+          "version": "Unknown",
+          "scope": "The tight crop clipped team names and status bars. V2 kept both panels.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/thaw-camera.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-camera.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/thaw-camera.md",
+              "provenance": "retained_report",
+              "note": "The tight crop clipped team names and status bars. V2 kept both panels."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-camera.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-camera.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-camera.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The tight crop clipped team names and status bars. V2 kept both panels."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/thaw.md",
+            "scope": "Finished edit only. No separate rating for this trial."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Two views of one replay."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "thaw-camera",
+            "replay-framing"
+          ]
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--thaw-run",
+          "techniques": [
+            "capture-qa"
+          ],
+          "version": "Unknown",
+          "scope": "The offline replay check ended at tick 1156. FFmpeg was used for capture QA.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/thaw-run.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/thaw-run.md",
+              "provenance": "retained_report",
+              "note": "The offline replay check ended at tick 1156. FFmpeg was used for capture QA."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-run.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-run.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-run.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-run.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The offline replay check ended at tick 1156. FFmpeg was used for capture QA."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/thaw.md",
+            "scope": "Finished edit only. No separate rating for this trial."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Thaw ran the expedition. No live model test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "thaw-run",
+            "capture-qa"
+          ]
         }
       ]
     },
@@ -18822,6 +20043,98 @@
       "rights_class": "conditional",
       "licence_note_sha256": "9b207cb9a21ee25efd948dcf1caf162ee3e42fd3bc6312c82295d3a4ce1b3076",
       "applications": [
+        {
+          "id": "three-scene--cyberfirm-motion",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "3d"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "conveyor"
+          ],
+          "version": "Three.js r160",
+          "scope": "Two box lanes move at different speeds.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/cyberfirm-motion.md"
+          ],
+          "examples": [
+            {
+              "path": "docs/experiments/cyberfirm-motion.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Labels separate the treatment groups.",
+              "source": "docs/experiments/cyberfirm-motion.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Two box lanes move at different speeds.",
+              "source": "docs/experiments/cyberfirm-motion.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled frames only. Temporal drift not measured.",
+              "source": "docs/experiments/cyberfirm-motion.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No automated artifact score. Reviewed rendered frames.",
+              "source": "docs/experiments/cyberfirm-motion.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Scene timing and geometry controlled by local code.",
+              "source": "docs/experiments/cyberfirm-motion.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Labels separate the treatment groups."
+          },
+          "owner_evaluation": {
+            "status": "mixed",
+            "scope": "V1 returned. V3 accepted as a film. No standalone tool preference."
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "1280x720, 30 fps",
+            "time": "Unmeasured",
+            "cost": "Local compute unpriced"
+          },
+          "limitations": [
+            "One layout. No general ranking change."
+          ],
+          "alternatives": [
+            {
+              "tool_id": "blender",
+              "comparison": "not_compared",
+              "reason": "No Blender comparison on this shot."
+            }
+          ],
+          "search_terms": [
+            "Cyberfirm",
+            "conveyor"
+          ],
+          "granularity": "specific_production_application"
+        },
         {
           "id": "three-scene--glossy-journal-kriptok-proof",
           "tasks": [
@@ -21344,6 +22657,255 @@
             "Radar 03"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--lego-bridge",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "spatial-explainer"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "procedural-3d"
+          ],
+          "version": "Three.js r149",
+          "scope": "Which view reveals how one brick connects two separated bases? We held the three-brick assembly and azimuth (0.55 radians) fixed. At 1.565 radians elevation the top piece covered the contact areas. At 0.43 radians the gap and both supports were visible. Use a low oblique view for the connection and an overhead view for the stud count.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/lego-bridge.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/lego-bridge.md",
+              "provenance": "retained_report",
+              "note": "Both bases visible at low elevation."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/lego-bridge.md",
+              "provenance": "retained_report",
+              "note": "Moving view kept both supports in frame."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/lego-bridge.md",
+              "provenance": "retained_report",
+              "note": "Same layout in both renders."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/lego-bridge.md",
+              "provenance": "retained_report",
+              "note": "Overhead overlap concealed contact depth."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/lego-bridge.md",
+              "provenance": "retained_report",
+              "note": "Elevation isolated at fixed azimuth."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Compared rendered views and checked full film decode and Chromium player."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner reported publication of revision 02. No individual camera rating.",
+            "source": "docs/productions/lego11.md"
+          },
+          "resources": {
+            "hardware": "macOS, Chromium",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Operator time not measured.",
+            "cost": "Labour and power unknown."
+          },
+          "limitations": [
+            "Single brick assembly. Audience comprehension unknown."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "LEGO",
+            "PREVIS-01 · Reading the bridge",
+            "Three.js"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "three-scene--lego-turn",
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "spatial-explainer"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "procedural-3d"
+          ],
+          "version": "Three.js r149",
+          "scope": "Can a camera move show why two placements count once? We held the assembly fixed and compared azimuths 0.38 and 0.38 + π at elevation 0.72 radians. The overhang switched sides. A continuous half orbit links the two views in the film. Reuse this move when comparing rotational copies. Check the most displaced pose as well as the endpoints of the orbit.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/lego-turn.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/lego-turn.md",
+              "provenance": "retained_report",
+              "note": "Overhang changes sides."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/lego-turn.md",
+              "provenance": "retained_report",
+              "note": "Continuous half orbit links the two poses."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/lego-turn.md",
+              "provenance": "retained_report",
+              "note": "Brick offsets stayed fixed during rotation."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/lego-turn.md",
+              "provenance": "retained_report",
+              "note": "Earlier sliding shot clipped in r1. Recentered in r2."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/lego-turn.md",
+              "provenance": "retained_report",
+              "note": "Camera azimuth varied independently of geometry."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Compared rendered views and checked full film decode and Chromium player."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "scope": "Owner reported publication of revision 02. No individual camera rating.",
+            "source": "docs/productions/lego11.md"
+          },
+          "resources": {
+            "hardware": "macOS, Chromium",
+            "formats": [
+              "720p24"
+            ],
+            "timing": "Operator time not measured.",
+            "cost": "Labour and power unknown."
+          },
+          "limitations": [
+            "Single brick assembly. Audience comprehension unknown."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "LEGO",
+            "PARAM-SHOT-01 · Half-turn symmetry",
+            "Three.js"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "tasks": [
+            "video",
+            "3d"
+          ],
+          "inputs": [
+            "3d-model"
+          ],
+          "styles": [
+            "spatial-explainer"
+          ],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "three-scene--worlds-camera",
+          "techniques": [
+            "procedural-3d",
+            "camera-elevation"
+          ],
+          "version": "Three.js r160",
+          "scope": "Compared two elevations on five glyphs. Frontal view preserved openings. All corners stayed in frame across 450 frames.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/worlds-camera.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/worlds-camera.md",
+              "provenance": "retained_report",
+              "note": "The more frontal view kept the openings legible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/worlds-camera.md",
+              "provenance": "retained_report",
+              "note": "All tile corners stayed inside the viewport through 450 frames."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/worlds-camera.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/worlds-camera.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/worlds-camera.md",
+              "provenance": "retained_report",
+              "note": "Two elevations compared at frame 82."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Compared two elevations on five glyphs. Frontal view preserved openings. All corners stayed in frame across 450 frames."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/worlds.md",
+            "scope": "Finished film only. No individual tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "WebGL"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Layout observation only. No viewer study."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "worlds-camera",
+            "worlds"
+          ]
         }
       ]
     },
@@ -23072,6 +24634,83 @@
       "licence_note_sha256": "55281dfaefc00ded34c96cae814ddcac59477bfb969da597af409c86e583fad1",
       "applications": [
         {
+          "id": "parakeet-mlx--noodle-asr",
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "transcription"
+          ],
+          "version": "TDT 0.6B v3",
+          "scope": "Mix lost closing passage in transcription.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/noodle-asr.md",
+            "docs/productions/b-noodle.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Units retained",
+              "source": "docs/experiments/noodle-asr.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Mix ending missing",
+              "source": "docs/experiments/noodle-asr.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No drawing tested",
+              "source": "docs/experiments/noodle-asr.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Fudin spelling",
+              "source": "docs/experiments/noodle-asr.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Script controls names",
+              "source": "docs/experiments/noodle-asr.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Mix lost closing passage in transcription."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Pending review",
+            "source": "docs/productions/b-noodle.md"
+          },
+          "resources": {
+            "hardware": "Mac",
+            "formats": "WAV",
+            "timing": "Labour and memory unknown",
+            "cost": "Local compute unpriced"
+          },
+          "limitations": [
+            "Single comparison"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "science"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
           "id": "parakeet-mlx--subtitle-trim-20261204",
           "tasks": [
             "transcription"
@@ -23242,6 +24881,484 @@
             "Recovery"
           ],
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "parakeet-mlx--violet-asr",
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-english-transcription"
+          ],
+          "version": "Parakeet TDT 0.6B v3 / MLX",
+          "scope": "Can the raw English SRT stand in for the authored text? We compared the initial narration transcript with the script. Violet Shield and Linux survived. Chat GPT and SEL4 needed correction to ChatGPT and seL4. The transcript misheard AI agent and writing sprint. We rephrased and recorded lines two and three again, listened to the revised narration and manually corrected captions using the initial timing. Use the transcript for review cues. Check names and wording against the final audio before delivery.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/violet-asr.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/violet-asr.md",
+              "provenance": "retained_report",
+              "note": "Manual correction retained the initial cue timing."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/violet-asr.md",
+              "provenance": "retained_report",
+              "note": "Two product names needed spelling fixes."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/violet-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/violet-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/violet-asr.md",
+              "provenance": "retained_report",
+              "note": "Two phrases were misheard on the initial recording."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Can the raw English SRT stand in for the authored text? We compared the initial narration transcript with the script. Violet Shield and Linux survived. Chat GPT and SEL4 needed correction to ChatGPT and seL4. The transcript misheard AI agent and writing sprint. We rephrased and recorded lines two and three again, listened to the revised narration and manually corrected captions using the initial timing. Use the transcript for review cues. Check names and wording against the final audio before delivery."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/violet.md",
+            "scope": "Finished film only."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "WAV",
+              "SRT"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No word error rate or final automatic transcription accuracy was measured."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Violet Phone",
+            "local-english-transcription"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "parakeet-mlx--jepa100-asr",
+          "techniques": [
+            "local-english-transcription"
+          ],
+          "version": "Parakeet TDT 0.6B v3 / MLX",
+          "scope": "The transcript alternated between JEPA and Jeppa. Keep authored spelling. No pronunciation error established.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/jepa100-asr.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jepa100-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/jepa100-asr.md",
+              "provenance": "retained_report",
+              "note": "Junhan Sun matched the script."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jepa100-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jepa100-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/jepa100-asr.md",
+              "provenance": "retained_report",
+              "note": "JEPA spelling varied within one transcript."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The transcript alternated between JEPA and Jeppa. Keep authored spelling. No pronunciation error established."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/jepa100.md",
+            "scope": "Finished film only. No individual tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "WAV",
+              "SRT"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No word error rate measured."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "jepa100-asr",
+            "jepa100"
+          ]
+        },
+        {
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "parakeet-mlx--jobs32-asr",
+          "techniques": [
+            "local-english-transcription"
+          ],
+          "version": "Parakeet TDT 0.6B v3 / MLX",
+          "scope": "The full pass missed 128 and 89. A 14-second excerpt recovered all three figures.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/jobs32-asr.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/jobs32-asr.md",
+              "provenance": "retained_report",
+              "note": "The isolated excerpt recovered all three numbers."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jobs32-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jobs32-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jobs32-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/jobs32-asr.md",
+              "provenance": "retained_report",
+              "note": "Two spoken values were missing in the full pass."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The full pass missed 128 and 89. A 14-second excerpt recovered all three figures."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/jobs32.md",
+            "scope": "Finished film only. No individual tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "WAV",
+              "SRT"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No word error rate measured."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "jobs32-asr",
+            "jobs32"
+          ]
+        },
+        {
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "parakeet-mlx--worlds-asr",
+          "techniques": [
+            "local-english-transcription"
+          ],
+          "version": "Parakeet TDT 0.6B v3 / MLX",
+          "scope": "Six names matched after case normalization. Retain the script for capitalization.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/worlds-asr.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/worlds-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/worlds-asr.md",
+              "provenance": "retained_report",
+              "note": "Six names matched after case normalization."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/worlds-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/worlds-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/worlds-asr.md",
+              "provenance": "retained_report",
+              "note": "Capitalization differed from the script."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Six names matched after case normalization. Retain the script for capitalization."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/worlds.md",
+            "scope": "Finished film only. No individual tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "WAV",
+              "SRT"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No word error rate measured."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "worlds-asr",
+            "worlds"
+          ]
+        },
+        {
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "parakeet-mlx--coital-asr",
+          "techniques": [
+            "local-english-transcription"
+          ],
+          "version": "Unknown",
+          "scope": "The transcript missed 19 and 18 and misspelled the project name. Listening confirmed both numbers.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/coital-asr.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/coital-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/coital-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/coital-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/coital-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/coital-asr.md",
+              "provenance": "retained_report",
+              "note": "The transcript missed 19 and 18 and misspelled the project name. Listening confirmed both numbers."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The transcript missed 19 and 18 and misspelled the project name. Listening confirmed both numbers."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/coital.md",
+            "scope": "Finished edit only. No separate rating for this trial."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Check numbers against the mix."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "coital-asr",
+            "local-english-transcription"
+          ]
+        },
+        {
+          "tasks": [
+            "transcription"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "parakeet-mlx--thaw-asr",
+          "techniques": [
+            "local-english-transcription"
+          ],
+          "version": "Unknown",
+          "scope": "The transcript retained numbers but confused Thaw with Thor and Luna with Lunar.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/thaw-asr.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/thaw-asr.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/thaw-asr.md",
+              "provenance": "retained_report",
+              "note": "The transcript retained numbers but confused Thaw with Thor and Luna with Lunar."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The transcript retained numbers but confused Thaw with Thor and Luna with Lunar."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/thaw.md",
+            "scope": "Finished edit only. No separate rating for this trial."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "George track in v1 only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "thaw-asr",
+            "local-english-transcription"
+          ]
         }
       ],
       "inputs": [
@@ -24224,6 +26341,172 @@
       "rights_class": "conditional",
       "licence_note_sha256": "924f372f6ed289b4743100dd7cbdfc313ce43fae4377917e6fe2df30e5509608",
       "applications": [
+        {
+          "id": "blender--pivot-latch",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "3d"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "parametric-assembly",
+            "exploded-view",
+            "stl-transfer"
+          ],
+          "version": "5.3.0",
+          "scope": "Four-part swing latch. Two lever lengths, original and reassembled meshes.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/open-maker.md"
+          ],
+          "examples": [
+            {
+              "path": "docs/experiments/open-maker.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Lever travel visible at 320 by 180. Magnify panel text.",
+              "source": "docs/experiments/open-maker.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Quarter turn and exploded view recorded.",
+              "source": "docs/experiments/open-maker.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled poses only.",
+              "source": "docs/experiments/open-maker.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Lever Z offset lost on ZIP import.",
+              "source": "docs/experiments/open-maker.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Linked lever length and keeper placement in code.",
+              "source": "docs/experiments/open-maker.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Part extents within 0.01 mm. Imported STL does not retain motion."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Pilot only."
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "STL and native interface recordings",
+            "time": "Unmeasured",
+            "cost": "Local compute unpriced"
+          },
+          "limitations": [
+            "No print or mechanical certification. No chat model test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "latch",
+            "STL",
+            "защёлка"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
+          "id": "blender--friend-rim",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "scripted-bevel"
+          ],
+          "version": "5.3",
+          "scope": "Original illustrative prop. Manual timing comparison open.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/friend-rim.md",
+            "docs/productions/friend-pendant.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "partial",
+            "scope": "Revised still repeated exactly. Original illustrative prop. Manual timing comparison open."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/friend-pendant.md",
+            "scope": "Owner accepted the film picture and sound only."
+          },
+          "resources": {
+            "hardware": "Mac, peak memory unknown",
+            "time": "Revised still 0.446 s. Repeat 0.445 s. Manual edit unknown.",
+            "cost": "Local compute and labour unpriced"
+          },
+          "limitations": [
+            "Original illustrative prop. Manual timing comparison open."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Friend",
+            "scripted-bevel"
+          ],
+          "granularity": "specific_bounded_trial",
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/friend-rim.md",
+              "provenance": "operator_observation",
+              "note": "Labelled as an illustration."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/friend-rim.md",
+              "provenance": "operator_observation",
+              "note": "180-frame turntable."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/friend-rim.md",
+              "provenance": "operator_observation",
+              "note": "Revised still repeated exactly."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/friend-rim.md",
+              "provenance": "operator_observation",
+              "note": "No channel difference at the repeated sample."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/friend-rim.md",
+              "provenance": "operator_observation",
+              "note": "One bevel width changed."
+            }
+          }
+        },
         {
           "id": "blender--exploded-light-module",
           "tasks": [
@@ -26756,6 +29039,87 @@
             "impact",
             "debris",
             "rebound"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--jun-gnm",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "neutral-head-comparison"
+          ],
+          "version": "5.3",
+          "scope": "Neutral Jun head comparison. Static portrait follow-up with shared hair and different facial materials.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/jun-gnm.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Pose reset."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Chin differences visible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Camera orbit only. No facial performance test."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Jaw length varies with input."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Initial scalp breakthrough improved with a wider bob and underlayer. Source shadows retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Three input frames and 21 neutral renders across seven models. Six matched Cycles portrait views at 720 square. Matched 80-frame camera arcs."
+          },
+          "owner_evaluation": {
+            "status": "rejected",
+            "source": "docs/experiments/jun-gnm.md",
+            "scope": "The owner rejected both finished portrait studies for Jun. GNM looked closer to the reference than Humanoit 03. Neither likeness was accepted for ZERO."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "OBJ",
+              "GLB",
+              "PNG"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Projection carries lighting from the input. No animation or independent likeness measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun",
+            "GNM"
           ],
           "granularity": "specific_bounded_trial"
         }
@@ -33577,6 +35941,98 @@
       "licence_note_sha256": "93b3cc4d51ef3105631086374c13f4ae716484a4b88504f724e3859e22b9f67d",
       "applications": [
         {
+          "id": "manim-community--cyberfirm-chart",
+          "tasks": [
+            "video",
+            "diagram"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "minimal"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "bar-chart"
+          ],
+          "version": "Manim Community",
+          "scope": "Three sequential bar reveals in the local trial.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/cyberfirm-chart.md"
+          ],
+          "examples": [
+            {
+              "path": "docs/experiments/cyberfirm-chart.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "All three percentages retained at 320 by 180.",
+              "source": "docs/experiments/cyberfirm-chart.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Three sequential bar reveals in the local trial.",
+              "source": "docs/experiments/cyberfirm-chart.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled frames only. Temporal drift not measured.",
+              "source": "docs/experiments/cyberfirm-chart.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No automated artifact score. Reviewed rendered frames.",
+              "source": "docs/experiments/cyberfirm-chart.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Scene timing and geometry controlled by local code.",
+              "source": "docs/experiments/cyberfirm-chart.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "All three percentages retained at 320 by 180."
+          },
+          "owner_evaluation": {
+            "status": "mixed",
+            "scope": "V1 returned. V3 accepted as a film. No standalone tool preference."
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "1280x720, 30 fps",
+            "time": "Unmeasured",
+            "cost": "Local compute unpriced"
+          },
+          "limitations": [
+            "One layout. No general ranking change."
+          ],
+          "alternatives": [
+            {
+              "tool_id": "blender",
+              "comparison": "not_compared",
+              "reason": "No Blender comparison on this shot."
+            }
+          ],
+          "search_terms": [
+            "Cyberfirm",
+            "bar-chart"
+          ],
+          "granularity": "specific_production_application"
+        },
+        {
           "id": "manim-community--watch-duty-workflow",
           "tasks": [
             "video",
@@ -34045,6 +36501,89 @@
             "схема капли и оболочки"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "tasks": [
+            "video",
+            "graphics",
+            "diagram"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "scientific"
+          ],
+          "style_basis": "executed_case",
+          "granularity": "specific_production_application",
+          "id": "manim-community--jobs32-chart",
+          "techniques": [
+            "signed-bar-chart"
+          ],
+          "version": "0.22.1",
+          "scope": "At 320 × 180 both charts retained signs and zero. SVG separated negative labels from job names more clearly.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/jobs32-chart.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/jobs32-chart.md",
+              "provenance": "retained_report",
+              "note": "Negative bar labels were close to the job names."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jobs32-chart.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jobs32-chart.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/jobs32-chart.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/jobs32-chart.md",
+              "provenance": "retained_report",
+              "note": "Both layouts kept a common zero and correct signs."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "At 320 × 180 both charts retained signs and zero. SVG separated negative labels from job names more clearly."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/jobs32.md",
+            "scope": "The accepted edit used SVG. Manim was the comparison."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Layout observation only. No viewer study."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "jobs32-chart",
+            "jobs32"
+          ]
         }
       ]
     },
@@ -44042,6 +46581,87 @@
       "licence_note_sha256": "184fd8ef04aaa1da59d39b104894bba21504bbea1d00b1acc7526e30ef2859aa",
       "applications": [
         {
+          "id": "elephant-walk--audio-306",
+          "tasks": [
+            "software"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "native-interface"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-app-inspection"
+          ],
+          "version": "3.0.6",
+          "scope": "Mac to Android listening check over Wi-Fi",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/elephant-walk-audio.md",
+            "docs/productions/elephant-walk-audio.md"
+          ],
+          "examples": [],
+          "technical": {
+            "status": "partial",
+            "scope": "UDP ready and zero sender errors in two snapshots. No receiver telemetry during the successful run."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "scope": "Listener confirmed seven repeats. Owner reported v2 publication https://youtu.be/hj2chaxV4wY",
+            "source": "docs/productions/elephant-walk-audio.md"
+          },
+          "resources": {
+            "hardware": "MacBook Air and Redmi Pad Pro",
+            "formats": "WAV, MOV, MP4",
+            "timing": "Seven repeats in 91 seconds with gaps",
+            "cost": "Existing access. Labour and compute unknown."
+          },
+          "limitations": [
+            "One device pair",
+            "Lip sync and long sessions unmeasured"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Elephant Walk",
+            "audio sharing",
+            "Redmi"
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/elephant-walk-audio.md",
+              "note": "Device names restored. Email out of frame."
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/elephant-walk-audio.md",
+              "note": "Screen recordings show the output indicator changing."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/elephant-walk-audio.md",
+              "note": "No black frames in selected playback samples."
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/elephant-walk-audio.md",
+              "note": "USB warning observed. Wi-Fi playback confirmed."
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "source": "docs/productions/elephant-walk-audio.md",
+              "note": "Manual Redmi selection with cursor following off."
+            }
+          }
+        },
+        {
           "id": "elephant-walk--local-first-look-20261211",
           "tasks": [
             "software"
@@ -48296,6 +50916,105 @@
         }
       ]
     },
+    "open-maker": {
+      "tasks": [
+        "3d",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "638af5eaab332ddbc057e1242b4a2f61101e86ba4d6cb810668147e4656bad2a",
+      "applications": [
+        {
+          "id": "open-maker--pivot-latch",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "3d"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "parametric-assembly",
+            "exploded-view",
+            "stl-transfer"
+          ],
+          "version": "0.1.6",
+          "scope": "Four-part swing latch. Two lever lengths, original and reassembled meshes.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/open-maker.md"
+          ],
+          "examples": [
+            {
+              "path": "docs/experiments/open-maker.md",
+              "provenance": "operator_observation",
+              "independent_visibility": "not_applicable",
+              "metrics": "unknown"
+            }
+          ],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Lever travel visible at 320 by 180. Magnify panel text.",
+              "source": "docs/experiments/open-maker.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Quarter turn and exploded view recorded.",
+              "source": "docs/experiments/open-maker.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Sampled poses only.",
+              "source": "docs/experiments/open-maker.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Lever Z offset lost on ZIP import.",
+              "source": "docs/experiments/open-maker.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Linked lever length and keeper placement in code.",
+              "source": "docs/experiments/open-maker.md"
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Part extents within 0.01 mm. Imported STL does not retain motion."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "Pilot only."
+          },
+          "resources": {
+            "hardware": "Studio Mac",
+            "formats": "STL and native interface recordings",
+            "time": "Unmeasured",
+            "cost": "Local compute unpriced"
+          },
+          "limitations": [
+            "No print or mechanical certification. No chat model test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "latch",
+            "STL",
+            "защёлка"
+          ],
+          "granularity": "specific_production_application"
+        }
+      ]
+    },
     "physika": {
       "tasks": [
         "3d",
@@ -50653,6 +53372,317 @@
           "granularity": "specific_bounded_trial"
         }
       ]
+    },
+    "google-gnm": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "aceb11fd94196e940f4d37ce66379398e31dd46d5ee15686579485a25982129e",
+      "applications": [
+        {
+          "id": "google-gnm--jun-gnm",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "neutral-head-comparison"
+          ],
+          "version": "v4 / 69a73d4",
+          "scope": "Neutral Jun head comparison. Static portrait follow-up with shared hair and different facial materials.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/jun-gnm.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Pose reset."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Chin differences visible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Camera orbit only. No facial performance test."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Jaw length varies with input."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/jun-gnm.md",
+              "provenance": "retained_report",
+              "note": "Initial scalp breakthrough improved with a wider bob and underlayer. Source shadows retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Three input frames and 21 neutral renders across seven models. Six matched Cycles portrait views at 720 square. Matched 80-frame camera arcs."
+          },
+          "owner_evaluation": {
+            "status": "rejected",
+            "source": "docs/experiments/jun-gnm.md",
+            "scope": "The owner rejected both finished portrait studies for Jun. GNM looked closer to the reference than Humanoit 03. Neither likeness was accepted for ZERO."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "OBJ",
+              "GLB",
+              "PNG"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Projection carries lighting from the input. No animation or independent likeness measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun",
+            "GNM"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "google-gnm--jun-vertex",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "vertex-tracking"
+          ],
+          "version": "v4 / 69a73d4",
+          "scope": "Mark a corresponding nose vertex in three GNM meshes.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/jun-vertex.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-vertex.md",
+              "provenance": "retained_report",
+              "note": "One fixed index across three inputs."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-vertex.md",
+              "provenance": "retained_report",
+              "note": "Leader readable at small size."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/jun-vertex.md",
+              "provenance": "retained_report",
+              "note": "Point rotates with surface."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/jun-vertex.md",
+              "provenance": "retained_report",
+              "note": "Nose remains marked across switches."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/jun-vertex.md",
+              "provenance": "retained_report",
+              "note": "Dense eye points compete for attention."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Three OBJ exports, rotating point projection, 480 × 270 inspection."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/jun-gnm.md",
+            "scope": "Finished film only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "OBJ",
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Index specific to this topology. No audience test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Jun",
+            "GNM"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "ateve": {
+      "tasks": [
+        "image",
+        "video",
+        "analysis"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "0f09b86df7c3e361fc95227c1aa9c24cd1e498595bb4c7aa32731ec33a3cb5cb",
+      "applications": [
+        {
+          "id": "ateve--ateve-search",
+          "tasks": [
+            "analysis"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "archival"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "source-search",
+            "provenance-check"
+          ],
+          "version": "Safari web Playground 2026-12-23",
+          "scope": "Web search surfaced a Ginza archive record. No direct Friend trailer or specific LEGO footage in the first five. Video Search blocked by credit gate.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/ateve-search.md",
+            "docs/productions/ateve-search.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Titles and source links readable.",
+              "source": "docs/experiments/ateve-search.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No footage playback assessment.",
+              "source": "docs/experiments/ateve-search.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No generated drawing.",
+              "source": "docs/experiments/ateve-search.md"
+            },
+            "artifacts": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "No media artifact assessment.",
+              "source": "docs/experiments/ateve-search.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Text queries worked. Video required credit.",
+              "source": "docs/experiments/ateve-search.md"
+            }
+          },
+          "technical": {
+            "status": "partial",
+            "scope": "Web search surfaced a Ginza archive record. No direct Friend trailer or specific LEGO footage in the first five. Video Search blocked by credit gate."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "scope": "No owner evaluation.",
+            "source": "docs/experiments/ateve-search.md"
+          },
+          "resources": {
+            "hardware": "Mac Safari",
+            "formats": "Web results",
+            "timing": "Response labels only. Labour and memory unknown.",
+            "cost": "Free web quota. No top-up."
+          },
+          "limitations": [
+            "Web search surfaced a Ginza archive record. No direct Friend trailer or specific LEGO footage in the first five. Video Search blocked by credit gate."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Ginza",
+            "LEGO",
+            "Friend"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "iris-360": {
+      "tasks": [
+        "location-visualization"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "667915f233c50ab15aa288a0d37e0b4a7107f57504b5986a7365a96a8ae2fe58",
+      "applications": []
+    },
+    "claude-3d-builds": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "8fca98344715061af65fa3545f8c1884b7adc2f3cc88da10342cb8797bc0ed8f",
+      "applications": []
+    },
+    "21ar-open-ui": {
+      "tasks": [
+        "interface"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "2d12ee92add40030925c2cdd0e1cb1142d7665aa87c9dec9744743a08fe5bba9",
+      "applications": []
+    },
+    "actionmesh-v2": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "777b6a5021c8a3090c862f085b8f2b41a881156ef79821de80149f635f2ba9be",
+      "applications": []
+    },
+    "whop-chatgpt": {
+      "tasks": [
+        "distribution"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "2b1b23158be54c3501ac2f089d61aa1fbd239ff2b55985d34d444e875c0d829f",
+      "applications": []
+    },
+    "openmusic-dev": {
+      "tasks": [
+        "music"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "e5abbacf568c8bce4e63204c8806fa41185ac8062aa71ab616c33f8e6e16f458",
+      "applications": []
     }
   },
   "application_contract": {

@@ -1,5 +1,9 @@
 # Narration selection and reserve voices
 
+## English Radar · 26 December 2026
+
+Start with Kokoro ONNX v1, `af_heart`, en-US, speed 1.02 as heard in [Thaw v2](productions/thaw.md). Listen for crisp consonants, pace changes and a clear closing question. Retime graphics and separate captions to the final take. Preserve role-specific casting in other formats.
+
 Owner decision,10November2026: prefer natural, expressive narration when an eligible route is available within the authorised resources. **Supertonic stock narration is now a reserve**, not the default. The owner accepted the picture of the YouTube experiment-results film but rejected its English Supertonic-3M1 narration as too robotic and authorised replacement plus packaging.
 
 Preserve earlier accepted takes and their scoped technical/owner evidence. This decision does not invalidate previously published films, remove the local runtime, or change SSI operations. A technical speech integration still does not establish voice fit. Do not silently fall back to the reserve after a quality rejection; disclose the limitation and resolve the actual production.
