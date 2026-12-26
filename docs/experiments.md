@@ -1,5 +1,13 @@
 # Grow the lab without growing unsupported claims
 
+[Robot vs. Shredder](productions/robot-crusher.md) shows why a [brightness check](experiments/robot-crusher.md) missed a moving helmet.
+
+[QuadLab autoplay](productions/quadlab-autoplay.md) compares desktop and Moto G15 recordings of the [same delivery trial](experiments/fw-hero.md).
+
+[Zero Video Trust](productions/zero-video-trust.md) compares a noise-treated line with a soft whisper and tests two ways to pace a dubbed interview question. Owner accepted the English edit.
+
+[ABVx channel trailer](productions/abvx-channel-trailer.md) compares constant music gain with speech ducking and documents the timing of a three-way portrait comparison. Owner accepted the cut.
+
 [Nereo character actions](experiments/nereo-jun-actions-2026-12-06.md): one new bounded two-scene suite with unused reference material; cinematic finger/gaze and manga mechanical-hand motion. Partial prompt adherence; owner review pending. No new queue family,full film or provider qualification.
 
 [Source-context full film](productions/source-context-review.md): two accepted pilots reused in a complete English YouTube film with real footage, original score and canonical ending. Owner-reported publication is recorded in the linked case; separate creative/listening appraisal is unrecorded. No additional trials or ranking promotion.

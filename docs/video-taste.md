@@ -53,6 +53,10 @@ Owner correction 27 November 2026:in the [line-boil lighthouse A/B](experiments/
 
 ## VT-SCENES — explain with moving scenes as well as diagrams
 
+**Overlay contrast · 26 December 2026 · [Three Skills, 01:47](productions/skills3.md).** Every lower third and label needs a visible boundary against the actual footage and legible type against its fill. Choose a contrasting solid plate and distinct text treatment. Add a contrasting edge when the shot changes brightness. On code or document captures reserve a clear area so surrounding lines cannot read as part of the caption. Check the first, middle and last visible frames at reduced size with player controls.
+
+**Radar baseline · 26 December 2026.** Follow [Thaw v2](productions/thaw.md) and [Heart narration](voice-selection.md). Cut between actions and consequences. Retain complete status panels when useful. Anchor animated marker strokes to the evidence on the page. Use projected volume, cool shadows, mint and amber for quantitative comparisons with explicit units and values. Keep chart scales consistent. Measure every line of a lower third in its actual font, size the plate to the widest and check it above playback controls. Grade gameplay for clarity while preserving detail. Check the publication page in TONFELD Browser itself, including playback, seeking, downloads and copy controls. Retain automated browser checks separately.
+
 Owner2December2026,[electron Tesla valveV2](productions/electron-tesla-valve.md#v2--real-footage-and-photographic-context):the owner foundV1broadly good but its all-schematic picture monotonous and requested real video/photo/generative inserts. Moving particles alone did not establish sufficient visual variety in that cut. V2uses relevant fluid/lab footage and a brief photograph alongside diagrams;analogy and context stay clearly distinct from experimental evidence. This does not impose a stock-footage percentage or approve the revised cut before viewing.
 
 **Rule:** in these narrative explainers/pitches, include fitting animated imagery,
@@ -275,6 +279,15 @@ and footage where they fit. For generated stills intended to read as photos,
 inspect lighting, texture and plausible physical details at delivery size.
 
 ### Rotate stock cutaways
+
+26 December 2026 · Cyberfirm v2. Before rendering, run
+`python3 skills/video-production-router/scripts/radar_rotation.py rotation.json`.
+Record the last three edits and proposed edit in chronological order as an
+array of objects with cut, style, clips (canonical source IDs), locations and
+available hashes. Include rejected edits. Use the same treatment name for
+minor palette variants. Review faces, setting and meaning against the spoken
+line manually. Record intentional narrative callbacks separately from stock.
+Attach highlights to the source row before any camera movement.
 
 Owner correction 16 December 2026 · AI bubble Cut 02. Check the last three horizontal edits across Radar and science before selecting any stock, including project-local material outside the active index. Check the recurring person, location and server aisle across clips. Count revisions once each, including returned first cuts. Log source, cut and date when rendering. Keep the retired stock history with the library. For a surprise news story, let the performance and the opening action sell the claim, then use a visual reversal and legible primary evidence to challenge it.
 

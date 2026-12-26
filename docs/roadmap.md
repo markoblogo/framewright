@@ -1,7 +1,7 @@
 # Framewright roadmap
 
-Updated 22 December 2026. [Studio Assets v0.18.0](https://github.com/markoblogo/framewright/releases/tag/v0.18.0) ·
-[Pilot results](release-notes-0.18.0.md) ·
+Updated 26 December 2026. [Mobile Video Delivery v0.19.0](https://github.com/markoblogo/framewright/releases/tag/v0.19.0) ·
+[Pilot results](release-notes-0.19.0.md) ·
 [Published builds](https://github.com/markoblogo/framewright/releases).
 
 [Production and research direction](next-cycle.md) describes the open programme; private day priorities and commitments are maintained separately. The
@@ -85,6 +85,7 @@ connects these milestones to existing work. Versions describe scope, not dates o
 | 0.16 · Creative Production Engine | Reuse editable 3D, photographic motion, sound and continuity techniques. | Change a documented parameter on a different production, review the result and record dependencies and rights. A second render of the same shot is insufficient. |
 | 0.17 · Commercial Studio | Scope a demonstration, explainer, cinematic sequence or production test from a brief. | Compare an estimate with an executed scope, include revisions, deliverables and usage terms. Identify any internal pilot as such. |
 | 0.18 · Studio Assets | Identify what can be reused, licensed or transferred. | Trace a selected component to its source, licence, dependencies and replacement route. Separate original work, restricted media and account-bound access. |
+| 0.19 · Mobile Video Delivery | Keep the primary action available while video loads. | Compare two routes on a phone and verify fallback and recovery. |
 
 Start recording rights and labour now. Defer broad semantic search until basic
 retrieval is tested. Preserve MIT scope and the existing boundary for private media.
@@ -92,7 +93,7 @@ No sale, third-party release or change in repository visibility is required.
 
 ## Next release goal
 
-The [Studio Assets pilot](release-notes-0.18.0.md) met the one-component criterion. The next milestone awaits owner selection.
+The [0.19 mobile pilot](plan-0.19.md) met its physical-device criterion. See [measurements and recovery](release-notes-0.19.0.md). The next goal awaits owner selection.
 
 ### v0.18.0 · Studio Assets
 

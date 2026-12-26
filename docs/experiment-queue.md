@@ -1,4 +1,61 @@
-# Experiment queue — reviewed 22 December 2026
+# Experiment queue — reviewed 26 December 2026
+
+[Three skills episode](productions/skills3.md) · [Published on YouTube](https://youtu.be/8xqMx7s9Ino) · CCM-01, AFBE-01 and AMTB-01.
+
+## AI Model & Tool Benchmark · 26 December
+
+[AMTB-01](experiments/ai-model-tool-benchmark.md) complete. Six decisions and a numeric replay. Retain as optional.
+
+## AI Film Budget Estimator · 26 December
+
+[AFBE-01](experiments/ai-film-budget-estimator.md) complete. Keep optional. Prospective accuracy untested.
+
+## Character Continuity Manager · 26 December
+
+[CCM-01](experiments/character-continuity-manager.md) complete. Keep optional. Motion follow-up revised the same-take rule. Live retry savings untested.
+
+## Independent AI Product Review · 26 December
+
+[IAPR-01](experiments/independent-ai-product-review.md) completed on three retrospective cases. Keep optional. No speed claim. Await owner review before further validation. [Pilot episode](productions/iapr-film.md) [published on YouTube](https://youtu.be/Dt7spGvR3fI).
+
+## Radar · Future of Jobs · 26 December
+
+[Signed charts in SVG and Manim](experiments/jobs32-chart.md), [ASR-PARAKEET-01 short-window recovery](experiments/jobs32-asr.md) and [hiring scenarios](experiments/jobs32-hiring.md) executed. [Episode v1](productions/jobs32.md) [published on YouTube](https://youtu.be/eUJhzutUWFM).
+
+## Radar · Timpani · 26 December
+
+[Preference distribution](experiments/timpani-preferences.md) and [924 calendars](experiments/timpani-roster.md) executed on fictional data. [Episode v1](productions/timpani.md) [published on YouTube](https://youtu.be/KI745UYp2Cg).
+
+## Radar · JEPA · 26 December
+
+[Demand sensitivity and 3D counter](experiments/jepa100-demand.md) and [ASR-PARAKEET-01](experiments/jepa100-asr.md) executed. [Episode v1](productions/jepa100.md) [published on YouTube](https://youtu.be/65S99hvONdw).
+
+## Radar · Five worlds · 26 December
+
+[PARAM-SHOT-01](experiments/worlds-camera.md) compared two views of five animated glyphs. [ASR-PARAKEET-01](experiments/worlds-asr.md) checked six names on the English narration. Both executed. [Radar v1](productions/worlds.md) [published on YouTube](https://youtu.be/to3UhEyMpyg).
+
+## Radar · Cyberfirm and Open Maker · 26 December
+
+[Cyberfirm](productions/cyberfirm.md) completed the local DemoLab chart method vs Manim, PARAM-SHOT-01 transfer and a subscription sensitivity check. Keep these separate from live provider tests.
+
+[Open Maker × Blender](experiments/open-maker.md) · Executed on a four-part pivot latch. Both scenes and screencasts retained. STEP follow-up complete. Four names survived and lever Z was 4.5 mm versus zero in the print ZIP. [Radar v2 on YouTube](https://youtu.be/hdlZutdBkNY).
+
+## Sound, lighting and editable worlds · 26 December
+
+[Full intake and per-tool probes](research/tool-intake-2026-12-26.md). Discovery only. Extend existing tests without installing a new production stack.
+
+1. Audio · compare OpenAI Sound ambience and latch with local foley. Keep the two taps and one answer on a dry manual track. Verify the answer on a phone.
+2. PREVIS-01 · one gate with a rail and misleading reflection. Compare Blender with Luma Blockout Buddy if free. Borrow Nanolize single-scene conventions only. No cluster.
+3. MOTION-COMPONENT-01 · Blender vs Banana Relight Card using owned depth and normal passes. Lightstage only with verified access and budget. Reject drifting shadows or a moving door.
+4. Radar · DemoLab research-visuals vs Manim on a sourced chart. Music Lab · GemJam vs manual cue placement on original material. Defer other tests to matching briefs.
+
+## Radar · Violet Phone · 23 December
+
+[PREVIS-01](experiments/violet-shield.md) and [ASR-PARAKEET-01](experiments/violet-asr.md) ran in the [published review](productions/violet.md). Keep the paired crop with a callout and manually review captions. Both broader scopes remain open.
+
+## Radar · LEGO · 23 December
+
+[PREVIS-01 bridge views](experiments/lego-bridge.md) and [PARAM-SHOT-01 half orbit](experiments/lego-turn.md) executed in the [published episode](productions/lego11.md). Retain both bounded techniques. Broader queue scopes remain open.
 
 ## What People Made · scoped follow-ups
 
@@ -634,3 +691,29 @@ Motion-input full-film reuse9December2026:owneracceptsexact27.5spilot;117.7sfull
 TerraBanana extends PREVIS-01/GLB-NAMED-01 only after licence clarification, initially an owned known heightfield and independent GLB/map check. LangCore extends MOTION-COMPONENT-01/PREVIS-01 with a small original parameter-driven rig, no camera/mic and no NC-ND bundled character in commercial output. Playbanana's prior shallow pass/default-disocclusion failure remain; neither a new trial nor a room qualification. Icon Design/Liquid Glass/AXIOM are DESIGN-SKILLS-01 alternatives only for a demonstrated control gap; do not duplicate TONFELD A/B/mixer or redesign the product. Visual Skills is a thin VIDEO-SKILL-DISCOVERY-01/PREVIS-01 reference. gflow-cli stays conditional pending static auth/telemetry/access review and an explicitly selected unmet automation need; no account, cookies, CAPTCHA or credit action performed. Qwen-SVG remains release-gated research. All are source-only proposals: no new family rows, active allocations, executions, rank changes, closed-scope reopening or ZERO resumption.
 
 12December2026: [C++3DStyles scoped suite](experiments/cpp-style-native-transfer-2026-12-12.md) extends PARAM-SHOT-01/PREVIS-01. Study536 rebuild,palette control and own capsule/scanner staging:one case. Preserve reference for reviews/science/fictional diagnostic inserts;clarify licence before commercial copied-source reuse. No new family,allocation,lifecycle closure,rank promotion or ZERO episode assembly.
+
+Radar 05 · [PREVIS-01 fabric key](experiments/eim1-key.md) and [MOTION-COMPONENT-01 timed reading](experiments/eim1-reveal.md) completed. Reuse broad bands, reveal words in order and frame all lines of wrapped excerpts.
+
+## [3D and motion intake](research/3d-and-motion-2026-12-23.md)
+
+P1 · HyperFrames headline timing, Blender scripted prop revision. [GNM Head for Jun](experiments/jun-gnm.md) completed locally. Both portraits rejected, GNM closer. P2 · Iris panorama seam, Claude CAD transfer, Mobbin and Open UI flow comparison. Hold ActionMeshV2 for eligible research, Whop for a storefront brief and OpenMusic.dev for verified documentation. Initial intake counted no trials.
+
+### Friend follow-up · 23 December 2026
+
+[Local headline timing](experiments/friend-prices.md) held across revisions. Compare hosted Studio against the local template and time the repair when access is available. [Blender rim revision](experiments/friend-rim.md) reproduced the edited still exactly. The manual timing baseline remains open. Reuse both results without repeating the local tests.
+
+### Ateve · 23 December 2026
+
+SOURCE-01 [Web comparison](experiments/ateve-search.md) completed. Video Search on hold pending free access.
+
+### Battery noodle follow-up
+
+[REVERSE-VIDEO-02](experiments/noodle-lens.md) found the cut and missed the dissolve. [ASR-PARAKEET-01](experiments/noodle-asr.md) missed the closing passage on the mix. Keep manual checks for both.
+
+### Thaw · 26 December 2026
+
+Completed [offline expedition](experiments/thaw-run.md), [camera comparison](experiments/thaw-camera.md), [ASR on v1](experiments/thaw-asr.md) and [Radar v2 style trial](experiments/thaw-style.md). Heart and the revised graphics are the English Radar baseline. Live model trials remain outside this check.
+
+### COITAL-BENCH · 26 December 2026
+
+[Published v2](productions/coital.md). Completed the threshold check, PARAM-SHOT-01, MOTION-COMPONENT-01 and ASR-PARAKEET-01. Use a timed axis for cadence claims.

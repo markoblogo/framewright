@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -13,6 +13,435 @@
     }
   },
   "tools": [
+    {
+      "id": "open-maker",
+      "name": "Open Maker",
+      "url": "https://github.com/afterlight-engineering/open-maker",
+      "source_urls": [
+        "https://github.com/afterlight-engineering/open-maker"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Native build123d project, recorded slider, motion and downloads on macOS.",
+      "upstream_revision": "1c65f69d103ffdc5134aac39b61fc2a0c84b7d9c",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Four-part latch resized with linked keeper. Print STL required pivot and height repair.",
+      "licence_note": "AGPL-3.0 with additional design permissions. See upstream PERMISSIONS.md.",
+      "next_trial_or_retest_condition": "STEP assembly import on a relevant prop.",
+      "evidence": [
+        "docs/experiments/open-maker.md"
+      ]
+    },
+    {
+      "id": "nvlabs-nanolize",
+      "name": "NVIDIA Nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "source_urls": [
+        "https://github.com/NVlabs/nanolize",
+        "https://nanolize.github.io/nanolize-code2video-page/"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Nano Code2Video separates a single-agent scene skill from a distributed Blender harness. The full example needs four CUDA GPUs and paid sessions.",
+      "licence_note": "Apache-2.0. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Storyboard the gate in Blender with three lights. Change door width and verify camera paths and timing. Skip the cluster.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Nano Code2Video separates a single-agent scene skill from a distributed Blender harness. The full example needs four CUDA GPUs and paid sessions.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Apache-2.0. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Storyboard the gate in Blender with three lights. Change door width and verify camera paths and timing. Skip the cluster."
+      }
+    },
+    {
+      "id": "helix-gtm",
+      "name": "Helix GTM",
+      "url": "https://gtmhelix.com/",
+      "source_urls": [
+        "https://gtmhelix.com/"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "B2B market sizing and positioning aids for studio sales. Estimates are hypotheses.",
+      "licence_note": "Service terms not checked. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Compare one synthetic client profile for a product film against FW manual segmentation. Trace every number, no client data.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. B2B market sizing and positioning aids for studio sales. Estimates are hypotheses.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Service terms not checked. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Compare one synthetic client profile for a product film against FW manual segmentation. Trace every number, no client data."
+      }
+    },
+    {
+      "id": "googlecl-gemjam",
+      "name": "Google Creative Lab GemJam",
+      "url": "https://github.com/googlecreativelab/agent-skills",
+      "source_urls": [
+        "https://github.com/googlecreativelab/agent-skills",
+        "https://x.com/GoogleCL/status/2135429913058419135"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Music reasoning, notation, MIDI and Web Audio guidance in agent-skills.",
+      "licence_note": "Apache-2.0. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Music Lab: align three accents in an owned rhythm with the manual cue sheet. Compare drift and editability.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Music reasoning, notation, MIDI and Web Audio guidance in agent-skills.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Apache-2.0. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Music Lab: align three accents in an owned rhythm with the manual cue sheet. Compare drift and editability."
+      }
+    },
+    {
+      "id": "luma-build",
+      "name": "Luma Build",
+      "url": "https://lumalabs.ai/build",
+      "source_urls": [
+        "https://lumalabs.ai/build",
+        "https://x.com/LumaLabsAI/status/2135045801143615608"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Marketplace of community canvas apps. Blockout Buddy stages sets and cameras. Shotroom adjusts framing and light.",
+      "licence_note": "Service terms not checked. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Check free access and export first. Compare two opposing views of the gate with Blender, preserving the rail and reflection.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Marketplace of community canvas apps. Blockout Buddy stages sets and cameras. Shotroom adjusts framing and light.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Service terms not checked. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Check free access and export first. Compare two opposing views of the gate with Blender, preserving the rail and reflection."
+      }
+    },
+    {
+      "id": "openai-sound",
+      "name": "OpenAI Sound",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "https://deploymentsafety.openai.com/sound",
+        "https://x.com/OpenAIDevs/status/2135893530501685493?s=20"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "ChatGPT and Codex sound generation for effects, ambience, speech and instrumental music. Plan limits apply. Help lists no public API.",
+      "licence_note": "Service terms not checked. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Compare a dry metal latch and room ambience with local foley. Keep wrist taps on separate tracks. Blind check on phone and headphones.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. ChatGPT and Codex sound generation for effects, ambience, speech and instrumental music. Plan limits apply. Help lists no public API.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Service terms not checked. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Compare a dry metal latch and room ambience with local foley. Keep wrist taps on separate tracks. Blind check on phone and headphones."
+      }
+    },
+    {
+      "id": "openai-voyager-animation",
+      "name": "OpenAI Voyager animation preview",
+      "url": "https://openai.com/index/animating-worlds/",
+      "source_urls": [
+        "https://openai.com/index/animating-worlds/"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Editable world animation showcase with selective early access. No public production route established here.",
+      "licence_note": "Service terms not checked. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Revisit on direct access. Change only a light and verify unchanged geometry across shots.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Editable world animation showcase with selective early access. No public production route established here.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Service terms not checked. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Revisit on direct access. Change only a light and verify unchanged geometry across shots."
+      }
+    },
+    {
+      "id": "octopus-lab",
+      "name": "Octopus Lab",
+      "url": "https://github.com/pradeepxkapoor/octopus-lab",
+      "source_urls": [
+        "https://github.com/pradeepxkapoor/octopus-lab"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Blender Python pipeline separates simulation, geometry, material and sediment passes.",
+      "licence_note": "MIT. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Rebuild one drifting particulate pass with local Blender. Check reproducibility after a camera change, not the full GPU farm.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Blender Python pipeline separates simulation, geometry, material and sediment passes.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Rebuild one drifting particulate pass with local Blender. Check reproducibility after a camera change, not the full GPU farm."
+      }
+    },
+    {
+      "id": "liquid-h3-alpha",
+      "name": "Liquid Studio H3 Alpha",
+      "url": "https://platform.liquidinteractive.ai/h3-alpha",
+      "source_urls": [
+        "https://platform.liquidinteractive.ai/h3-alpha"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Public endpoint yielded only the Liquid Studio shell. Alpha channel, endpoint control and pricing unverified.",
+      "licence_note": "Service terms not checked. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "If documented and free, composite a short smoke pass over black and white. Inspect alpha fringes and endpoint stability.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Public endpoint yielded only the Liquid Studio shell. Alpha channel, endpoint control and pricing unverified.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Service terms not checked. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "If documented and free, composite a short smoke pass over black and white. Inspect alpha fringes and endpoint stability."
+      }
+    },
+    {
+      "id": "pyckamil-skyfall",
+      "name": "Skyfall + Gemma CoreAI",
+      "url": "https://github.com/PycKamil/skyfall",
+      "source_urls": [
+        "https://github.com/PycKamil/skyfall",
+        "https://huggingface.co/KamilPyc/gemma-4-E2B-skyfall-coreai"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Local Mac interaction agent with companion model. Apple silicon, macOS 27+, model download and sensitive OS privileges.",
+      "licence_note": "MIT app, Apache-2.0 model card. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Only on an isolated test session. Verify offline planning on a mock panel without allowing clicks or production profile access.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Local Mac interaction agent with companion model. Apple silicon, macOS 27+, model download and sensitive OS privileges.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT app, Apache-2.0 model card. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Only on an isolated test session. Verify offline planning on a mock panel without allowing clicks or production profile access."
+      }
+    },
+    {
+      "id": "banana-relight-card",
+      "name": "Banana Relight Card",
+      "url": "https://github.com/BlacksoilShi/banana-relight-card",
+      "source_urls": [
+        "https://github.com/BlacksoilShi/banana-relight-card"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Relighting and parallax from a G-buffer sheet. Local conversion needs Node and sharp.",
+      "licence_note": "MIT. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Use own synthetic buffers for the gate. Switch three lights to two. Check edge halos and reflection direction against Blender.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Relighting and parallax from a G-buffer sheet. Local conversion needs Node and sharp.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Use own synthetic buffers for the gate. Switch three lights to two. Check edge halos and reflection direction against Blender."
+      }
+    },
+    {
+      "id": "img2live2d-skill",
+      "name": "img2live2d",
+      "url": "https://github.com/youngstudent2/img2live2d-skill",
+      "source_urls": [
+        "https://github.com/youngstudent2/img2live2d-skill"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Illustration separation, fill and Live2D rigging guidance.",
+      "licence_note": "MIT code, SDK separate. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Try a studio-owned illustrated presenter. Score blink, jaw and hair seams. Keep outside photoreal ZERO.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Illustration separation, fill and Live2D rigging guidance.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT code, SDK separate. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Try a studio-owned illustrated presenter. Score blink, jaw and hair seams. Keep outside photoreal ZERO."
+      }
+    },
+    {
+      "id": "banana3-3d-poster",
+      "name": "Banana3 3D Poster",
+      "url": "https://github.com/maobao-ai/banana3-3d-poster",
+      "source_urls": [
+        "https://github.com/maobao-ai/banana3-3d-poster"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Layered product poster workflow with typography and image generation.",
+      "licence_note": "MIT. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Compare a studio prop cover with the existing thumbnail at 160 pixels. Keep exact wording and silhouette.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Layered product poster workflow with typography and image generation.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Compare a studio prop cover with the existing thumbnail at 160 pixels. Keep exact wording and silhouette."
+      }
+    },
+    {
+      "id": "vibe-puppet",
+      "name": "Vibe Puppet",
+      "url": "https://github.com/flowith-ai/vibe-puppet",
+      "source_urls": [
+        "https://github.com/flowith-ai/vibe-puppet"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Layered character assets for lip sync, motion comics and interactive formats.",
+      "licence_note": "MIT. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Compare one original character with img2live2d on blink and five seconds of speech. Track setup and manual fixes.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Layered character assets for lip sync, motion comics and interactive formats.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Compare one original character with img2live2d on blink and five seconds of speech. Track setup and manual fixes."
+      }
+    },
+    {
+      "id": "nb3-pixel-scene-craft",
+      "name": "NB3 Pixel Scene Craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-scene-craft",
+      "source_urls": [
+        "https://github.com/cayden970207/nb3-pixel-scene-craft"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Pixel scene construction and asset preparation for game environments.",
+      "licence_note": "MIT scripts and docs, CC0 samples per README. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Build a small original map. Check tile seams and whether the exit remains readable at native size.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Pixel scene construction and asset preparation for game environments.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT scripts and docs, CC0 samples per README. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Build a small original map. Check tile seams and whether the exit remains readable at native size."
+      }
+    },
+    {
+      "id": "egebese-lightstage",
+      "name": "Lightstage",
+      "url": "https://github.com/egebese/lightstage",
+      "source_urls": [
+        "https://github.com/egebese/lightstage"
+      ],
+      "reviewed": "2026-12-26",
+      "review_basis": "Public documentation review only. Access gaps recorded in intake.",
+      "disposition": "candidate",
+      "scope_and_findings": "Browser lighting mock-up with depth and normals and generated final output. Requires a fal key for model operations.",
+      "licence_note": "MIT. Asset, model and commercial rights require separate checks.",
+      "next_trial_or_retest_condition": "Compare a prop under a moving light against Relight Card and Blender. Defer any billed calls. Check shadow direction and geometry drift.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Browser lighting mock-up with depth and normals and generated final output. Requires a fal key for model operations.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. MIT. Asset, model and commercial rights require separate checks.",
+        "recheck_trigger": "Compare a prop under a moving light against Relight Card and Blender. Defer any billed calls. Check shadow direction and geometry drift."
+      }
+    },
     {
       "id": "anime-js",
       "name": "Anime.js",
@@ -110,6 +539,7 @@
       "licence_note": "Apache-2.0 upstream code; verify exact dependencies and asset/model terms before retained use.",
       "next_trial_or_retest_condition": "Current full-film review pending. Existing accepted pilot is reusable only at its retained scope;zoom/wider transitions or GUI/PDF/otherdiagramtypes remain separate untested work.",
       "evidence": [
+        "docs/experiments/noodle-lens.md",
         "docs/experiments/framelens-adaptive-review-2026-11-25.md",
         "docs/research/reverse-video-2026-11-25.md",
         "docs/experiments/deflicker-framelens-2026-12-04.md",
@@ -252,13 +682,15 @@
       "licence_note": "Apache-2.0",
       "next_trial_or_retest_condition": "Existing tool profile and experiment records; no blanket retest.",
       "evidence": [
+        "docs/experiments/friend-prices.md",
         "skills/video-production-router/references/tools.json",
         "docs/experiments/jekyll-toki-pona.md",
         "experiments/2026-10-19/evidence/jekyll-book-promo.json",
         "experiments/2026-10-21/evidence/playmcp-service-review.json",
         "docs/experiments/playmcp-service-review.md",
         "docs/experiments/hyperframes-native-range-2026-12-05.md",
-        "docs/productions/partial-render-review.md"
+        "docs/productions/partial-render-review.md",
+        "docs/research/3d-and-motion-2026-12-23.md"
       ],
       "followup_reviews": [
         {
@@ -297,6 +729,13 @@
           "version": "Studio Auto-Edits announcement9December2026;exact feature build unknown",
           "evidence": "docs/research/auto-edits-ace-music-flash-2026-12-12.md",
           "outcome": "No-prompt footage assembly announcement cross-checked through two mirrors;official Studio features support storyboard/timeline/inspiration,but Auto-Edits entitlement and UI unknown.No execution or transfer of CLI qualification."
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "read_only_source_review",
+          "version": "Build unknown",
+          "evidence": "docs/research/3d-and-motion-2026-12-23.md",
+          "outcome": "Pimenov describes using references, existing assets and brand kits. Earlier native range work does not answer whether timing survives a copy change. Use a fresh 12 s mock product spot with three cue points. Change one headline. Compare drift, overflow and time to fix against the local template. Require no clipped text and at most one frame of drift. Confirm Studio access first."
         }
       ]
     },
@@ -312,6 +751,13 @@
       "licence_note": "build-dependent LGPL/GPL",
       "next_trial_or_retest_condition": "Test only a new codec/filter/handoff requirement.",
       "evidence": [
+        "docs/experiments/thaw-run.md",
+        "docs/experiments/thaw-camera.md",
+        "docs/experiments/thaw-style.md",
+        "docs/experiments/coital-motion.md",
+        "docs/experiments/noodle-lens.md",
+        "docs/experiments/bk-room.md",
+        "docs/experiments/bk-frame.md",
         "skills/video-production-router/references/tools.json",
         "docs/experiments/music-cue-ordinary-track-2026-11-26.md",
         "docs/productions/pink-wig-party-robot.md",
@@ -395,12 +841,16 @@
         "docs/experiments/fw-spot.md",
         "docs/experiments/fw-sync.md",
         "docs/experiments/fw-hero.md",
+        "docs/experiments/robot-crusher.md",
         "docs/experiments/fw-news.md",
         "docs/experiments/btr-04-click.md",
         "docs/experiments/horror-house-fit.md",
         "docs/experiments/open-house-inset.md",
         "docs/experiments/jun-drum-cuts.md",
-        "docs/experiments/music-lab-cut.md"
+        "docs/experiments/music-lab-cut.md",
+        "docs/experiments/violet-shield.md",
+        "docs/experiments/eim1-key.md",
+        "docs/experiments/eim1-reveal.md"
       ],
       "followup_reviews": [
         {
@@ -970,6 +1420,7 @@
       "licence_note": "MIT",
       "next_trial_or_retest_condition": "Reuse tested adapter; ASCII treatment, new geometry/import or formats are new scoped experiments.",
       "evidence": [
+        "docs/experiments/cyberfirm-motion.md",
         "experiments/2026-10-15/spot-market-3d-miniature.md",
         "docs/experiments/glb-named-export-recolour-2026-12-02.md",
         "docs/experiments/panorama-synthetic-plates-2026-12-02.md",
@@ -993,7 +1444,10 @@
         "docs/experiments/cpp-three-20261213.md",
         "docs/experiments/recovery-lighting-20261213.md",
         "docs/productions/recovery-render.md",
-        "docs/experiments/recovery-scale-20261214.md"
+        "docs/experiments/recovery-scale-20261214.md",
+        "docs/experiments/lego-bridge.md",
+        "docs/experiments/lego-turn.md",
+        "docs/experiments/worlds-camera.md"
       ],
       "followup_reviews": [
         {
@@ -1205,10 +1659,17 @@
       "licence_note": "Apache-2.0 code; weight terms separate",
       "next_trial_or_retest_condition": "Owner reviews raw pilot; future actual speech/languages and editorial timing cleanup require selected tests. No finished-caption promotion.",
       "evidence": [
+        "docs/experiments/thaw-asr.md",
+        "docs/experiments/coital-asr.md",
+        "docs/experiments/noodle-asr.md",
         "docs/tool-research.md",
         "docs/experiments/subtitle-trim-parakeet-2026-12-04.md",
         "docs/productions/subtitle-trim.md",
-        "docs/experiments/radar-friday-parakeet-mlx-20261216.md"
+        "docs/experiments/radar-friday-parakeet-mlx-20261216.md",
+        "docs/experiments/violet-asr.md",
+        "docs/experiments/worlds-asr.md",
+        "docs/experiments/jobs32-asr.md",
+        "docs/experiments/jepa100-asr.md"
       ],
       "followups": [
         {
@@ -1336,6 +1797,7 @@
       "licence_note": "Wrapper MIT; model Apache-2.0; inspect individual input/voice rights",
       "next_trial_or_retest_condition": "Inspect the existing profile and evidence first; test only the specific changed or missing requirement.",
       "evidence": [
+        "docs/experiments/thaw-style.md",
         "skills/video-production-router/references/tools.json",
         "docs/productions/assbench-review.md",
         "docs/experiments/assbench-reaction-cues-2026-11-27.md",
@@ -2041,6 +2503,8 @@
       "licence_note": "GPLv3 application with file-specific notices; models, fonts and media separately cleared.",
       "next_trial_or_retest_condition": "Review retained A/B evidence, then test one owner-approved recurring asset and bounded production correction with adjacent context. No arbitrary rig/physics/face/GPU/cross-build qualification; no automatic unchanged rerun.",
       "evidence": [
+        "docs/experiments/open-maker.md",
+        "docs/experiments/friend-rim.md",
         "docs/research-review-2026-10-21.md",
         "docs/experiments/blender-shot-replay.md",
         "docs/research/tool-intake-2026-11-11.md",
@@ -2075,7 +2539,9 @@
         "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
         "docs/experiments/jun-humanoit.md",
         "docs/experiments/jun-blender-fit.md",
-        "docs/experiments/physika-wall.md"
+        "docs/experiments/physika-wall.md",
+        "docs/research/3d-and-motion-2026-12-23.md",
+        "docs/experiments/jun-gnm.md"
       ],
       "followup_reviews": [
         {
@@ -2241,6 +2707,19 @@
           "evidence": "docs/experiments/radar-bill-blueprint-architecture-20261216.md",
           "outcome": "Simplified table rebuilt with bkit helpers. Assigning the scene root resolved the first run failure. Hand proxy, file and vial centers stayed in frame after changing the reverse light.",
           "next_trial_or_retest_condition": "No full clinic rebuild, actor performance or occlusion validation."
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "read_only_source_review",
+          "version": "Build unknown",
+          "evidence": "docs/research/3d-and-motion-2026-12-23.md",
+          "outcome": "The guide builds one still before adding motion. Prior scene work leaves the cost of a repeat edit open. Make a six-second turntable of an owned prop. Compare manual and scripted changes to one bevel. Check unchanged camera, material, frame count and rerun time. Keep the scene file."
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/jun-gnm.md",
+          "outcome": "Local comparison completed. The owner rejected both finished portrait studies for Jun. GNM looked closer to the reference than Humanoit 03. Neither likeness was accepted for ZERO."
         }
       ],
       "followups": [
@@ -5140,7 +5619,9 @@
       "licence_note": "MIT engine;Cairo,Pango,FFmpeg and host fonts retain independent terms. No bundled font redistribution or asset clearance.",
       "next_trial_or_retest_condition": "Recheck exact version,host/fonts/browser and requested new technique;not general qualification.",
       "evidence": [
-        "docs/experiments/manim-community-ascii-2026-11-17.md"
+        "docs/experiments/cyberfirm-chart.md",
+        "docs/experiments/manim-community-ascii-2026-11-17.md",
+        "docs/experiments/jobs32-chart.md"
       ],
       "followup_reviews": []
     },
@@ -7521,7 +8002,9 @@
       "licence_note": "Доступ и права на конкретные screenshots отдельны; новый MCP/подписка не подключались. Утверждение эффективности UI требует данных, не позиции в галерее.",
       "next_trial_or_retest_condition": "По конкретной UI-задаче сравнить3 relevant flows с текущим reference route; сверить покрытие и пригодность, не оценивать результат по количеству картинок.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-02-d.md"
+        "docs/research/tool-intake-2026-12-26.md",
+        "docs/research/tool-intake-2026-12-02-d.md",
+        "docs/research/3d-and-motion-2026-12-23.md"
       ],
       "stack_admission": {
         "basis": "documentation_only",
@@ -7532,7 +8015,16 @@
         ],
         "requirements_and_unknowns": "Референсы shipped screens/flows, есть MCP-направление и Free/account/paid access. Это сравнение реальных паттернов, а не licence на интерфейсы/изображения и не готовый генератор. Browser; existing Lazyweb-first UI policy сохраняется, новую параллельную систему не создавать.",
         "recheck_trigger": "По конкретной UI-задаче сравнить3 relevant flows с текущим reference route; сверить покрытие и пригодность, не оценивать результат по количеству картинок."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-23",
+          "kind": "read_only_source_review",
+          "version": "Build unknown",
+          "evidence": "docs/research/3d-and-motion-2026-12-23.md",
+          "outcome": "Screen and flow library. Extend the prior three-flow question with motion references. On the next UI brief start with Lazyweb. Compare search, filter and export flows for state coverage and time to find the transition."
+        }
+      ]
     },
     {
       "id": "logo-to-use",
@@ -9360,6 +9852,7 @@
       "licence_note": "MIT code;does not clear bundled examples,input pictures or hosted map-generation service terms. Check each map source and asset permission before commercial reuse.",
       "next_trial_or_retest_condition": "Only a real wider-orbit/relight need with known geometry;current own-graphic shallow pass is bounded,not a room qualification.",
       "evidence": [
+        "docs/research/tool-intake-2026-12-26.md",
         "docs/research/tool-intake-2026-12-09-b.md",
         "docs/research/tool-intake-2026-12-12.md"
       ],
@@ -9572,6 +10065,18 @@
           "kind": "owner_publication",
           "evidence": "docs/productions/elephant-walk-review.md",
           "outcome": "Owner-reported https://youtu.be/fvLlqTOi4QY accepts exact retainedv2 film picture/sound. Live-action change was new direction,not repeatederror;no broader tool or paired-device qualification."
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "paired_audio",
+          "evidence": "docs/experiments/elephant-walk-audio.md",
+          "outcome": "Mac and Redmi 3.0.6 over Wi-Fi. Seven repeats heard. Latency not measured."
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "owner_publication",
+          "evidence": "docs/productions/elephant-walk-audio.md",
+          "outcome": "Owner reported https://youtu.be/hj2chaxV4wY for the audio follow-up v2."
         }
       ]
     },
@@ -9879,6 +10384,7 @@
       "licence_note": "MIT code. Input/output/model terms remain separate. Layer extraction and hidden-background reconstruction are generative; no face-identity guarantee or byte-exact pixel preservation. Do not remove attribution/watermarks from third-party art.",
       "next_trial_or_retest_condition": "No broader editor test. Avoid a second copy of the signature during transitions.",
       "evidence": [
+        "docs/research/tool-intake-2026-12-26.md",
         "docs/research/tool-intake-2026-12-12.md",
         "docs/experiments/radar-bill-banana3-25d-parallax-20261216.md"
       ],
@@ -10015,6 +10521,7 @@
       "licence_note": "Apache-2.0 repository recipe; model usage, API price, inputs and generated outputs require separate terms. API billing is not inferred from Gemini/Flow subscription.",
       "next_trial_or_retest_condition": "MOTION-COMPONENT-01 / IMAGE-SCULPT-01: one owned scene with prepared layers, text sightline, last-line clearance, reduced-motion and seam controls, then existing capture/export adapter. Do not generate a full 5–6-scene 4K site as first probe.",
       "evidence": [
+        "docs/research/tool-intake-2026-12-26.md",
         "docs/research/tool-intake-2026-12-12.md"
       ],
       "stack_admission": {
@@ -10167,6 +10674,7 @@
       "licence_note": "MIT code; paid-tier Gemini API key/model/input terms separate. Generated hidden regions, dropped shadows, seams and identity drift remain possible. Panorama layer generation can be slower/more expensive; no upload or paid call made.",
       "next_trial_or_retest_condition": "IMAGE-SCULPT-01 / PANORAMA-PLATES-01 / MOTION-COMPONENT-01: one owned occluder scene to portable layer pack, independent reopen and 8 s local move; start with prepared layers where possible. One generation only after price/access checks.",
       "evidence": [
+        "docs/research/tool-intake-2026-12-26.md",
         "docs/research/tool-intake-2026-12-12.md"
       ],
       "stack_admission": {
@@ -12538,6 +13046,252 @@
       "evidence": [
         "docs/experiments/jun-drum-cuts.md"
       ]
+    },
+    {
+      "id": "google-gnm",
+      "name": "Google GNM",
+      "url": "https://github.com/google/GNM",
+      "source_urls": [
+        "https://github.com/google/GNM"
+      ],
+      "reviewed": "2026-12-23",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "GNM Head offers a parametric head and RGB prediction. A way to investigate the identity drift seen with Humanoit. No complete body or automatic likeness guarantee.",
+      "licence_note": "Apache-2.0 repository. Verify model assets and third-party dependencies separately.",
+      "next_trial_or_retest_condition": "Revisit only with a changed portrait approach and a new likeness review.",
+      "evidence": [
+        "docs/research/3d-and-motion-2026-12-23.md",
+        "docs/experiments/jun-gnm.md",
+        "docs/experiments/jun-vertex.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "V4 Head ran locally. Neutral geometry only.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Apache-2.0 repository. Verify model assets and third-party dependencies separately.",
+        "recheck_trigger": "Check predictor dependencies and weight access on the Mac before download. Fit two approved synthetic views of Jun separately. Compare the same neutral three-quarter render with the retained Humanoit result on jaw, eyes and profile. Stop if unavailable locally."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-23",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/jun-gnm.md",
+          "outcome": "Local comparison completed. The owner rejected both finished portrait studies for Jun. GNM looked closer to the reference than Humanoit 03. Neither likeness was accepted for ZERO."
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/jun-vertex.md",
+          "outcome": "Marked vertex retained for explaining correspondence. No additional inference."
+        }
+      ]
+    },
+    {
+      "id": "ateve",
+      "name": "Ateve",
+      "url": "https://ateve.ai/",
+      "source_urls": [
+        "https://ateve.ai/",
+        "https://ateve.ai/products/video-search-api",
+        "https://ateve.ai/products/image-search-api",
+        "https://ateve.ai/products/fetch-api",
+        "https://ateve.ai/pricing"
+      ],
+      "reviewed": "2026-12-23",
+      "review_basis": "Browser trial",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Web search surfaced a Ginza archive record. No direct Friend trailer or specific LEGO footage in the first five. Video Search blocked by credit gate.",
+      "licence_note": "Check media quotas and reuse rights separately for each source.",
+      "next_trial_or_retest_condition": "Only revisit Video Search with confirmed free access.",
+      "evidence": [
+        "docs/research/ateve.md",
+        "docs/experiments/ateve-search.md"
+      ],
+      "stack_admission": {
+        "basis": "executed_case",
+        "current_host": "macOS arm64",
+        "current_status": "Web search surfaced a Ginza archive record. No direct Friend trailer or specific LEGO footage in the first five. Video Search blocked by credit gate.",
+        "alternative_targets": [
+          "Hosted API."
+        ],
+        "requirements_and_unknowns": "Check media quotas and reuse rights separately for each source.",
+        "recheck_trigger": "Only revisit Video Search with confirmed free access."
+      }
+    },
+    {
+      "id": "iris-360",
+      "name": "Iris-360",
+      "url": "https://github.com/speridlabs/iris-360",
+      "source_urls": [
+        "https://github.com/speridlabs/iris-360",
+        "https://huggingface.co/speridlabs/iris-360",
+        "https://huggingface.co/spaces/speridlabs/iris-360",
+        "https://speridlabs.com/research/iris-360",
+        "https://github.com/speridlabs/iris-360/blob/main/LICENSE.md"
+      ],
+      "reviewed": "2026-12-23",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "One panorama family across four links. Text or photo conditioning and panorama repair. The SDK describes a 16 GB GPU route. Space access unconfirmed.",
+      "licence_note": "Dev weights are noncommercial and outside production. Sections 2–4 distinguish later reuse of compliant outputs from generating for production. Review FLUX terms too.",
+      "next_trial_or_retest_condition": "Internal evaluation only if eligible. Compare one generic room prompt with and without a synthetic reference. Rotate across the seam and inspect door alignment and poles. Check hosted terms or compatible GPU first.",
+      "evidence": [
+        "docs/research/3d-and-motion-2026-12-23.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. One panorama family across four links. Text or photo conditioning and panorama repair. The SDK describes a 16 GB GPU route. Space access unconfirmed.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Dev weights are noncommercial and outside production. Sections 2–4 distinguish later reuse of compliant outputs from generating for production. Review FLUX terms too.",
+        "recheck_trigger": "Internal evaluation only if eligible. Compare one generic room prompt with and without a synthetic reference. Rotate across the seam and inspect door alignment and poles. Check hosted terms or compatible GPU first."
+      }
+    },
+    {
+      "id": "claude-3d-builds",
+      "name": "Claude 3D Builds",
+      "url": "https://claude.ai/new/3d-builds",
+      "source_urls": [
+        "https://claude.ai/new/3d-builds",
+        "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds"
+      ],
+      "reviewed": "2026-12-23",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "Help documents printable parts and CAD exports. Direct workspace access unconfirmed.",
+      "licence_note": "Check account and export terms before reuse.",
+      "next_trial_or_retest_condition": "If beta is available, export the same prop as STL. Check dimensions in Blender and compare revision time with the scripted bevel test.",
+      "evidence": [
+        "docs/research/3d-and-motion-2026-12-23.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Help documents printable parts and CAD exports. Direct workspace access unconfirmed.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Check account and export terms before reuse.",
+        "recheck_trigger": "If beta is available, export the same prop as STL. Check dimensions in Blender and compare revision time with the scripted bevel test."
+      }
+    },
+    {
+      "id": "21ar-open-ui",
+      "name": "21ar Open UI",
+      "url": "https://github.com/21ar/open-ui",
+      "source_urls": [
+        "https://github.com/21ar/open-ui"
+      ],
+      "reviewed": "2026-12-23",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "Curated interaction and motion examples. Pair with Mobbin for transition study.",
+      "licence_note": "Check rights per example. No copying of clips.",
+      "next_trial_or_retest_condition": "For the same three flows, record which examples show start, motion and end. Rebuild one transition independently using original artwork.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md",
+        "docs/research/3d-and-motion-2026-12-23.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Curated interaction and motion examples. Pair with Mobbin for transition study.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Check rights per example. No copying of clips.",
+        "recheck_trigger": "For the same three flows, record which examples show start, motion and end. Rebuild one transition independently using original artwork."
+      }
+    },
+    {
+      "id": "actionmesh-v2",
+      "name": "ActionMeshV2",
+      "url": "https://huggingface.co/spaces/facebook/ActionMeshV2",
+      "source_urls": [
+        "https://huggingface.co/spaces/facebook/ActionMeshV2",
+        "https://github.com/facebookresearch/ActionMeshV2",
+        "https://github.com/facebookresearch/ActionMeshV2/blob/main/LICENSE.txt"
+      ],
+      "reviewed": "2026-12-23",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "Meta video to animated mesh or animated Gaussians. Local path requires NVIDIA CUDA. Space listing only.",
+      "licence_note": "FAIR Noncommercial Research License restricts materials, outputs and results.",
+      "next_trial_or_retest_condition": "Only under eligible noncommercial research conditions. Check topology and occlusion on a short synthetic object turn. No production use.",
+      "evidence": [
+        "docs/research/3d-and-motion-2026-12-23.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Meta video to animated mesh or animated Gaussians. Local path requires NVIDIA CUDA. Space listing only.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. FAIR Noncommercial Research License restricts materials, outputs and results.",
+        "recheck_trigger": "Only under eligible noncommercial research conditions. Check topology and occlusion on a short synthetic object turn. No production use."
+      }
+    },
+    {
+      "id": "whop-chatgpt",
+      "name": "Whop for ChatGPT",
+      "url": "https://chatgpt.com/plugins/whop",
+      "source_urls": [
+        "https://chatgpt.com/plugins/whop"
+      ],
+      "reviewed": "2026-12-23",
+      "review_basis": "Primary documentation review",
+      "disposition": "candidate",
+      "scope_and_findings": "Business connector for products, members, payments and ads. No production requirement identified.",
+      "licence_note": "Account scopes and commercial terms unverified.",
+      "next_trial_or_retest_condition": "Revisit only for a selected storefront. Check whether a read-only product inventory is possible before connecting. No payment or ad changes.",
+      "evidence": [
+        "docs/research/tool-intake-2026-12-26.md",
+        "docs/research/3d-and-motion-2026-12-23.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Business connector for products, members, payments and ads. No production requirement identified.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Account scopes and commercial terms unverified.",
+        "recheck_trigger": "Revisit only for a selected storefront. Check whether a read-only product inventory is possible before connecting. No payment or ad changes."
+      }
+    },
+    {
+      "id": "openmusic-dev",
+      "name": "OpenMusic.dev",
+      "url": "https://openmusic.dev/",
+      "source_urls": [
+        "https://openmusic.dev/"
+      ],
+      "reviewed": "2026-12-23",
+      "review_basis": "Source access check",
+      "disposition": "candidate",
+      "scope_and_findings": "Access challenge at the supplied domain. Product identity and capabilities unverified.",
+      "licence_note": "Unknown. No production use.",
+      "next_trial_or_retest_condition": "Recheck a first-party manual, samples, pricing and output terms before choosing a Music Lab task. Do not merge similarly named projects.",
+      "evidence": [
+        "docs/research/3d-and-motion-2026-12-23.md"
+      ],
+      "stack_admission": {
+        "basis": "documentation_only",
+        "current_host": "macOS arm64",
+        "current_status": "Research only. Access challenge at the supplied domain. Product identity and capabilities unverified.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Runtime unverified. Unknown. No production use.",
+        "recheck_trigger": "Recheck a first-party manual, samples, pricing and output terms before choosing a Music Lab task. Do not merge similarly named projects."
+      }
     }
   ]
 }

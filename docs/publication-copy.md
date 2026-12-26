@@ -1,5 +1,13 @@
 # Publication copy for YouTube and TikTok
 
+## YouTube playlist selection
+
+For all YouTube formats, display Title → Description → Playlist → Tags. Show the playlist name in bold without a link or Copy button. Keep its ID in the manifest and receipt. Preserve the creation label for proposed playlists.
+
+For each new YouTube upload, including Shorts, check the owner's current Studio playlists by name, ID, visibility and topic. Select one appropriate primary destination. Keep curated collections selective. Avoid placing the same release at the front of multiple shelves. Put `"playlist":{"name":"Music Lab","id":"PLVQfcDpcqetw"}` on the YouTube variant alongside `publication`, using the actual selected name and ID. Keep these operational fields outside the public description and tags.
+
+If no existing playlist fits, use `"playlist":{"name":"Proposed series name","create":true}` and explain the editorial reason in the handoff. This records a proposal only. The package builder does not create playlists or change YouTube. Existing published packages stay untouched. Supply a selection when rebuilding a final package.
+
 **One YouTube format per story · 15 December 2026.** Check published and planned videos before packaging. Use either landscape or Shorts. Never duplicate the same story in the other YouTube format, in either order. TikTok can accompany either format. This also applies to the vertical copy checks below.
 
 
@@ -76,7 +84,7 @@ Apply this check to each new vertical handoff. The hashtag counts are Framewrigh
 1. Record the viewer question, one main phrase, the on-screen proof and any source for demand in the production notes. For fiction, preserve the reveal. Check the first sentence without expanding the rest.
 2. **Shorts.** Lead with a readable promise. End the single title with 3–4 distinct, specific hashtags within 100 characters. Keep landscape titles free of routine hashtag suffixes. The delivery builder rejects a missing or malformed Shorts suffix on final export. Read the tags aloud for relevance. A count alone cannot check meaning.
 3. **Description and Studio tags.** Make the first lines useful on their own. Include evidence, credits, relevant original work and the standard footer. Apply the existing copy targets or give an individual reason tied to the cut. Use precise concepts and useful spelling variants. Avoid repeated permutations. Keep tags out of prose. Record a suggested [Related Video](https://support.google.com/youtube/answer/14075157) separately. Shorts URLs are references only.
-4. **TikTok.** Write a fresh caption around the search phrase and a visible detail. Use a small set of relevant hashtags, normally 3–5. Skip generic reach bait. A first comment should ask a concrete question or offer a second viewing cue. Retain the credit block and material disclosures. Inspect the receipt for duplicate comments, hashtag and credit warnings.
+4. **TikTok.** Write a fresh caption around the search phrase and a visible detail. Use a small set of relevant hashtags, normally 3–5. Skip generic reach bait. A separate first comment is required and should ask a concrete question or offer a second viewing cue. Retain the credit block and material disclosures. Inspect the receipt for duplicate comments, hashtag and credit warnings.
 5. Check copied fields, actual claims, disclosure, links and thumbnails independently. Keep the platform copy separate. Track search traffic, viewing time and completion by platform after 24 hours, 72 hours and seven days. Treat results as observations.
 
 Sources checked 15 December 2026 · [Titles](https://support.google.com/youtube/answer/12340300) · [Hashtags](https://support.google.com/youtube/answer/6390658) · [Studio tags](https://support.google.com/youtube/answer/146402) · [TikTok captions](https://newsroom.tiktok.com/5-tips-for-tiktok-creators?lang=en)
@@ -135,9 +143,7 @@ or changing published metadata.
   watch or skip. Search generally gives greater weight to content information
   such as query match. [TikTok recommendation factors](https://support.tiktok.com/en/using-tiktok/exploring-videos/how-tiktok-recommends-content)
   · [TikTok caption and hashtag guidance](https://newsroom.tiktok.com/5-tips-for-tiktok-creators?lang=en)
-- **First comment** (`publication.first_comment`). Add useful context, a
-  source, a viewing-order cue or a specific question if useful. A generic
-  engagement prompt or repeated caption can be omitted. A profile-link call
+- **First comment** (`publication.first_comment`). Every final TikTok package must include a distinct, copyable first comment after the caption. Offer a specific viewing cue, source or question. Avoid generic engagement prompts. A profile-link call
   to action requires a verified destination. Treat pasted URLs as references
   until clickability is confirmed on the actual surface.
 - **Series**. Keep the [RUN//SIGNAL link order](productions/run-signal-m01.md#episode-and-launch-promo-links).

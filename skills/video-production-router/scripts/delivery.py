@@ -9,7 +9,7 @@ from pathlib import Path
 import subprocess
 from urllib.parse import quote
 
-VERSION = '2.4'
+VERSION = '2.5'
 PLATFORMS = {'youtube': 'YouTube', 'tiktok': 'TikTok', 'course': 'Course lesson'}
 STATES = {'pilot': 'Preview', 'review': 'For review', 'final': 'Publication package',
           'rejected': 'Rejected preview'}
@@ -25,7 +25,7 @@ nav{display:flex;gap:26px;font-size:13px;color:#bbc0bd}a{color:inherit;text-deco
 .intro{width:100%;margin-bottom:30px}.intro p{margin:0;color:var(--muted);font-size:14px}.intro .status{font-size:11px;letter-spacing:.8px;color:var(--accent)}
 .media-grid,.publication-grid{display:grid;grid-template-columns:var(--columns);gap:24px;align-items:start}.media-grid{padding-top:24px;border-top:1px solid var(--line)}.preview-card,.download-card{min-width:0;display:flex;flex-direction:column;gap:12px}.download-card{align-self:stretch}.stage{min-width:0;background:#000;border:1px solid var(--line);overflow:hidden}.landscape{aspect-ratio:16/9}.portrait{aspect-ratio:9/16}video{display:block;width:100%;height:100%;max-height:none;object-fit:contain}.youtube-preview .stage,.course-preview .stage{aspect-ratio:16/9}.tiktok-preview .stage{aspect-ratio:9/16}
 .files{display:grid;grid-auto-rows:minmax(42px,1fr);gap:10px;flex:1}.download,button{font:inherit;border:1px solid #454d49;background:transparent;color:var(--fg);border-radius:3px;text-align:left}.download{display:flex;align-items:center;padding:10px 14px;font-size:14px;line-height:1.35}.download.primary{background:#e4e9e1;color:#121613;border-color:#dce0d9;font-weight:600}.download:hover{border-color:#dce0d9}.download.primary:hover{background:white}
-.publication-grid{margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}.publication{min-width:0}.publication-youtube,.publication-course{grid-column:1/3}.publication-tiktok{grid-column:3}.copy{margin-top:14px;padding:18px;border:1px solid var(--line);border-radius:3px;background:#0c1010}.copy-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.copy-head button{margin-left:auto}.copy-status{flex-basis:100%;font-size:12px;color:var(--accent)}.copy-status:empty{display:none}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 'DM Sans',Arial,sans-serif;margin:12px 0 0;color:#d5dcd7}
+.publication-grid{margin-top:32px;padding-top:26px;border-top:1px solid var(--line)}.publication{min-width:0}.publication-youtube,.publication-course{grid-column:1/3}.publication-tiktok{grid-column:3}.copy{margin-top:14px;padding:18px;border:1px solid var(--line);border-radius:3px;background:#0c1010}.playlist-name{display:block;margin-top:10px;font-size:17px;line-height:1.4;overflow-wrap:anywhere}.copy-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.copy-head button{margin-left:auto}.copy-status{flex-basis:100%;font-size:12px;color:var(--accent)}.copy-status:empty{display:none}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 'DM Sans',Arial,sans-serif;margin:12px 0 0;color:#d5dcd7}
 button{cursor:pointer;padding:5px 10px;font-size:12px;line-height:1.5}button:hover{border-color:var(--accent)}button[data-copied=true]{background:#14231c;border-color:#789c87;color:#d0e8da}:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.media-error{color:#efb4a8;padding:12px;border:1px solid #8a5d55}.extra-text{margin-top:24px}footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);margin-top:40px;padding:24px 0}
 .youtube-preview.shorts-preview .stage{aspect-ratio:9/16}body:has(.shorts-preview) .media-grid,body:has(.shorts-preview) .publication-grid{grid-template-columns:1fr 1fr 1fr}
 .single-landscape{grid-template-columns:minmax(0,1fr) minmax(240px,320px)}.single-portrait{grid-template-columns:minmax(0,240px) minmax(240px,1fr)}.publication-grid.single-landscape,.publication-grid.single-portrait{grid-template-columns:1fr}.publication-grid.single-landscape>.publication,.publication-grid.single-portrait>.publication{grid-column:1}
@@ -47,9 +47,20 @@ document.querySelectorAll('video').forEach(v=>{
 });
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
  const text=document.getElementById(b.dataset.copy).textContent;
- try{await navigator.clipboard.writeText(text);b.textContent='✓ Copied';b.dataset.copied='true';b.parentElement.querySelector('.copy-status').textContent='Copied to clipboard'}
- catch{const s=window.getSelection(),r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.copy));
- s.removeAllRanges();s.addRange(r);b.textContent='Text selected — copy manually'}
+ try{await navigator.clipboard.writeText(text)}
+ catch{
+  const s=window.getSelection(),r=document.createRange();
+  r.selectNodeContents(document.getElementById(b.dataset.copy));
+  s.removeAllRanges();s.addRange(r);
+  let copied=false;
+  try{copied=document.execCommand('copy')}catch{}
+  if(!copied){
+   delete b.dataset.copied;b.parentElement.querySelector('.copy-status').textContent='';
+   b.textContent='Text selected — copy manually';return
+  }
+  s.removeAllRanges()
+ }
+ b.textContent='✓ Copied';b.dataset.copied='true';b.parentElement.querySelector('.copy-status').textContent='Copied to clipboard'
 }));
 """
 def escape(value):
@@ -74,6 +85,22 @@ def digest(path):
 
 def size_label(size):
     return f"{size / 1048576:.2f} MB" if size >= 1048576 else f"{max(1, round(size / 1024))} KB"
+
+
+def playlist_fields(plan):
+    if not isinstance(plan, dict):
+        raise ValueError('YouTube playlist requires a name and either an id or create: true')
+    name = plan.get('name')
+    if not isinstance(name, str) or not name.strip() or len(name.strip().splitlines()) != 1:
+        raise ValueError('YouTube playlist name must be one nonempty line')
+    if set(plan) == {'name', 'create'} and plan['create'] is True:
+        return [('Playlist to create', name.strip())]
+    key = plan.get('id')
+    if (set(plan) != {'name', 'id'} or not isinstance(key, str)
+            or not key.startswith('PL') or len(key) < 10
+            or not key.isascii() or not key.replace('-', '').replace('_', '').isalnum()):
+        raise ValueError('Use a YouTube playlist ID or propose creation separately')
+    return [('Playlist', name.strip())]
 
 
 def publication_fields(platform, supplied, legacy):
@@ -144,6 +171,13 @@ def copy_section(identity, label, value):
     )
 
 
+def publication_section(platform, index, label, value):
+    if platform == 'youtube' and label in ('Playlist', 'Playlist to create'):
+        return (f'<section class="copy" data-field="{escape(label)}"><h3>{escape(label)}</h3>'
+                f'<strong class="playlist-name">{escape(value)}</strong></section>')
+    return copy_section(f'copy-{platform}-{index}', label, value)
+
+
 def vertical_copy_check(fields, *, shorts=False, final=False):
     """FW editorial conventions. These counts are not platform ranking signals."""
     import re
@@ -166,6 +200,8 @@ def vertical_copy_check(fields, *, shorts=False, final=False):
         if not tags or len(tags) > 5 or len({t.casefold() for t in tags}) != len(tags):
             issues.append('Review topical TikTok hashtags')
         comment = values.get('First comment', '').strip()
+        if final and (not text or not comment or comment.casefold() == text.casefold()):
+            raise ValueError('Final TikTok copy requires a caption and a distinct first comment')
         if comment and comment.casefold() == text.casefold():
             issues.append('First comment repeats the caption')
     body = values.get('Description' if shorts else 'Caption', '')
@@ -285,10 +321,14 @@ def build(manifest):
                 raise ValueError('Final YouTube copy requires one title, description and tags')
             if is_shorts:
                 check.update(vertical_copy_check(fields, shorts=True, final=data['state'] == 'final'))
+            if 'playlist' in variant or data['state'] == 'final':
+                before_tags = next((i for i, (name_, _) in enumerate(fields) if name_ == 'Tags'), len(fields))
+                fields[before_tags:before_tags] = playlist_fields(variant.get('playlist'))
+                check['playlist'] = variant['playlist']
             copy_checks.append({'platform': platform, **check})
-        elif platform == 'tiktok' and fields:
-            copy_checks.append({'platform': platform, **vertical_copy_check(fields)})
-        copy_block = ''.join(copy_section(f'copy-{platform}-{i}', label, value)
+        elif platform == 'tiktok' and (fields or data['state'] == 'final'):
+            copy_checks.append({'platform': platform, **vertical_copy_check(fields, final=data['state'] == 'final')})
+        copy_block = ''.join(publication_section(platform, i, label, value)
                              for i, (label, value) in enumerate(fields))
         sections.append(f'''<section class="preview-card {platform}-preview {"shorts-preview" if is_shorts else ""}" id="{platform}">
 <h2>{name}</h2><div class="stage"><video class="{aspect}" aria-label="{name} preview" controls playsinline preload="metadata" src="{escape(checked["video"][0])}"></video></div></section>''')
