@@ -11,6 +11,18 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - name: Check landing data and templates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/landing/test_site.py
+          gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/releases.json"
+          git fetch --depth=1 origin gh-pages
+          mkdir "$RUNNER_TEMP/static"
+          git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/static"
+          python3 scripts/landing/build.py "$RUNNER_TEMP/static" "$RUNNER_TEMP/releases.json" "$RUNNER_TEMP/site"
+          python3 scripts/landing/check.py "$RUNNER_TEMP/site" "$RUNNER_TEMP/releases.json"
+          node --check "$RUNNER_TEMP/site/app.js"
       - name: Install media inspection dependencies
         run: |
           if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then

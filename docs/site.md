@@ -25,10 +25,30 @@ After deployment, follow the card at desktop and mobile widths, solve a level, s
 - GitHub releases API: newest non-draft release, including experimental prereleases.
   The9November observation was v0.8.0, published4November. Publication of experimental0.9.0 was verified14November; the visitor-loaded API supplies the actual newest release state. Experimental0.10.0 publication and anonymous release-feed/asset checks were verified17November;the feed returned v0.10.0 as its newest non-draft item. Browser display/layout was not re-tested for this data-only release. Documentation changes do not themselves publish a release.
 
-The browser reads these public main-branch sources **once on each page opening**.
-No visitor means no requests. It uses a dated shipped snapshot or last successful
-local cache when GitHub is unavailable. Partial failures are labelled. There is no
-timer, polling service or new automation. GitHub's normal HTTP caches still apply.
+## 0.20.0 task · Keep the public landing current
+
+The [Pages workflow](../.github/workflows/landing.yml) rebuilds on main pushes,
+published release changes and manual dispatch from main. GitHub Pages uses
+GitHub Actions. The [templates and builder](../scripts/landing/build.py) in main own
+the HTML, application script and text summary. The gh-pages branch supplies
+static assets, including QuadLab. Dispatch after an asset-only change.
+Visitors see the built version immediately, even when GitHub API calls are blocked.
+
+- Record published episodes in the film index with basis `owner_reported_published`
+  and an index note like `Title | Beyond the Render #5 · https://youtu.be/VIDEO_ID`.
+  The highest numbered episode supplies the thumbnail, links, dialog and player.
+- [Studio Notes](editorial/series.json) uses published_owner_report issues with
+  an ABVX blog URL. Read the title and excerpt from the linked article. The
+  highest issue leads. The full archive excludes unpublished entries.
+- YouTube still supplies the live playlist. The six public-profile films seed
+  the saved selection. After the lead enters the index, append owner-reported
+  films with `Title · https://youtu.be/VIDEO_ID` in publication order to refresh it.
+- Release CI checks the rendered catalogue, project selection, latest published
+  release including prereleases, episode and notes. Pages compares the public
+  HTML, JS, snapshot and text summary byte for byte with the deployment.
+  A tag alone does not publish a release. For releases issued by a workflow
+  using GITHUB_TOKEN, explicitly dispatch the landing workflow after publication.
+  Neither local edits nor YouTube uploads alone change the GitHub records.
 
 Initial checked values: **72 documented films,44 executed trial cases,10 router
 methods,17 detailed tool profiles and139 tool-review entries**. Film stories are
@@ -48,6 +68,8 @@ research counted as an executed trial. No hardcoded landing total changes.
 
 30 November reconciliation: 224 review cards, 136 executed trial cases and 181
 film cases. This is a dated observation, not a replacement for live registry reads.
+
+## Historical checks and earlier procedures · superseded by the 0.20.0 workflow
 
 ## 16 December 2026 snapshot
 
@@ -79,27 +101,25 @@ It needs a mail application or the visitor can use the visible address directly.
 
 ## Source, deployment and QA
 
-Canonical editable website checkout: external studio `sites/framewright/`.
-GitHub Pages deployment checkout: `sites/framewright-pages/`; source is the public
-repository's `gh-pages` branch. Pages is configured for that branch's root.
-The Sites project is retained as the build/hosting route with its exact identity in
-the checkout's `.openai/hosting.json`; never recreate the project when resuming.
-No server, database, build framework or package installation is needed.
+Use the main templates above. Preserve the historical Sites mirror and its
+hosting identity. The Pages build uses Python standard library and Node syntax
+checks. For local checks pass a gh-pages checkout, GitHub releases JSON and a
+new output directory to `python3 scripts/landing/build.py`, then pass that output
+directory and JSON to `python3 scripts/landing/check.py`.
 
 Browser QA9November: desktop1280px and mobile390×844, logo/intro, 16:9/9:16 source
 selection, no mobile horizontal overflow, live counts, live50-ID playlist and next
 selection. Input labels/types/required fields checked; no test email sent.
 Portrait/readability and technical checks are not owner creative approval.
 Future code changes need layout/interaction checks and source publication; updates
-to the public data sources do not need a site rebuild.
+to the public data sources rebuild the page automatically.
 
 ## Keeping the public evidence index current
 
 At production or trial closeout, add the completed/executed case ID and source to
 `docs/public-evidence.json`. Do not enter a second row for another aspect, language
 or revision. Check source links and the eligibility definition; do not add a plan
-or infer success from execution. The site counts the entries on each visit, so no
-website edit, hardcoded total or redeployment is required for catalogue updates.
+or infer success from execution. The Pages workflow counts the entries on each main build. No manual HTML update is required.
 
 ## Social channels —16November2026
 

@@ -1,0 +1,54 @@
+name: Refresh Framewright Pages
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published, edited, released, unpublished, deleted]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: framewright-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'markoblogo/framewright' && (github.event_name == 'release' || github.ref == 'refs/heads/main')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+          path: legacy-assets
+          persist-credentials: false
+      - name: Read published releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" > releases.json
+      - name: Render and check landing
+        run: |
+          python3 scripts/landing/test_site.py
+          python3 scripts/landing/build.py legacy-assets releases.json public
+          python3 scripts/landing/check.py public releases.json
+          node --check public/app.js
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Verify published files
+        run: python3 scripts/landing/check.py public releases.json --live

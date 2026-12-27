@@ -1,0 +1,53 @@
+"""Check rendered data against inputs and optionally compare the live deployment."""
+import json
+from pathlib import Path
+import sys
+import time
+from urllib.request import urlopen
+from build import read, release, podcast, notes, require
+
+
+def check(folder, releases):
+    page = (folder/'index.html').read_text()
+    js = (folder/'app.js').read_text()
+    llms = (folder/'llms.txt').read_text()
+    snapshot = json.loads((folder/'snapshot.json').read_text())
+    rel = release(releases)
+    evidence = read('docs/public-evidence.json')
+    _, video, _ = podcast(evidence['films'])
+    issues = notes(read('docs/editorial/series.json')['issues'])
+    require(snapshot['release'] == rel and f'id="release" href="{rel["html_url"]}"' in page
+            and rel['html_url'] in llms, 'Release drift')
+    require(snapshot['podcast'] == video and f'data-video="{video}"' in page
+            and page.count('https://youtu.be/'+video) >= 2 and video in llms
+            and 'podcastPlay.dataset.video' in js, 'Episode drift')
+    require(snapshot['studio_note'] == issues[0][1] and issues[0][1] in llms
+            and all(row[1] in page for row in issues), 'Article drift')
+    for key in ('films','trials'):
+        total = len(evidence[key])
+        require(snapshot['counts'][key] == total and f'data-count="{key}">{total}<' in page, key)
+    require(snapshot['selected'][0] in page and all(k in js for k in snapshot['selected']), 'Film drift')
+    require((folder/'quadlab/index.html').is_file() and 'href="quadlab/"' in page, 'Missing QuadLab')
+
+
+def live(folder):
+    base = 'https://markoblogo.github.io/framewright/'
+    for attempt in range(10):
+        try:
+            for name in ('snapshot.json','index.html','app.js','llms.txt'):
+                with urlopen(base+name+'?verify='+str(time.time_ns()), timeout=12) as res:
+                    require(res.read() == (folder/name).read_bytes(), 'Deployment mismatch '+name)
+            print('Public Pages files match the build')
+            return
+        except (OSError, ValueError) as err:
+            print(err, flush=True)
+            if attempt == 9:
+                raise
+            time.sleep(8)
+
+
+if __name__ == '__main__':
+    folder = Path(sys.argv[1])
+    check(folder, json.loads(Path(sys.argv[2]).read_text()))
+    if '--live' in sys.argv:
+        live(folder)
