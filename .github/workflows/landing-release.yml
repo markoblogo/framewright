@@ -1,0 +1,13 @@
+name: Notify Pages of release
+on:
+  release:
+    types: [published, edited, released, unpublished, deleted]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  notify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Signal a fresh read of public releases from main
+        run: echo "The Pages workflow will read the current releases independently."

@@ -2,8 +2,10 @@ name: Refresh Framewright Pages
 on:
   push:
     branches: [main]
-  release:
-    types: [published, edited, released, unpublished, deleted]
+  # The Pages environment only accepts main. Never execute tag artifacts here.
+  workflow_run:
+    workflows: ["Notify Pages of release"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -15,7 +17,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.repository == 'markoblogo/framewright' && (github.event_name == 'release' || github.ref == 'refs/heads/main')
+    if: github.repository == 'markoblogo/framewright' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     environment:

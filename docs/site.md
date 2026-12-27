@@ -29,7 +29,11 @@ After deployment, follow the card at desktop and mobile widths, solve a level, s
 
 The [Pages workflow](../.github/workflows/landing.yml) rebuilds on main pushes,
 published release changes and manual dispatch from main. GitHub Pages uses
-GitHub Actions. The [templates and builder](../scripts/landing/build.py) in main own
+GitHub Actions. The [release signal](../.github/workflows/landing-release.yml)
+runs without permissions. Its completion starts a fresh deployment on main
+because the Pages environment does not accept tags. No files or parameters
+from the triggering run enter the build. Dispatch the signal for a live check of
+the trigger chain without issuing a new release. The [templates and builder](../scripts/landing/build.py) in main own
 the HTML, application script and text summary. The gh-pages branch supplies
 static assets, including QuadLab. Dispatch after an asset-only change.
 Visitors see the built version immediately, even when GitHub API calls are blocked.
