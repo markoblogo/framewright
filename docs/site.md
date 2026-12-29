@@ -44,15 +44,18 @@ Visitors see the built version immediately, even when GitHub API calls are block
 - [Studio Notes](editorial/series.json) uses published_owner_report issues with
   an ABVX blog URL. Read the title and excerpt from the linked article. The
   highest issue leads. The full archive excludes unpublished entries.
-- YouTube still supplies the live playlist. The six public-profile films seed
-  the saved selection. Prepend new films to the films array in public-evidence.json,
-  newest first. Only `owner_reported_published` entries with an index_note of
-  `Title · https://youtu.be/VIDEO_ID` above the curated lead enter the selection.
-  Podcast episodes have a separate slot. Keep the lead in place to separate
-  earlier records. The saved selection refreshes on deployment from main,
-  independently of YouTube playlist updates. Keep the six films first across
-  all channel playlists and append unique entries from the Framewright playlist.
-  The player uses that same order for playback.
+- Every 15 minutes (UTC minutes 07, 22, 37, 52), Actions checks the public
+  [ABVx channel feed](https://abvx.xyz/api/writing/feed/youtube), with the
+  YouTube Atom feed for the same channel as a backup. A changed set of six
+  recent public uploads, their titles or a new Beyond the Render #N episode
+  triggers Pages directly. No commit, YouTube credentials or playlist assignment
+  required. GitHub scheduling and upstream caching can delay updates.
+- The player keeps those six first and adds unique Framewright playlist entries.
+  Podcast episodes have a separate slot retained across the feed window.
+  Failed scheduled checks leave Pages untouched. Other builds can reuse the
+  previous snapshot, then fall back to newest-first owner-reported records
+  above the curated lead using `Title · https://youtu.be/VIDEO_ID`.
+  Publication metadata never changes studio evidence counts.
 - Release CI checks the rendered catalogue, project selection, latest published
   release including prereleases, episode and notes. Pages compares the public
   HTML, JS, snapshot and text summary byte for byte with the deployment.
