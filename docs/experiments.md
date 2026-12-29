@@ -1,5 +1,11 @@
 # Grow the lab without growing unsupported claims
 
+[msgboard](productions/msgboard.md) · [Thread routing and retries](experiments/msgboard.md) · [CutBay sequence](experiments/msgboard-cutbay.md).
+
+[CutBay review](productions/cutbay-field-test.md) · [Chart correction, export and tile counts](experiments/cutbay-field-test.md).
+
+[OldMapsOnline](productions/oldmaps-timemap.md) · [Scale, time and the 1570 map overlay](experiments/oldmaps-timemap.md).
+
 [ZERO ward HUD](experiments/zero-ward-hud.md) · [Warp CPU dust](experiments/zero-hatch-warp.md).
 
 [Copper Rain · Third Voice](productions/retake-trio.md) · [Retake cello edit](experiments/retake-trio.md) · [YouTube](https://youtu.be/MWbL2B3ZaUo).

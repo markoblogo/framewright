@@ -7186,6 +7186,86 @@
       "applications": [
         {
           "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--oldmaps-timemap",
+          "techniques": [
+            "timed-crop"
+          ],
+          "version": "Unknown",
+          "scope": "Compare labels on a fixed map recording.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/oldmaps-timemap.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/oldmaps-timemap.md",
+              "provenance": "retained_report",
+              "note": "Screen crop independent of map scale."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/oldmaps-timemap.md",
+              "provenance": "retained_report",
+              "note": "John enlarged 2.44 times."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/oldmaps-timemap.md",
+              "provenance": "retained_report",
+              "note": "Wide shot during map zoom."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/oldmaps-timemap.md",
+              "provenance": "not_assessed",
+              "note": "Outside this comparison."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/oldmaps-timemap.md",
+              "provenance": "retained_report",
+              "note": "Tight crop clipped Folger lines. Corrected at 1.39x."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "2577 frames including ident at 24 fps."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/oldmaps-timemap.md",
+            "scope": "Owner accepted English review 01 for picture and sound. No separate preference for zoom levels."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "1280x720"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Map labels vary by zoom."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "map",
+            "screen capture",
+            "labels"
+          ]
+        },
+        {
+          "tasks": [
             "audio",
             "editing"
           ],
@@ -59140,6 +59220,271 @@
           "search_terms": [
             "casio-ustm",
             "ustm-1"
+          ]
+        }
+      ]
+    },
+    "cutbay": {
+      "tasks": [
+        "video"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "06841e17fa81b3715e6daa2aa44916200118086f45e41c2a462a9b09a766c0ca",
+      "applications": [
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "cutbay--msgboard-cutbay",
+          "techniques": [
+            "motion-graphics"
+          ],
+          "version": "Unknown",
+          "scope": "Two-path diagram with reverse arrival order",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/msgboard-cutbay.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/msgboard-cutbay.md",
+              "provenance": "retained_report",
+              "note": "Fixed docks retained."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/msgboard-cutbay.md",
+              "provenance": "retained_report",
+              "note": "Both answers visible at rest."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/msgboard-cutbay.md",
+              "provenance": "retained_report",
+              "note": "Mix B returned first."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/msgboard-cutbay.md",
+              "provenance": "retained_report",
+              "note": "Amber and cyan stayed distinct."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/msgboard-cutbay.md",
+              "provenance": "retained_report",
+              "note": "No unintended audio in this export."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "720 frames at 30 fps, no audio stream."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/msgboard.md",
+            "scope": "Owner accepted the combined review 01. No separate tool ranking."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1920x1080"
+            ],
+            "timing": "5m48s reported",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One sequence only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "msgboard",
+            "reply order",
+            "cutbay"
+          ]
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "cutbay--field-test",
+          "techniques": [
+            "motion-graphics"
+          ],
+          "version": "Unknown",
+          "scope": "Nine-scene chart sequence with local finishing.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/cutbay-field-test.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/cutbay-field-test.md",
+              "provenance": "retained_report",
+              "note": "Chat corrected sample bars."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/cutbay-field-test.md",
+              "provenance": "retained_report",
+              "note": "The short export clipped a numeral."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/cutbay-field-test.md",
+              "provenance": "retained_report",
+              "note": "Particles settled into two bars."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/cutbay-field-test.md",
+              "provenance": "retained_report",
+              "note": "70 highlighted tiles at three settled times."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/cutbay-field-test.md",
+              "provenance": "retained_report",
+              "note": "Opening label lacked the value 73."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "2700 frames at 1080p30. Tile check passed at three thresholds."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/cutbay-field-test.md",
+            "scope": "Owner accepted the locally finished review 01."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1920x1080"
+            ],
+            "timing": "5m45s reported for full generation",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Missing opening value and sound in silent export."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "chart",
+            "motion graphics",
+            "CutBay"
+          ]
+        }
+      ]
+    },
+    "msgboard": {
+      "tasks": [
+        "software"
+      ],
+      "inputs": [
+        "text"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "ae4a48719bd7e0f938b8bf285d7d7e91a05be95a53d48879683bb09f9a2956b9",
+      "applications": [
+        {
+          "tasks": [
+            "software"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "msgboard--msgboard",
+          "techniques": [
+            "task-routing"
+          ],
+          "version": "5180cfec173cfc3224d4461b9f18e0fe63bf0295",
+          "scope": "Reverse-order task answers and local request retries",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/msgboard.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/msgboard.md",
+              "provenance": "retained_report",
+              "note": "Separate channel and message anchors."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/msgboard.md",
+              "provenance": "retained_report",
+              "note": "The task list showed both questions."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/msgboard.md",
+              "provenance": "retained_report",
+              "note": "Browser actions captured in order."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/msgboard.md",
+              "provenance": "not_assessed",
+              "note": "No generated drawing."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/msgboard.md",
+              "provenance": "retained_report",
+              "note": "No extra reply for the repeated ID."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Replies 8 and 9 linked to 6 and 4. Retry returned 10 after restart."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/msgboard.md",
+            "scope": "Owner accepted the combined review 01. No separate tool ranking."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "HTTP",
+              "SQLite"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Local scripted clients only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "msgboard",
+            "reply order",
+            "msgboard"
           ]
         }
       ]

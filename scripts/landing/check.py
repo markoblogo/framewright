@@ -27,6 +27,8 @@ def check(folder, releases):
         total = len(evidence[key])
         require(snapshot['counts'][key] == total and f'data-count="{key}">{total}<' in page, key)
     require(snapshot['selected'][0] in page and all(k in js for k in snapshot['selected']), 'Film drift')
+    require(page.count('href="https://app.cutbay.ai/"') == 2 and
+            page.count('aria-label="CutBay"') == 1, 'CutBay partner strip drift')
     require((folder/'quadlab/index.html').is_file() and 'href="quadlab/"' in page, 'Missing QuadLab')
 
 
