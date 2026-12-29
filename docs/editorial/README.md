@@ -1,6 +1,8 @@
 # Framewright Studio Notes — production essays and source records
 
-Latest weekly edition · [13 — Two Frames to Spare](2026-12-14-framewright-studio-notes-13.md) · [published article](https://abvx.xyz/writing/framewright-two-frames-to-spare-weekly-13) · [sources](2026-12-14-framewright-studio-notes-13-sources.json). Owner URL received 14 December 2026. Public article and Pages card checked. Prepared text and cover hashes retained.
+Latest weekly draft · [14 — What the Poster Saved](2026-12-28-framewright-studio-notes-14.md) · [sources](2026-12-28-framewright-studio-notes-14-sources.json).
+
+Latest published weekly edition · [13 — Two Frames to Spare](2026-12-14-framewright-studio-notes-13.md) · [published article](https://abvx.xyz/writing/framewright-two-frames-to-spare-weekly-13) · [sources](2026-12-14-framewright-studio-notes-13-sources.json). Owner URL received 14 December 2026. Public article and Pages card checked. Prepared text and cover hashes retained.
 
 Latest published special edition: [12 — The Real Cost of AI Filmmaking](2026-12-09-framewright-studio-notes-12.md). [Published article](https://abvx.xyz/writing/real-cost-ai-filmmaking-471-takes-73-shots). External Mila Zima production case: usable-shot costs, character continuity and editorial selection. Creator-supplied figures remain unaudited; this is not a Framewright executed trial. The weekly baseline at that time was issue 11.
 

@@ -1,5 +1,29 @@
 # Experiment queue — reviewed 26 December 2026
 
+[Beyond the Render V](productions/btr-05.md) · [Matched takes and stem subtraction](experiments/btr-05-null.md). Keep the countdown during intentional silence and use full-frame source footage for the story.
+
+[USTM-1 film](productions/casio-ustm.md) · [Six prompt variants, screencast events and paired speech recognition](experiments/casio-ustm.md). Retain event logs and script-based names.
+
+[Retake, OpenGame GUI and NVIDIA Warp](research/retake-gui-warp.md) · [RETAKE-01 completed](experiments/retake-trio.md) for Music Lab. [GUI-REF-01](experiments/zero-ward-hud.md) and [WARP-CPU-01](experiments/zero-hatch-warp.md) tested on ZERO.
+
+[Vaybolet winter](productions/vaibolet-winter.md) · [Photo formats](experiments/vaibolet-camera.md) · [Motion and menu actions](experiments/vaibolet-motion.md). Published on [YouTube](https://youtu.be/Cyp54-FdJq8) and [TikTok](https://vt.tiktok.com/ZStj3Juv3/).
+
+[Recurring formats and editorial recommendations](productions/ypp-format.md) · [Mirror control](experiments/ypp-tail.md) · [Document framing](experiments/ypp-marker.md). [Published v1](https://youtu.be/P5oGlwTgEV4).
+
+[Sanki na osiedlu](productions/sanki-estate.md) · [Portrait controls and dropouts](experiments/estate-screen.md) · [Polish names over music](experiments/estate-names.md). Published v1 on [YouTube](https://youtu.be/OjkymXf2kXs) and [TikTok](https://vt.tiktok.com/ZStjtqxsu/).
+
+[Sanki ’90](productions/sanki.md) · [TikTok v1](https://www.tiktok.com/@lumierenoire.films/video/7723706678172011796) published. [Portrait framing](experiments/sanki-crop.md) and [Polish dialogue](experiments/sanki-asr.md) completed.
+
+[The extra hour](productions/wants.md) · [Published v1](https://youtu.be/B50fuF8BLFM). [Score density](experiments/wants-roll.md) and [speech after music](experiments/wants-asr.md) completed. Keep separate label lanes and script-based captions.
+
+[Copper Rain duet](productions/violin.md) · [Published](https://youtu.be/WyWtOtXY0b4) · [Dual capture](experiments/violin-sync.md) and [bow test](experiments/violin-bow.md) completed. Cello review and trio await availability.
+
+[Copper Rain](productions/grand.md) · [Published](https://youtu.be/QqDKvViS0e4) · [Three listening positions](experiments/grand-seats.md) and [AAC timing](experiments/grand-timing.md) checked.
+
+[EIM-1 follow-up](productions/sonnet.md) · [Published](https://youtu.be/z4MBm1QBUTI). [Stereo timing](experiments/sonnet-sync.md) and [Parakeet name check](experiments/sonnet-asr.md) completed.
+
+[IBM voting episode](productions/ibmvote.md) · [Published](https://youtu.be/DudVRIBihdw). Local Manim comparison and Parakeet short-window check completed. External DemoLab comparison remains open.
+
 [Three skills episode](productions/skills3.md) · [Published on YouTube](https://youtu.be/8xqMx7s9Ino) · CCM-01, AFBE-01 and AMTB-01.
 
 ## AI Model & Tool Benchmark · 26 December
@@ -193,6 +217,8 @@ Shortlist means selected next work,not five concurrent executions. Only one subs
 [Agreed warm-up format](studio-strengthening-plan-2026-11-26.md#agreed-working-format--small-warm-ups):small queue probes between productions,and as many distinct necessary preparatory probes as a selected review needs. Reserve candidates remain reserve until selected/access-checked;this rule adds no trial families or active tasks.
 
 ## Production opportunity check
+
+[0.20.0 priorities](plan-0.20.md) apply across this queue. Pick a question the current production can answer. A routine package check alone does not count as an experiment.
 
 ### 18 December 2026 · Queued for matching productions
 
@@ -717,3 +743,7 @@ Completed [offline expedition](experiments/thaw-run.md), [camera comparison](exp
 ### COITAL-BENCH · 26 December 2026
 
 [Published v2](productions/coital.md). Completed the threshold check, PARAM-SHOT-01, MOTION-COMPONENT-01 and ASR-PARAKEET-01. Use a timed axis for cadence claims.
+
+### Air Keys and production checks
+
+[Air Keys](experiments/air-keys.md) separated cue timing from preference. [Four internal checks](experiments/skills-four.md) passed their fixtures. Prospective validation remains open.

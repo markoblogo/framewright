@@ -66,6 +66,8 @@ Keep manifest and all linked assets in the same private delivery folder or its s
 
 States are pilot,review,final,rejected. Add a tiktok variant for portrait video. Default final packages require video and cover,plus YouTube subtitles when applicable. Publication text is supplied as structured fields or a retained legacy copy file. For an instrumental/no-dialogue film,set subtitles_required to false on that variant to explicitly omit subtitle files. Review/pilot/rejected pages may omit cover,subtitles and copy. YouTube landscape copy contains one title, description and tags. Each final YouTube variant including Shorts requires a sibling `playlist` field as specified in [publication copy](../../../docs/publication-copy.md#youtube-playlist-selection). For `format: "shorts"`,use exactly one title with3–4topical hashtags appended,then description and tags;see docs/publication-copy.md. TikTok copy contains caption and first comment. Those are editorial checks before packaging;the builder does not invent or optimise them.
 
+For separate Chromium evidence only, use the following commands. For the default Mac workflow use the TONFELD section below.
+
 ~~~sh
 python3 skills/video-production-router/scripts/delivery.py /absolute/private/package/delivery.json
 python3 skills/video-production-router/scripts/preview_server.py --directory /absolute/private/package --port 8871
@@ -146,4 +148,29 @@ Phone order is explicitly YouTube preview→TikTok preview→all downloads→You
 
 The sketch change invalidated the earlier prototype's player baseline automatically. One new cold regression checked exact desktop heights/column alignment and phone block order,then populated the final shared proof. The earlier prototype proof is historical,not the current layout's proof. Normal future packages reuse the final contract;do not force another browser/player regression solely because new media or copy was supplied.
 
-For publication handoff, check the actual page in TONFELD Browser. Verify seek and playback, attachment contents and each copied field against the manifest. Keep automated Chromium evidence separate. See [Thaw](../../../docs/productions/thaw.md#tonfeld-package-test).
+## TONFELD delivery checks on Mac
+
+Run from the Framewright repository on Work. Start the loopback preview server in one terminal and run the second command in another. Use --build once in place of a separate delivery.py build. Omit --build to verify an existing package in a writable directory with hard link support.
+
+~~~sh
+python3 skills/video-production-router/scripts/preview_server.py --directory /absolute/private/package --port 8871
+python3 -B skills/video-production-router/scripts/delivery_tf.py http://127.0.0.1:8871/review.html /absolute/private/package/delivery.json --build
+~~~
+
+Keep stdout JSON with the package evidence. Always verify new media, decode, aspect, copy fields and generated page. Preserve independent Chromium receipts separately.
+
+- Exit 0 with package_check passed and tf_check reused permits skipping the browser, playback, seeking, clipboard and save checks. Report reused template evidence, never claim the new film was played. Honor explicit requests to open or test the page.
+- Exit 1 stops handoff. Fix the package and verify again.
+- Exit 2 requires full verification in TONFELD Browser on the actual page. Verify every player, pause, seek, resume, independence, narrow and wide layouts, saved attachments and copied fields against the manifest. See [Thaw](../../../docs/productions/thaw.md#tonfeld-package-test). Missing evidence or unexpected errors cannot authorize reuse.
+- Use --issue after a reported defect or --full-player for forced requalification. A new build, template or uncovered package profile needs fresh proof. Never import Preview keys or mark a manual check as a reusable baseline.
+
+### 0.47-E coverage
+
+The installed 621 overlay passed 13 local configurations on 2.6-second test clips. The journal key is authoritative. All new profiles use H.264 High progressive 30 fps and AAC-LC stereo. Matching roles and publication fields are required.
+
+- Review with a horizontal master and SRT, or paired vertical previews without publication fields.
+- YouTube 1920×1080 or 1280×720 with 48 kHz audio, cover, SRT and existing playlist.
+- Shorts and TikTok 1080×1920 with 44.1 kHz audio and covers, alone or together, with BT.709 transfer or unspecified transfer. Shorts use an existing playlist and no subtitles. Final TikTok requires a distinct first comment.
+- Horizontal Full HD YouTube plus vertical TikTok with unspecified transfer.
+
+The two silent D.2 fixtures remain separate. A different profile requires fresh qualification. Reuse verifies package integrity and player coverage. Check actual cover content, subtitle timing, audio quality and editorial readiness separately. No publication is authorized.

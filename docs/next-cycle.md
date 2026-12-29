@@ -1,6 +1,10 @@
 # Production and research direction
 
-Updated 22 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.md).
+Updated 26 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.md).
+
+## Active cycle · [0.20.0 · Production Intelligence & Delivery](plan-0.20.md)
+
+Use the next suitable production for each comparison. Keep normal releases moving. The current published baseline is [0.19.0 · Mobile Video Delivery](release-notes-0.19.0.md).
 
 ## Current baseline
 

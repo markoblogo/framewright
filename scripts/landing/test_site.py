@@ -32,9 +32,11 @@ class Site(unittest.TestCase):
     def test_unpublished_note(self):
         rows = read('docs/editorial/series.json')['issues']
         published = notes(rows)
-        self.assertEqual(notes(rows+[dict(state='draft')]), published)
-        new = dict(rows[-1],id='studio-notes-999',blog_url='https://abvx.xyz/writing/example')
-        self.assertEqual(notes([new]+rows)[0][0],999)
+        new = dict(rows[-1], id='studio-notes-999', state='draft',
+                   blog_url='https://abvx.xyz/writing/example')
+        self.assertEqual(notes(rows + [new]), published)
+        new['state'] = 'published_owner_report'
+        self.assertEqual(notes([new] + rows)[0][0], 999)
 
 
 if __name__ == '__main__':

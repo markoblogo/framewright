@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -13,6 +13,246 @@
     }
   },
   "tools": [
+    {
+      "id": "ustm-1",
+      "name": "USTM-1",
+      "url": "https://github.com/Mingaycat/USTM-1",
+      "source_urls": [
+        "https://github.com/Mingaycat/USTM-1",
+        "https://huggingface.co/Mingay/USTM-1"
+      ],
+      "reviewed": "2026-12-29",
+      "review_basis": "Local C inference with native weights and controlled punctuation changes.",
+      "upstream_revision": "5ea206ad0f45ee0e7c388cf046e7c05294b2fce6",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Six fresh chats produced four strings and no arithmetic answer. Four upstream greedy sequences matched.",
+      "licence_note": "Apache-2.0 repository. Check weights and third-party demo media separately before reuse.",
+      "next_trial_or_retest_condition": "Mac CPU only. Repeat on changed weights or a physical device for hardware claims.",
+      "evidence": [
+        "docs/experiments/casio-ustm.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Six fresh chats produced four strings and no arithmetic answer. Four upstream greedy sequences matched.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Mac CPU only. Repeat on changed weights or a physical device for hardware claims.",
+        "recheck_trigger": "Mac CPU only. Repeat on changed weights or a physical device for hardware claims."
+      }
+    },
+    {
+      "id": "nodetool-retake",
+      "name": "Retake",
+      "url": "https://github.com/nodetool-ai/retake",
+      "source_urls": [
+        "https://github.com/nodetool-ai/retake"
+      ],
+      "reviewed": "2026-12-29",
+      "review_basis": "Isolated local build, agent edit and stereo stem comparison.",
+      "upstream_revision": "f5c8d8c5ac1dc1c7ac732a5db4ae4d51955b18af",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Retake checked a two-bar cello edit. Both other stems matched sample for sample across 2,812,800 frames.",
+      "licence_note": "Original code MIT. Default build includes AGPL-3.0 Cremona. Check component terms before redistribution.",
+      "next_trial_or_retest_condition": "One score. No render latency benchmark or native WAV export test. Recheck release tails on a new score.",
+      "evidence": [
+        "docs/research/retake-gui-warp.md",
+        "docs/experiments/retake-trio.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Retake checked a two-bar cello edit. Both other stems matched sample for sample across 2,812,800 frames.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "One score. No render latency benchmark or native WAV export test. Recheck release tails on a new score.",
+        "recheck_trigger": "One score. No render latency benchmark or native WAV export test. Recheck release tails on a new score."
+      }
+    },
+    {
+      "id": "opengame-gui",
+      "name": "OpenGame Game UI Database",
+      "url": "https://github.com/opengamehq/game-ui-database",
+      "source_urls": [
+        "https://github.com/opengamehq/game-ui-database"
+      ],
+      "reviewed": "2026-12-29",
+      "review_basis": "Reference browsing and original layout comparison.",
+      "upstream_revision": "d2b55f490131ac4d45cd65257290bf29654dd85d",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Two original HUD layouts and a light-only control compared on an 18-frame prosthesis insert at 390 px.",
+      "licence_note": "Database licence 1.1 permits video and reference. No resale as stock. Substantial redistribution requires licence, notice and change disclosure. No third-party IP grant. Code MIT.",
+      "next_trial_or_retest_condition": "Reference use only. No human recognition or device study.",
+      "evidence": [
+        "docs/research/retake-gui-warp.md",
+        "docs/experiments/zero-ward-hud.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Two original HUD layouts and a light-only control compared on an 18-frame prosthesis insert at 390 px.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Reference use only. No human recognition or device study.",
+        "recheck_trigger": "Reference use only. No human recognition or device study."
+      }
+    },
+    {
+      "id": "nvidia-warp",
+      "name": "NVIDIA Warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "source_urls": [
+        "https://github.com/NVIDIA/warp"
+      ],
+      "reviewed": "2026-12-29",
+      "review_basis": "Local CPU simulation and numerical comparison.",
+      "upstream_revision": "39433fae3470d30b0de570652ebedbf2595583b2",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "2,400 particles over 72 frames. Maximum XY difference from a Blender Python reference was 0.000123 px or less.",
+      "licence_note": "Apache-2.0 framework with separate component terms. Review dependencies before distribution.",
+      "next_trial_or_retest_condition": "CPU arithmetic only. No GPU, end-to-end speed or native solver claim.",
+      "evidence": [
+        "docs/research/retake-gui-warp.md",
+        "docs/experiments/zero-hatch-warp.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "2,400 particles over 72 frames. Maximum XY difference from a Blender Python reference was 0.000123 px or less.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "CPU arithmetic only. No GPU, end-to-end speed or native solver claim.",
+        "recheck_trigger": "CPU arithmetic only. No GPU, end-to-end speed or native solver claim."
+      }
+    },
+    {
+      "id": "qwen25-05b-instruct-gguf",
+      "name": "Qwen2.5 0.5B Instruct GGUF",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "source_urls": [
+        "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+        "https://github.com/ggml-org/llama.cpp"
+      ],
+      "licence_note": "Model and runtime terms require review before redistribution. No weights shipped.",
+      "evidence": [
+        "docs/experiments/epoch-local.md"
+      ],
+      "reviewed": "2026-12-28",
+      "review_basis": "Local inference with three prompts.",
+      "upstream_revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "AMTB-01 transfer. Qwen2.5 0.5B Instruct Q4_K_M under llama.cpp b12675 on a 16 GB Mac, temperature zero. A request for a single expression returned a function using divmod. After inspection it passed all six checks for 0, 59, 60, 61, 125 and 3601 seconds. Keep format compliance separate from functional validity.",
+      "next_trial_or_retest_condition": "Repeat only on changed inputs or model.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "AMTB-01 transfer. Qwen2.5 0.5B Instruct Q4_K_M under llama.cpp b12675 on a 16 GB Mac, temperature zero. A request for a single expression returned a function using divmod. After inspection it passed all six checks for 0, 59, 60, 61, 125 and 3601 seconds. Keep format compliance separate from functional validity.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Given permission to abstain, the model answered unknown on the recent score and 12.9% after receiving the line containing the answer. One extraction test, no replication of the Epoch benchmark.",
+        "recheck_trigger": "Repeat only on changed inputs or model."
+      }
+    },
+    {
+      "id": "ppk-play",
+      "name": "PPK Play",
+      "url": "https://ppk.ru/play/",
+      "source_urls": [
+        "https://ppk.ru/play/"
+      ],
+      "licence_note": "Browser capture only. Check terms before reuse. No code or plug-in redistribution.",
+      "evidence": [
+        "docs/experiments/low-orbit.md"
+      ],
+      "reviewed": "2026-12-28",
+      "review_basis": "Browser playback, recording, MIDI and preset comparison.",
+      "upstream_revision": "Web version unknown, Mac plug-ins 0.1.2",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "20 paired factory presets and one edited pair matched. MIDI preserved all 86 note-ons in order.",
+      "next_trial_or_retest_condition": "Test host audio only with a separately approved installation. No hardware MIDI or DAW evidence.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "20 paired factory presets and one edited pair matched. MIDI preserved all 86 note-ons in order.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Test host audio only with a separately approved installation. No hardware MIDI or DAW evidence.",
+        "recheck_trigger": "Test host audio only with a separately approved installation. No hardware MIDI or DAW evidence."
+      }
+    },
+    {
+      "id": "wobble-fx",
+      "name": "Wobble FX",
+      "url": "https://github.com/dxu/wobble-fx",
+      "source_urls": [
+        "https://github.com/dxu/wobble-fx"
+      ],
+      "licence_note": "Stylized Water MIT by dxu. Keep notice for code and review third-party asset terms separately.",
+      "evidence": [
+        "docs/experiments/zero-fx.md"
+      ],
+      "reviewed": "2026-12-28",
+      "review_basis": "Scoped local render and compositing trial.",
+      "upstream_revision": "d5b1d662859a0cbd421bcb8e885ae4158655eb4d",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Sampled 48 overhead pond frames. Dimmed ripples kept the original floor visible.",
+      "next_trial_or_retest_condition": "One camera and one shot. Overhead UI timed out. Use the fixed sampler and check the crop before changing cameras.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Sampled 48 overhead pond frames. Dimmed ripples kept the original floor visible.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "One camera and one shot. Overhead UI timed out. Use the fixed sampler and check the crop before changing cameras.",
+        "recheck_trigger": "One camera and one shot. Overhead UI timed out. Use the fixed sampler and check the crop before changing cameras."
+      }
+    },
+    {
+      "id": "tinyasr",
+      "name": "TinyASR",
+      "url": "https://github.com/dkaraush/tinyasr",
+      "source_urls": [
+        "https://github.com/dkaraush/tinyasr",
+        "https://huggingface.co/TelegramMessenger/TinyASR"
+      ],
+      "reviewed": "2026-12-28",
+      "review_basis": "Native Rust C API on eight WAV files.",
+      "upstream_revision": "39021c5372df3d311c9968583c60331e03ab097b",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "ASR-PARAKEET-01 follow-up. Four English passages from one synthetic voice, each with and without music. TinyASR needed 18 edits and Whisper Large v3 six per 239 words in both conditions.",
+      "licence_note": "GPL-3.0-or-later Rust library. Model card lists GPL-3.0. Local inference only. Check dependency and distribution terms separately.",
+      "next_trial_or_retest_condition": "Retest on spontaneous human speech before using for interviews.",
+      "evidence": [
+        "docs/experiments/tinyasr-whisper.md"
+      ]
+    },
+    {
+      "id": "bloodshot",
+      "name": "Bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "source_urls": [
+        "https://github.com/anomalyco/bloodshot",
+        "https://github.com/anomalyco/bloodshot/blob/7f54693729d23112d949bbf793a5e8ee5e88b43f/LICENSE"
+      ],
+      "reviewed": "2026-12-28",
+      "review_basis": "Pinned local Metal 2D and 3D runs against Blender.",
+      "upstream_revision": "7f54693729d23112d949bbf793a5e8ee5e88b43f",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Clipped layered animation and scripted path tracing. Grain fell with higher sampling.",
+      "licence_note": "MIT at the tested revision. Retain the copyright and permission notice when distributing substantial portions. Source artwork and music require separate clearance.",
+      "next_trial_or_retest_condition": "Retest on a new renderer build or a shot requiring different lighting controls.",
+      "evidence": [
+        "docs/experiments/bloodshot-doors.md",
+        "docs/experiments/bloodshot-breakfast.md"
+      ]
+    },
     {
       "id": "open-maker",
       "name": "Open Maker",
@@ -169,7 +409,16 @@
         ],
         "requirements_and_unknowns": "Runtime unverified. Service terms not checked. Asset, model and commercial rights require separate checks.",
         "recheck_trigger": "Compare a dry metal latch and room ambience with local foley. Keep wrist taps on separate tracks. Blind check on phone and headphones."
-      }
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-27",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/air-keys.md",
+          "outcome": "Generated two separate effects and compared matched windows with local synthesis.",
+          "next_trial_or_retest_condition": "Check live timing independently before any live use."
+        }
+      ]
     },
     {
       "id": "openai-voyager-animation",
@@ -470,6 +719,8 @@
       "licence_note": "Zopia Terms labelled15January2025 retain user input/output ownership as between platform/user subject to law and third-party rights;input licence includes operation/improvement. Current model/account/client/reference/music terms still require scoped commercial review. Creator credit grants/renewal are conditional; no blanket clearance.",
       "next_trial_or_retest_condition": "Supplementary reference-led shot route with exact quote/reserve/usage and native-file checks. Owner creative/listening decision pending. Only separately selected cross-shot continuity,full storyboard/timeline,AI-builder pricing or failed-job/refund questions justify further tests;no automatic retries or new spend.",
       "evidence": [
+        "docs/experiments/squad-trays.md",
+        "docs/experiments/zero-nine.md",
         "docs/research/zopia-preflight-2026-11-25.md",
         "docs/research/zopia-creator-partnership-2026-11-27.md",
         "docs/research/zopia-practical-audit-2026-11-28.md",
@@ -751,7 +1002,31 @@
       "licence_note": "build-dependent LGPL/GPL",
       "next_trial_or_retest_condition": "Test only a new codec/filter/handoff requirement.",
       "evidence": [
+        "docs/experiments/vaibolet-motion.md",
+        "docs/experiments/vaibolet-camera.md",
+        "docs/experiments/ypp-marker.md",
+        "docs/experiments/ypp-tail.md",
+        "docs/experiments/estate-screen.md",
+        "docs/experiments/leonida-roll.md",
+        "docs/experiments/squad-reframing.md",
+        "docs/experiments/sanki-crop.md",
         "docs/experiments/thaw-run.md",
+        "docs/experiments/human-temp-rail.md",
+        "docs/experiments/illusion-reaction.md",
+        "docs/experiments/signals-pause.md",
+        "docs/experiments/ptikh-spb-height.md",
+        "docs/experiments/ptikh-spb-weather.md",
+        "docs/experiments/pixel-battle-time.md",
+        "docs/experiments/agentic-focus-patch.md",
+        "docs/experiments/blind-skate-angle.md",
+        "docs/experiments/blind-skate-crop.md",
+        "docs/experiments/pixel-battle-credit.md",
+        "docs/experiments/downhill-hud.md",
+        "docs/experiments/astra-cuts.md",
+        "docs/experiments/kenworth-pov.md",
+        "docs/experiments/signals-detail.md",
+        "docs/experiments/labloop-axis.md",
+        "docs/experiments/wants-roll.md",
         "docs/experiments/thaw-camera.md",
         "docs/experiments/thaw-style.md",
         "docs/experiments/coital-motion.md",
@@ -839,6 +1114,13 @@
         "docs/experiments/shopify-editions-memory-links-20261217.md",
         "docs/experiments/wpm-radar.md",
         "docs/experiments/fw-spot.md",
+        "docs/experiments/violin-sync.md",
+        "docs/experiments/low-orbit.md",
+        "docs/experiments/glasshouse.md",
+        "docs/experiments/violin-bow.md",
+        "docs/experiments/grand-seats.md",
+        "docs/experiments/grand-timing.md",
+        "docs/experiments/sonnet-sync.md",
         "docs/experiments/fw-sync.md",
         "docs/experiments/fw-hero.md",
         "docs/experiments/robot-crusher.md",
@@ -850,7 +1132,11 @@
         "docs/experiments/music-lab-cut.md",
         "docs/experiments/violet-shield.md",
         "docs/experiments/eim1-key.md",
-        "docs/experiments/eim1-reveal.md"
+        "docs/experiments/eim1-reveal.md",
+        "docs/experiments/velvet-outro.md",
+        "docs/experiments/tidenook.md",
+        "docs/experiments/casio-ustm.md",
+        "docs/experiments/btr-05-null.md"
       ],
       "followup_reviews": [
         {
@@ -1445,6 +1731,7 @@
         "docs/experiments/recovery-lighting-20261213.md",
         "docs/productions/recovery-render.md",
         "docs/experiments/recovery-scale-20261214.md",
+        "docs/experiments/breakfast-axis.md",
         "docs/experiments/lego-bridge.md",
         "docs/experiments/lego-turn.md",
         "docs/experiments/worlds-camera.md"
@@ -1659,7 +1946,12 @@
       "licence_note": "Apache-2.0 code; weight terms separate",
       "next_trial_or_retest_condition": "Owner reviews raw pilot; future actual speech/languages and editorial timing cleanup require selected tests. No finished-caption promotion.",
       "evidence": [
+        "docs/experiments/sanki-asr.md",
         "docs/experiments/thaw-asr.md",
+        "docs/experiments/human-temp-asr.md",
+        "docs/experiments/illusion-asr.md",
+        "docs/experiments/labloop-asr.md",
+        "docs/experiments/wants-asr.md",
         "docs/experiments/coital-asr.md",
         "docs/experiments/noodle-asr.md",
         "docs/tool-research.md",
@@ -1669,6 +1961,8 @@
         "docs/experiments/violet-asr.md",
         "docs/experiments/worlds-asr.md",
         "docs/experiments/jobs32-asr.md",
+        "docs/experiments/sonnet-asr.md",
+        "docs/experiments/ibmvote-asr.md",
         "docs/experiments/jepa100-asr.md"
       ],
       "followups": [
@@ -1819,7 +2113,8 @@
         "docs/productions/borderlands-science.md",
         "docs/productions/parity-capture.md",
         "docs/experiments/folies-douces-french-voice-2026-12-06.md",
-        "docs/productions/folies-douces.md"
+        "docs/productions/folies-douces.md",
+        "docs/experiments/velvet-voice.md"
       ],
       "followup_reviews": [
         {
@@ -2257,8 +2552,15 @@
       "licence_note": "MIT code and weights per upstream README; source recordings and transcripts require separate rights/privacy review.",
       "next_trial_or_retest_condition": "Owner-approved 15s EN speech plus exact transcript; compare omissions and word timing on already installed MLX runtime first. For Whisper tiny.en upstream quotes ~1GB VRAM; CPU timing/RAM and exact model bytes remain unmeasured. Preflight explicit disk/model/RAM/time cap before download; no default turbo download.",
       "evidence": [
+        "docs/experiments/estate-names.md",
+        "docs/experiments/tinyasr-whisper.md",
+        "docs/experiments/downhill-speech.md",
+        "docs/experiments/sanki-asr.md",
         "docs/personal-studio.md",
-        "docs/experiments/folies-douces-french-voice-2026-12-06.md"
+        "docs/experiments/folies-douces-french-voice-2026-12-06.md",
+        "docs/experiments/radio-onsets.md",
+        "docs/experiments/tidenook.md",
+        "docs/experiments/casio-ustm.md"
       ],
       "application_followups": [
         {
@@ -2503,6 +2805,8 @@
       "licence_note": "GPLv3 application with file-specific notices; models, fonts and media separately cleared.",
       "next_trial_or_retest_condition": "Review retained A/B evidence, then test one owner-approved recurring asset and bounded production correction with adjacent context. No arbitrary rig/physics/face/GPU/cross-build qualification; no automatic unchanged rerun.",
       "evidence": [
+        "docs/experiments/bloodshot-doors.md",
+        "docs/experiments/bloodshot-breakfast.md",
         "docs/experiments/open-maker.md",
         "docs/experiments/friend-rim.md",
         "docs/research-review-2026-10-21.md",
@@ -2541,7 +2845,8 @@
         "docs/experiments/jun-blender-fit.md",
         "docs/experiments/physika-wall.md",
         "docs/research/3d-and-motion-2026-12-23.md",
-        "docs/experiments/jun-gnm.md"
+        "docs/experiments/jun-gnm.md",
+        "docs/experiments/zero-hatch-warp.md"
       ],
       "followup_reviews": [
         {
@@ -5619,9 +5924,13 @@
       "licence_note": "MIT engine;Cairo,Pango,FFmpeg and host fonts retain independent terms. No bundled font redistribution or asset clearance.",
       "next_trial_or_retest_condition": "Recheck exact version,host/fonts/browser and requested new technique;not general qualification.",
       "evidence": [
+        "docs/experiments/epoch-clock.md",
+        "docs/experiments/agentic-focus-sparc.md",
+        "docs/experiments/astra-chart.md",
         "docs/experiments/cyberfirm-chart.md",
         "docs/experiments/manim-community-ascii-2026-11-17.md",
-        "docs/experiments/jobs32-chart.md"
+        "docs/experiments/jobs32-chart.md",
+        "docs/experiments/ibmvote-chart.md"
       ],
       "followup_reviews": []
     },
@@ -10808,6 +11117,13 @@
           "evidence": "docs/experiments/music-lab-zero-protocol.md",
           "outcome": "Three BitterBeep XY gestures captured on an Android tablet supplied short transitions, including reversed tails.",
           "next_trial_or_retest_condition": "Check internal audio per take. No phone accuracy comparison."
+        },
+        {
+          "date": "2026-12-27",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/air-keys.md",
+          "outcome": "Recorded separate Android beat and gate takes in a three-instrument arrangement.",
+          "next_trial_or_retest_condition": "Check live timing independently before any live use."
         }
       ]
     },
@@ -11733,6 +12049,7 @@
       ],
       "licence_note": "MIT code by Lovis Odin. Retain notice when distributing code.",
       "evidence": [
+        "docs/experiments/zero-fx.md",
         "docs/experiments/astra-cloud-lab-20261216.md"
       ],
       "reviewed": "2026-12-16",
@@ -13029,6 +13346,7 @@
       "licence_note": "CC0 sound kit. Verify selected files and retain the release manifest.",
       "next_trial_or_retest_condition": "Recheck terms when source or release changes.",
       "evidence": [
+        "docs/experiments/sonnet-sync.md",
         "docs/experiments/fw-sync.md"
       ]
     },
@@ -13292,6 +13610,25 @@
         "requirements_and_unknowns": "Runtime unverified. Unknown. No production use.",
         "recheck_trigger": "Recheck a first-party manual, samples, pricing and output terms before choosing a Music Lab task. Do not merge similarly named projects."
       }
+    },
+    {
+      "id": "uvr-mdx-inst-hq3",
+      "name": "UVR MDX-Net Inst HQ 3",
+      "url": "https://github.com/TRvlvr/model_repo/releases/tag/all_public_uvr_models",
+      "source_urls": [
+        "https://github.com/TRvlvr/model_repo/releases/tag/all_public_uvr_models"
+      ],
+      "reviewed": "2026-12-27",
+      "review_basis": "Local ONNX Runtime isolation on one supplied stereo teaser.",
+      "upstream_revision": "317554b07fe1ea5279a77f2b1520a41ea4b93432560c4ffd08792c30fddf9adc",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "The old narration receded, with some watery modulation under speech.",
+      "licence_note": "Checkpoint reuse terms unverified. Separate clearance required for the source mix and adaptation.",
+      "next_trial_or_retest_condition": "Compare with a clean music stem on a different authorised mix.",
+      "evidence": [
+        "docs/experiments/velvet-bed.md",
+        "docs/experiments/radio-bed-edges.md"
+      ]
     }
   ]
 }

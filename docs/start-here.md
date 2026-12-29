@@ -22,6 +22,8 @@ see the [one-frame test](productions/radar-redaction.md).
 
 ## Start a film
 
+For [0.20.0](plan-0.20.md#during-an-edit), select a previous correction and a relevant experiment in the existing brief. Compare recent footage and graphics before choosing shots. Keep a note of the decision and check the encoded result before review.
+
 Tell the agent the intended viewer/result, source material, language, aspect ratio,
 length, deadline and budget/tool limits. Unknown answers stay visible; ask only
 questions that change the production choice. A usable request can be:

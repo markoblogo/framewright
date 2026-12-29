@@ -375,8 +375,13 @@ def write(path, value):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ['inspect', 'map', 'retime', 'joins']:
+    for name in ['inspect', 'map', 'retime', 'joins', 'studio']:
         p = sub.add_parser(name); p.add_argument('spec', type=Path); p.add_argument('--output', type=Path, required=True)
+        if name == 'studio':
+            p.add_argument('--runtime', type=Path, required=True)
+            p.add_argument('--adapter', type=Path, required=True)
+            p.add_argument('--format', choices=['youtube', 'shorts', 'tiktok', 'vertical'], default='youtube')
+            p.add_argument('--correct-audio', action='store_true')
         if name == 'joins':
             p.add_argument('--context', type=float, default=1); p.add_argument('--join', type=int)
         if name == 'retime':
@@ -397,6 +402,14 @@ def main():
             with args.srt.open('x', encoding='utf-8') as f:
                 f.write(subtitles)
         write(args.output, result)
+    elif args.command == 'studio':
+        from studio_edit import review
+        review(args)
+        from studio_handoff import check
+        status = check(args.output)
+        write(args.output / 'handoff.json', status)
+        print(json.dumps(status))
+        return 0 if status['page'] else 2
     elif args.command == 'joins':
         join_pack(checked_map(args.spec), args.output, args.context, args.join)
     print(json.dumps({'command': args.command, 'output': str(args.output), 'publication_authorized': False}))
@@ -404,7 +417,7 @@ def main():
 
 if __name__ == '__main__':
     try:
-        main()
-    except (ValueError, OSError, KeyError, TypeError, AttributeError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
+        sys.exit(main())
+    except (ValueError, RuntimeError, OSError, KeyError, TypeError, AttributeError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
         print('Error: ' + str(exc), file=sys.stderr)
         sys.exit(1)

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Adopt the [0.20.0 production plan](docs/plan-0.20.md) for ordinary edits and delivery checks.
+- Add four optional skills for film planning, partnership tracking, YouTube packaging and production reviews.
+- Connect cut maps to local Studio reviews and check delivery files against the recorded version.
+- Record 29 films and 56 trials, including [The Squad](docs/productions/zero-census-episode-05.md) and [Beyond the Render V](docs/productions/btr-05.md).
+
 ## 0.19.0 — Mobile Video Delivery · experimental prerelease · 26 December 2026
 
 - [Compare autoplay and manual playback](docs/release-notes-0.19.0.md) on a physical phone, including failed media requests and recovery.
