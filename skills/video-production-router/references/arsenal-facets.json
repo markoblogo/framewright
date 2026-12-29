@@ -22209,6 +22209,85 @@
           "styles": [],
           "style_basis": "executed_case",
           "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--robot-on-a-ball",
+          "techniques": [
+            "portrait-detail-comparison"
+          ],
+          "version": "9.1",
+          "scope": "Portrait loop comparing a painting with a balancing robot. Revision 02 drops the moving annotation and stacked cube detail.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/robot-on-a-ball.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/robot-on-a-ball.md",
+              "provenance": "retained_report",
+              "note": "Stacked crops eliminated the need to track the cube."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/robot-on-a-ball.md",
+              "provenance": "retained_report",
+              "note": "The owner found the stacked comparison unclear."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/robot-on-a-ball.md",
+              "provenance": "retained_report",
+              "note": "The circle landed on the moving leg."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/robot-on-a-ball.md",
+              "provenance": "retained_report",
+              "note": "The full painting stays visible as one composition."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/robot-on-a-ball.md",
+              "provenance": "retained_report",
+              "note": "The accepted edit removes the misplaced annotation."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "1080x1920, 30 fps. Both downloaded masters matched their accepted copies."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/robot-on-a-ball.md",
+            "scope": "Owner accepted both revision 02 edits after rejecting the cube comparison."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Voice and framing changed together. No audience measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "robot-on-a-ball",
+            "portrait-detail-comparison"
+          ]
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
           "id": "ffmpeg--robot-crusher",
           "techniques": [
             "moving-title-placement"

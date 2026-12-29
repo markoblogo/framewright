@@ -23,6 +23,12 @@
   },
   "films": [
     {
+      "id": "robot-on-a-ball",
+      "source": "docs/productions/robot-on-a-ball.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported revision 02 on YouTube Shorts DfQbgBF444M and TikTok 7724779735175204117. One story."
+    },
+    {
       "id": "msgboard-film",
       "source": "docs/productions/msgboard.md",
       "basis": "owner_reported_published",
@@ -2460,6 +2466,14 @@
     }
   ],
   "trials": [
+    {
+      "id": "robot-on-a-ball",
+      "source": "docs/experiments/robot-on-a-ball.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "The moving annotation missed its target. The owner preferred the simpler cut."
+    },
     {
       "id": "msgboard-cutbay",
       "source": "docs/experiments/msgboard-cutbay.md",

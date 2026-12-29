@@ -40,6 +40,14 @@ Owner request, 27 December 2026. Keep the [public landing](site.md#0200-task--ke
 
 Chromium at 1280 and 390 CSS pixels showed v0.19.0, episode 4 and 13 notes with GitHub API and the playlist script blocked. The podcast iframe used WCnlzTk1sr8 and was removed on close. With network access the playlist advanced and QuadLab saved three stars after level one, with 18 base and 288 smooth OBJ faces. A synthetic next release, episode, issue and film rendered locally. Replacing the episode ID with the previous one failed the check.
 
+## Accuracy and production effort · added 29 December 2026
+
+Keep these checks within the current landing and delivery work. Leave commercial packaging to [0.21.0](plan-0.21.md).
+
+- Landing accuracy. Remove promotional hashtag suffixes from displayed titles across the feed, fallback and player. Preserve source metadata. Show the real Studio Notes heading, label historical samples with dates and distinguish completed stories, trials, methods, detailed profiles and the broader research list. Check the static page and interactive views on desktop and mobile. Verify the deployed build separately.
+- Effort audit. Start with the last 20 completed productions before the audit, extend to at most 30 for comparable formats and record the cutoff. Count each story once. Separate creation, revisions, checks, packaging and documentation. Record active operator time separately from unattended work. Report coverage and unknowns for missing timings, never infer labour from gaps between files.
+- Trace each repeated check to an actual catch or recovery. Identify reused assets and methods, compare like formats and nominate checks to keep, automate or retire. Test any proposed simplification against an ordinary production before changing safeguards. Keep raw time, cost and customer data private.
+
 ## Release review
 
 Review all five workstreams with links to evidence, outstanding gaps and explicit deferrals. Show an accepted ordinary production where a prior issue was caught early or a comparable recurrence was avoided, plus a reusable change. Demonstrate delivery integrity, independent coverage, recovery and comparable effort measurements. Run the repository, compatibility and distribution checks. Report only measured benefits.

@@ -1,5 +1,7 @@
 # Grow the lab without growing unsupported claims
 
+[Robot on a Ball](productions/robot-on-a-ball.md) · [Moving annotation, visual comparison and voice](experiments/robot-on-a-ball.md). Published revision 02 on [YouTube Shorts](https://youtube.com/shorts/DfQbgBF444M) and [TikTok](https://www.tiktok.com/@lumierenoire.films/video/7724779735175204117).
+
 [msgboard](productions/msgboard.md) · [Thread routing and retries](experiments/msgboard.md) · [CutBay sequence](experiments/msgboard-cutbay.md).
 
 [CutBay review](productions/cutbay-field-test.md) · [Chart correction, export and tile counts](experiments/cutbay-field-test.md).

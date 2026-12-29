@@ -6,6 +6,8 @@ Updated 26 December 2026. [Roadmap](roadmap.md) · [Public scope](public-scope.m
 
 Use the next suitable production for each comparison. Keep normal releases moving. The current published baseline is [0.19.0 · Mobile Video Delivery](release-notes-0.19.0.md).
 
+Next planned cycle · [0.21.0 · Commercial readiness & positioning](plan-0.21.md). The current cycle covers landing accuracy and an internal effort audit.
+
 ## Current baseline
 
 [Commercial Studio](release-notes-0.17.0.md) documents the completed internal pilot. [Studio Assets](release-notes-0.18.0.md) verifies a replacement sound on the same spot. See the [16 December audit](audits/studio-2026-12-16.md) for the accepted Keytremor transfer to Radar 15.

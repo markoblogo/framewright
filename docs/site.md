@@ -70,6 +70,12 @@ attempts. This is a conservative documented set, not an asserted lifetime total.
 they must never be described as139 qualified tools or independent experiments.
 No lifetime-film total is claimed from the older42-export registry.
 
+## Display rules
+
+Use the article heading after any ABVX metadata heading. Remove trailing promotional hashtags for display only, including the cover description and titles returned by the player. Preserve meaningful numbers, embedded tags and the raw feed used for change detection.
+
+The four large figures count completed stories, trial cases, routing methods and detailed tool profiles. Link the broader research list separately, including untested candidates. The profile and research totals must not be added together. The catalogue date refers to the evidence file, independently of the live channel feed.
+
 ## Tool and trial accounting
 
 Tool totals count review-ledger cards; trial totals count distinct executed cases
