@@ -1,4 +1,8 @@
 import unittest
+from unittest.mock import patch
+import datetime as dt
+import json
+import channel
 from build import selection, release, podcast, notes, read, GH
 
 
@@ -31,6 +35,34 @@ class Site(unittest.TestCase):
         self.assertEqual(list(selected),['0123456789B','0123456789C',*list(v['id'] for v in base[:4])])
         self.assertEqual(next(iter(selected)),'0123456789B')
         self.assertNotIn('0123456789A',selected)
+
+    def test_cross_playlist_updates(self):
+        now = dt.datetime(2026, 12, 29, tzinfo=dt.timezone.utc)
+        def upload(day, title='Demo'):
+            return dict(source='youtube', url=channel.WATCH + f'{day:011d}', title=title,
+                        publishedAt=f'2026-12-{day:02d}T00:00:00Z')
+        rows = [upload(i) for i in range(1, 8)]
+        before = channel.select(rows, {}, now)
+        rows.extend([upload(8),upload(9,'Hello | Beyond the Render #6'),
+                     upload(30),upload(8),dict(upload(12),source='other')])
+        after = channel.select(rows, before, now)
+        self.assertEqual([x['id'] for x in after['films']],[f'{i:011d}' for i in range(8,2,-1)])
+        self.assertEqual(after['episode'],[6,'00000000009','Hello'])
+        self.assertEqual(channel.select(rows[::-1],after,now),after)
+        self.assertEqual(channel.select(rows[:7],after,now,direct=True)['episode'],after['episode'])
+        with self.assertRaises(ValueError):
+            channel.select(rows[:2],after,now)
+
+    def test_channel_identity_and_outage(self):
+        feed = ('<feed xmlns="http://www.w3.org/2005/Atom" '
+                'xmlns:yt="http://www.youtube.com/xml/schemas/2015">'
+                '<entry><yt:channelId>foreign</yt:channelId></entry></feed>')
+        self.assertEqual(channel.atom(feed), [])
+        prior = dict(channel=dict(films=[{'id':'0123456789A'}]))
+        with patch.dict('os.environ',GITHUB_EVENT_NAME='schedule'), patch.object(
+                channel,'fetch',side_effect=[json.dumps(prior),OSError(),OSError()]):
+            with patch('builtins.print'), self.assertRaises(RuntimeError):
+                channel.refresh()
 
     def test_unpublished_note(self):
         rows = read('docs/editorial/series.json')['issues']

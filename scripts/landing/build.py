@@ -3,6 +3,7 @@ import datetime as dt
 import hashlib
 from html import escape as esc
 import json
+import os
 from pathlib import Path
 import re
 import shutil
@@ -97,7 +98,14 @@ def render(name, values):
     return re.sub(r'@@(\w+)@@', replace, (HERE / (name + '.in')).read_text())
 
 
+def current_episode(films, channel):
+    saved = podcast(films)
+    recent = channel.get('episode')
+    return recent if recent and recent[0] >= saved[0] else saved
+
+
 def build(assets, releases, out):
+    channel = json.loads(os.environ.get('FW_CHANNEL') or '{}')
     profile = read('docs/public-profile.json')
     evidence = read('docs/public-evidence.json')
     date = dt.date.fromisoformat(evidence['updated'])
@@ -109,7 +117,7 @@ def build(assets, releases, out):
                   reviews=len(read(REF/'review-ledger.json')['tools']),
                   films=len(evidence['films']), trials=len(evidence['trials']))
     require(min(counts.values()) > 0, 'Empty public catalogue')
-    num, video, title = podcast(evidence['films'])
+    num, video, title = current_episode(evidence['films'], channel)
     ep = f'Beyond the Render · Episode {num}'
     podcast_html = f"""<section class="hub-podcast" id="podcast" aria-labelledby="podcast-title">
 <p class="hub-label">LISTEN · WEEKLY PODCAST</p>
@@ -132,12 +140,14 @@ def build(assets, releases, out):
 <p>Explore the latest published build and the production work behind it.</p>
 <div><a href="{link}">Read release notes ↗</a><a href="{GH}/blob/main/docs/roadmap.md#next-release-goal">See the roadmap ↗</a></div></div>"""
     titles = selection(evidence['films'], profile['video_fallback'])
+    if channel:
+        titles = {row['id']: row['title'] for row in channel['films']}
     playlist = profile['playlist']
     require(re.fullmatch(r'[\w-]+', playlist) and len(titles) == 6 and
             all(re.fullmatch(ID, k) and v for k,v in titles.items()), 'Invalid video selection')
     first = next(iter(titles))
     state = dict(profile=profile, counts=counts, date=str(date), release=rel,
-                 podcast=video, studio_note=url, selected=list(titles))
+                 podcast=video, studio_note=url, selected=list(titles), channel=channel)
     values = dict(counts, PLAYLIST=playlist, ID=first, TITLE=esc(titles[first]),
                   PODCAST=podcast_html, EPISODE=ep, NOTES=notes_html, LOG=log,
                   ARCHIVE=f'<summary>All Studio Notes ({len(issues)})</summary><ul>{archive}</ul>',
@@ -157,7 +167,7 @@ def build(assets, releases, out):
         shutil.copyfile(assets/name, out/name)
     (out/'sitemap.xml').write_text(re.sub(r'<lastmod>.*?</lastmod>', f'<lastmod>{dt.datetime.now(dt.timezone.utc).date()}</lastmod>', (assets/'sitemap.xml').read_text()))
     for name, body in [('index.html',html),('app.js',js),('llms.txt',llms),('snapshot.json',json.dumps(state,indent=2,ensure_ascii=False)+'\n')]:
-        require('@@' not in body and 'OGhqLts5ZBM' not in body, name)
+        require(not re.search(r'@@[A-Z_]+@@', body) and 'OGhqLts5ZBM' not in body, name)
         (out/name).write_text(body)
     print(tag, ep, video, url, counts, first)
 

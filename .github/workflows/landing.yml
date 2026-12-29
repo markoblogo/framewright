@@ -1,5 +1,7 @@
 name: Refresh Framewright Pages
 on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
   push:
     branches: [main]
   # The Pages environment only accepts main. Never execute tag artifacts here.
@@ -16,8 +18,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  channel:
     if: github.repository == 'markoblogo/framewright' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    outputs:
+      changed: ${{ steps.feed.outputs.changed }}
+      channel: ${{ steps.feed.outputs.channel }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts/landing
+          persist-credentials: false
+      - id: feed
+        run: python3 scripts/landing/channel.py
+
+  publish:
+    needs: channel
+    if: github.event_name != 'schedule' || needs.channel.outputs.changed == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     environment:
@@ -42,6 +60,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" > releases.json
       - name: Render and check landing
+        env:
+          FW_CHANNEL: ${{ needs.channel.outputs.channel }}
         run: |
           python3 scripts/landing/test_site.py
           python3 scripts/landing/build.py legacy-assets releases.json public

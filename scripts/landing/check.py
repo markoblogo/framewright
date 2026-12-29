@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 import time
 from urllib.request import urlopen
-from build import read, release, podcast, notes, require
+from build import read, release, current_episode, notes, require
 
 
 def check(folder, releases):
@@ -14,7 +14,10 @@ def check(folder, releases):
     snapshot = json.loads((folder/'snapshot.json').read_text())
     rel = release(releases)
     evidence = read('docs/public-evidence.json')
-    _, video, _ = podcast(evidence['films'])
+    channel = snapshot.get('channel')
+    if channel:
+        require(snapshot['selected'] == [v['id'] for v in channel['films']], 'YouTube feed drift')
+    _, video, _ = current_episode(evidence['films'], channel or {})
     issues = notes(read('docs/editorial/series.json')['issues'])
     require(snapshot['release'] == rel and f'id="release" href="{rel["html_url"]}"' in page
             and rel['html_url'] in llms, 'Release drift')
