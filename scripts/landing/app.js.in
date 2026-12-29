@@ -19,7 +19,7 @@ function capturePlaylist(){
  const choice=FramewrightPlaylist.choose(player?.getPlaylist?.(),ids[index],userSelected||playlistLive);
  if(!choice)return;
  // The iframe can return a limited playlist that omits recent uploads.
- combined=!choice.ids.includes(ids[0]) || (userSelected&&!choice.ids.includes(ids[index]));
+ combined=ids.some((id,i)=>choice.ids[i]!==id);
  if(combined){
    ids=[...new Set([...ids,...choice.ids])];
    nativeIndexes=ids.map((_,i)=>i);
@@ -28,9 +28,9 @@ function capturePlaylist(){
  }
  playlistLive=true;
  const data=player?.getVideoData?.();if(data?.video_id===ids[index]&&data.title)titles[ids[index]]=data.title;
- $('#playlist-status').textContent=(combined?'Selected films + YouTube playlist · ':'Live YouTube playlist · ')+ids.length+' films available.';show();
+ $('#playlist-status').textContent=(combined?'Recent films + Framewright playlist · ':'Live YouTube playlist · ')+ids.length+' films available.';show();
 }
-window.onYouTubeIframeAPIReady=()=>{apiReady=true;player=new YT.Player('player',{host:'https://www.youtube-nocookie.com',width:'100%',height:'100%',playerVars:{listType:'playlist',list:'@@PLAYLIST@@',playsinline:1,origin:location.origin,rel:0},events:{onReady:()=>{capturePlaylist();for(let i=1;i<=8;i++)setTimeout(()=>{if(!playlistLive)capturePlaylist();},i*700);},onStateChange:e=>{if(e.data===1){playing=true;$('#play').style.display='none';const n=nativeIndexes.indexOf(player.getPlaylistIndex());if(n>=0&&n<ids.length){index=n;$('#film-count').textContent=String(n+1).padStart(2,'0')+' / '+ids.length;$('#film-title').textContent=titles[ids[n]]||'Framewright experiment';}}},onError:()=>{$('#playlist-status').textContent='YouTube playback unavailable here. Open the full playlist ↗';}}});};
+window.onYouTubeIframeAPIReady=()=>{apiReady=true;player=new YT.Player('player',{host:'https://www.youtube-nocookie.com',width:'100%',height:'100%',playerVars:{listType:'playlist',list:'@@PLAYLIST@@',playsinline:1,origin:location.origin,rel:0},events:{onReady:()=>{capturePlaylist();for(let i=1;i<=8;i++)setTimeout(()=>{if(!playlistLive)capturePlaylist();},i*700);},onStateChange:e=>{if(e.data===1){playing=true;$('#play').style.display='none';const n=nativeIndexes.indexOf(player.getPlaylistIndex());if(n>=0&&n<ids.length){index=n;$('#film-count').textContent=String(n+1).padStart(2,'0')+' / '+ids.length;$('#film-title').textContent=titles[ids[n]]||'Framewright experiment';}}},onError:()=>{$('#playlist-status').textContent='YouTube playback unavailable here. Open the Framewright playlist ↗';}}});};
 new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){const script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';script.onerror=()=>{$('#playlist-status').textContent='Selected examples · open the playlist for the latest additions.';};document.head.append(script);o.disconnect();}},{rootMargin:'200px'}).observe($('#work'));
 $('#play').onclick=()=>{userSelected=true;if(player?.playVideoAt&&playlistLive){$('#play').style.display='none';if(combined){player.loadPlaylist(ids,index);}else{player.playVideoAt(nativeIndexes[index]);}}else{const f=document.createElement('iframe');f.title=titles[ids[index]]||'Framewright film';f.src='https://www.youtube-nocookie.com/embed/'+ids[index]+'?autoplay=1&list=@@PLAYLIST@@&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;$('#player').replaceWith(f);$('#play').style.display='none';}};
 $('#contact-form').onsubmit=e=>{e.preventDefault();const n=$('#name').value.trim(),email=$('#email').value.trim(),m=$('#message').value.trim();if(!n||!email||!m)return;const body=m+'\n\nFrom: '+n+' <'+email+'>';location.href='mailto:a.biletskiy@gmail.com?subject='+encodeURIComponent('Framewright enquiry from '+n)+'&body='+encodeURIComponent(body);$('#form-status').textContent='Your email app should open with a draft. Review it there and send when ready. You can also email the address shown on this page.';};
