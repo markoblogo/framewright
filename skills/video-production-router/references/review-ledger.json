@@ -14,6 +14,44 @@
   },
   "tools": [
     {
+      "id": "msgboard",
+      "name": "Hugging Face msgboard",
+      "url": "https://github.com/huggingface/msgboard",
+      "source_urls": [
+        "https://github.com/huggingface/msgboard",
+        "https://github.com/huggingface/msgboard/blob/5180cfec173cfc3224d4461b9f18e0fe63bf0295/LICENSE"
+      ],
+      "reviewed": "2026-12-29",
+      "review_basis": "Two scripted accounts, browser task answers, retry and local restart.",
+      "upstream_revision": "5180cfec173cfc3224d4461b9f18e0fe63bf0295",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Anchored tasks preserved reply destinations. Repeating the request ID returned the original message.",
+      "licence_note": "Apache-2.0 at the tested revision. Attached media has separate rights.",
+      "next_trial_or_retest_condition": "Check concurrent decisions before any shared use.",
+      "evidence": [
+        "docs/experiments/msgboard.md"
+      ]
+    },
+    {
+      "id": "cutbay",
+      "name": "CutBay",
+      "url": "https://app.cutbay.ai/",
+      "source_urls": [
+        "https://app.cutbay.ai/",
+        "https://help.cutbay.ai/en/articles/16971790-how-can-i-customize-my-video-export-settings"
+      ],
+      "reviewed": "2026-12-29",
+      "review_basis": "Template, chat correction, original motion design and native MP4 inspection.",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Nine timed scenes rendered. Local repair needed for a missing metric and audio.",
+      "licence_note": "Hosted service. Check current usage terms and clear supplied assets separately.",
+      "next_trial_or_retest_condition": "Retest on a change to chart layout or silent export handling.",
+      "evidence": [
+        "docs/experiments/cutbay-field-test.md",
+        "docs/experiments/msgboard-cutbay.md"
+      ]
+    },
+    {
       "id": "ustm-1",
       "name": "USTM-1",
       "url": "https://github.com/Mingaycat/USTM-1",
@@ -1136,7 +1174,8 @@
         "docs/experiments/velvet-outro.md",
         "docs/experiments/tidenook.md",
         "docs/experiments/casio-ustm.md",
-        "docs/experiments/btr-05-null.md"
+        "docs/experiments/btr-05-null.md",
+        "docs/experiments/oldmaps-timemap.md"
       ],
       "followup_reviews": [
         {

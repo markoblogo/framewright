@@ -53,7 +53,7 @@ def podcast(films):
 
 
 def selection(films, fallback):
-    # Only use public titles and owner-confirmed watch links after the curated lead.
+    # Only use public titles and owner-confirmed watch links above the curated lead, newest first.
     baseline = {v['id']: v['title'] for v in fallback}
     anchor = next(iter(baseline))
     new = {}
@@ -66,12 +66,10 @@ def selection(films, fallback):
         match = re.fullmatch(r'([^\n]{1,125}) · https://youtu\.be/(' + ID + ')', note)
         if match and 'http' not in match[1]:
             if match[2] == anchor:
-                new.clear()
-            elif match[2] not in baseline:
-                new[match[2]] = match[1]
-    if not any('youtu.be/'+anchor in x.get('index_note','') for x in films):
-        return baseline
-    return dict((list(new.items())[::-1] + list(baseline.items()))[:6])
+                return dict(list((new | baseline).items())[:6])
+            if match[2] not in baseline:
+                new.setdefault(match[2], match[1])
+    return baseline
 
 
 def notes(issues):

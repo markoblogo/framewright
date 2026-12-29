@@ -25,7 +25,10 @@ class Site(unittest.TestCase):
             return dict(basis='owner_reported_published',index_note='Film · https://youtu.be/'+video)
         old, lead, new = film('0123456789A'), film(base[0]['id']), film('0123456789B')
         self.assertEqual(next(iter(selection([old],base))),base[0]['id'])
-        selected = selection([old,lead,new,dict(old,basis='accepted')],base)
+        second = film('0123456789C')
+        episode = dict(old,index_note='Beyond the Render #6 · https://youtu.be/0123456789D')
+        selected = selection([dict(old,basis='accepted'),new,episode,new,second,lead,old],base)
+        self.assertEqual(list(selected),['0123456789B','0123456789C',*list(v['id'] for v in base[:4])])
         self.assertEqual(next(iter(selected)),'0123456789B')
         self.assertNotIn('0123456789A',selected)
 

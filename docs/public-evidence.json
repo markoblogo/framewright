@@ -23,6 +23,24 @@
   },
   "films": [
     {
+      "id": "msgboard-film",
+      "source": "docs/productions/msgboard.md",
+      "basis": "owner_reported_published",
+      "index_note": "Two agents, one inbox. Local msgboard review with CutBay diagram · https://youtu.be/K0iXrPf3qz4"
+    },
+    {
+      "id": "cutbay-field-test-film",
+      "source": "docs/productions/cutbay-field-test.md",
+      "basis": "owner_reported_published",
+      "index_note": "CutBay AI Review: Why Fixing a Chart Cost More Than Starting Over · https://youtu.be/uDRKQtOx8v8"
+    },
+    {
+      "id": "oldmaps-timemap-film",
+      "source": "docs/productions/oldmaps-timemap.md",
+      "basis": "owner_reported_published",
+      "index_note": "Why Does Shakespeare Disappear? Testing OldMapsOnline in 1575 · https://youtu.be/U1AVNz8ru1E"
+    },
+    {
       "id": "btr-05-film",
       "source": "docs/productions/btr-05.md",
       "basis": "owner_reported_published",
@@ -31,20 +49,20 @@
     {
       "id": "casio-ustm-film",
       "source": "docs/productions/casio-ustm.md",
-      "basis": "documented_completed_film",
-      "index_note": "Calculator chatbot and six prompt variants"
+      "basis": "owner_reported_published",
+      "index_note": "A calculator chatbot answers back · https://youtu.be/wQ9TKB1iPzk"
     },
     {
       "id": "zero-gui-warp-film",
       "source": "docs/productions/zero-gui-warp.md",
-      "basis": "documented_completed_film",
-      "index_note": "ZERO latch cues and market dust in one English film"
+      "basis": "owner_reported_published",
+      "index_note": "OpenGame GUI and NVIDIA Warp · Eight frames and 2,400 particles · https://youtu.be/-p5h8RkG0xg"
     },
     {
       "id": "retake-trio-film",
       "source": "docs/productions/retake-trio.md",
-      "basis": "documented_completed_film",
-      "index_note": "Copper Rain · Third Voice in Retake"
+      "basis": "owner_reported_published",
+      "index_note": "Copper Rain · Third Voice in Retake · https://youtu.be/MWbL2B3ZaUo"
     },
     {
       "id": "vaibolet-winter",
@@ -2442,6 +2460,38 @@
     }
   ],
   "trials": [
+    {
+      "id": "msgboard-cutbay",
+      "source": "docs/experiments/msgboard-cutbay.md",
+      "tool_ids": [
+        "cutbay"
+      ],
+      "index_note": "Two-path diagram with reverse arrival order"
+    },
+    {
+      "id": "msgboard",
+      "source": "docs/experiments/msgboard.md",
+      "tool_ids": [
+        "msgboard"
+      ],
+      "index_note": "Reverse-order task answers and local request retries"
+    },
+    {
+      "id": "cutbay-field-test",
+      "source": "docs/experiments/cutbay-field-test.md",
+      "tool_ids": [
+        "cutbay"
+      ],
+      "index_note": "Chart substitution, native export and tile counts"
+    },
+    {
+      "id": "oldmaps-timemap",
+      "source": "docs/experiments/oldmaps-timemap.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Separating editorial enlargement from live map zoom"
+    },
     {
       "id": "btr-05-null",
       "source": "docs/experiments/btr-05-null.md",
