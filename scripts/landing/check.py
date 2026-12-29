@@ -4,7 +4,8 @@ from pathlib import Path
 import sys
 import time
 from urllib.request import urlopen
-from build import read, release, current_episode, notes, require
+from html import escape
+from build import display_title, REF, read, release, current_episode, notes, require
 
 
 def check(folder, releases):
@@ -26,6 +27,15 @@ def check(folder, releases):
             and 'podcastPlay.dataset.video' in js, 'Episode drift')
     require(snapshot['studio_note'] == issues[0][1] and issues[0][1] in llms
             and all(row[1] in page for row in issues), 'Article drift')
+    require('ABVX metadata' not in page and all(escape(row[2]) in page for row in issues), 'Article title drift')
+    if channel:
+        lead = escape(display_title(channel['films'][0]['title']))
+        require(f'alt="{lead}"' in page and f'>{lead}<' in page, 'Film title drift')
+    profiles = len(read(REF/'tools.json')['tools'])
+    reviews = len(read(REF/'review-ledger.json')['tools'])
+    require(f'data-count="profiles">{profiles}<' in page and
+            f'Full research list · {reviews} entries' in page and
+            'including untested tools' in page, 'Tool catalogue drift')
     for key in ('films','trials'):
         total = len(evidence[key])
         require(snapshot['counts'][key] == total and f'data-count="{key}">{total}<' in page, key)

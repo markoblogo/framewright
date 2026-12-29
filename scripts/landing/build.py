@@ -73,6 +73,20 @@ def selection(films, fallback):
     return baseline
 
 
+def display_title(raw):
+    # Preserve issue numbers, embedded tags and titles made entirely of tags.
+    title = raw.strip()
+    clean = re.sub(r'(?:\s+#[^\W\d]\w*)+$', '', title)
+    return title if re.fullmatch(r'#[^\W\d]\w*', clean) else clean
+
+
+def article_title(text):
+    for heading in re.findall(r'^# (.+)', text, re.M):
+        if heading.strip() and heading.strip().casefold() != 'abvx metadata':
+            return heading.strip()
+    raise ValueError('Missing Studio Notes article heading')
+
+
 def notes(issues):
     entries = []
     for item in issues:
@@ -83,7 +97,7 @@ def notes(issues):
         path = (ROOT / item['post']).resolve()
         require(path.is_relative_to(ROOT / 'docs/editorial'), 'Invalid article path')
         text = path.read_text()
-        title = re.search(r'^# (.+)', text, re.M)[1].strip()
+        title = article_title(text)
         n = int(item['id'].split('-')[-1])
         summary = re.search(r'^Excerpt: (.+)', text, re.M)
         blurb = summary[1] if summary else ('Special edition' if item.get('edition') == 'special' else 'Studio Notes') + f' · Issue {n}'
@@ -118,6 +132,7 @@ def build(assets, releases, out):
                   films=len(evidence['films']), trials=len(evidence['trials']))
     require(min(counts.values()) > 0, 'Empty public catalogue')
     num, video, title = current_episode(evidence['films'], channel)
+    title = display_title(title)
     ep = f'Beyond the Render · Episode {num}'
     podcast_html = f"""<section class="hub-podcast" id="podcast" aria-labelledby="podcast-title">
 <p class="hub-label">LISTEN · WEEKLY PODCAST</p>
@@ -142,6 +157,7 @@ def build(assets, releases, out):
     titles = selection(evidence['films'], profile['video_fallback'])
     if channel:
         titles = {row['id']: row['title'] for row in channel['films']}
+    titles = {vid: display_title(raw) for vid, raw in titles.items()}
     playlist = profile['playlist']
     require(re.fullmatch(r'[\w-]+', playlist) and len(titles) == 6 and
             all(re.fullmatch(ID, k) and v for k,v in titles.items()), 'Invalid video selection')
@@ -151,13 +167,13 @@ def build(assets, releases, out):
     values = dict(counts, PLAYLIST=playlist, ID=first, TITLE=esc(titles[first]),
                   PODCAST=podcast_html, EPISODE=ep, NOTES=notes_html, LOG=log,
                   ARCHIVE=f'<summary>All Studio Notes ({len(issues)})</summary><ul>{archive}</ul>',
-                  STATUS=f'Catalogue · {date} · {counts["profiles"]} detailed tool profiles. Trials include partial and failed attempts. Review entries include untested candidates.',
+                  STATUS=f'Evidence updated {date} · <a href="{GH}/blob/main/skills/video-production-router/references/review-ledger.json">Full research list · {counts["reviews"]} entries</a> including untested tools.',
                   RELEASE=f'<a id="release" href="{link}" target="_blank" rel="noopener">{tag} <span>· {label} ↗</span></a>')
     js = render('app.js', dict(PLAYLIST=playlist, COUNTS=json.dumps(counts),
                 PROFILE=json.dumps(profile), IDS=json.dumps(list(titles)), TITLES=json.dumps(titles)))
     html = render('index.html', dict(values, HASH=hashlib.sha256(js.encode()).hexdigest()[:14]))
     llms = render('llms.txt', dict(POD=video, NOTE=url, EPISODE=f'{ep} — {title}',
-                  STATUS=('{date} · {films} documented films, {trials} executed trial cases, {methods} methods, {reviews} tool reviews and {profiles} detailed tool profiles.').format(date=date, **counts),
+                  STATUS=('{date} · {films} completed stories across all formats, {trials} trials including partial and failed attempts, {methods} production methods and {profiles} detailed tool profiles. The wider research list contains {reviews} entries including untested tools.').format(date=date, **counts),
                   RELEASE=f'[Published {label} {tag}]({link})'))
     require(not out.exists(), 'Choose a new output directory')
     out.mkdir()

@@ -12,6 +12,11 @@ applyProfile(@@PROFILE@@);
 let ids=@@IDS@@;
 const titles=@@TITLES@@;
 let index=0,player,playing=false,apiReady=false,playlistLive=false,userSelected=false,nativeIndexes=[],combined=false;
+function displayTitle(raw){
+ const title=raw.trim();
+ const clean=title.replace(/(?:\s+#[\p{L}_][\p{L}\p{N}_]*)+$/u,'');
+ return /^#[\p{L}_][\p{L}\p{N}_]*$/u.test(clean)?title:clean;
+}
 function show(){const id=ids[index];$('#film-cover').src='https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg';$('#film-cover').onerror=function(){this.onerror=null;this.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';};$('#film-cover').alt=titles[id]||'Framewright film preview';$('#film-title').textContent=titles[id]||'Framewright experiment';$('#film-count').textContent=String(index+1).padStart(2,'0')+' / '+String(ids.length).padStart(2,'0');$('#left-preview img').src='https://i.ytimg.com/vi/'+ids[(index-1+ids.length)%ids.length]+'/mqdefault.jpg';$('#right-preview img').src='https://i.ytimg.com/vi/'+ids[(index+1)%ids.length]+'/mqdefault.jpg';$('#play').style.display=playing?'none':'block';}
 function select(delta){userSelected=true;if(player?.pauseVideo)player.pauseVideo();index=(index+delta+ids.length)%ids.length;playing=false;show();}
 $('#prev').onclick=$('#left-preview').onclick=()=>select(-1);$('#next').onclick=$('#right-preview').onclick=()=>select(1);show();
@@ -27,7 +32,7 @@ function capturePlaylist(){
    ids=choice.ids;nativeIndexes=choice.nativeIndexes;index=choice.index;
  }
  playlistLive=true;
- const data=player?.getVideoData?.();if(data?.video_id===ids[index]&&data.title)titles[ids[index]]=data.title;
+ const data=player?.getVideoData?.();if(data?.video_id===ids[index]&&data.title)titles[ids[index]]=displayTitle(data.title);
  $('#playlist-status').textContent=(combined?'Recent films + Framewright playlist · ':'Live YouTube playlist · ')+ids.length+' films available.';show();
 }
 window.onYouTubeIframeAPIReady=()=>{apiReady=true;player=new YT.Player('player',{host:'https://www.youtube-nocookie.com',width:'100%',height:'100%',playerVars:{listType:'playlist',list:'@@PLAYLIST@@',playsinline:1,origin:location.origin,rel:0},events:{onReady:()=>{capturePlaylist();for(let i=1;i<=8;i++)setTimeout(()=>{if(!playlistLive)capturePlaylist();},i*700);},onStateChange:e=>{if(e.data===1){playing=true;$('#play').style.display='none';const n=nativeIndexes.indexOf(player.getPlaylistIndex());if(n>=0&&n<ids.length){index=n;$('#film-count').textContent=String(n+1).padStart(2,'0')+' / '+ids.length;$('#film-title').textContent=titles[ids[n]]||'Framewright experiment';}}},onError:()=>{$('#playlist-status').textContent='YouTube playback unavailable here. Open the Framewright playlist ↗';}}});};

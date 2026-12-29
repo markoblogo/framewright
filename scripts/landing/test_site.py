@@ -3,10 +3,28 @@ from unittest.mock import patch
 import datetime as dt
 import json
 import channel
-from build import selection, release, podcast, notes, read, GH
+from build import display_title, article_title, selection, release, podcast, notes, read, GH
 
 
 class Site(unittest.TestCase):
+    def test_display_title(self):
+        for raw, expected in [
+            ('Robot on a Ball #Picasso #Robotics', 'Robot on a Ball'),
+            ('Studio #12 #AI', 'Studio #12'),
+            ('C# and #AI in 3D', 'C# and #AI in 3D'),
+            ('#OnlyTag #Second', '#OnlyTag #Second'),
+            ('#AI in cinema #Cinema', '#AI in cinema'),
+            ('Music #музыка #AI_2026', 'Music'),
+        ]:
+            self.assertEqual(display_title(raw), expected)
+
+    def test_article_headings(self):
+        self.assertEqual(article_title('# ABVX metadata\n# Real headline'), 'Real headline')
+        with self.assertRaises(ValueError):
+            article_title('# ABVX metadata')
+        self.assertEqual(notes(read('docs/editorial/series.json')['issues'])[-1][2],
+                         'Making AI Video Production Repeatable')
+
     def test_release_order_and_drafts(self):
         def row(n, draft=False):
             tag = f'v0.{n}.0'

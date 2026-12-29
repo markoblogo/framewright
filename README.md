@@ -18,7 +18,7 @@ Some films need no new generated video. For each scene we consider the desired
 effect, the available material and the cost of making a revision.
 
 [Production methods and evidence](docs/audits/studio-capabilities-2026-12-12.md) ·
-[Release plan through v0.20](docs/roadmap.md#release-sequence)
+[Release plan through v0.21](docs/roadmap.md#release-sequence)
 
 Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains
@@ -55,7 +55,7 @@ compare revisions and review delivery packages. The router includes a local
 selection reader. TONFELD itself is a separate application.
 
 [Release notes](docs/release-notes-0.15.0.md) ·
-[15 films and 32 experiments](docs/audits/radar-2026-12-13.md) ·
+[Radar audit sample, 8–13 December 2026 · 15 films and 32 experiments](docs/audits/radar-2026-12-13.md) ·
 [Published releases and downloads](https://github.com/markoblogo/framewright/releases)
 
 The research unit is a real production: a creative result, the combination of

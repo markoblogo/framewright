@@ -87,6 +87,7 @@ connects these milestones to existing work. Versions describe scope, not dates o
 | 0.18 · Studio Assets | Identify what can be reused, licensed or transferred. | Trace a selected component to its source, licence, dependencies and replacement route. Separate original work, restricted media and account-bound access. |
 | 0.19 · Mobile Video Delivery | Keep the primary action available while video loads. | Compare two routes on a phone and verify fallback and recovery. |
 | [0.20 · Production Intelligence & Delivery](plan-0.20.md) | Catch repeat mistakes before review and reduce duplicate package checks. | Compare actual edits, skill decisions and measured delivery effort. Keep failures and recovery evidence. |
+| [0.21 · Commercial readiness & positioning](plan-0.21.md) | Help a prospective client choose a service and evaluate sample work. | Three to five documented cases, scoped offers and a tested enquiry and handoff path. |
 
 Start recording rights and labour now. Defer broad semantic search until basic
 retrieval is tested. Preserve MIT scope and the existing boundary for private media.
