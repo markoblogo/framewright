@@ -50,7 +50,9 @@ Visitors see the built version immediately, even when GitHub API calls are block
   `Title · https://youtu.be/VIDEO_ID` above the curated lead enter the selection.
   Podcast episodes have a separate slot. Keep the lead in place to separate
   earlier records. The saved selection refreshes on deployment from main,
-  independently of YouTube playlist updates.
+  independently of YouTube playlist updates. If the embedded playlist omits
+  the saved lead, keep the six films first and append unique playlist entries.
+  The player uses that same order for playback.
 - Release CI checks the rendered catalogue, project selection, latest published
   release including prereleases, episode and notes. Pages compares the public
   HTML, JS, snapshot and text summary byte for byte with the deployment.
