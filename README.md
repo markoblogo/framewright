@@ -18,7 +18,7 @@ Some films need no new generated video. For each scene we consider the desired
 effect, the available material and the cost of making a revision.
 
 [Production methods and evidence](docs/audits/studio-capabilities-2026-12-12.md) ·
-[Release plan through v0.19](docs/roadmap.md#release-sequence)
+[Release plan through v0.20](docs/roadmap.md#release-sequence)
 
 Development prioritises the owner's working studio: better reuse, fewer repeated
 corrections and reliable continuation of real productions. The repository remains

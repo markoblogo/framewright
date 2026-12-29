@@ -1,5 +1,7 @@
 # Tool review and test inventory
 
+[Retake, OpenGame GUI and NVIDIA Warp](research/retake-gui-warp.md) · [RETAKE-01 completed](experiments/retake-trio.md) for Music Lab. [GUI-REF-01](experiments/zero-ward-hud.md) and [WARP-CPU-01](experiments/zero-hatch-warp.md) tested on ZERO.
+
 [Jun DJ](experiments/jun-dj-zero-protocol.md) · Short gestures worked for the two reference shots. Cut to the beat in the edit and check hand contact on reuse.
 
 [Zero Protocol](experiments/music-lab-zero-protocol.md) · Composition trial complete. Verify browser timing and internal audio on reuse.

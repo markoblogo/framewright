@@ -7,7 +7,7 @@
     "weekday": "Monday",
     "time": "10:00",
     "timezone": "Europe/Paris",
-    "next_planned_date": "2026-12-14",
+    "next_planned_date": "2027-01-04",
     "scheduler": "Codex thread heartbeat"
   },
   "publication_policy": "draft_only_owner_publishes",
@@ -1325,6 +1325,76 @@
         "archive_count": 13
       },
       "prepared_source_receipt_sha256": "8310b5c2acc618e9d068ffec04c07fd461ea491b3f1ed792bfcac3edf2eb2e71"
+    },
+    {
+      "date": "2026-12-28",
+      "edition": "weekly",
+      "baseline_git_head": "9d6a401431b6f4797b1b6e9d351418b28aa71d42",
+      "source_sha256": {
+        "docs/productions/quadlab-autoplay.md": "390b74036814b4594d56294830009293b08ed835b64d0d126d212171e892a739",
+        "docs/experiments/fw-hero.md": "7feb12fc7b5b33eb3d5f5dc69d0fcd8c590cbc49509f0f0193ee101cf4151d7b",
+        "docs/release-notes-0.19.0.md": "3208cc4d6e0059f55cfbadfe9a1d51ed65628373fe5663bc1056b1ca693b8084"
+      },
+      "book_source": {
+        "chapters": [
+          "C10"
+        ],
+        "cases": [
+          "P05"
+        ],
+        "gaps": [
+          "G10"
+        ],
+        "new_reader_reproductions": 0,
+        "gap_status_changes": [],
+        "status": "candidate_material",
+        "intended_reuse": [
+          "poster transition revision",
+          "separate link availability from game load",
+          "broken media exercise"
+        ],
+        "chapter_approval": false,
+        "readiness_change": false
+      },
+      "covered_capabilities": [
+        "Physical mobile delivery comparison",
+        "Frame review across poster handoff",
+        "404 fallback"
+      ],
+      "cover": {
+        "file": "studio-notes-14-cover.png",
+        "sha256": "918d06b94058b4b401b2d68ec61b29b4bd5ff94b23302c6e7f142f034198cea7",
+        "width": 1672,
+        "height": 941,
+        "format": "PNG",
+        "bytes": 2333470,
+        "headline": "What the Poster Saved",
+        "series_issue_label": "Framewright Studio Notes 14",
+        "alt": "A strip of film curls beneath a phone showing an amber desert and a play symbol. The cover reads What the Poster Saved and Framewright Studio Notes 14.",
+        "tool": "built-in imagegen, original, no references",
+        "prompt_file": "cover-prompt.txt",
+        "prompt_sha256": "28f2c045f0e2348b6fb3a848758b5ef457c29a268c3dc30496f39c49d4cd2e38",
+        "full_size_visual_review": "pass",
+        "reduced_400px_review": "pass",
+        "text_accuracy_review": "pass",
+        "owner_approval": "pending",
+        "resource_accounting": "built-in generation, cost unknown",
+        "illustration_status": "editorial cover only, book reuse not cleared",
+        "prompt": "Original landscape 16:9 editorial cover for a filmmaking journal. Render exactly these two text elements, no other writing or numerals: headline \"What the Poster Saved\" and small series line \"Framewright Studio Notes 14\". Set the series line in a crisp pale teal sans serif above the large warm ivory headline, left aligned, generous margins. Break headline across two lines after the, exact spelling and case. On the right a beautifully art directed studio photograph of a single modern smartphone resting diagonally on a tactile charcoal tabletop. Its screen shows an abstract teal and amber cinematic desert landscape with a single ivory triangular play symbol. From under the phone emerges a curled dark strip of cinematic film containing successive frames of that landscape. Soft grazing light, physical shadows, subtle grain. No logos, extra text, UI labels, graphs, or watermarks. Quiet, sophisticated, legible at thumbnail size."
+      },
+      "id": "studio-notes-14",
+      "post": "docs/editorial/2026-12-28-framewright-studio-notes-14.md",
+      "sources": "docs/editorial/2026-12-28-framewright-studio-notes-14-sources.json",
+      "state": "draft",
+      "blog_url": null,
+      "advances_weekly_baseline": true,
+      "sha256": "8afb3719bfcefe5ee483ed9595f4f9e04b6f9798e96bff7371dd6cb2f011d97e",
+      "source_receipt_sha256": "310264ae610e5ac7dc2ec07538e6b1d8b6969ec6353b5e185a6e4a1b839cfb89",
+      "youtube_urls": [
+        "https://youtu.be/5t_wIcpYdA0"
+      ],
+      "publication_observations": [],
+      "delivery_state": "ready_to_deliver"
     }
   ],
   "automation": {

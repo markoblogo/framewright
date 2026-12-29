@@ -1,6 +1,6 @@
 {
   "schema": "framewright-book-materials-v1",
-  "updated": "2026-12-14",
+  "updated": "2026-12-28",
   "language_of_working_docs": "ru",
   "book_language": "not_decided",
   "scope": "Video-production methods with Framewright and without it; parallel routes, same outcome criteria",
@@ -315,7 +315,10 @@
     "docs/experiments/radar11-ranges-20261213.md": "e9472d8ee662c1f87428febccffd2ca3ab5b12709ddcf63521505429451c6af2",
     "docs/experiments/radar11-phases-20261213.md": "ef973051303dade57ec904626dce101459a084a10a702596d332bade1b0bee15",
     "docs/experiments/radar15-loop-20261213.md": "ef1aec7f22d12e53bc06aa862f7e7f8c5db175d41089fd1090826ee6b889f83c",
-    "docs/release-readiness-0.15.0-2026-12-13.md": "9f933624b872446f1bbf59d550061b1ab9c8f8238b622116119e093a8ae32c6b"
+    "docs/release-readiness-0.15.0-2026-12-13.md": "9f933624b872446f1bbf59d550061b1ab9c8f8238b622116119e093a8ae32c6b",
+    "docs/productions/quadlab-autoplay.md": "390b74036814b4594d56294830009293b08ed835b64d0d126d212171e892a739",
+    "docs/experiments/fw-hero.md": "7feb12fc7b5b33eb3d5f5dc69d0fcd8c590cbc49509f0f0193ee101cf4151d7b",
+    "docs/release-notes-0.19.0.md": "3208cc4d6e0059f55cfbadfe9a1d51ed65628373fe5663bc1056b1ca693b8084"
   },
   "editorial_source_index": "docs/editorial/series.json",
   "post_reuse_requires": [
@@ -658,6 +661,34 @@
       },
       "working_material_sha256": {
         "docs/book/updates-2026-12-14.md": "6d81f67663e3c047e3137959c23b8b26e4d51322d681a9b70c0e1f8c03219455"
+      }
+    },
+    {
+      "chapters": [
+        "C10"
+      ],
+      "cases": [
+        "P05"
+      ],
+      "gaps": [
+        "G10"
+      ],
+      "new_reader_reproductions": 0,
+      "gap_status_changes": [],
+      "date": "2026-12-28",
+      "file": "docs/book/updates-2026-12-28.md",
+      "editorial_issue": "studio-notes-14",
+      "book_source_article": "docs/editorial/2026-12-28-framewright-studio-notes-14.md",
+      "chapter_status": "working_notes_only",
+      "rights": "specific_book_illustrations_not_cleared",
+      "book_readiness_threshold_changed": false,
+      "source_sha256": {
+        "docs/productions/quadlab-autoplay.md": "390b74036814b4594d56294830009293b08ed835b64d0d126d212171e892a739",
+        "docs/experiments/fw-hero.md": "7feb12fc7b5b33eb3d5f5dc69d0fcd8c590cbc49509f0f0193ee101cf4151d7b",
+        "docs/release-notes-0.19.0.md": "3208cc4d6e0059f55cfbadfe9a1d51ed65628373fe5663bc1056b1ca693b8084"
+      },
+      "working_material_sha256": {
+        "docs/book/updates-2026-12-28.md": "0a7017050490b63999c8c0ef8de4368afc47a98d953662b455c2f169c2273b00"
       }
     }
   ],

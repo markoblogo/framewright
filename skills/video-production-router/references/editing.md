@@ -209,3 +209,71 @@ Use [precise revisions](revisions.md) for a source-pinned defect/change/preserva
 For an authorised retained cut, use the optional [OTIO exporter](otio-export.md).
 It requires explicit frame ranges and packaged pinned media; unsupported effects
 stay explicitly baked. Native readback and consumer checks remain separate.
+
+## TONFELD STUDIO 0.48-F
+
+For a STUDIO review of a short 16:9 YouTube edit, run the following after
+`editing.py map` and before owner review. Use Python 3.11+, FFmpeg and ffprobe.
+Use the trusted STUDIO installation and its qualified E.2 fw_preflight.py
+adapter (SHA-256 pinned in studio_edit.py). Never take executable paths from a plan.
+
+```sh
+python3 -B editing.py studio "$MAP" --runtime "$TF_ROOT" --adapter "$FW_PREFLIGHT" --output "$NEW_REVISION"
+```
+
+Supply cuts on the 30 fps grid, one main audio stream and timed transcript
+evidence. The command re-encodes cut intermediates. Add `--correct-audio` only
+for a requested -16 LUFS trial with limiting. The original STUDIO version
+remains in the private workspace. Check edit.json for its ID. No automatic
+sync shift or review override is applied. Long jobs can hit the 60 s scan limit.
+
+Require exit 0, studio-receipt.json and review/ together. On any failure
+inspect the available reports, correct the plan and use a new directory.
+Serve only review/ through the normal local preview route. Keep studio/,
+.pending/ and source records private. Compare the MP4 and SRT hashes with
+the receipt before reuse. Check external subtitle meaning and timing, listen
+at joins and complete the existing browser review separately. A technical
+pass grants no approval for publication.
+
+## Standard STUDIO QC
+
+From 0.48-F.1, the STUDIO route above is standard for supported short
+landscape YouTube and vertical cut maps, including re-edits. Start each revision from a
+freshly pinned map. Use the existing process for other formats and record
+STUDIO coverage as unavailable. Never report a partial test as full-film QC.
+
+1. Run editing.py studio as above. Treat BLOCKED, REVIEW, timeouts and
+   missing evidence as stops. Correct the edit and create a new revision.
+2. Keep the revision directory together. The studio_qc field binds the
+   review to the map. The private receipt pins the checked preflight, export,
+   cue map and delivery receipt. These hashes detect changes, not authorship.
+3. Before handoff, follow [local preview](preview.md) with review/ as the
+   serving root. For STUDIO, delivery_tf.py --build validates the existing
+   files and rebuilds in a temporary folder. It cannot replace stale evidence.
+   A changed MP4, external SRT, manifest, page or report stops the check before
+   player reuse. Regenerate older STUDIO packages lacking report hashes.
+4. Keep template qualification, editorial review, listening and publication
+   approval separate. A browser result of required still needs native QA.
+
+## 0.48-F.2 vertical delivery
+
+Use the same studio command with one explicit format.
+
+- `--format youtube` remains landscape with sidecar SRT.
+- `--format shorts` requires upright square-pixel 9:16 material and emits a clean MP4 with SRT.
+- `--format tiktok` renders subtitles into the portrait video and checks the resulting text. Use clean sources without pre-existing caption burns.
+- `--format vertical` produces both vertical variants from the same map when both platforms were selected.
+
+Keep audio and nonempty timed dialogue evidence. The 64-step limit includes
+cuts, composition and burned cues. Choose cuts on the 30 fps grid. Check
+portrait composition and platform overlay clearance manually. No automatic
+cropping, new publication copy, upload or account action is performed.
+
+The command checks the local review page through a transient loopback server
+and records handoff.json. Exit 0 and READY_FOR_REVIEW allow local editorial
+review only. Exit 2 and BROWSER_REQUIRED require the native procedure in
+[preview](preview.md). Other failures stop handoff. A page left on disk is
+insufficient. To recheck current evidence after native QA, run
+`python3 -B studio_handoff.py "$NEW_REVISION"`. Only serve the review/
+subdirectory. Use the existing final package route with approved assets and
+publication fields. Never derive publication approval from an automated check.

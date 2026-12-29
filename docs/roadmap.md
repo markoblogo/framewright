@@ -86,6 +86,7 @@ connects these milestones to existing work. Versions describe scope, not dates o
 | 0.17 · Commercial Studio | Scope a demonstration, explainer, cinematic sequence or production test from a brief. | Compare an estimate with an executed scope, include revisions, deliverables and usage terms. Identify any internal pilot as such. |
 | 0.18 · Studio Assets | Identify what can be reused, licensed or transferred. | Trace a selected component to its source, licence, dependencies and replacement route. Separate original work, restricted media and account-bound access. |
 | 0.19 · Mobile Video Delivery | Keep the primary action available while video loads. | Compare two routes on a phone and verify fallback and recovery. |
+| [0.20 · Production Intelligence & Delivery](plan-0.20.md) | Catch repeat mistakes before review and reduce duplicate package checks. | Compare actual edits, skill decisions and measured delivery effort. Keep failures and recovery evidence. |
 
 Start recording rights and labour now. Defer broad semantic search until basic
 retrieval is tested. Preserve MIT scope and the existing boundary for private media.
@@ -93,7 +94,7 @@ No sale, third-party release or change in repository visibility is required.
 
 ## Next release goal
 
-The [0.19 mobile pilot](plan-0.19.md) met its physical-device criterion. See [measurements and recovery](release-notes-0.19.0.md). The next goal awaits owner selection.
+The [0.19 mobile pilot](plan-0.19.md) met its physical-device criterion. See [measurements and recovery](release-notes-0.19.0.md). On 26 December 2026 the owner selected [v0.20.0 · Production Intelligence & Delivery](plan-0.20.md). Run the five workstreams alongside regular productions. The release date remains open.
 
 ### v0.18.0 · Studio Assets
 
@@ -181,8 +182,7 @@ If a selected problem recurs, retain the failure and do not claim it prevented.
 Missing observations remain unknown, not a pass. General labour/cost savings
 need their own measurements and are not an extra prerequisite for a narrower claim.
 
-Readiness triggers an owner release proposal, not automatic publication. No
-version/date is assigned. Accumulated films, tool counts, external-user transfer,
+Readiness triggers an owner release proposal, not automatic publication. The selected target is v0.20.0. No release date is assigned. Accumulated films, tool counts, external-user transfer,
 another computer or completion of unrelated work are not release gates.
 
 ### Standing studio strategy

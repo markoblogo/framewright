@@ -1,5 +1,79 @@
 # Grow the lab without growing unsupported claims
 
+[ZERO ward HUD](experiments/zero-ward-hud.md) · [Warp CPU dust](experiments/zero-hatch-warp.md).
+
+[Copper Rain · Third Voice](productions/retake-trio.md) · [Retake cello edit](experiments/retake-trio.md) · [YouTube](https://youtu.be/MWbL2B3ZaUo).
+
+[Vaybolet winter](productions/vaibolet-winter.md) · [Photo formats](experiments/vaibolet-camera.md) · [Motion and menu actions](experiments/vaibolet-motion.md). Published on [YouTube](https://youtu.be/Cyp54-FdJq8) and [TikTok](https://vt.tiktok.com/ZStj3Juv3/).
+
+[Recurring formats and editorial recommendations](productions/ypp-format.md) · [Mirror control](experiments/ypp-tail.md) · [Document framing](experiments/ypp-marker.md). [Published v1](https://youtu.be/P5oGlwTgEV4).
+
+[Sanki na osiedlu](productions/sanki-estate.md) · [Portrait controls and dropouts](experiments/estate-screen.md) · [Polish names over music](experiments/estate-names.md). Published v1 on [YouTube](https://youtu.be/OjkymXf2kXs) and [TikTok](https://vt.tiktok.com/ZStjtqxsu/).
+
+[LeonidaFPV](productions/leonida-fpv.md) · [Fast roll and portrait score](experiments/leonida-roll.md).
+
+[Making The Squad](productions/squad-making-of.md) · [Two-subject framing](experiments/squad-reframing.md).
+
+[ZERO CENSUS V — The Squad](productions/zero-census-episode-05.md) · [Keeping track of two trays](experiments/squad-trays.md).
+
+[Tidenook](productions/tidenook.md) · [Framing and recognition](experiments/tidenook.md).
+
+[Low Orbit](productions/low-orbit.md) · [Browser synth test](experiments/low-orbit.md).
+
+[Airlock film](productions/zero-fx.md) · [Two motion masks](experiments/zero-fx.md).
+
+[Making ZERO CENSUS](productions/zero-nine.md) · [Nine poses](experiments/zero-nine.md).
+
+[TinyASR vs Whisper Large v3](productions/tinyasr-review.md) · [Music and spelling sensitivity](experiments/tinyasr-whisper.md).
+
+[Laptop AI](productions/epoch-laptop.md) · [Local model](experiments/epoch-local.md) · [Clock origins](experiments/epoch-clock.md)
+
+[AgenticFocus](productions/agentic-focus.md) · [Hidden card](experiments/agentic-focus-patch.md) · [Signed wrist scores](experiments/agentic-focus-sparc.md)
+
+[The Blind Skateboarder](productions/blind-skate.md) · [YouTube](https://youtu.be/C4B-WE6ildk) · [TikTok](https://vt.tiktok.com/ZStYB8JaC/) · [Camera angles](experiments/blind-skate-angle.md) and [vertical framing](experiments/blind-skate-crop.md).
+
+[Bloodshot vs Blender](productions/bloodshot-squad.md) · [YouTube](https://youtu.be/NU08nqmziYI) · [Door framing](experiments/bloodshot-doors.md) and [sampling cost](experiments/bloodshot-breakfast.md).
+
+[Pixel Battle](productions/pixel-battle.md) · [YouTube](https://youtu.be/Zgas5L0a_lY) · [TikTok](https://www.tiktok.com/@lumierenoire.films/video/7724191928300014900) · [Sampling](experiments/pixel-battle-time.md) and [credit comparison](experiments/pixel-battle-credit.md).
+
+[Saint Petersburg](productions/ptikh-spb.md) · [Watch on YouTube](https://youtu.be/JzlmKWE2esU) · [Camera height](experiments/ptikh-spb-height.md) and [rain comparison](experiments/ptikh-spb-weather.md).
+
+[Glasshouse](productions/glasshouse.md) · [Watch on YouTube](https://youtu.be/Ws3xbGr7qT0) · [Instrument motion, open A and four-take timing](experiments/glasshouse.md).
+
+[Radio bed boundaries](experiments/radio-bed-edges.md) · Listening across the chapter marker.
+
+[Radio names and first-word timing](experiments/radio-onsets.md) · Whisper Small with two music levels and dry speech.
+
+[Velvet Static](productions/velvet-static.md) · [Music isolation](experiments/velvet-bed.md) · [English voice](experiments/velvet-voice.md) · [Closing rhythm](experiments/velvet-outro.md) · [Teaser 01 on YouTube](https://youtu.be/6zRSGlPbufE).
+
+[Astra Games](productions/astra-gallery.md) · [Play test](experiments/astra-play.md) · [Prompt chart](experiments/astra-chart.md) · [Cut detection](experiments/astra-cuts.md) · [Published v1](https://youtu.be/HpfD49BCkbU).
+
+[Blue Kenworth](productions/kenworth.md) · [POV cut and motion direction](experiments/kenworth-pov.md) · Published v2 on [YouTube](https://youtu.be/pdMqAJFIgMY) and [TikTok](https://www.tiktok.com/@lumierenoire.films/video/7723793242516458773).
+
+[Downhill SF](productions/downhill.md) · [Published v1](https://youtu.be/prfqHGgKzHg). Two runs and WebGPU startup, [HUD placement](experiments/downhill-hud.md), [spoken controls](experiments/downhill-speech.md).
+
+[The Yap Economy](productions/signals.md) · [Published v1](https://youtu.be/OYnBgaKaK38). [Pause](experiments/signals-pause.md) and [slide detail](experiments/signals-detail.md) completed.
+
+[PREVIS-01 · breakfast blocking](experiments/breakfast-axis.md) · Motion planning only. Mannequins rejected for film use.
+
+[Can an AI Film Feel Honest?](productions/illusion.md) · v1 [published on YouTube](https://youtu.be/glHzHbiTHFk). [Locked reaction](experiments/illusion-reaction.md) and [AI pronunciation](experiments/illusion-asr.md) completed.
+
+[My AI Just Hired Me](productions/human-temp.md) · v1 published on [YouTube Shorts](https://youtube.com/shorts/C8e6-CYyoQg) and [TikTok](https://www.tiktok.com/@lumierenoire.films/video/7723720098510277908). [Control strip](experiments/human-temp-rail.md) and [closing take](experiments/human-temp-asr.md) completed.
+
+[Lab loop](productions/labloop.md) · [Published v1](https://youtu.be/R-bi8dzW3l8). [Fixed axis](experiments/labloop-axis.md) and [speech numbers](experiments/labloop-asr.md) completed.
+
+[Sanki ’90](productions/sanki.md) · [TikTok v1](https://www.tiktok.com/@lumierenoire.films/video/7723706678172011796) published. [Portrait framing](experiments/sanki-crop.md) and [Polish dialogue](experiments/sanki-asr.md) completed.
+
+[The extra hour](productions/wants.md) · [Published v1](https://youtu.be/B50fuF8BLFM). [Score density](experiments/wants-roll.md) and [speech after music](experiments/wants-asr.md) completed. Keep separate label lanes and script-based captions.
+
+[Copper Rain duet](productions/violin.md) · [Published](https://youtu.be/WyWtOtXY0b4) · [Dual capture](experiments/violin-sync.md) and [bow test](experiments/violin-bow.md) completed. Cello review and trio await availability.
+
+[Copper Rain](productions/grand.md) · [Published](https://youtu.be/QqDKvViS0e4) · [Three listening positions](experiments/grand-seats.md) and [AAC timing](experiments/grand-timing.md) checked.
+
+[EIM-1 follow-up](productions/sonnet.md) · [Published](https://youtu.be/z4MBm1QBUTI). [Stereo timing](experiments/sonnet-sync.md) and [Parakeet name check](experiments/sonnet-asr.md) completed.
+
+[Can One AI Outvote Itself?](productions/ibmvote.md) compares [chart timing](experiments/ibmvote-chart.md) and checks a [missing spoken comparison](experiments/ibmvote-asr.md).
+
 [Robot vs. Shredder](productions/robot-crusher.md) shows why a [brightness check](experiments/robot-crusher.md) missed a moving helmet.
 
 [QuadLab autoplay](productions/quadlab-autoplay.md) compares desktop and Moto G15 recordings of the [same delivery trial](experiments/fw-hero.md).

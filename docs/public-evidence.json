@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -22,6 +22,198 @@
     ]
   },
   "films": [
+    {
+      "id": "btr-05-film",
+      "source": "docs/productions/btr-05.md",
+      "basis": "owner_reported_published",
+      "index_note": "Can You Hear What the AI Changed? | Beyond the Render #5 · https://youtu.be/F-nacy3qG2s"
+    },
+    {
+      "id": "casio-ustm-film",
+      "source": "docs/productions/casio-ustm.md",
+      "basis": "documented_completed_film",
+      "index_note": "Calculator chatbot and six prompt variants"
+    },
+    {
+      "id": "zero-gui-warp-film",
+      "source": "docs/productions/zero-gui-warp.md",
+      "basis": "documented_completed_film",
+      "index_note": "ZERO latch cues and market dust in one English film"
+    },
+    {
+      "id": "retake-trio-film",
+      "source": "docs/productions/retake-trio.md",
+      "basis": "documented_completed_film",
+      "index_note": "Copper Rain · Third Voice in Retake"
+    },
+    {
+      "id": "vaibolet-winter",
+      "source": "docs/productions/vaibolet-winter.md",
+      "basis": "completed_local_master",
+      "index_note": "Vaybolet winter update and portrait flight · https://youtu.be/Cyp54-FdJq8 · https://vt.tiktok.com/ZStj3Juv3/"
+    },
+    {
+      "id": "ypp-format",
+      "source": "docs/productions/ypp-format.md",
+      "basis": "completed_local_master",
+      "index_note": "A recurring ending across four videos · https://youtu.be/P5oGlwTgEV4"
+    },
+    {
+      "id": "sanki-estate",
+      "source": "docs/productions/sanki-estate.md",
+      "basis": "completed_local_master",
+      "index_note": "Sanki na osiedlu review and TikTok companion"
+    },
+    {
+      "id": "leonida-fpv",
+      "source": "docs/productions/leonida-fpv.md",
+      "basis": "completed_local_master",
+      "index_note": "LeonidaFPV review and vertical companion"
+    },
+    {
+      "id": "squad-making-of",
+      "source": "docs/productions/squad-making-of.md",
+      "basis": "completed_local_master",
+      "index_note": "Making The Squad and companion trailer"
+    },
+    {
+      "id": "zero-census-episode-05",
+      "source": "docs/productions/zero-census-episode-05.md",
+      "basis": "completed_local_master",
+      "index_note": "The Squad · owner accepted 07 with sound"
+    },
+    {
+      "id": "epoch-laptop-film",
+      "source": "docs/productions/epoch-laptop.md",
+      "basis": "documented_completed_film",
+      "index_note": "Laptop AI · comparing code and offline recall"
+    },
+    {
+      "id": "agentic-focus-film",
+      "source": "docs/productions/agentic-focus.md",
+      "basis": "documented_completed_film",
+      "index_note": "AgenticFocus · occlusion and robot learning"
+    },
+    {
+      "id": "tidenook-film",
+      "source": "docs/productions/tidenook.md",
+      "basis": "documented_completed_film",
+      "index_note": "Tidenook · the mayor swims to work"
+    },
+    {
+      "id": "low-orbit-film",
+      "source": "docs/productions/low-orbit.md",
+      "basis": "documented_completed_film",
+      "index_note": "Low Orbit · PPK Play with violin and grand piano · https://youtu.be/H6aPEJR-CK0"
+    },
+    {
+      "id": "zero-fx-film",
+      "source": "docs/productions/zero-fx.md",
+      "basis": "documented_completed_film",
+      "index_note": "A beach ball and an airlock in ZERO CENSUS"
+    },
+    {
+      "id": "zero-nine-film",
+      "source": "docs/productions/zero-nine.md",
+      "basis": "documented_completed_film",
+      "index_note": "Making ZERO CENSUS · directing a second attempt"
+    },
+    {
+      "id": "tinyasr-review-film",
+      "source": "docs/productions/tinyasr-review.md",
+      "basis": "documented_completed_film",
+      "index_note": "TinyASR vs Whisper Large v3 · English caption drafts"
+    },
+    {
+      "id": "blind-skate-film",
+      "source": "docs/productions/blind-skate.md",
+      "basis": "documented_completed_film",
+      "index_note": "The Blind Skateboarder · two cuts of one story"
+    },
+    {
+      "id": "bloodshot-squad-film",
+      "source": "docs/productions/bloodshot-squad.md",
+      "basis": "documented_completed_film",
+      "index_note": "Bloodshot vs Blender · two production studies"
+    },
+    {
+      "id": "pixel-battle-film",
+      "source": "docs/productions/pixel-battle.md",
+      "basis": "documented_completed_film",
+      "index_note": "Pixel Battle · Radar review · https://youtu.be/Zgas5L0a_lY · https://www.tiktok.com/@lumierenoire.films/video/7724191928300014900"
+    },
+    {
+      "id": "ptikh-spb-film",
+      "source": "docs/productions/ptikh-spb.md",
+      "basis": "documented_completed_film",
+      "index_note": "Saint Petersburg in a browser · Radar review · https://youtu.be/JzlmKWE2esU"
+    },
+    {
+      "id": "downhill-film",
+      "source": "docs/productions/downhill.md",
+      "basis": "documented_completed_film",
+      "index_note": "Can You Beat Downhill SF With Just One Key? · Radar review · https://youtu.be/prfqHGgKzHg"
+    },
+    {
+      "id": "signals-film",
+      "source": "docs/productions/signals.md",
+      "basis": "documented_completed_film",
+      "index_note": "The Yap Economy · Framewright Radar · https://youtu.be/OYnBgaKaK38"
+    },
+    {
+      "id": "illusion-film",
+      "source": "docs/productions/illusion.md",
+      "basis": "documented_completed_film",
+      "index_note": "Can an AI Film Feel Honest? · Radar essay · https://youtu.be/glHzHbiTHFk"
+    },
+    {
+      "id": "human-temp-film",
+      "source": "docs/productions/human-temp.md",
+      "basis": "owner_reported_published",
+      "index_note": "My AI Just Hired Me · https://youtube.com/shorts/C8e6-CYyoQg · https://www.tiktok.com/@lumierenoire.films/video/7723720098510277908"
+    },
+    {
+      "id": "labloop-film",
+      "source": "docs/productions/labloop.md",
+      "basis": "owner_reported_published",
+      "index_note": "What If AI Automates Its Own Lab First? · Radar essay · https://youtu.be/R-bi8dzW3l8"
+    },
+    {
+      "id": "sanki-film",
+      "source": "docs/productions/sanki.md",
+      "basis": "owner_reported_published",
+      "index_note": "Sanki 90 · https://www.tiktok.com/@lumierenoire.films/video/7723706678172011796"
+    },
+    {
+      "id": "wants-film",
+      "source": "docs/productions/wants.md",
+      "basis": "owner_reported_published",
+      "index_note": "The extra hour · Radar essay · https://youtu.be/B50fuF8BLFM"
+    },
+    {
+      "id": "violin",
+      "source": "docs/productions/violin.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of the Copper Rain duet v2 at https://youtu.be/WyWtOtXY0b4"
+    },
+    {
+      "id": "grand",
+      "source": "docs/productions/grand.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication of Copper Rain v2 at https://youtu.be/QqDKvViS0e4"
+    },
+    {
+      "id": "sonnet",
+      "source": "docs/productions/sonnet.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication at https://youtu.be/z4MBm1QBUTI"
+    },
+    {
+      "id": "ibmvote",
+      "source": "docs/productions/ibmvote.md",
+      "basis": "documented_completed_film",
+      "index_note": "Owner reported YouTube publication at https://youtu.be/DudVRIBihdw"
+    },
     {
       "id": "robot-crusher",
       "source": "docs/productions/robot-crusher.md",
@@ -2205,13 +2397,500 @@
       "source": "docs/productions/jun-gnm.md",
       "basis": "owner_reported_published",
       "index_note": "Jun · GNM and Humanoit · Radar 01 · https://youtu.be/4mCTIuA2Uio"
+    },
+    {
+      "id": "air-keys-film",
+      "source": "docs/productions/air-keys.md",
+      "basis": "owner_reported_published",
+      "index_note": "Air Keys • Music Lab • https://youtu.be/IPoopsBGTIg"
+    },
+    {
+      "id": "skills-four-film",
+      "source": "docs/productions/four-new-skills.md",
+      "basis": "owner_reported_published",
+      "index_note": "Four new Framewright skills • one controlled pilot with 16 checks • https://youtu.be/_Ys9ASvoLLQ"
+    },
+    {
+      "id": "kenworth-film",
+      "source": "docs/productions/kenworth.md",
+      "basis": "owner_reported_published",
+      "index_note": "Blue Kenworth · https://youtu.be/pdMqAJFIgMY · https://www.tiktok.com/@lumierenoire.films/video/7723793242516458773"
+    },
+    {
+      "id": "astra-gallery-film",
+      "source": "docs/productions/astra-gallery.md",
+      "basis": "owner_reported_published",
+      "index_note": "Astra Games · Office Printer and Formula Drip · https://youtu.be/HpfD49BCkbU"
+    },
+    {
+      "id": "velvet-static-teaser",
+      "source": "docs/productions/velvet-static.md",
+      "basis": "owner_reported_published",
+      "index_note": "Earth, Dead Ahead | Velvet Static — Official Teaser · https://youtu.be/6zRSGlPbufE"
+    },
+    {
+      "id": "velvet-static-001",
+      "source": "docs/productions/velvet-static-001.md",
+      "basis": "owner_reported_published",
+      "index_note": "Can You Build a Spaceship Out of Music? | Velvet Static 001 · https://youtu.be/qqhlIK4sIcs"
+    },
+    {
+      "id": "glasshouse",
+      "source": "docs/productions/glasshouse.md",
+      "basis": "owner_reported_published",
+      "index_note": "Glasshouse · three browser violins and a grand piano · https://youtu.be/Ws3xbGr7qT0"
     }
   ],
   "trials": [
     {
+      "id": "btr-05-null",
+      "source": "docs/experiments/btr-05-null.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Matched listening excerpts and aligned Copper Rain stem subtraction"
+    },
+    {
+      "id": "casio-ustm",
+      "source": "docs/experiments/casio-ustm.md",
+      "tool_ids": [
+        "ustm-1",
+        "ffmpeg",
+        "whisper"
+      ],
+      "index_note": "Local C inference, screen events and narration comparison"
+    },
+    {
+      "id": "zero-hatch-warp",
+      "source": "docs/experiments/zero-hatch-warp.md",
+      "tool_ids": [
+        "nvidia-warp",
+        "blender"
+      ],
+      "index_note": "2,400 particles over 72 frames. Maximum XY difference from a Blender Python reference was 0.000123 px or less."
+    },
+    {
+      "id": "zero-ward-hud",
+      "source": "docs/experiments/zero-ward-hud.md",
+      "tool_ids": [
+        "opengame-gui"
+      ],
+      "index_note": "Two original HUD layouts and a light-only control compared on an 18-frame prosthesis insert at 390 px."
+    },
+    {
+      "id": "retake-trio",
+      "source": "docs/experiments/retake-trio.md",
+      "tool_ids": [
+        "nodetool-retake"
+      ],
+      "index_note": "Two-bar cello edit and stereo stem comparison"
+    },
+    {
+      "id": "vaibolet-motion",
+      "source": "docs/experiments/vaibolet-motion.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Why a still camera can hide an active demo"
+    },
+    {
+      "id": "vaibolet-camera",
+      "source": "docs/experiments/vaibolet-camera.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "A billboard at the edge of three postcards"
+    },
+    {
+      "id": "ypp-marker",
+      "source": "docs/experiments/ypp-marker.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Tracking a highlighted policy excerpt"
+    },
+    {
+      "id": "ypp-tail",
+      "source": "docs/experiments/ypp-tail.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "What a shared ending reveals"
+    },
+    {
+      "id": "estate-names",
+      "source": "docs/experiments/estate-names.md",
+      "tool_ids": [
+        "whisper"
+      ],
+      "index_note": "Polish names in English narration"
+    },
+    {
+      "id": "estate-screen",
+      "source": "docs/experiments/estate-screen.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Sled controls and missing game frames"
+    },
+    {
+      "id": "leonida-roll",
+      "source": "docs/experiments/leonida-roll.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Image rotation cross-check and portrait score retention"
+    },
+    {
+      "id": "squad-reframing",
+      "source": "docs/experiments/squad-reframing.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Two-subject framing in the making-of and trailer"
+    },
+    {
+      "id": "squad-trays",
+      "source": "docs/experiments/squad-trays.md",
+      "tool_ids": [
+        "zopia"
+      ],
+      "index_note": "Tray identity through a crossing and the 72-frame hybrid"
+    },
+    {
+      "id": "epoch-clock",
+      "source": "docs/experiments/epoch-clock.md",
+      "tool_ids": [
+        "manim-community"
+      ],
+      "index_note": "How old is a matched record?"
+    },
+    {
+      "id": "epoch-local",
+      "source": "docs/experiments/epoch-local.md",
+      "tool_ids": [
+        "qwen25-05b-instruct-gguf"
+      ],
+      "index_note": "Can a correct function fail the requested format?"
+    },
+    {
+      "id": "agentic-focus-sparc",
+      "source": "docs/experiments/agentic-focus-sparc.md",
+      "tool_ids": [
+        "manim-community"
+      ],
+      "index_note": "How can a negative wrist score be easier to read?"
+    },
+    {
+      "id": "agentic-focus-patch",
+      "source": "docs/experiments/agentic-focus-patch.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Does tracking improve a hidden edge?"
+    },
+    {
+      "id": "tidenook",
+      "source": "docs/experiments/tidenook.md",
+      "tool_ids": [
+        "ffmpeg",
+        "whisper"
+      ],
+      "index_note": "Portrait framing and recognition of the game name"
+    },
+    {
+      "id": "low-orbit",
+      "source": "docs/experiments/low-orbit.md",
+      "tool_ids": [
+        "ppk-play",
+        "ffmpeg"
+      ],
+      "index_note": "Preset settings, MIDI note timing and a four-bar solo"
+    },
+    {
+      "id": "zero-fx",
+      "source": "docs/experiments/zero-fx.md",
+      "tool_ids": [
+        "cloud-lab",
+        "wobble-fx"
+      ],
+      "index_note": "Cloud luminance and water motion on one airlock plate"
+    },
+    {
+      "id": "zero-nine",
+      "source": "docs/experiments/zero-nine.md",
+      "tool_ids": [
+        "zopia"
+      ],
+      "index_note": "Nine poses, one moving take and a cut on motion"
+    },
+    {
+      "id": "tinyasr-whisper",
+      "source": "docs/experiments/tinyasr-whisper.md",
+      "tool_ids": [
+        "tinyasr",
+        "whisper"
+      ],
+      "index_note": "Paired narration and mixes with a spelling sensitivity check"
+    },
+    {
+      "id": "blind-skate-crop",
+      "source": "docs/experiments/blind-skate-crop.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Can viewers follow the foot and see the whole board?"
+    },
+    {
+      "id": "blind-skate-angle",
+      "source": "docs/experiments/blind-skate-angle.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Which view makes a shuvit readable?"
+    },
+    {
+      "id": "bloodshot-breakfast",
+      "source": "docs/experiments/bloodshot-breakfast.md",
+      "tool_ids": [
+        "bloodshot",
+        "blender"
+      ],
+      "index_note": "Does a sevenfold speedup survive higher sampling?"
+    },
+    {
+      "id": "bloodshot-doors",
+      "source": "docs/experiments/bloodshot-doors.md",
+      "tool_ids": [
+        "bloodshot",
+        "blender"
+      ],
+      "index_note": "Can a clean clipping check still hide the subject?"
+    },
+    {
+      "id": "pixel-battle-credit",
+      "source": "docs/experiments/pixel-battle-credit.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Who painted the shared duck?"
+    },
+    {
+      "id": "pixel-battle-time",
+      "source": "docs/experiments/pixel-battle-time.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Which pixel changes disappear between two shots?"
+    },
+    {
+      "id": "ptikh-spb-weather",
+      "source": "docs/experiments/ptikh-spb-weather.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Which part of Palace Square changes most in rain?"
+    },
+    {
+      "id": "ptikh-spb-height",
+      "source": "docs/experiments/ptikh-spb-height.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Can a fixed-position climb reveal the Neva?"
+    },
+    {
+      "id": "downhill-speech",
+      "source": "docs/experiments/downhill-speech.md",
+      "tool_ids": [
+        "whisper"
+      ],
+      "index_note": "Do single-letter controls survive the soundtrack?"
+    },
+    {
+      "id": "downhill-hud",
+      "source": "docs/experiments/downhill-hud.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Where can a run label fit in Downhill SF?"
+    },
+    {
+      "id": "signals-detail",
+      "source": "docs/experiments/signals-detail.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Can viewers follow the days on a crowded slide?"
+    },
+    {
+      "id": "signals-pause",
+      "source": "docs/experiments/signals-pause.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Can we isolate a pause in a punch line?"
+    },
+    {
+      "id": "breakfast-axis",
+      "source": "docs/experiments/breakfast-axis.md",
+      "tool_ids": [
+        "three-js"
+      ],
+      "index_note": "PREVIS-01 · The same gesture from two seats"
+    },
+    {
+      "id": "illusion-asr",
+      "source": "docs/experiments/illusion-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "Pronouncing AI in synthetic narration"
+    },
+    {
+      "id": "illusion-reaction",
+      "source": "docs/experiments/illusion-reaction.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Holding a reaction constant across cuts"
+    },
+    {
+      "id": "human-temp-asr",
+      "source": "docs/experiments/human-temp-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "Detecting a stale closing take"
+    },
+    {
+      "id": "human-temp-rail",
+      "source": "docs/experiments/human-temp-rail.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Leaving room for the right-hand controls"
+    },
+    {
+      "id": "labloop-asr",
+      "source": "docs/experiments/labloop-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "Checking numbers across a music mix"
+    },
+    {
+      "id": "labloop-axis",
+      "source": "docs/experiments/labloop-axis.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Keeping two days the same width"
+    },
+    {
+      "id": "sanki-crop",
+      "source": "docs/experiments/sanki-crop.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Following the dog on a sled run"
+    },
+    {
+      "id": "sanki-asr",
+      "source": "docs/experiments/sanki-asr.md",
+      "tool_ids": [
+        "parakeet-mlx",
+        "whisper"
+      ],
+      "index_note": "Polish calls over sled noise"
+    },
+    {
+      "id": "wants-roll",
+      "source": "docs/experiments/wants-roll.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Shorter markers for a dense duet"
+    },
+    {
+      "id": "wants-asr",
+      "source": "docs/experiments/wants-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "Speech after a twelve-second duet"
+    },
+    {
+      "id": "violin-bow",
+      "source": "docs/experiments/violin-bow.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Bowed A and its second harmonic."
+    },
+    {
+      "id": "violin-sync",
+      "source": "docs/experiments/violin-sync.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Two browser instruments on a shared cue."
+    },
+    {
+      "id": "grand-timing",
+      "source": "docs/experiments/grand-timing.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Checking piano cues after AAC encoding."
+    },
+    {
+      "id": "grand-seats",
+      "source": "docs/experiments/grand-seats.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Matching three virtual listening positions."
+    },
+    {
+      "id": "sonnet-asr",
+      "source": "docs/experiments/sonnet-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "The dry narration pass preserved Hume, the clock example and the compiler finding."
+    },
+    {
+      "id": "sonnet-sync",
+      "source": "docs/experiments/sonnet-sync.md",
+      "tool_ids": [
+        "sfx-kit",
+        "ffmpeg"
+      ],
+      "index_note": "We applied the SFX Kit marker method to original left clicks and right knocks."
+    },
+    {
+      "id": "ibmvote-asr",
+      "source": "docs/experiments/ibmvote-asr.md",
+      "tool_ids": [
+        "parakeet-mlx"
+      ],
+      "index_note": "An isolated excerpt recovered the eightfold comparison omitted in the full pass."
+    },
+    {
+      "id": "ibmvote-chart",
+      "source": "docs/experiments/ibmvote-chart.md",
+      "tool_ids": [
+        "manim-community"
+      ],
+      "index_note": "Python bars revealed values on narration cues and held the 0.7 point difference."
+    },
+    {
       "id": "robot-crusher",
       "source": "docs/experiments/robot-crusher.md",
-      "tool_ids": ["ffmpeg"],
+      "tool_ids": [
+        "ffmpeg"
+      ],
       "index_note": "Bright armour proxy missed dark helmet. Inspect the moving subject."
     },
     {
@@ -4901,6 +5580,99 @@
         "google-gnm"
       ],
       "index_note": "Following the nose across GNM estimates"
+    },
+    {
+      "id": "air-keys",
+      "source": "docs/experiments/air-keys.md",
+      "tool_ids": [
+        "openai-sound",
+        "korg-kaossilator-android"
+      ],
+      "index_note": "Compared generated and procedural cues with a recorded tablet part."
+    },
+    {
+      "id": "skills-four",
+      "source": "docs/experiments/skills-four.md",
+      "tool_ids": [],
+      "index_note": "Four internal decision checks on sixteen fixtures."
+    },
+    {
+      "id": "kenworth-pov",
+      "source": "docs/experiments/kenworth-pov.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Compared subject visibility at a viewpoint switch."
+    },
+    {
+      "id": "astra-play",
+      "source": "docs/experiments/astra-play.md",
+      "tool_ids": [],
+      "index_note": "Same first job, 0 versus 50 Misery."
+    },
+    {
+      "id": "astra-chart",
+      "source": "docs/experiments/astra-chart.md",
+      "tool_ids": [
+        "manim-community"
+      ],
+      "index_note": "Staggered bars for 37 and 55 numbered entries."
+    },
+    {
+      "id": "astra-cuts",
+      "source": "docs/experiments/astra-cuts.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Seven cuts and one extra hit at 0.32."
+    },
+    {
+      "id": "velvet-bed",
+      "source": "docs/experiments/velvet-bed.md",
+      "tool_ids": [
+        "uvr-mdx-inst-hq3"
+      ],
+      "index_note": "The old narration receded, with some watery modulation under speech."
+    },
+    {
+      "id": "velvet-voice",
+      "source": "docs/experiments/velvet-voice.md",
+      "tool_ids": [
+        "kokoro"
+      ],
+      "index_note": "The introduction of the show fell from 3.48 to 2.44 seconds before final fitting."
+    },
+    {
+      "id": "velvet-outro",
+      "source": "docs/experiments/velvet-outro.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Four beats of motion shortened the closing title by 2.08 seconds."
+    },
+    {
+      "id": "radio-onsets",
+      "source": "docs/experiments/radio-onsets.md",
+      "tool_ids": [
+        "whisper"
+      ],
+      "index_note": "All three passes recovered 36 of 36 words after case and punctuation normalization. Each placed the first word at zero, 700 ms early. The other nine onsets were within 130 ms."
+    },
+    {
+      "id": "radio-bed-edges",
+      "source": "docs/experiments/radio-bed-edges.md",
+      "tool_ids": [
+        "uvr-mdx-inst-hq3"
+      ],
+      "index_note": "A chapter-aligned return at 36.00 s let the old final word through. Keeping the instrumental until 36.53 s removed that word in a local listening check."
+    },
+    {
+      "id": "glasshouse-ensemble",
+      "source": "docs/experiments/glasshouse.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Compared stand controls, open A and onset alignment across four separate browser takes."
     }
   ]
 }

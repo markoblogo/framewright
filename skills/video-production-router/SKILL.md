@@ -67,6 +67,14 @@ For recorded speech, multiple takes or screencast recuts, read the optional
 [editing module](references/editing.md): source inspection, cut-only time maps,
 subtitle/overlay retiming and playable join-review packs. It uses the existing
 project and selected assembler; generated review media do not approve content.
+For 30 fps landscape YouTube or upright 9:16 Shorts and TikTok cut maps with audio and timed subtitles,
+run [STUDIO QC](references/editing.md#standard-studio-qc) before delivery. Require
+both preflight and postflight PASS. Keep the receipt with the private revision.
+Use editing.py studio with the selected --format. Require READY_FOR_REVIEW
+from the automatic local delivery check. Recheck with studio_handoff.py
+before reusing a revision. Follow preview.md on BROWSER_REQUIRED. Never bypass a failed check by
+copying media into a fresh unmarked package. Record unsupported formats separately
+and use their existing production checks.
 For short educational films, read [micro-lessons](references/micro-lessons.md): source-backed dialogue, real examples and one practical action, with a pilot before a series.
 For repeated company/deck styling, read [brand profiles](references/branding.md): freeze selected assets/tokens, export the same profile, and check each rendered variant. Profiles do not inherit film approval.
 For an authorised editorial export or returned cut, read [OTIO handoff/return](references/otio-export.md): compare pinned sources/ranges, then explicitly stage a new candidate with pending checks; never inherit approval or replace the final film automatically.
