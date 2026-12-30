@@ -67,7 +67,8 @@ class Site(unittest.TestCase):
         self.assertEqual([x['id'] for x in after['films']],[f'{i:011d}' for i in range(8,2,-1)])
         self.assertEqual(after['episode'],[6,'00000000009','Hello'])
         self.assertEqual(channel.select(rows[::-1],after,now),after)
-        self.assertEqual(channel.select(rows[:7],after,now,direct=True)['episode'],after['episode'])
+        with self.assertRaisesRegex(ValueError, 'Older feed'):
+            channel.select(rows[:7],after,now)
         with self.assertRaises(ValueError):
             channel.select(rows[:2],after,now)
 
@@ -78,9 +79,28 @@ class Site(unittest.TestCase):
         self.assertEqual(channel.atom(feed), [])
         prior = dict(channel=dict(films=[{'id':'0123456789A'}]))
         with patch.dict('os.environ',GITHUB_EVENT_NAME='schedule'), patch.object(
-                channel,'fetch',side_effect=[json.dumps(prior),OSError(),OSError()]):
+                channel,'fetch',side_effect=[json.dumps(prior),OSError(),OSError(),OSError()]):
             with patch('builtins.print'), self.assertRaises(RuntimeError):
                 channel.refresh()
+
+    def test_uploads_backup_and_scheduled_skip(self):
+        rows = [dict(source='youtube', url=channel.WATCH + f'{i:011d}', title='Film',
+                     publishedAt=f'2024-01-0{i}T00:00:00Z') for i in range(1, 8)]
+        previous = channel.select(rows[:6], {}, dt.datetime.now(dt.timezone.utc))
+        previous['episode'] = [5, 'F-nacy3qG2s', 'Podcast']
+        saved = json.dumps(dict(channel=previous))
+        error = channel.HTTPError(channel.ATOM, 503, 'Unavailable', {}, None)
+        with patch.dict('os.environ', GITHUB_EVENT_NAME='schedule', GITHUB_OUTPUT=''), patch(
+                'builtins.print') as log, patch.object(channel, 'fetch',
+                side_effect=[saved, error, b'backup', saved, error, OSError(), b'[]']) as fetch, patch.object(
+                channel, 'atom', return_value=rows):
+            new = channel.refresh()
+            self.assertEqual(fetch.call_args.args, (channel.UPLOADS,))
+            self.assertEqual(new['films'][0]['id'], '00000000007')
+            self.assertEqual(new['episode'], previous['episode'])
+            log.assert_any_call('::warning::Channel source unavailable', channel.ATOM, 'HTTP 503')
+            self.assertEqual(channel.refresh(), previous)
+            log.assert_called_with('Channel changed:', False)
 
     def test_unpublished_note(self):
         rows = read('docs/editorial/series.json')['issues']
