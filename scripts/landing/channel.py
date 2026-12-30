@@ -5,12 +5,14 @@ import os
 import re
 import time
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import urlopen
 import xml.etree.ElementTree as ET
 
 CHANNEL = 'UCwivRjryrkmZ3bMHUmNtykg'
 ABVX = 'https://abvx.xyz/api/writing/feed/youtube'
 ATOM = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + CHANNEL
+UPLOADS = 'https://www.youtube.com/feeds/videos.xml?playlist_id=UU' + CHANNEL[2:]
 SITE = 'https://markoblogo.github.io/framewright/snapshot.json'
 WATCH = 'https://www.youtube.com/watch?v='
 EPISODE = re.compile(r'Beyond the Render\s*#(\d{1,5})\b', re.I)
@@ -34,7 +36,9 @@ def atom(data):
             for row in root.findall('a:entry', ns) if row.findtext('yt:channelId', '', ns) == CHANNEL]
 
 
-def select(rows, previous, now, direct=False):
+def select(rows, previous, now):
+    if not isinstance(rows, list):
+        raise ValueError('Expected a list of uploads')
     films = {}
     episode = previous.get('episode')
     for row in rows:
@@ -63,29 +67,42 @@ def select(rows, previous, now, direct=False):
             films[vid] = dict(id=vid, title=title, published=date)
     latest = sorted(films.values(), key=lambda item: item['published'], reverse=True)[:6]
     if len(latest) < 6:
-        raise ValueError('Incomplete channel response')
+        raise ValueError(f'Only {len(latest)} eligible uploads, need 6')
     for row in latest:
         row['published'] = row['published'].astimezone(dt.timezone.utc).isoformat()
-    if not direct and previous.get('films') and latest[0]['published'] < previous['films'][0]['published']:
+    if previous.get('films') and latest[0]['published'] < previous['films'][0]['published']:
         raise ValueError('Older feed, checking alternate source')
     return dict(films=latest, episode=episode)
 
 
+def snapshot(data):
+    # Reuse the same URL, date and distinct-ID checks before trusting a fallback.
+    saved = json.loads(data)['channel']
+    rows = [dict(source='youtube', url=WATCH + f['id'], title=f['title'], publishedAt=f['published'])
+            for f in saved['films']]
+    return select(rows, saved, dt.datetime.now(dt.timezone.utc))
+
+
 def refresh():
     try:
-        previous = json.loads(fetch(SITE + '?t=' + str(time.time_ns()))).get('channel', {})
-    except (OSError, ValueError):
+        previous = snapshot(fetch(SITE + '?t=' + str(time.time_ns())))
+    except (OSError, ValueError, KeyError, TypeError) as err:
+        print('::warning::Previous snapshot unavailable', type(err).__name__)
         previous = {}
-    for url, parse in [(ABVX, json.loads), (ATOM, atom)]:
+    for url, parse in [(ATOM, atom), (UPLOADS, atom), (ABVX, json.loads)]:
         try:
-            current = select(parse(fetch(url)), previous, dt.datetime.now(dt.timezone.utc), direct=url == ATOM)
+            current = select(parse(fetch(url)), previous, dt.datetime.now(dt.timezone.utc))
             print('Source', url, 'latest', current['films'][0]['id'])
             break
         except (OSError, ValueError, ET.ParseError, TypeError) as err:
-            print('::warning::Channel source unavailable', url, type(err).__name__)
+            reason = f'HTTP {err.code}' if isinstance(err, HTTPError) else type(err).__name__
+            if type(err) is ValueError:
+                reason = str(err)
+            print('::warning::Channel source unavailable', url, reason)
     else:
-        if os.getenv('GITHUB_EVENT_NAME') == 'schedule':
+        if not previous and os.getenv('GITHUB_EVENT_NAME') == 'schedule':
             raise RuntimeError('No valid feed. Keeping published Pages unchanged.')
+        print('::warning::No fresh feed. Keeping previous channel selection until the next check.')
         current = previous
     changed = current != previous
     print('Channel changed:', changed)
