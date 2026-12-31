@@ -5,11 +5,17 @@ description: Plan video production scene by scene and layer by layer using evide
 
 # Video production router
 
+At intake carry the [visual brief](../../docs/visual-brief.md#before-first-review) question into the shot plan. Before first review use [Deslop Video](../deslop-video/SKILL.md) on the highest-risk beat and every flagged repeat. Watch the encoded cue, record keep, revise or revert in the rendered inventory and resolve any missing evidence in the handoff. Compare only doubtful passages on copies with matched sound and duration. Preserve approved masters.
+
 Select a method before committing to a toolchain. For arsenal discovery,filters
 and compatible proposed chains,read [search](references/arsenal-search.md) and use
 `scripts/search.py`;keep evidence/rights limits and explicit choices visible.
 Search/comparison alone never authorises execution. This skill selects and records;
 it does not replace rendering skills or confer permission to publish.
+
+For media interface references, use the [UI routing rules](references/arsenal-search.md#media-interface-references).
+Rank `ui-layout` for visible controls and `ui-interaction` for state changes.
+Keep explicit tool choices and check current access before querying.
 
 For requested anonymous public web reads and tab PNGs, default to
 [TONFELD Browser 0.39.2](../../docs/experiments/tonfeld-browser-0392-20261217.md)

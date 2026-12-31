@@ -1,6 +1,6 @@
 # Video taste — this studio's reusable owner preferences
 
-Updated 11 December 2026. These rules preserve explicit owner corrections and
+Updated 29 December 2026. These rules preserve explicit owner corrections and
 standing preferences from the supplied production conversation and linked cases.
 They are scoped working instructions, not universal design laws or model qualification.
 The current brief and a later explicit owner decision take precedence. Each new
@@ -55,7 +55,7 @@ Owner correction 27 November 2026:in the [line-boil lighthouse A/B](experiments/
 
 **Overlay contrast · 26 December 2026 · [Three Skills, 01:47](productions/skills3.md).** Every lower third and label needs a visible boundary against the actual footage and legible type against its fill. Choose a contrasting solid plate and distinct text treatment. Add a contrasting edge when the shot changes brightness. On code or document captures reserve a clear area so surrounding lines cannot read as part of the caption. Check the first, middle and last visible frames at reduced size with player controls.
 
-**Radar baseline · 26 December 2026.** Follow [Thaw v2](productions/thaw.md) and [Heart narration](voice-selection.md). Cut between actions and consequences. Retain complete status panels when useful. Anchor animated marker strokes to the evidence on the page. Use projected volume, cool shadows, mint and amber for quantitative comparisons with explicit units and values. Keep chart scales consistent. Measure every line of a lower third in its actual font, size the plate to the widest and check it above playback controls. Grade gameplay for clarity while preserving detail. Check the publication page in TONFELD Browser itself, including playback, seeking, downloads and copy controls. Retain automated browser checks separately.
+**Radar baseline · 26 December 2026.** Follow [Thaw v2](productions/thaw.md) and [voice E for new narration](voice-selection.md). Cut between actions and consequences. Retain complete status panels when useful. Anchor animated marker strokes to the evidence on the page. Use projected volume, cool shadows, mint and amber for quantitative comparisons with explicit units and values. Keep chart scales consistent. Measure every line of a lower third in its actual font, size the plate to the widest and check it above playback controls. Grade gameplay for clarity while preserving detail. Check the publication page in TONFELD Browser itself, including playback, seeking, downloads and copy controls. Retain automated browser checks separately.
 
 Owner2December2026,[electron Tesla valveV2](productions/electron-tesla-valve.md#v2--real-footage-and-photographic-context):the owner foundV1broadly good but its all-schematic picture monotonous and requested real video/photo/generative inserts. Moving particles alone did not establish sufficient visual variety in that cut. V2uses relevant fluid/lab footage and a brief photograph alongside diagrams;analogy and context stay clearly distinct from experimental evidence. This does not impose a stock-footage percentage or approve the revised cut before viewing.
 
@@ -114,6 +114,8 @@ Owner correction4December2026 — [Nereo V2](productions/nereo-review.md#v2--own
 Owner 12 December 2026 — ZERO CENSUS II. Inspect each 3D insert at delivery size against the adjoining character footage. Keep readable wide shots. When a close-up exposes simple geometry or pristine materials, use a clean render for camera and placement plus a crop from the adjoining footage for age, wear, shape, colour and light. Generate one to three detailed stills as needed. Check prop continuity on both cuts and retain reference provenance. Use moving footage for actions that change the story state. Check weather at playback speed for depth, short exposure trails and independent fall. Sync Foley to first contact and match the actual surface.
 
 Owner6December2026 — [ZERO CENSUS EpisodeII trailer](productions/zero-census-episode02-trailer.md#owner-correction-6december2026--v2):for this mixed-aspect fiction trailer,the owner rejected small square/portrait clips on blurred or empty fields in either final aspect. Audit the entire edit,not only attached timestamps. Choose subject-safe full-canvas crops,meaningful paired/triptych material or deliberate parallel views;do not stretch faces or fill space with unrelated clips. Keep the local story understandable without revealing its answer. Co-brand marks need matched visible size/axes and a cross centred between them. This is scoped to the trailer;it does not prohibit requested background defocus in real-footage/family films or impose a fixed panel count.
+
+**Browser close-ups · 30 December 2026.** Check the outer edges of the entire shot. Show a useful control panel in full or clear it from the detail, as in [Shadeland](productions/shadeland.md).
 
 **Landscape edits · 18 December 2026.** Fill the 16:9 frame throughout, including flash cuts. Never centre a vertical or square insert on empty, dark or blurred side fields. Use a proportional crop that preserves the subject and action, extend the scene to landscape with an approved generator, or replace the shot. Check the first, middle and last frames in sequence for clipped faces, hands, props and shifts of scale. Keep a designed multi-panel scene only when the panels tell a shared story.
 
@@ -280,6 +282,16 @@ inspect lighting, texture and plausible physical details at delivery size.
 
 ### Rotate stock cutaways
 
+**Relevance before rotation · Blender Anything, 30 December 2026.** The owner
+returned a cut that passed the rotation check. For each insert, record the
+spoken cue, the action the viewer can point to, and how the next shot uses it.
+Watch the three shots together muted, then with narration. If an unrelated
+story could use the same insert unchanged, replace it with a closer view of
+the source, the actual process or a matched comparison. A real location can
+demonstrate the same spatial relationship, such as a platform number hanging
+above runners. A construction site alone cannot explain camera depth.
+Rotate only among clips that pass this check. There is no stock quota.
+
 26 December 2026 · Cyberfirm v2. Before rendering, run
 `python3 skills/video-production-router/scripts/radar_rotation.py rotation.json`.
 Record the last three edits and proposed edit in chronological order as an
@@ -288,6 +300,8 @@ available hashes. Include rejected edits. Use the same treatment name for
 minor palette variants. Review faces, setting and meaning against the spoken
 line manually. Record intentional narrative callbacks separately from stock.
 Attach highlights to the source row before any camera movement.
+
+Owner correction 30 December 2026 · [Singapore rack](productions/singapore-hive.md#picture-correction). Check the retired records even when the file is still on disk or was copied into a project. A generic signature can imply evidence of a particular donor agreement. Use an attributed statement and distinguish the terms that remain unknown.
 
 Owner correction 16 December 2026 · AI bubble Cut 02. Check the last three horizontal edits across Radar and science before selecting any stock, including project-local material outside the active index. Check the recurring person, location and server aisle across clips. Count revisions once each, including returned first cuts. Log source, cut and date when rendering. Keep the retired stock history with the library. For a surprise news story, let the performance and the opening action sell the claim, then use a visual reversal and legible primary evidence to challenge it.
 
@@ -346,3 +360,8 @@ Owner9December2026 — Quest Drop framing correction:tiny portrait UI islands on
 Owner correction 10 December 2026 — [AI water and energy](productions/ai-water-energy.md#owner-pacing-correction-and-v2). For popular-science films, evaluate the viewer’s progression through the whole edit. A continuously animated composition can still linger after its information and action are exhausted. The owner rejected v1’s repeated 12–17-second explanatory layouts and excessive graph/diagram presence. Build a relatable hook, concrete actions and a varied sequence of live footage, 3D and short comparisons. Let light humour support comprehension. Inspect changes of shot purpose and source ranges alongside caption clearance. V2 uses a shorter narration and 51 shots for this film; its owner review remains pending. These durations are a selected edit, not a universal timing quota.
 
 Owner direction11December2026 — [Elephant Walk](productions/elephant-walk-review.md): v1 was animated and active without gross errors;the owner explicitly classifies v2 as new creative enrichment,not a repeated mistake. For product reviews where a highly technical presentation lacks human presence,choose relevant live-action work/device footage alongside native proof and 3D. Purposeful motion and human presence are separate creative dimensions. Stock illustrates context and must not impersonate a product test or user endorsement;keep facts and genuine observations intact. No universal footage quota follows.
+
+
+## Partner reviews and test costs
+
+Owner correction, 29 December 2026. Acknowledge the partnership briefly. Keep the terms of the agreement private in narration, on-screen graphics, captured interfaces, captions and publication copy. Check every surface before review. When discussing costs, show what the tested operations consumed and separate measured charges from estimates. See [public scope](public-scope.md).

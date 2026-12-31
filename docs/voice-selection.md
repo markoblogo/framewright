@@ -1,8 +1,10 @@
 # Narration selection and reserve voices
 
-## English Radar · 26 December 2026
+## English Radar, reviews and science explainers · 31 December 2026
 
-Start with Kokoro ONNX v1, `af_heart`, en-US, speed 1.02 as heard in [Thaw v2](productions/thaw.md). Listen for crisp consonants, pace changes and a clear closing question. Retime graphics and separate captions to the final take. Preserve role-specific casting in other formats.
+The owner selected **E** after a six-way Fungeyes comparison and longer C and E samples. For new English narration in these formats use Kokoro ONNX v1, en-US, speed 1.00. Blend the style vectors before synthesis using 70% `af_aoede` and 30% `af_nicole`. Keep the recorded timing of each new take when fitting graphics and captions.
+
+This replaces the earlier `af_heart` starting point from [Thaw v2](productions/thaw.md). Check names, numbers, phrasing and the closing question on the full take. Preserve podcast hosts, character voices, explicit casting and accepted masters.
 
 Owner decision,10November2026: prefer natural, expressive narration when an eligible route is available within the authorised resources. **Supertonic stock narration is now a reserve**, not the default. The owner accepted the picture of the YouTube experiment-results film but rejected its English Supertonic-3M1 narration as too robotic and authorised replacement plus packaging.
 

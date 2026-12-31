@@ -7097,6 +7097,164 @@
             "velvet-static",
             "velvet-voice"
           ]
+        },
+        {
+          "id": "kokoro--repo-wars",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "offscreen-shopper-commentary"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-english-synthetic-dialogue"
+          ],
+          "version": "1.0 ONNX",
+          "evidence": "tested",
+          "scope": "Three English voices and two reaction cues with timed evidence crops in an animated comedy.",
+          "sources": [
+            "docs/experiments/repo-wars.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Two stamps identify both owners.",
+              "source": "docs/experiments/repo-wars.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Staggered cues 0.57 seconds apart.",
+              "source": "docs/experiments/repo-wars.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Consistent sprite palette.",
+              "source": "docs/experiments/repo-wars.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Portrait source initially hid item ten. Timing changed.",
+              "source": "docs/experiments/repo-wars.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Source cues moved with unchanged landscape audio.",
+              "source": "docs/experiments/repo-wars.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "1841 and 1652 frames at 30 fps. Landscape revisions share encoded audio."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/repo-wars.md",
+            "scope": "Owner accepted landscape v2 only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Portrait test only. YouTube release only. No independent incident verification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "comic timing",
+            "translated screenshots",
+            "agent dialogue"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "kokoro--neon-standup",
+          "tasks": [
+            "narration"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [
+            "offscreen-shopper-commentary"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "local-english-synthetic-dialogue"
+          ],
+          "version": "1.0 ONNX",
+          "evidence": "tested",
+          "scope": "Four English voices with delayed props and a filtered supervisor.",
+          "sources": [
+            "docs/experiments/neon-standup.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Highlighted instructions precede the full screenshot.",
+              "source": "docs/experiments/neon-standup.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Paper movement starts at frame six.",
+              "source": "docs/experiments/neon-standup.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Consistent paper palette.",
+              "source": "docs/experiments/neon-standup.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "The first crop clipped a line. Full width retained.",
+              "source": "docs/experiments/neon-standup.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Prop delay independent of mouth motion.",
+              "source": "docs/experiments/neon-standup.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "1048 frames at 30 fps. Four local synthetic voices."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/neon-standup.md",
+            "scope": "Owner accepted landscape v1."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Combined treatment only. No listener study."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "comic timing",
+            "intercom",
+            "agent dialogue"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -7184,6 +7342,333 @@
       "rights_class": "conditional",
       "licence_note_sha256": "d0953705187c885f542ac3af5332eb8b72c9d70b8278c88fdba6feaccbee6933",
       "applications": [
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--radar-ten",
+          "techniques": [
+            "matched-replay"
+          ],
+          "version": "Unknown",
+          "scope": "Continuity review of ten fixed portraits after occlusion.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-ten.md",
+            "docs/productions/radar-ten.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-ten.md",
+              "provenance": "operator_observation",
+              "note": "Known shuffle and recorded receiver IDs."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-ten.md",
+              "provenance": "operator_observation",
+              "note": "Orange patch clearer than RX letters."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-ten.md",
+              "provenance": "operator_observation",
+              "note": "Shutter separates the two arrangements."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-ten.md",
+              "provenance": "operator_observation",
+              "note": "Original portrait crops remain identifiable after encoding."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/radar-ten.md",
+              "provenance": "operator_observation",
+              "note": "Bright mask confused single channel check."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "720 frames at 24 fps. Four decoded probes. Matched 125-frame replay."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/radar-ten.md",
+            "scope": "Owner accepted the picture and sound of the assembled v1. The matched display comparison remains an operator observation."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "1920x1080"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Fixed slots and exact source pictures. No generative evaluation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "radio",
+            "roster",
+            "continuity",
+            "occlusion"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--radar-cost",
+          "techniques": [
+            "matched-replay"
+          ],
+          "version": "Unknown",
+          "scope": "Compare simultaneous and sequential price denominators at phone width.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-cost.md",
+            "docs/productions/radar-cost.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-cost.md",
+              "provenance": "operator_observation",
+              "note": "Locked passage and audio."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-cost.md",
+              "provenance": "operator_observation",
+              "note": "Sequential rates larger at 390 px."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-cost.md",
+              "provenance": "operator_observation",
+              "note": "Retained 18 source frames in the hybrid."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-cost.md",
+              "provenance": "operator_observation",
+              "note": "Same tray motion under both labels."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/radar-cost.md",
+              "provenance": "operator_observation",
+              "note": "Three compact labels competed at phone size."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "177 frames per arm at 24 fps, identical decoded PCM before AAC."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/radar-cost.md",
+            "scope": "Owner accepted the picture and sound of the assembled v1. The matched display comparison remains an operator observation."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "1280x720"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Operator observation only. Illustrative rates."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "credits",
+            "duration",
+            "denominator",
+            "matched recut"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--radar-480",
+          "techniques": [
+            "matched-replay"
+          ],
+          "version": "Unknown",
+          "scope": "Compare aligned enlargements at phone width after a full-frame introduction.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-480.md",
+            "docs/productions/radar-480.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-480.md",
+              "provenance": "operator_observation",
+              "note": "Locked passage and audio."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-480.md",
+              "provenance": "operator_observation",
+              "note": "Enlarged dots separable at 390 px."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-480.md",
+              "provenance": "operator_observation",
+              "note": "Initial dissolve changed the motion result."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-480.md",
+              "provenance": "operator_observation",
+              "note": "Matched the same title frame in both views."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/radar-480.md",
+              "provenance": "operator_observation",
+              "note": "Wide view hides the dots at phone size."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "131 frames per arm at 24 fps, identical decoded PCM before AAC."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/radar-480.md",
+            "scope": "Owner accepted picture and sound of assembled v1 only. No independent filter preference recorded."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "1280x720"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Operator knew the answer. Same-film training, no audience study."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "480p",
+            "enlargement",
+            "ink dots",
+            "matched recut"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--deslop-video",
+          "techniques": [
+            "matched-replay"
+          ],
+          "version": "Unknown",
+          "scope": "Compare recuts of the same length at full size with the same decoded audio.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/deslop-video.md",
+            "docs/productions/deslop-video-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/deslop-video.md",
+              "provenance": "operator_observation",
+              "note": "One common soundtrack per pair."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/deslop-video.md",
+              "provenance": "operator_observation",
+              "note": "Four checked marks among 22 posts."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/deslop-video.md",
+              "provenance": "operator_observation",
+              "note": "Two matched mask sequences."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/deslop-video.md",
+              "provenance": "operator_observation",
+              "note": "Dark outline visible on both mask backgrounds."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/deslop-video.md",
+              "provenance": "operator_observation",
+              "note": "The inset partly covers the sign."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Three matched PCM pairs, 1272 frames. Mismatched duration rejected. Zero differing samples within paired windows after mixing before AAC."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/deslop-video-film.md",
+            "scope": "Picture and sound of film v1 only. Individual recut preferences remain unknown."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "1280x720"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "A first can prime the viewer. No independent preference recorded."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "deslop",
+            "matched recut",
+            "visual clarity"
+          ]
+        },
         {
           "tasks": [
             "editing"
@@ -8703,6 +9188,85 @@
           "alternatives": [],
           "search_terms": [
             "blind-skate-crop",
+            "capture-qa"
+          ]
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--pixel-battle-survival",
+          "techniques": [
+            "capture-qa"
+          ],
+          "version": "Unknown",
+          "scope": "Compare aligned map wipes with 56 matched pixel histories in the FFmpeg edit. All 56 had one unchanged entry.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/pixel-battle-survival.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "source": "docs/experiments/pixel-battle-survival.md",
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate rating retained."
+            },
+            "readability": {
+              "source": "docs/experiments/pixel-battle-survival.md",
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate rating retained."
+            },
+            "motion": {
+              "source": "docs/experiments/pixel-battle-survival.md",
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate rating retained."
+            },
+            "drawing_stability": {
+              "source": "docs/experiments/pixel-battle-survival.md",
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate rating retained."
+            },
+            "artifacts": {
+              "source": "docs/experiments/pixel-battle-survival.md",
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No separate rating retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Compare aligned map wipes with 56 matched pixel histories in the FFmpeg edit. All 56 had one unchanged entry."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/pixel-battle-return.md",
+            "scope": "Both edits accepted. No individual technique scores."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Unknown"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Applies to the morning snapshot only. No evening data."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "pixel-battle-survival",
             "capture-qa"
           ]
         },
@@ -23154,6 +23718,1549 @@
             "gameplay",
             "ffmpeg"
           ]
+        },
+        {
+          "id": "ffmpeg--repo-wars",
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "timed-crop"
+          ],
+          "version": "Unknown",
+          "evidence": "tested",
+          "scope": "Three English voices and two reaction cues with timed evidence crops in an animated comedy.",
+          "sources": [
+            "docs/experiments/repo-wars.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Two stamps identify both owners.",
+              "source": "docs/experiments/repo-wars.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Staggered cues 0.57 seconds apart.",
+              "source": "docs/experiments/repo-wars.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Consistent sprite palette.",
+              "source": "docs/experiments/repo-wars.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Portrait source initially hid item ten. Timing changed.",
+              "source": "docs/experiments/repo-wars.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Source cues moved with unchanged landscape audio.",
+              "source": "docs/experiments/repo-wars.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "1841 and 1652 frames at 30 fps. Landscape revisions share encoded audio."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/repo-wars.md",
+            "scope": "Owner accepted landscape v2 only."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Portrait test only. YouTube release only. No independent incident verification."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "comic timing",
+            "translated screenshots",
+            "agent dialogue"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "ffmpeg--neon-standup",
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "timed-crop"
+          ],
+          "version": "Unknown",
+          "evidence": "tested",
+          "scope": "Four English voices with delayed props and a filtered supervisor.",
+          "sources": [
+            "docs/experiments/neon-standup.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Highlighted instructions precede the full screenshot.",
+              "source": "docs/experiments/neon-standup.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Paper movement starts at frame six.",
+              "source": "docs/experiments/neon-standup.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Consistent paper palette.",
+              "source": "docs/experiments/neon-standup.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "The first crop clipped a line. Full width retained.",
+              "source": "docs/experiments/neon-standup.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Prop delay independent of mouth motion.",
+              "source": "docs/experiments/neon-standup.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "1048 frames at 30 fps. Four local synthetic voices."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/neon-standup.md",
+            "scope": "Owner accepted landscape v1."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Combined treatment only. No listener study."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "comic timing",
+            "intercom",
+            "agent dialogue"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--closing-bell",
+          "techniques": [
+            "paper-chart-reveal"
+          ],
+          "version": "9.1",
+          "scope": "Compare newspaper shading on a daily price series.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/closing-bell.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/closing-bell.md",
+              "provenance": "retained_report",
+              "note": "Apply shading to the full page."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/closing-bell.md",
+              "provenance": "retained_report",
+              "note": "Red line remains visible on warm paper. Separate the headline from complete cards in groups of four and three."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/closing-bell.md",
+              "provenance": "retained_report",
+              "note": "Reveal the series and hold the final value."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/closing-bell.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/closing-bell.md",
+              "provenance": "retained_report",
+              "note": "Hard stripes resemble trading intervals."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Decoded landscape cut and compared two chart frames."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/closing-bell.md",
+            "scope": "Owner accepted the v2 film with complete source cards and a finished cover."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One chart comparison."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "paper",
+            "charts",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--nice-list",
+          "techniques": [
+            "portrait-adaptation"
+          ],
+          "version": "9.1",
+          "scope": "Time English narration against a native portrait shot.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/nice-list.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/nice-list.md",
+              "provenance": "retained_report",
+              "note": "Two readings fit before the wish."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/nice-list.md",
+              "provenance": "retained_report",
+              "note": "Use the snow for caption contrast."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/nice-list.md",
+              "provenance": "retained_report",
+              "note": "Preserve the complete crane movement."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/nice-list.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/nice-list.md",
+              "provenance": "retained_report",
+              "note": "Long chime sounded like a notification."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Decoded two 298-frame portrait versions."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/nice-list.md",
+            "scope": "Owner accepted both v1 edits by reporting publication."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "720x1280"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One holiday clip."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "holiday",
+            "portrait",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--killer-bot",
+          "techniques": [
+            "portrait-adaptation"
+          ],
+          "version": "9.1",
+          "scope": "Time English narration against a native portrait shot.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/killer-bot.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/killer-bot.md",
+              "provenance": "retained_report",
+              "note": "Two readings fit before the radio."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/killer-bot.md",
+              "provenance": "retained_report",
+              "note": "Put captions above the grip."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/killer-bot.md",
+              "provenance": "retained_report",
+              "note": "Keep the final impact at native speed."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/killer-bot.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/killer-bot.md",
+              "provenance": "retained_report",
+              "note": "Lower captions overlap the grip."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Decoded two 209-frame portrait versions."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/killer-bot.md",
+            "scope": "Owner accepted both v1 edits by reporting publication."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "720x1280"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One supplied grip test clip."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "robot",
+            "portrait",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--arrakeen",
+          "techniques": [
+            "portrait-reframing"
+          ],
+          "version": "9.1",
+          "scope": "Combine a native vertical chase and a reframed landscape duel.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/arrakeen.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/arrakeen.md",
+              "provenance": "retained_report",
+              "note": "Keep the targeted action in the middle."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/arrakeen.md",
+              "provenance": "retained_report",
+              "note": "Move captions above knife strikes."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/arrakeen.md",
+              "provenance": "retained_report",
+              "note": "Cut from approach to boarding across two takes."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/arrakeen.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/arrakeen.md",
+              "provenance": "retained_report",
+              "note": "A centered crop clipped the score banner."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Decoded both cuts and checked gameplay samples."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/arrakeen.md",
+            "scope": "Owner accepted both v1 edits and mixes. No separate tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720",
+              "720x1280"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Separate practice runs."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "arrakeen",
+            "game",
+            "portrait",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--windline",
+          "techniques": [
+            "portrait-reframing"
+          ],
+          "version": "9.1",
+          "scope": "Native portrait gameplay with captions above the rider.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/windline.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/windline.md",
+              "provenance": "retained_report",
+              "note": "Keep the board and speed readout in frame."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/windline.md",
+              "provenance": "retained_report",
+              "note": "Move captions above the board."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/windline.md",
+              "provenance": "retained_report",
+              "note": "Join a spin and a collision from separate runs."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/windline.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/windline.md",
+              "provenance": "retained_report",
+              "note": "Low captions competed with the board."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Decoded both cuts and checked gameplay samples."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/windline.md",
+            "scope": "Owner accepted both v1 edits and mixes. No separate rating for the portrait layout."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720",
+              "720x1280"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Separate practice runs."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "windline",
+            "game",
+            "portrait",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--natupy-jun",
+          "techniques": [
+            "editing"
+          ],
+          "version": "9.1",
+          "scope": "Synchronous comparison with tracked marker and lowered portrait captions.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/natupy-jun.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "retained_report",
+              "note": "Keep the input cycle fixed."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "retained_report",
+              "note": "Move portrait captions below the marker."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "retained_report",
+              "note": "Quarter-speed repeat isolates the fold."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "retained_report",
+              "note": "Original caption masked the motion. Final cue split."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Both cuts decoded and sampled."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/natupy-jun.md",
+            "scope": "Accepted subject to caption adjustment, verified by operator."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720",
+              "720x1280"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Blocking proxy only"
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "natupy",
+            "jun",
+            "motion",
+            "captions"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--neon-gamewall",
+          "techniques": [
+            "editing"
+          ],
+          "version": "9.1",
+          "scope": "Intercut catalogue evidence and browser play.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/neon-gamewall.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/neon-gamewall.md",
+              "provenance": "retained_report",
+              "note": "Keep script timings per take."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/neon-gamewall.md",
+              "provenance": "retained_report",
+              "note": "Show full card and check the phone marker."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/neon-gamewall.md",
+              "provenance": "retained_report",
+              "note": "Compare street and tank scale changes."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/neon-gamewall.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/neon-gamewall.md",
+              "provenance": "retained_report",
+              "note": "First guide crop clipped its last line."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Decoded landscape cut and sampled catalogue cards."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/neon-gamewall.md",
+            "scope": "Owner accepted the v1 edit and mix. No separate rating for individual techniques."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Timed desktop inputs only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "neon",
+            "browser",
+            "games",
+            "catalogue",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--mapswoop",
+          "techniques": [
+            "portrait-reframing"
+          ],
+          "version": "9.1",
+          "scope": "Place a portrait map inside a landscape review and check the exported stream.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/mapswoop.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/mapswoop.md",
+              "provenance": "retained_report",
+              "note": "Keep the whole portrait frame beside file measurements."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/mapswoop.md",
+              "provenance": "retained_report",
+              "note": "Keep editorial text clear of simulated social controls."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/mapswoop.md",
+              "provenance": "retained_report",
+              "note": "A retimed portrait clip preserves the two travel legs."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/mapswoop.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/mapswoop.md",
+              "provenance": "retained_report",
+              "note": "A close crop softens the small pedestrian."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Decoded the landscape cut and checked native stream metadata."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/mapswoop.md",
+            "scope": "Owner accepted the v1 edit. No independent rating of the tool."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720",
+              "1080x1920"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One browser session per export test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "mapswoop",
+            "travel",
+            "map",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--tordam",
+          "techniques": [
+            "portrait-reframing"
+          ],
+          "version": "9.1",
+          "scope": "Carry sampled HUD readings from matching frames into a vertical game edit.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/tordam.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/tordam.md",
+              "provenance": "retained_report",
+              "note": "Keep the central action and extract speed separately."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/tordam.md",
+              "provenance": "retained_report",
+              "note": "Speed and subtitles occupy separate regions."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/tordam.md",
+              "provenance": "retained_report",
+              "note": "Replay holds preserve two speed readings."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/tordam.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/tordam.md",
+              "provenance": "retained_report",
+              "note": "The first crop lost the speed strip and overlapped tutorial prompts."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Verified both encodes and checked HUD frames and caption placement."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/tordam.md",
+            "scope": "Owner accepted both v1 cuts. No separate tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720",
+              "720x1280"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Retimed solo gameplay. No handset, network or frame rate measurement."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "tordam",
+            "browser",
+            "hud",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--shadeland",
+          "techniques": [
+            "portrait-reframing"
+          ],
+          "version": "9.1",
+          "scope": "Use a tall viewport for brush controls and a close crop for the stroke.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/shadeland.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/shadeland.md",
+              "provenance": "retained_report",
+              "note": "Use a tall viewport for brush controls and a close crop for the stroke."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shadeland.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shadeland.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shadeland.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/shadeland.md",
+              "provenance": "retained_report",
+              "note": "Center crop lost the editor controls. Initial landscape detail showed a sliver of the panel."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "506-pixel central strip vs tall desktop capture. Two encoded edits checked."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/shadeland.md",
+            "scope": "Conditional approval for packaging after edge and timing corrections. No tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720",
+              "720x1280"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Different takes. No handset test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "shadeland",
+            "browser",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--poop-bench",
+          "techniques": [
+            "manual-reframing",
+            "device-voice"
+          ],
+          "version": "9.1",
+          "scope": "Preserve dog reactions and spoken device cues across two aspect ratios.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/poop-bench.md",
+            "docs/productions/poop-bench.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/productions/poop-bench.md",
+              "provenance": "retained_report",
+              "note": "Four crop centers follow the nose."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/productions/poop-bench.md",
+              "provenance": "retained_report",
+              "note": "Tally above eyes clears captions."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/productions/poop-bench.md",
+              "provenance": "retained_report",
+              "note": "Sniffing remains visible during the move."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/poop-bench.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/poop-bench.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "1051 frames at 30 fps each. Matching AAC payloads."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/poop-bench.md",
+            "scope": "Owner accepted both v2 edits and sound."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720",
+              "720x1280"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "No model or audience evaluation."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "dog",
+            "portrait",
+            "chime",
+            "captions"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--notchnook-pro",
+          "techniques": [
+            "timed-crop",
+            "paired-comparison"
+          ],
+          "version": "9.1",
+          "scope": "Pair the full desktop with a synchronized detail.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/notchnook-pro.md",
+            "docs/productions/notchnook-pro.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/productions/notchnook-pro.md",
+              "provenance": "retained_report",
+              "note": "Full desktop and detail rendered together."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/productions/notchnook-pro.md",
+              "provenance": "retained_report",
+              "note": "Control area grew from 836 to 1150 pixels."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/productions/notchnook-pro.md",
+              "provenance": "retained_report",
+              "note": "The inset followed the same source frame."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/productions/notchnook-pro.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/productions/notchnook-pro.md",
+              "provenance": "retained_report",
+              "note": "Private thumbnails masked in live takes."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "6053 frames, 48 cues, downloaded files matched."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/notchnook-pro.md",
+            "scope": "Owner accepted the shortened film and mix. No standalone rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1920x1080"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One Mac. Short samples. Claude Island source only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "notchnook",
+            "codex",
+            "permissions",
+            "desktop",
+            "screencast"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--shannon-atlast",
+          "techniques": [
+            "timed-crop",
+            "paired-comparison"
+          ],
+          "version": "9.1",
+          "scope": "Keep the window in view beside an enlarged detail and replay the same action across three button handlers.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/shannon-atlast.md",
+            "docs/productions/shannon-atlast.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/productions/shannon-atlast.md",
+              "provenance": "retained_report",
+              "note": "Replayed each handler ten times."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/productions/shannon-atlast.md",
+              "provenance": "retained_report",
+              "note": "V2 pairs the whole window with the selected detail."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/productions/shannon-atlast.md",
+              "provenance": "retained_report",
+              "note": "Staged source lines replace a long hold."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/productions/shannon-atlast.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/productions/shannon-atlast.md",
+              "provenance": "retained_report",
+              "note": "V1 clipped interface text. V2 kept the window visible."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "4757 frames at 25 fps. 50 separate caption cues. Downloaded master hash matched v2."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/shannon-atlast.md",
+            "scope": "Owner rejected v1 and accepted the complete v2 picture and mix. No separate tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1600x900"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One toggle task. Different approvals. Background recording used a debug build."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "shannon atlast",
+            "t3 code",
+            "codex",
+            "button replay",
+            "screencast"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--fungeyes",
+          "techniques": [
+            "timed-crop",
+            "paired-comparison"
+          ],
+          "version": "9.1",
+          "scope": "Compare image patches with synchronized crops and bars. Measure the originals before encoding.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/fungeyes.md",
+            "docs/productions/fungeyes.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/productions/fungeyes.md",
+              "provenance": "retained_report",
+              "note": "The same sample centers stayed registered through each image change."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/productions/fungeyes.md",
+              "provenance": "retained_report",
+              "note": "Paired crops and bars separated the cap increase from the leaf decrease."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/productions/fungeyes.md",
+              "provenance": "retained_report",
+              "note": "A timed wipe reveals the cap. The countdown and clip-on image are deliberate holds."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fungeyes.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/fungeyes.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "4907 frames at 30 fps, 48 separate caption cues. Audio and video durations match."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/fungeyes.md",
+            "scope": "Owner accepted the complete v1 edit and mix. No separate tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Photographs only. Camera processing unknown. No physical field test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "fungeyes",
+            "contrast",
+            "photo",
+            "optics",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--iterx-a1",
+          "techniques": [
+            "timed-crop"
+          ],
+          "version": "9.1",
+          "scope": "Use targeted guide captures for human signoff and soldering, with close-ups timed to the spoken cue.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/iterx-a1.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/iterx-a1.md",
+              "provenance": "retained_report",
+              "note": "Use targeted guide captures for human signoff and soldering, with close-ups timed to the spoken cue."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/iterx-a1.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/iterx-a1.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/iterx-a1.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/iterx-a1.md",
+              "provenance": "retained_report",
+              "note": "Initial crop omitted the assembly step. Re-recorded close-up retained it."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Comparison edits encoded. Decoded 4377 frames and checked 45 separate cues."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/iterx-a1.md",
+            "scope": "Owner accepted the complete v1 edit and mix. No separate tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Digital models and recorded sources only. No physical test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "iterx",
+            "pcb",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "editing"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--singapore-hive",
+          "techniques": [
+            "timed-crop"
+          ],
+          "version": "9.1",
+          "scope": "Keep all rows and scores visible while switching the error distribution.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/singapore-hive.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/singapore-hive.md",
+              "provenance": "retained_report",
+              "note": "Keep all rows and scores visible while switching the error distribution."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/singapore-hive.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/singapore-hive.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/singapore-hive.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/singapore-hive.md",
+              "provenance": "retained_report",
+              "note": "Tight crop clipped judge labels. Full grid retained them."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Comparison edits encoded. Decoded 6097 frames and checked 65 separate cues."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/singapore-hive.md",
+            "scope": "Owner accepted subject to two insert changes applied in v2. No separate tool rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Digital models and recorded sources only. No physical test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "singapore",
+            "biocomputing",
+            "ffmpeg"
+          ]
+        },
+        {
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "ffmpeg--unsloth-audio-02",
+          "techniques": [
+            "reference-waveform-comparison"
+          ],
+          "version": "afftdn and highpass",
+          "scope": "Adaptive FFT denoising reached 12.0 dB after latency correction. A 35 Hz speech high-pass reduced output bias in the separation trial.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/unsloth-audio-02.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "retained_report",
+              "note": "Adaptive FFT denoising reached 12.0 dB after latency correction. A 35 Hz speech high-pass reduced output bias in the separation trial."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "retained_report",
+              "note": "Residual waveform error measured against the clean reference. No listening verdict."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Adaptive FFT denoising reached 12.0 dB after latency correction. A 35 Hz speech high-pass reduced output bias in the separation trial."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/experiments/unsloth-audio-02.md",
+            "scope": "Listening pending."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "48 kHz WAV"
+            ],
+            "timing": "See bounded timings in source",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single synthetic voice and trio. No field or singing test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "voice-isolation",
+            "stem-separation",
+            "copper-rain"
+          ]
         }
       ]
     },
@@ -30798,6 +32905,90 @@
       "licence_note_sha256": "924f372f6ed289b4743100dd7cbdfc313ce43fae4377917e6fe2df30e5509608",
       "applications": [
         {
+          "id": "blender--radar-motion",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [
+            "3d"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "path-tracing"
+          ],
+          "version": "5.3.0",
+          "scope": "Test two camera routes with the same nine sampled views.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/radar-motion.md",
+            "docs/productions/radar-motion.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-motion.md",
+              "provenance": "operator_observation",
+              "note": "Locked geometry and repeated frame indices."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-motion.md",
+              "provenance": "operator_observation",
+              "note": "Gap labels readable at 390 px."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/radar-motion.md",
+              "provenance": "operator_observation",
+              "note": "Eleven intervening frames differ."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/radar-motion.md",
+              "provenance": "operator_observation",
+              "note": "Same rendered frames reused at shared positions."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/radar-motion.md",
+              "provenance": "operator_observation",
+              "note": "Flask markers obscure a narrow strip."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "97 positions. Exact equality at nine sampled positions, eleven differences between them."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/radar-motion.md",
+            "scope": "Owner accepted the picture and sound of the assembled v1. The matched display comparison remains an operator observation."
+          },
+          "resources": {
+            "hardware": "Apple M4",
+            "formats": [
+              "PNG"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Deliberate retiming. No inference about model output."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "orbit",
+            "camera",
+            "storyboard",
+            "previs"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
           "id": "blender--squad-doors",
           "tasks": [
             "video"
@@ -33821,6 +36012,254 @@
             "zero-hatch-warp",
             "blender"
           ]
+        },
+        {
+          "id": "blender--codex-iphone-preview",
+          "tasks": [
+            "3d",
+            "video",
+            "graphics"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "product-illustration"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "exploded-view"
+          ],
+          "version": "5.3.0 Workbench",
+          "evidence": "tested",
+          "scope": "Three-layer phone illustration, simultaneous versus staggered separation at matched poses.",
+          "sources": [
+            "docs/experiments/codex-iphone-preview.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "At 170 px one gap opens first in B.",
+              "source": "docs/experiments/codex-iphone-preview.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Interface rises before browser in B.",
+              "source": "docs/experiments/codex-iphone-preview.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Turquoise interface remains distinct.",
+              "source": "docs/experiments/codex-iphone-preview.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "No clipped stack in sampled poses.",
+              "source": "docs/experiments/codex-iphone-preview.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Separate timing per layer.",
+              "source": "docs/experiments/codex-iphone-preview.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "640 square layers, matched poses at 0, 11, 21 and 40. Finished film decoded through 1413 frames."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/codex-iphone-preview.md",
+            "scope": "Owner accepted film v1 with B. No standalone ranking."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Sampled poses only. No comprehension benchmark."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "browser preview",
+            "staggered separation",
+            "exploded view",
+            "iPhone"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--claude-boundaries",
+          "tasks": [
+            "3d",
+            "video",
+            "graphics"
+          ],
+          "inputs": [
+            "3d"
+          ],
+          "styles": [
+            "product-illustration"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "keyframed-motion",
+            "material-contrast"
+          ],
+          "version": "5.3.0 Cycles",
+          "evidence": "tested",
+          "scope": "Two physical switches demonstrate independent controls. Only analytics changes.",
+          "sources": [
+            "docs/experiments/claude-boundaries.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "ON and OFF readable in B at 280 pixels.",
+              "source": "docs/experiments/claude-boundaries.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Only analytics moves between frames 15 and 24.",
+              "source": "docs/experiments/claude-boundaries.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Order slider stays on as camera moves.",
+              "source": "docs/experiments/claude-boundaries.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "A lost material contrast in the render.",
+              "source": "docs/experiments/claude-boundaries.md"
+            },
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Independent slider positions and camera.",
+              "source": "docs/experiments/claude-boundaries.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Two 54-frame passes at 800 by 450. Film decoded through 4409 frames."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/claude-boundaries.md",
+            "scope": "Owner accepted film v1 with B. No standalone ranking."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Camera and shader changes combined. No audience study."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "telemetry",
+            "toggle",
+            "switch",
+            "mechanism"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "blender--line-training-room",
+          "tasks": [
+            "3d",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-tracking",
+            "lighting-match"
+          ],
+          "version": "Blender 5.3.0 Cycles",
+          "scope": "Four-seat 3D classroom. Two graded composites.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/line-training-room.md",
+            "docs/productions/line-light-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/line-training-room.md",
+              "provenance": "operator_observation",
+              "note": "Separate cameras and hideable furniture."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/line-training-room.md",
+              "provenance": "operator_observation",
+              "note": "Four seats visible in wide shot."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/line-training-room.md",
+              "provenance": "operator_observation",
+              "note": "Camera follows the reference pan."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/line-training-room.md",
+              "provenance": "not_assessed",
+              "note": "No drawing test."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/line-training-room.md",
+              "provenance": "operator_observation",
+              "note": "Noise in early ceiling pass."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "48 camera frames, 24 fps."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/line-light-film.md",
+            "scope": "Owner accepted the demonstration film and both group lighting options. No approval of failed background swaps or general model quality."
+          },
+          "resources": {
+            "hardware": "macOS arm64 CPU",
+            "time": "About 81 seconds for the denoised background pass.",
+            "cost": "Local, energy unknown."
+          },
+          "limitations": [
+            "Approximate camera. No measured light field."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender",
+            "training room",
+            "relighting",
+            "camera",
+            "зал",
+            "освещение"
+          ],
+          "granularity": "specific_bounded_trial"
         }
       ]
     },
@@ -35038,6 +37477,86 @@
             "cost": "No paid calls,new models or installs;local compute/labour unpriced."
           },
           "granularity": "specific_bounded_trial"
+        },
+        {
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "inworld-voice-isolator--unsloth-audio-02",
+          "techniques": [
+            "reference-waveform-comparison"
+          ],
+          "version": "Voice Isolator v1 offline CPU",
+          "scope": "Standalone offline CPU isolation reached 21.3 dB on the controlled noise fixture.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/unsloth-audio-02.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "retained_report",
+              "note": "Standalone offline CPU isolation reached 21.3 dB on the controlled noise fixture."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "retained_report",
+              "note": "Residual waveform error measured against the clean reference. No listening verdict."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Standalone offline CPU isolation reached 21.3 dB on the controlled noise fixture."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/experiments/unsloth-audio-02.md",
+            "scope": "Listening pending."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "48 kHz WAV"
+            ],
+            "timing": "See bounded timings in source",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single synthetic voice and trio. No field or singing test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "voice-isolation",
+            "stem-separation",
+            "copper-rain"
+          ]
         }
       ]
     },
@@ -41517,6 +44036,84 @@
             "astra-games"
           ],
           "granularity": "specific_production_application"
+        },
+        {
+          "id": "manim-community--gln-watch",
+          "tasks": [
+            "video",
+            "diagram"
+          ],
+          "inputs": [
+            "composition"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "data-visualization"
+          ],
+          "version": "0.22.1",
+          "scope": "Three-state verification summary at small width with original report before chart.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/gln-watch.md"
+          ],
+          "examples": [],
+          "quality": {
+            "readability": {
+              "status": "observed",
+              "provenance": "retained_report",
+              "note": "Three status counts legible at 320 pixels.",
+              "source": "docs/experiments/gln-watch.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Sequential verdict groups.",
+              "source": "docs/experiments/gln-watch.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Stable labels and colour across sampled frames.",
+              "source": "docs/experiments/gln-watch.md"
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Summary omits technical labels. Preserve source view.",
+              "source": "docs/experiments/gln-watch.md"
+            },
+            "controllability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "Order and durations scripted per group.",
+              "source": "docs/experiments/gln-watch.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "480p15 Manim insert, landscape film decoded through 3533 frames."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/gln-watch.md",
+            "scope": "Owner accepted the complete film v1."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Editorial observation only. No comprehension study or full proof check."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "status table",
+            "verification",
+            "Langlands"
+          ],
+          "granularity": "specific_production_application"
         }
       ]
     },
@@ -44787,6 +47384,382 @@
       "rights_class": "unknown",
       "licence_note_sha256": "6c5792cab2966da804b23f7026a95472797d3882e9843af8a2a0a358a1f54f03",
       "applications": []
+    },
+    "unsloth-creative-studio": {
+      "tasks": [
+        "narration",
+        "transcription",
+        "audio",
+        "image",
+        "video"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "37926291eabb3baac91d34920942d52d3bac8a5d584e47d7d916caa78f6b3450",
+      "applications": [
+        {
+          "tasks": [
+            "narration",
+            "transcription",
+            "audio"
+          ],
+          "inputs": [
+            "audio",
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "unsloth-creative-studio--unsloth-speech-01",
+          "techniques": [
+            "speech-editing",
+            "local-transcription"
+          ],
+          "version": "Desktop 0.1.944-beta, unsloth 2026.12.18",
+          "scope": "Local speech on one 32-word synthetic narration excerpt. Tested a UI take, API replay, transcription and one word edit. Audition only. Keep Kokoro ONNX and timed Whisper captions. Check both joins and picture sync for pickups.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/unsloth-speech-01.md",
+            "docs/productions/unsloth-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-speech-01.md",
+              "provenance": "retained_report",
+              "note": "Same UI and API duration, different waveforms."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-speech-01.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-speech-01.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-speech-01.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-speech-01.md",
+              "provenance": "retained_report",
+              "note": "Timing and waveform differences outside the word edit. Listening pending."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Local speech on one 32-word synthetic narration excerpt. Tested a UI take, API replay, transcription and one word edit. Follow-up on six windows found approximate offsets of 178.5 to 252.4 ms."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/experiments/unsloth-speech-01.md",
+            "scope": "Owner accepted the review film v1 only. No separate model rating."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "24 and 48 kHz mono WAV"
+            ],
+            "timing": "27.86 s for the edit alone",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Short clean synthetic speech only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "kokoro",
+            "dottts",
+            "qwen3-asr",
+            "voice",
+            "audition",
+            "pickup",
+            "clean",
+            "transcript",
+            "речь",
+            "диктор"
+          ]
+        },
+        {
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "unsloth-creative-studio--unsloth-audio-02",
+          "techniques": [
+            "reference-waveform-comparison"
+          ],
+          "version": "Studio 2026.12.18, HTDemucs 6-stem Q8 and Voice Isolator offline F32",
+          "scope": "Voice cleanup matched standalone Inworld closely. A five-stem sum recovered the music less accurately than subtracting the voice. Preview isolation or solo parts. Keep standalone Inworld for batches, MDX-Net for music beds and original tracks for remixing.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/unsloth-audio-02.md",
+            "docs/productions/unsloth-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "retained_report",
+              "note": "Voice cleanup matched standalone Inworld closely. A five-stem sum recovered the music less accurately than subtracting the voice."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "retained_report",
+              "note": "Residual waveform error measured against the clean reference. No listening verdict."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Voice cleanup matched standalone Inworld closely. A five-stem sum recovered the music less accurately than subtracting the voice."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/experiments/unsloth-audio-02.md",
+            "scope": "Owner accepted the review film v1 only. No separate model rating."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "48 kHz WAV"
+            ],
+            "timing": "See bounded timings in source",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single synthetic voice and trio. No field or singing test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "voice-isolation",
+            "stem-separation",
+            "copper-rain",
+            "inworld",
+            "denoise",
+            "htdemucs",
+            "stems",
+            "шумоподавление",
+            "разделение"
+          ]
+        },
+        {
+          "tasks": [
+            "image"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "unsloth-creative-studio--unsloth-image-03",
+          "techniques": [
+            "image-editing",
+            "text-to-image"
+          ],
+          "version": "Studio 2026.12.18 / FLUX.3 Klein GGUF UD-Q4_K_XL",
+          "scope": "Both signs read MASS LINE 07. The edit moved both runners and altered railings. Use for sign concepts. Retain Blender A for the tracked shot.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/unsloth-image-03.md",
+            "docs/productions/unsloth-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "Both signs read MASS LINE 07. The edit moved both runners and altered railings."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "MASS LINE 07 legible on the test still."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "Railings and bodies shifted."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Both signs read MASS LINE 07. The edit moved both runners and altered railings."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/experiments/unsloth-image-03.md",
+            "scope": "Owner accepted the review film v1 only. No separate model rating. Original Blender sign A preferred."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "PNG"
+            ],
+            "timing": "305 s create, 207 s small edit",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One bridge shot. Studio edit tested at 512 x 288 only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "checkpoint",
+            "sign",
+            "mass-line",
+            "flux",
+            "klein",
+            "lettering",
+            "вывеска"
+          ]
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "image",
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "unsloth-creative-studio--unsloth-motion-04",
+          "techniques": [
+            "image-to-video",
+            "video-continuation"
+          ],
+          "version": "Studio 2026.12.18 / Wan 2.2 TI2V 5B Q4_K_M",
+          "scope": "Wan 2.2 TI2V 5B completed denoising but full decode hit memory errors and was cancelled. Restyle unavailable. Blocked on this 16 GB Mac. Use archive footage and Blender. Signal Bleed came from an external diagnostic.",
+          "evidence": "failed",
+          "sources": [
+            "docs/experiments/unsloth-motion-04.md",
+            "docs/productions/unsloth-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "retained_report",
+              "note": "Wan 2.2 TI2V 5B completed denoising but full decode hit memory errors and was cancelled. Restyle unavailable."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Wan 2.2 TI2V 5B completed denoising but full decode hit memory errors and was cancelled. Restyle unavailable."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/experiments/unsloth-motion-04.md",
+            "scope": "Owner accepted the review film v1 only. No separate model rating."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "PNG",
+              "MP4"
+            ],
+            "timing": "Cancelled at 342 s in Studio",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single chase. Studio did not produce an MP4."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "checkpoint",
+            "camera",
+            "mass-line",
+            "wan",
+            "restyle",
+            "blocked",
+            "decoder",
+            "сбой"
+          ]
+        }
+      ],
+      "inputs": [
+        "audio",
+        "image",
+        "text",
+        "video"
+      ],
+      "declared_languages": [
+        "en"
+      ]
     },
     "unsloth-studio-engine-mcp": {
       "tasks": [
@@ -56714,13 +59687,354 @@
       "licence_note_sha256": "0d0f422ffbb14f7ff005a1e0d6cc8b983bd3fbefc910380aa3ccf9dff1411c98",
       "applications": []
     },
+    "natupy": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "82a9bb80f3460685dd0d1fa3e600c2148d5dcfd0c2ddb3f948e779195a26904e",
+      "applications": [
+        {
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "code",
+            "3d-model"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "natupy--natupy-jun",
+          "techniques": [
+            "mesh-deformation"
+          ],
+          "version": "1a670c3",
+          "scope": "Transfer 19 points per side to two meshes on an adult blocking proxy.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/natupy-jun.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "retained_report",
+              "note": "Keep the input cycle fixed."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "retained_report",
+              "note": "Move portrait captions below the marker."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "retained_report",
+              "note": "Quarter-speed repeat isolates the fold."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/natupy-jun.md",
+              "provenance": "retained_report",
+              "note": "Original caption masked the motion. Final cue split."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Blender reopened with separate body and shirt keys."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/natupy-jun.md",
+            "scope": "Owner reported both cuts published. No series shot or final character likeness approved."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "1280x720",
+              "720x1280"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Jun03 blocking proxy and repeating stride only. Requires editable meshes. Exclude rigid props and straps. New actions need a fresh comparison."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "jun",
+            "garment",
+            "secondary motion",
+            "blender",
+            "avatar",
+            "shape keys",
+            "одежда",
+            "Джун",
+            "вторичное движение",
+            "natupy"
+          ]
+        }
+      ]
+    },
     "blender-anything": {
       "tasks": [
         "3d"
       ],
       "rights_class": "conditional",
       "licence_note_sha256": "b4e8fa3e9f4eb621681fddd0b689264b7def0f03acb2d1eb89ec58f271725fa5",
-      "applications": []
+      "applications": [
+        {
+          "id": "blender-anything--line-blender-anything",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-solve",
+            "matchmove"
+          ],
+          "version": "04adc9f",
+          "scope": "Vertical facade camera solve and editable sign. Comparable to planar tracking on one short shot.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/line-blender-anything.md",
+            "docs/productions/line-gantry-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/line-blender-anything.md",
+              "provenance": "operator_observation",
+              "note": "Fixed model and materials."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/line-blender-anything.md",
+              "provenance": "operator_observation",
+              "note": "Sign legible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/line-blender-anything.md",
+              "provenance": "operator_observation",
+              "note": "Reviewed camera movement."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/line-blender-anything.md",
+              "provenance": "not_assessed",
+              "note": "No drawing test."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/line-blender-anything.md",
+              "provenance": "operator_observation",
+              "note": "Weak depth constraint."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "13 cameras, 37 frames, 0.88 px median withheld error."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/line-gantry-film.md",
+            "scope": "Owner selected suspended scanner B and approved the demonstration film subject to title clearance. No metric reconstruction claim."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Local. Energy unknown."
+          },
+          "limitations": [
+            "Unknown scale. Single plane."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Blender Anything",
+            "camera",
+            "facade",
+            "камера"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "blender-anything--unsloth-image-03",
+          "techniques": [
+            "tracked-projection"
+          ],
+          "version": "Blender 5.3.0 / 04adc9f",
+          "scope": "Reused the tracked gate to project two alternate sign textures across 37 frames.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/unsloth-image-03.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "Reused the tracked gate to project two alternate sign textures across 37 frames."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "MASS LINE 07 legible on the test still."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "37 frames per texture using the existing solve."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "No pixel change outside the sign matte relative to the gate render."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Reused the tracked gate to project two alternate sign textures across 37 frames."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/experiments/unsloth-image-03.md",
+            "scope": "Owner selected A, the existing Blender sign. Neither generated variant was selected."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "PNG"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One bridge shot. Studio edit tested at 512 x 288 only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "checkpoint",
+            "sign",
+            "mass-line"
+          ]
+        },
+        {
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "image",
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "blender-anything--unsloth-motion-04",
+          "techniques": [
+            "tracked-projection"
+          ],
+          "version": "Blender 5.3.0 / 04adc9f",
+          "scope": "Reused the existing camera solve and matte for a two-pulse light pass on 37 frames.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/unsloth-motion-04.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "retained_report",
+              "note": "Reused the existing camera solve and matte for a two-pulse light pass on 37 frames."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "retained_report",
+              "note": "Tracked two pulses across 37 frames."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-motion-04.md",
+              "provenance": "retained_report",
+              "note": "No differences under the foreground mask before encoding."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Reused the existing camera solve and matte for a two-pulse light pass on 37 frames."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/experiments/unsloth-motion-04.md",
+            "scope": "New motion trial pending review."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "PNG",
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single chase. Studio did not produce an MP4."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "checkpoint",
+            "camera",
+            "mass-line"
+          ]
+        }
+      ]
     },
     "tempu": {
       "tasks": [
@@ -59036,6 +62350,86 @@
             "music-chapter",
             "voice-tail"
           ]
+        },
+        {
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "uvr-mdx-inst-hq3--unsloth-audio-02",
+          "techniques": [
+            "reference-waveform-comparison"
+          ],
+          "version": "Inst HQ 3 ONNX",
+          "scope": "The music bed reached 17.8 dB on both voice mixtures.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/unsloth-audio-02.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "retained_report",
+              "note": "The music bed reached 17.8 dB on both voice mixtures."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed in this audio test."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-audio-02.md",
+              "provenance": "retained_report",
+              "note": "Residual waveform error measured against the clean reference. No listening verdict."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "The music bed reached 17.8 dB on both voice mixtures."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/experiments/unsloth-audio-02.md",
+            "scope": "Listening pending."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "48 kHz WAV"
+            ],
+            "timing": "See bounded timings in source",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Single synthetic voice and trio. No field or singing test."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "voice-isolation",
+            "stem-separation",
+            "copper-rain"
+          ]
         }
       ]
     },
@@ -59122,6 +62516,201 @@
             "epoch-local"
           ],
           "granularity": "specific_production_application"
+        }
+      ]
+    },
+    "bloodsynth": {
+      "tasks": [
+        "audio",
+        "music"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "d576007c4e04cfa4d9ccc5a022fff2a0f343e4d97ca31da7256eb7a532d7ce05",
+      "applications": [
+        {
+          "tasks": [
+            "audio",
+            "music"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "bloodsynth--last-train",
+          "techniques": [
+            "foley",
+            "cue-timing",
+            "stem-null-test"
+          ],
+          "version": "Core 0.21.0 build 43, 6c83175",
+          "scope": "Offline layered foley and repeatable cue shifts. Seven dry tracks and hall reconstructed the mix exactly.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/last-train.md",
+            "docs/productions/last-train.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/last-train.md",
+              "provenance": "retained_report",
+              "note": "Naming all layers shifted all seven by 24000 samples."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/last-train.md",
+              "provenance": "retained_report",
+              "note": "Searching for tine surfaced the electric piano."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/last-train.md",
+              "provenance": "retained_report",
+              "note": "Rack capture stayed static. The film used score and level motion."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/last-train.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/last-train.md",
+              "provenance": "retained_report",
+              "note": "A fixed render duration can truncate a delayed release."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Shared 2.5 s matched exactly. Zero peak residual from dry tracks and hall."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/last-train.md",
+            "scope": "Owner accepted the complete edit and mix. No separate tool preference rating."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "formats": [
+              "48 kHz stereo WAV",
+              "MIDI",
+              "JSON"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Automatic Bloodshot import, external models, DAW and hardware MIDI remain untested."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "bloodsynth",
+            "bloodshot",
+            "airlock",
+            "sound-design",
+            "last-train",
+            "stems",
+            "midi"
+          ]
+        }
+      ]
+    },
+    "dripsynth": {
+      "tasks": [
+        "audio"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "bbd1311ce795ab733dd4afc01f7f743b115af2dd6fc91a4ee5acabc283281bb1",
+      "applications": [
+        {
+          "tasks": [
+            "audio"
+          ],
+          "inputs": [
+            "audio"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "dripsynth--pocket-weather",
+          "techniques": [
+            "preset-comparison",
+            "echo-tail",
+            "browser-overdub"
+          ],
+          "version": "04e031d source, independently saved browser page",
+          "scope": "Drip browser synth for grid sketches, echo tests and multitrack overdubs. Retain PPK for direct lead shaping. Four Drip passes mixed externally.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/pocket-weather.md",
+            "docs/productions/pocket-weather.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/pocket-weather.md",
+              "provenance": "retained_report",
+              "note": "Echo 0 to 57 raised the measured tail by 3.97 dB at common gain."
+            },
+            "readability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/pocket-weather.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/pocket-weather.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/pocket-weather.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding retained."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/pocket-weather.md",
+              "provenance": "retained_report",
+              "note": "Short percussion capture needed a final hold."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Stereo 44.1 kHz capture, 48 kHz mix. Four separately timed parts."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/pocket-weather.md",
+            "scope": "Owner accepted the complete edit and mix. No separate tool preference rating."
+          },
+          "resources": {
+            "hardware": "Unknown",
+            "formats": [
+              "Stereo PCM 44.1 kHz and 48 kHz"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Hardware MIDI, plug-in hosting and live multitrack operation untested."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "drip",
+            "blood",
+            "pocket-weather",
+            "browser-synth",
+            "ppk-play",
+            "drum-machine"
+          ]
         }
       ]
     },
@@ -59475,6 +63064,315 @@
         }
       ]
     },
+    "notchnook-pro": {
+      "tasks": [
+        "software"
+      ],
+      "inputs": [
+        "text",
+        "code"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "b1452ebc62156e4c6753feb151db0c4b73d7f4bd5d412afa912e9580ba8f045e",
+      "applications": [
+        {
+          "tasks": [
+            "software"
+          ],
+          "inputs": [
+            "text",
+            "code"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "notchnook-pro--codex",
+          "techniques": [
+            "task-routing"
+          ],
+          "version": "3.0.5",
+          "scope": "Use on demand for Codex CLI monitoring, contextual replies, one-time decisions and temporary file access on Mac. Recheck session names after reordering. Inspect sensitive commands and diffs in the original workspace.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/notchnook-pro.md",
+            "docs/productions/notchnook-pro.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/notchnook-pro.md",
+              "provenance": "retained_report",
+              "note": "One file created and one denied."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/notchnook-pro.md",
+              "provenance": "retained_report",
+              "note": "Conversation text appeared on screen."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/notchnook-pro.md",
+              "provenance": "retained_report",
+              "note": "Cards reordered while two sessions worked."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/notchnook-pro.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/notchnook-pro.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Terminal reply and file outcomes matched. Tray removal preserved SHA-256."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/notchnook-pro.md",
+            "scope": "Owner accepted the shortened film and mix. No standalone rating."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "Text",
+              "MP4"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One Mac. Short samples. Claude Island source only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "notchnook",
+            "codex",
+            "permissions",
+            "desktop",
+            "screencast",
+            "clipboard",
+            "files tray",
+            "Codex CLI monitoring"
+          ]
+        }
+      ]
+    },
+    "shannon-atlast": {
+      "tasks": [
+        "software"
+      ],
+      "inputs": [
+        "text",
+        "code"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "f72f9a02938efe9f7774824e103ee4e1a4a5e150043adcacf430b781dc5e63e9",
+      "applications": [
+        {
+          "tasks": [
+            "software"
+          ],
+          "inputs": [
+            "text",
+            "code"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "shannon-atlast--signal-lamp",
+          "techniques": [
+            "task-routing"
+          ],
+          "version": "v0.2.46",
+          "scope": "Use for isolated session triage when several agents need a human decision. The sidebar showed Codex sign-in and Gemini trust requests together. Codex passed the toggle test.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/shannon-atlast.md",
+            "docs/productions/shannon-atlast.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "retained_report",
+              "note": "Only lamp.js changed. Both runs produced the same patch."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "retained_report",
+              "note": "Sidebar showed pending decisions. Separate debug build for background recording. Codex passed the toggle test."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Ten alternating clicks ended on OFF. Replay matched the saved result."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/shannon-atlast.md",
+            "scope": "Owner accepted the v2 film. No standalone tool rating."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "JavaScript"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Use a disposable project. Check focus handling before recording. Concurrent editing and browser profile isolation remain unverified."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "shannon-atlast",
+            "codex",
+            "signal lamp",
+            "очередь агентов",
+            "несколько сессий",
+            "ожидающие подтверждения",
+            "переключение между агентами",
+            "session triage",
+            "agent queue",
+            "pending approvals",
+            "multi-agent monitoring"
+          ]
+        }
+      ]
+    },
+    "t3-code": {
+      "tasks": [
+        "software"
+      ],
+      "inputs": [
+        "text",
+        "code"
+      ],
+      "rights_class": "conditional",
+      "licence_note_sha256": "f72f9a02938efe9f7774824e103ee4e1a4a5e150043adcacf430b781dc5e63e9",
+      "applications": [
+        {
+          "tasks": [
+            "software"
+          ],
+          "inputs": [
+            "text",
+            "code"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "t3-code--signal-lamp",
+          "techniques": [
+            "task-routing"
+          ],
+          "version": "v0.1.18",
+          "scope": "Default for a small Codex fix and patch review. The answer and diff were visible side by side. Codex passed the toggle test.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/shannon-atlast.md",
+            "docs/productions/shannon-atlast.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "retained_report",
+              "note": "Only lamp.js changed. Both runs produced the same patch."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "retained_report",
+              "note": "The browser showed the answer and diff side by side. Codex passed the toggle test."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding."
+            },
+            "artifacts": {
+              "status": "not_assessed",
+              "source": "docs/experiments/shannon-atlast.md",
+              "provenance": "not_assessed",
+              "note": "No separate finding."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Ten alternating clicks ended on OFF. Replay matched the saved result."
+          },
+          "owner_evaluation": {
+            "status": "accepted_retained_scope",
+            "source": "docs/productions/shannon-atlast.md",
+            "scope": "Owner accepted the v2 film. No standalone tool rating."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "JavaScript"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One small JavaScript fix. Different approval modes rule out a speed comparison. No large repository benchmark."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "t3-code",
+            "codex",
+            "signal lamp",
+            "проверка патча",
+            "проверка изменений",
+            "ревью кода",
+            "точечная правка",
+            "исправление ошибки",
+            "сравнение изменений",
+            "code review",
+            "patch review",
+            "side by side diff",
+            "single file fix"
+          ]
+        }
+      ]
+    },
     "msgboard": {
       "tasks": [
         "software"
@@ -59567,6 +63465,878 @@
           ]
         }
       ]
+    },
+    "openui-lol": {
+      "tasks": [
+        "analysis"
+      ],
+      "rights_class": "unknown",
+      "licence_note_sha256": "ad71dc19e98068d6fddfd79dd2b5af4d21e54cd52b3756f940fe4e000652861b",
+      "applications": [
+        {
+          "id": "openui-lol--openui-radar",
+          "tasks": [
+            "analysis"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "interaction-search",
+            "matched-replay"
+          ],
+          "version": "Inventory snapshot 2026-12-30",
+          "scope": "Local inventory search and two recorded interactions adapted to an independent frame picker.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/openui-radar.md",
+            "docs/productions/openui-radar.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/openui-radar.md",
+              "provenance": "operator_observation",
+              "note": "Change one search field at a time."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/openui-radar.md",
+              "provenance": "operator_observation",
+              "note": "Fixed number remains visible."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/openui-radar.md",
+              "provenance": "operator_observation",
+              "note": "Dial rotates while dragging."
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "source": "docs/experiments/openui-radar.md",
+              "provenance": "operator_observation",
+              "note": "Stable label during a drag."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/openui-radar.md",
+              "provenance": "operator_observation",
+              "note": "Initial guide framing clipped text."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Two and 196 matches. Local 15 px drags from 048 reached 051 and 049."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/openui-radar.md",
+            "scope": "Owner accepted the picture and sound of the assembled v1. The matched display comparison remains an operator observation."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Public files, no account used."
+          },
+          "limitations": [
+            "Test authenticated MCP separately if repeated lookups justify account access."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "OpenUI",
+            "scrub",
+            "dial",
+            "interface recordings"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "openui-lol--openui-mcp",
+          "tasks": [
+            "analysis"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "reference-search"
+          ],
+          "version": "Hosted version unknown",
+          "scope": "Three studio tasks via MCP.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/openui-mcp.md",
+            "docs/productions/openui-mcp.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "operator_observation",
+              "note": "Short query results changed."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "operator_observation",
+              "note": "Brink lists chapter times."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "not_assessed",
+              "note": "Motion not scored."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "not_assessed",
+              "note": "No generation."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "operator_observation",
+              "note": "Three empty screen searches."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "OAuth, 35 tools, 22 calls. Three empty initial screen results."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/openui-mcp.md",
+            "scope": "Packaging approved subject to microphone reframing. Operator verified both repairs. No separate preference claim for either tool."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "No purchase. Meter unknown."
+          },
+          "limitations": [
+            "Three queries and refinements only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "openui-lol",
+            "export",
+            "chapters",
+            "timeline"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "robust-video-matting": {
+      "tasks": [
+        "analysis",
+        "video"
+      ],
+      "rights_class": "unknown",
+      "licence_note_sha256": "96d98c224525041b51d44580f6552b25230cde60cc4fc30a0aa57c16123583cc",
+      "applications": [
+        {
+          "id": "robust-video-matting--line-rvm-david",
+          "tasks": [
+            "analysis",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "video-matting",
+            "alpha-mask"
+          ],
+          "version": "v1.0.0 MobileNetV3 fp32 ONNX",
+          "scope": "Recurrent human matting on four clips. Inspect secondary faces and props before replacing backgrounds.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/line-rvm-david.md",
+            "docs/experiments/line-training-room.md",
+            "docs/productions/line-light-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "operator_observation",
+              "note": "Fixed shot settings."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "operator_observation",
+              "note": "Hand silhouette readable."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "operator_observation",
+              "note": "Inspected in motion at 24 fps."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "not_assessed",
+              "note": "No drawing test."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "operator_observation",
+              "note": "Second face leaks through."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "192 output frames per model on CPU."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/line-light-film.md",
+            "scope": "Owner accepted the demonstration film and both group lighting options. No approval of failed background swaps or general model quality."
+          },
+          "resources": {
+            "hardware": "macOS arm64 CPU",
+            "time": "See linked pilot timings.",
+            "cost": "Local. Energy cost unknown."
+          },
+          "limitations": [
+            "Check edges, temporal drift and occlusions on each shot. No camera solve or scene reconstruction."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Robust Video Matting",
+            "matting",
+            "relighting",
+            "маска",
+            "свет"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "microsoft-david": {
+      "tasks": [
+        "analysis",
+        "video"
+      ],
+      "rights_class": "unknown",
+      "licence_note_sha256": "5ca2a5c73bd19fc6346b53403c1a0a1a157056a6cdb560c9ea47337bcd673d9a",
+      "applications": [
+        {
+          "id": "microsoft-david--line-rvm-david",
+          "tasks": [
+            "analysis",
+            "video"
+          ],
+          "inputs": [
+            "video"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "relative-depth",
+            "surface-normals",
+            "selective-light"
+          ],
+          "version": "Multi-task ViT-L ONNX, 512 input",
+          "scope": "Relative human depth, normals and soft segmentation on four clips. Selective fill with original plate.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/line-rvm-david.md",
+            "docs/experiments/line-training-room.md",
+            "docs/productions/line-light-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "operator_observation",
+              "note": "Fixed shot settings."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "operator_observation",
+              "note": "Hand silhouette readable."
+            },
+            "motion": {
+              "status": "observed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "operator_observation",
+              "note": "Inspected in motion at 24 fps."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "not_assessed",
+              "note": "No drawing test."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/line-rvm-david.md",
+              "provenance": "operator_observation",
+              "note": "Tablet interior missing in soft segmentation."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "192 output frames per model on CPU."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/line-light-film.md",
+            "scope": "Owner accepted the demonstration film and both group lighting options. No approval of failed background swaps or general model quality."
+          },
+          "resources": {
+            "hardware": "macOS arm64 CPU",
+            "time": "See linked pilot timings.",
+            "cost": "Local. Energy cost unknown."
+          },
+          "limitations": [
+            "Check edges, temporal drift and occlusions on each shot. No camera solve or scene reconstruction."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Microsoft DAViD",
+            "matting",
+            "relighting",
+            "маска",
+            "свет"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "lazyweb": {
+      "tasks": [
+        "analysis"
+      ],
+      "rights_class": "unknown",
+      "licence_note_sha256": "8f3736bf626b937220b1119fb92cae057b61c409fc7f08ade4f168cfe83330aa",
+      "applications": [
+        {
+          "id": "lazyweb--openui-mcp",
+          "tasks": [
+            "analysis"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "reference-search"
+          ],
+          "version": "Hosted version unknown",
+          "scope": "Three studio tasks via MCP.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/openui-mcp.md",
+            "docs/productions/openui-mcp.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "operator_observation",
+              "note": "Short query results changed."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "operator_observation",
+              "note": "Edits displays frame rate and resolution."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "not_assessed",
+              "note": "Motion not scored."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "not_assessed",
+              "note": "No generation."
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "source": "docs/experiments/openui-mcp.md",
+              "provenance": "operator_observation",
+              "note": "Unrelated hits."
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Screens and flow results inspected."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/openui-mcp.md",
+            "scope": "Packaging approved subject to microphone reframing. Operator verified both repairs. No separate preference claim for either tool."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "No purchase. Meter unknown."
+          },
+          "limitations": [
+            "Three queries and refinements only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "lazyweb",
+            "export",
+            "chapters",
+            "timeline"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "treg": {
+      "tasks": [
+        "analysis"
+      ],
+      "rights_class": "unknown",
+      "licence_note_sha256": "6583882273716dbf3aa6289d1f93f97b8baf390d80e663fc41ebdf898c2f7fef",
+      "applications": [
+        {
+          "id": "treg--treg-radar",
+          "tasks": [
+            "analysis"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "social-search",
+            "date-filter"
+          ],
+          "version": "Hosted version unknown",
+          "scope": "Hosted free routes for Reddit, TikTok and YouTube. Limited recent coverage.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/treg-radar.md",
+            "docs/productions/treg-radar.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Free-only suffix used.",
+              "source": "docs/experiments/treg-radar.md"
+            },
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Timestamps allowed a seven-day filter. Individual tiles preserved the surviving date at 360 px.",
+              "source": "docs/experiments/treg-radar.md"
+            },
+            "motion": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No motion tested.",
+              "source": "docs/experiments/treg-radar.md"
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "provenance": "not_assessed",
+              "note": "No drawings assessed.",
+              "source": "docs/experiments/treg-radar.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Older results and ads require review.",
+              "source": "docs/experiments/treg-radar.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "27 HTTP 200 responses, zero reported charges."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/treg-radar.md",
+            "scope": "Owner accepted the v1 comparison film, picture and sound. No tool-wide rating."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Treg free. Comparator used credits."
+          },
+          "limitations": [
+            "Recheck against populated public comment threads before adoption."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Treg",
+            "Reddit",
+            "TikTok",
+            "comments"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "spawn": {
+      "tasks": [
+        "3d"
+      ],
+      "rights_class": "unknown",
+      "licence_note_sha256": "3bec86f5c279a4059d7da5305ad6a83de70b1ad46ebf3654b1172a376e6e941d",
+      "applications": [
+        {
+          "id": "spawn--wait-for-it-lab",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-blocking"
+          ],
+          "version": "WAIT FOR IT web build, unversioned",
+          "scope": "Stage camera and timed performance captured on Spawn for offline music editing.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/wait-for-it-lab.md",
+            "docs/productions/wait-for-it-music-lab.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Timed click elicited three distinct labels.",
+              "source": "docs/experiments/wait-for-it-lab.md"
+            },
+            "readability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Central prompts overlap crowd.",
+              "source": "docs/experiments/wait-for-it-lab.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Camera reset and hand release visible.",
+              "source": "docs/experiments/wait-for-it-lab.md"
+            },
+            "drawing_stability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Wide framing retains the toolbar.",
+              "source": "docs/experiments/wait-for-it-lab.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Locked pad text persists in some takes.",
+              "source": "docs/experiments/wait-for-it-lab.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Verified four on-screen timing labels against captured frames."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/wait-for-it-music-lab.md",
+            "scope": "Owner accepted the Music Lab review and selected the original mix for Velvet Static."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "Footage permission pending. No native music sync verified."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Spawn",
+            "WAIT FOR IT",
+            "DJ",
+            "crowd timing",
+            "concert footage",
+            "music video"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "id": "spawn--spawn-radar",
+          "tasks": [
+            "3d"
+          ],
+          "inputs": [
+            "text"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "techniques": [
+            "camera-blocking",
+            "live-edit"
+          ],
+          "version": "Spawn 7",
+          "scope": "Live route change reached two browser contexts in a Spawn 7 build room.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/spawn-radar.md",
+            "docs/productions/spawn-radar.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "One flag changed direction.",
+              "source": "docs/experiments/spawn-radar.md"
+            },
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Ten readable pairs in each set of eleven.",
+              "source": "docs/experiments/spawn-radar.md"
+            },
+            "motion": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Separated legs in the first reset test.",
+              "source": "docs/experiments/spawn-radar.md"
+            },
+            "drawing_stability": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "A blank sign in both series.",
+              "source": "docs/experiments/spawn-radar.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Headless shell captured blank frames.",
+              "source": "docs/experiments/spawn-radar.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Compile and live route update observed in both browsers."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/spawn-radar.md",
+            "scope": "Owner accepted picture and sound of review v1. No platform-wide approval."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "Free unlinked account."
+          },
+          "limitations": [
+            "Recheck the sign and test on two independent machines before remote rehearsal."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Spawn",
+            "station",
+            "previs"
+          ],
+          "granularity": "specific_bounded_trial"
+        }
+      ]
+    },
+    "minimax-h3-image-edit-toolkit": {
+      "tasks": [
+        "video"
+      ],
+      "rights_class": "unknown",
+      "licence_note_sha256": "5275f87fe9a0cd590ba6767d224b74588986f8461eaca3bffcb925a8e3518d88",
+      "applications": [
+        {
+          "id": "minimax-h3-image-edit-toolkit--snapback-squad",
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [
+            "cinematic"
+          ],
+          "style_basis": "executed_case",
+          "techniques": [
+            "difference-mask",
+            "soft-window"
+          ],
+          "version": "a2db0d08da",
+          "scope": "Offline AdaptiveSnapback without SAM or ComfyUI runtime. Three 720p Zopia shots and two plate choices. No model generation.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/snapback-squad.md",
+            "docs/productions/snapback-film.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "A matching plate changed coverage more than raising the cutoff.",
+              "source": "docs/experiments/snapback-squad.md"
+            },
+            "readability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "The tunnel silhouettes stay distinct.",
+              "source": "docs/experiments/snapback-squad.md"
+            },
+            "motion": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "Independent still masks include changing signs and wet reflections. No tracking.",
+              "source": "docs/experiments/snapback-squad.md"
+            },
+            "drawing_stability": {
+              "status": "observed",
+              "provenance": "operator_observation",
+              "note": "A changed arcade background entered the mask.",
+              "source": "docs/experiments/snapback-squad.md"
+            },
+            "artifacts": {
+              "status": "limitation_observed",
+              "provenance": "operator_observation",
+              "note": "Merged tray edges survived compositing.",
+              "source": "docs/experiments/snapback-squad.md"
+            }
+          },
+          "technical": {
+            "status": "passed",
+            "scope": "Identical input control, three 48-frame excerpts and matched controls plus 24 live street masks. Local branch only."
+          },
+          "owner_evaluation": {
+            "status": "accepted",
+            "source": "docs/productions/snapback-film.md",
+            "scope": "Owner accepted the v1 comparison film, picture and sound. No preferred mask or tool rating."
+          },
+          "resources": {
+            "hardware": "macOS arm64",
+            "time": "Unknown",
+            "cost": "No generation. Total cost unknown."
+          },
+          "limitations": [
+            "Test temporal stability on another locked camera before adopting. No SAM or host integration tested."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "Snapback",
+            "matte",
+            "Zopia",
+            "compositing"
+          ],
+          "granularity": "specific_bounded_trial"
+        },
+        {
+          "tasks": [
+            "video"
+          ],
+          "inputs": [
+            "image"
+          ],
+          "styles": [],
+          "style_basis": "executed_case",
+          "granularity": "specific_bounded_trial",
+          "id": "minimax-h3-image-edit-toolkit--unsloth-image-03",
+          "techniques": [
+            "adaptive-snapback"
+          ],
+          "version": "a2db0d08da",
+          "scope": "Adaptive Snapback reduced background changes but retained displaced figures.",
+          "evidence": "tested",
+          "sources": [
+            "docs/experiments/unsloth-image-03.md"
+          ],
+          "examples": [],
+          "quality": {
+            "controllability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "Adaptive Snapback reduced background changes but retained displaced figures."
+            },
+            "readability": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "MASS LINE 07 legible on the test still."
+            },
+            "motion": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "drawing_stability": {
+              "status": "not_assessed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "not_assessed",
+              "note": "Not assessed separately for this application."
+            },
+            "artifacts": {
+              "status": "observed",
+              "source": "docs/experiments/unsloth-image-03.md",
+              "provenance": "retained_report",
+              "note": "Displaced runners remain."
+            }
+          },
+          "technical": {
+            "status": "recorded_execution",
+            "scope": "Adaptive Snapback reduced background changes but retained displaced figures."
+          },
+          "owner_evaluation": {
+            "status": "not_recorded",
+            "source": "docs/experiments/unsloth-image-03.md",
+            "scope": "Owner selected A, the existing Blender sign. Neither generated variant was selected."
+          },
+          "resources": {
+            "hardware": "Apple Silicon",
+            "formats": [
+              "PNG"
+            ],
+            "timing": "Unknown",
+            "cost": "Unknown"
+          },
+          "limitations": [
+            "One bridge shot. Studio edit tested at 512 x 288 only."
+          ],
+          "alternatives": [],
+          "search_terms": [
+            "checkpoint",
+            "sign",
+            "mass-line"
+          ]
+        }
+      ]
     }
   },
   "application_contract": {
@@ -59577,6 +64347,88 @@
     "closeout": "Update the matching tool application from retained case sources after a production/trial/correction;do not overwrite prepared historical evidence."
   },
   "rankings": {
+    "ui-layout": {
+      "title": "UI layout references",
+      "scope": "Find visible controls and their placement in editor and player screens. Reference research only.",
+      "weights": {
+        "quality": 5,
+        "control": 3,
+        "repeatability": 2,
+        "speed": 1,
+        "cost": 1
+      },
+      "entries": [
+        {
+          "tool": "lazyweb",
+          "application": "lazyweb--openui-mcp",
+          "status": "production",
+          "access": "confirm",
+          "ratings": {
+            "quality": 4,
+            "control": null,
+            "repeatability": null,
+            "speed": null,
+            "cost": null
+          },
+          "reason": "VEED and Descript showed timelines. Edits showed resolution and frame rate together at rank three. Inspect all three previews."
+        },
+        {
+          "tool": "openui-lol",
+          "application": "openui-lol--openui-mcp",
+          "status": "production",
+          "access": "confirm",
+          "ratings": {
+            "quality": 2,
+            "control": null,
+            "repeatability": null,
+            "speed": null,
+            "cost": null
+          },
+          "reason": "Full queries missed. Try a short control name such as chapters and verify the actual screen, as with Brink."
+        }
+      ]
+    },
+    "ui-interaction": {
+      "title": "UI interaction references",
+      "scope": "Trace what a click or tap changes in a media workflow. Verify the behavior in a local prototype.",
+      "weights": {
+        "quality": 5,
+        "control": 3,
+        "repeatability": 2,
+        "speed": 1,
+        "cost": 1
+      },
+      "entries": [
+        {
+          "tool": "openui-lol",
+          "application": "openui-lol--openui-mcp",
+          "status": "production",
+          "access": "confirm",
+          "ratings": {
+            "quality": 4,
+            "control": null,
+            "repeatability": null,
+            "speed": null,
+            "cost": null
+          },
+          "reason": "Queue explained opening the chapter list and stepping between markers. Try automatic library search with the original phrase before shortening it."
+        },
+        {
+          "tool": "lazyweb",
+          "application": "lazyweb--openui-mcp",
+          "status": "production",
+          "access": "confirm",
+          "ratings": {
+            "quality": 2,
+            "control": null,
+            "repeatability": null,
+            "speed": null,
+            "cost": null
+          },
+          "reason": "Try flow search for a recorded sequence such as iMovie export. The three podcast previews alone did not establish chapter switching."
+        }
+      ]
+    },
     "editorial-graphics": {
       "title": "Editorial graphics and diagrams",
       "scope": "Short authored charts or explanatory vector inserts for Mac production, with wide and portrait layouts.",
@@ -59660,7 +64512,7 @@
     },
     "local-english-narration": {
       "title": "Local English narration",
-      "scope": "Standalone English narration on the Mac, with an audition for the actual script and voice direction.",
+      "scope": "Standalone English narration on the Mac, with an audition for the actual script and voice direction. For new English Radar, reviews and science explainers use E (70% af_aoede + 30% af_nicole, en-us, speed 1.00). Preserve podcast, character and explicit casting.",
       "weights": {
         "quality": 5,
         "control": 2,

@@ -51,7 +51,7 @@ rows and preserve an asset whenever any applicable row requires it.
 | --- | --- |
 | One-off reviews and science explainers | Check reuse first. Remove spent source footage, intermediate versions and heavy renders once no remaining work needs them. |
 | Shorts and TikTok | Keep documentation and publication links. Remove one-use material after all planned platform deliveries that depend on it are complete. |
-| ZERO | Preserve unique generations, character assets, references and scripts across episodes and music videos. Check series dependencies before pruning duplicates or caches. |
+| ZERO | Keep masters, recipes, provenance, canon anchors and shared sources. After publication retire consumed stock only after matching actual ranges and checking all episode, clip and re-edit dependencies. |
 | Music Lab | Keep compositions, editable projects, required stems, samples, settings and dependency versions. Verify the project can still open and reproduce the selected result. |
 | Commercial and partner work | Check handoff, retention, deletion, licensing and revision obligations first. Record any deadlines in the private project record. Resolve conflicts before cleanup. |
 
@@ -73,6 +73,8 @@ specific unresolved issue. Paused productions and reusable provider originals
 need an explicit retention decision, not an automatic age-based purge.
 
 ## Owner-selected consumable source stocks
+
+For designated ZERO and cutaway intake, route new files into external episode, sequence, reference or insert shelves. Verify each destination by size and SHA-256, retain the original name and destination in the receipt, then recheck the unchanged incoming file and remove that local copy. Keep unresolved files pending. A retirement on external storage is separate from clearing intake. Preserve incomplete sequences, planned reuse and any required rebuild sources. Record retired IDs, time ranges, hashes and bytes.
 
 When the owner explicitly chooses a replenishable stock,keep one external source home and the existing catalogue. A separate incoming folder can be emptied only after a source-bound plan,per-file byte/hash verification of kept imports,and an exact receipt for discarded/duplicate/consumed files. Do not copy entire libraries into every episode;use primary files with source IDs and lightweight scene/style views. Canon/reference anchors have an explicit retention role rather than being silently mixed with consumables.
 
