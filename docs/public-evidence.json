@@ -1,6 +1,6 @@
 {
   "schema": "framewright-public-evidence-v1",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "scope": "Conservative documented cases, not an asserted lifetime total. Original records remain the source of truth.",
   "definitions": {
     "films": "One completed authored story/promo/tutorial/ambient master per case. Aspect, language and revision variants count once. A finished export need not be publicly published or creatively accepted.",
@@ -22,6 +22,228 @@
     ]
   },
   "films": [
+    {
+      "id": "notchnook-pro-film",
+      "source": "docs/productions/notchnook-pro.md",
+      "basis": "documented_completed_film",
+      "index_note": "NotchNook Pro · Two decisions, one file"
+    },
+    {
+      "id": "shannon-atlast-film",
+      "source": "docs/productions/shannon-atlast.md",
+      "basis": "documented_completed_film",
+      "index_note": "Shannon Atlast vs T3 Code · Signal Lamp"
+    },
+    {
+      "id": "poop-bench-film",
+      "source": "docs/productions/poop-bench.md",
+      "basis": "documented_completed_film",
+      "index_note": "Who trained whom?"
+    },
+    {
+      "id": "fungeyes-film",
+      "source": "docs/productions/fungeyes.md",
+      "basis": "documented_completed_film",
+      "index_note": "Fungeyes \u00b7 Can you spot the morel?"
+    },
+    {
+      "id": "bloodsynth-film",
+      "source": "docs/productions/last-train.md",
+      "basis": "documented_completed_film",
+      "index_note": "Bloodsynth and Last Train"
+    },
+    {
+      "id": "drip-film",
+      "source": "docs/productions/pocket-weather.md",
+      "basis": "documented_completed_film",
+      "index_note": "Drip vs PPK Play and Pocket Weather"
+    },
+    {
+      "id": "unsloth-film",
+      "source": "docs/productions/unsloth-film.md",
+      "basis": "documented_completed_film",
+      "index_note": "Unsloth Creative Studio on a 16 GB Mac"
+    },
+    {
+      "id": "singapore-hive-film",
+      "source": "docs/productions/singapore-hive.md",
+      "basis": "documented_completed_film",
+      "index_note": "Singapore · A server that needs feeding"
+    },
+    {
+      "id": "iterx-a1-film",
+      "source": "docs/productions/iterx-a1.md",
+      "basis": "documented_completed_film",
+      "index_note": "Iterx A1 · What does a PCB printer actually print?"
+    },
+    {
+      "id": "closing-bell-film",
+      "source": "docs/productions/closing-bell.md",
+      "basis": "documented_completed_film",
+      "index_note": "The Closing Bell and the first commission"
+    },
+    {
+      "id": "nice-list-film",
+      "source": "docs/productions/nice-list.md",
+      "basis": "documented_completed_film",
+      "index_note": "Santa Brought a Server"
+    },
+    {
+      "id": "killer-bot-film",
+      "source": "docs/productions/killer-bot.md",
+      "basis": "documented_completed_film",
+      "index_note": "The Chatbot Got a Body"
+    },
+    {
+      "id": "arrakeen-film",
+      "source": "docs/productions/arrakeen.md",
+      "basis": "documented_completed_film",
+      "index_note": "Arrakeen and the seven-second prize"
+    },
+    {
+      "id": "windline-film",
+      "source": "docs/productions/windline.md",
+      "basis": "documented_completed_film",
+      "index_note": "Windline and the Jetty time trial"
+    },
+    {
+      "id": "natupy-jun-film",
+      "source": "docs/productions/natupy-jun.md",
+      "basis": "documented_completed_film",
+      "index_note": "Jun03 wardrobe and motion test"
+    },
+    {
+      "id": "neon-gamewall-film",
+      "source": "docs/productions/neon-gamewall.md",
+      "basis": "documented_completed_film",
+      "index_note": "Neon GameWall and Midnight Drop"
+    },
+    {
+      "id": "mapswoop-film",
+      "source": "docs/productions/mapswoop.md",
+      "basis": "documented_completed_film",
+      "index_note": "Mapswoop and the train to Honolulu"
+    },
+    {
+      "id": "tordam-film",
+      "source": "docs/productions/tordam.md",
+      "basis": "documented_completed_film",
+      "index_note": "TORDAM · Can you skip the streets?"
+    },
+    {
+      "id": "shadeland-film",
+      "source": "docs/productions/shadeland.md",
+      "basis": "documented_completed_film",
+      "index_note": "Shadeland · Two palms and a rock"
+    },
+    {
+      "id": "line-gantry-film",
+      "source": "docs/productions/line-gantry-film.md",
+      "basis": "owner_reported_published",
+      "index_note": "Camera tracking, matched depth and foreground occlusion on a chase shot. https://youtu.be/w84dHs4aNLY"
+    },
+    {
+      "id": "line-light-film",
+      "source": "docs/productions/line-light-film.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-accepted English demonstration of foreground masks, a recovered tabletop and two Blender room treatments. https://youtu.be/PMCMPUf0MGk"
+    },
+    {
+      "id": "openui-mcp-film",
+      "source": "docs/productions/openui-mcp.md",
+      "basis": "owner_reported_published",
+      "index_note": "English Radar comparison of OpenUI and Lazyweb with a Velvet Static chapter prototype. https://youtu.be/o5iqfvuvCsA"
+    },
+    {
+      "id": "openui-radar-film",
+      "source": "docs/productions/openui-radar.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-accepted English Radar film exploring two OpenUI recordings and a working two-speed frame picker. https://youtu.be/E4OqsTFfK58"
+    },
+    {
+      "id": "radar-ten-film",
+      "source": "docs/productions/radar-ten.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-accepted English Radar film testing a ten-portrait shuffle and a misplaced receiver with archive images. https://youtu.be/wR-kVYYAdBU"
+    },
+    {
+      "id": "radar-motion-film",
+      "source": "docs/productions/radar-motion.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-accepted English Radar film comparing two camera paths and their identical nine-frame storyboards in Blender. https://youtu.be/bB36EKE0L60"
+    },
+    {
+      "id": "radar-cost-film",
+      "source": "docs/productions/radar-cost.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-accepted English Radar film comparing retained motion with an illustrative local and cloud cost calculation. https://youtu.be/2CtQaP1bL1E"
+    },
+    {
+      "id": "radar-480-film",
+      "source": "docs/productions/radar-480.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-accepted English Radar film comparing 480p enlargement with the archived ZERO CENSUS II master. https://youtu.be/SdiwlgFUrv8"
+    },
+    {
+      "id": "deslop-video-film",
+      "source": "docs/productions/deslop-video-film.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-accepted English film comparing matched edits of Spawn, Treg and Snapback. https://youtu.be/NQu43EJIa3I"
+    },
+    {
+      "id": "wait-for-it-music-lab-film",
+      "source": "docs/productions/wait-for-it-music-lab.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-accepted Music Lab review with a timed crowd performance and an original Velvet Static track. https://youtu.be/ok6qiS_9MQk"
+    },
+    {
+      "id": "spawn-radar-film",
+      "source": "docs/productions/spawn-radar.md",
+      "basis": "owner_reported_published",
+      "index_note": "Owner-accepted English review of live direction in Spawn 7 versus a Three.js control. https://youtu.be/JuN4cw_beA0"
+    },
+    {
+      "id": "treg-radar-film",
+      "source": "docs/productions/treg-radar.md",
+      "basis": "owner_reported_published",
+      "index_note": "Treg Free, web search and vidIQ compared on four story leads. https://youtu.be/9EkExngEi5Q"
+    },
+    {
+      "id": "snapback-film",
+      "source": "docs/productions/snapback-film.md",
+      "basis": "owner_reported_published",
+      "index_note": "Snapback and local compositing on three shots from The Squad with a live street control. https://youtu.be/hkeq4JxkFPE"
+    },
+    {
+      "id": "claude-boundaries-film",
+      "source": "docs/productions/claude-boundaries.md",
+      "basis": "owner_reported_published",
+      "index_note": "Claude Code privacy and telemetry. https://youtu.be/20DcP4cun_4"
+    },
+    {
+      "id": "neon-standup-film",
+      "source": "docs/productions/neon-standup.md",
+      "basis": "owner_reported_published",
+      "index_note": "Neon and the night shift. https://youtu.be/y43ju_99VaA"
+    },
+    {
+      "id": "gln-watch-film",
+      "source": "docs/productions/gln-watch.md",
+      "basis": "owner_reported_published",
+      "index_note": "Reading the verification report for the Langlands claim. https://youtu.be/msokr9HYpaw"
+    },
+    {
+      "id": "repo-wars-film",
+      "source": "docs/productions/repo-wars.md",
+      "basis": "owner_reported_published",
+      "index_note": "Repo Wars, animated agent comedy · https://youtu.be/uqUMp9V1_7Y"
+    },
+    {
+      "id": "codex-iphone-preview-film",
+      "source": "docs/productions/codex-iphone-preview.md",
+      "basis": "owner_reported_published",
+      "index_note": "Codex Cloud preview and what still needs device testing · https://youtu.be/sO6-MRVQjeQ"
+    },
     {
       "id": "robot-on-a-ball",
       "source": "docs/productions/robot-on-a-ball.md",
@@ -159,6 +381,12 @@
       "source": "docs/productions/bloodshot-squad.md",
       "basis": "documented_completed_film",
       "index_note": "Bloodshot vs Blender · two production studies"
+    },
+    {
+      "id": "pixel-battle-return-film",
+      "source": "docs/productions/pixel-battle-return.md",
+      "basis": "documented_completed_film",
+      "index_note": "Pixel Battle · Did our duck survive? · https://youtu.be/QKApAolhEg4 · https://vt.tiktok.com/YSJP79NM5A/"
     },
     {
       "id": "pixel-battle-film",
@@ -2467,6 +2695,354 @@
   ],
   "trials": [
     {
+      "id": "notchnook-pro",
+      "source": "docs/experiments/notchnook-pro.md",
+      "tool_ids": [
+        "notchnook-pro",
+        "ffmpeg"
+      ],
+      "index_note": "Codex sessions, file handling and process samples"
+    },
+    {
+      "id": "shannon-atlast",
+      "source": "docs/experiments/shannon-atlast.md",
+      "tool_ids": [
+        "shannon-atlast",
+        "t3-code",
+        "ffmpeg"
+      ],
+      "index_note": "Paired Codex fix and browser replay"
+    },
+    {
+      "id": "poop-bench",
+      "source": "docs/experiments/poop-bench.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Dog framing and device cues"
+    },
+    {
+      "id": "fungeyes",
+      "source": "docs/experiments/fungeyes.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Fixed patches, neutral dimming and background change"
+    },
+    {
+      "id": "last-train",
+      "source": "docs/experiments/last-train.md",
+      "tool_ids": [
+        "bloodsynth",
+        "dripsynth",
+        "ppk-play"
+      ],
+      "index_note": "Airlock timing, three patches and stem reconstruction."
+    },
+    {
+      "id": "pocket-weather",
+      "source": "docs/experiments/pocket-weather.md",
+      "tool_ids": [
+        "dripsynth",
+        "ppk-play"
+      ],
+      "index_note": "Echo tails, archived lead replay and four browser overdubs."
+    },
+    {
+      "id": "unsloth-motion-04",
+      "source": "docs/experiments/unsloth-motion-04.md",
+      "tool_ids": [
+        "unsloth-creative-studio",
+        "blender-anything"
+      ],
+      "index_note": "One bridge chase test of video generation, continuation, Restyle availability and local compositing."
+    },
+    {
+      "id": "unsloth-image-03",
+      "source": "docs/experiments/unsloth-image-03.md",
+      "tool_ids": [
+        "unsloth-creative-studio",
+        "blender-anything",
+        "minimax-h3-image-edit-toolkit"
+      ],
+      "index_note": "One checkpoint sign trial comparing generation, editing, local restoration and tracked projection."
+    },
+    {
+      "id": "unsloth-audio-02",
+      "source": "docs/experiments/unsloth-audio-02.md",
+      "tool_ids": [
+        "unsloth-creative-studio",
+        "inworld-voice-isolator",
+        "uvr-mdx-inst-hq3",
+        "ffmpeg"
+      ],
+      "index_note": "One controlled suite comparing noise removal and music recovery against known stems."
+    },
+    {
+      "id": "unsloth-speech-01",
+      "source": "docs/experiments/unsloth-speech-01.md",
+      "tool_ids": [
+        "unsloth-creative-studio"
+      ],
+      "index_note": "Local speech on one 32-word synthetic narration excerpt. Tested a UI take, API replay, transcription and one word edit."
+    },
+    {
+      "id": "singapore-hive",
+      "source": "docs/experiments/singapore-hive.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Estimate and lower bound, shared errors and framing"
+    },
+    {
+      "id": "iterx-a1",
+      "source": "docs/experiments/iterx-a1.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Copper continuity, mirrored coordinates and guide framing"
+    },
+    {
+      "id": "closing-bell",
+      "source": "docs/experiments/closing-bell.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Flat and folded newspaper price charts"
+    },
+    {
+      "id": "nice-list",
+      "source": "docs/experiments/nice-list.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Timing a holiday punchline"
+    },
+    {
+      "id": "killer-bot",
+      "source": "docs/experiments/killer-bot.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Timing narration before a radio cue"
+    },
+    {
+      "id": "arrakeen",
+      "source": "docs/experiments/arrakeen.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Spice route, crown pursuit and portrait duel framing"
+    },
+    {
+      "id": "windline",
+      "source": "docs/experiments/windline.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Jetty timing, native portrait and landing sound"
+    },
+    {
+      "id": "natupy-jun",
+      "source": "docs/experiments/natupy-jun.md",
+      "tool_ids": [
+        "natupy",
+        "blender",
+        "ffmpeg"
+      ],
+      "index_note": "Body only versus paired mesh transfer"
+    },
+    {
+      "id": "neon-gamewall",
+      "source": "docs/experiments/neon-gamewall.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Card audit, camera scale and release timing"
+    },
+    {
+      "id": "mapswoop",
+      "source": "docs/experiments/mapswoop.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Impossible routes, distances and an MP4 export"
+    },
+    {
+      "id": "tordam",
+      "source": "docs/experiments/tordam.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Keeping game HUD evidence in a vertical crop"
+    },
+    {
+      "id": "shadeland",
+      "source": "docs/experiments/shadeland.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Island framing and editable save comparison"
+    },
+    {
+      "id": "line-blender-anything",
+      "source": "docs/experiments/line-blender-anything.md",
+      "tool_ids": [
+        "blender-anything"
+      ],
+      "index_note": "Facade tracking versus chained homographies."
+    },
+    {
+      "id": "line-training-room",
+      "source": "docs/experiments/line-training-room.md",
+      "tool_ids": [
+        "blender",
+        "robust-video-matting",
+        "microsoft-david"
+      ],
+      "index_note": "Tracked training room and two lighting treatments on the same shot."
+    },
+    {
+      "id": "line-rvm-david",
+      "source": "docs/experiments/line-rvm-david.md",
+      "tool_ids": [
+        "robust-video-matting",
+        "microsoft-david"
+      ],
+      "index_note": "Human mattes and selective light on four two-second video samples."
+    },
+    {
+      "id": "openui-mcp",
+      "source": "docs/experiments/openui-mcp.md",
+      "tool_ids": [
+        "openui-lol",
+        "lazyweb"
+      ],
+      "index_note": "Screen search and motion guide comparison on three production tasks."
+    },
+    {
+      "id": "radar-ten",
+      "source": "docs/experiments/radar-ten.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Staged ten-portrait replay comparing slot count, roster and radio assignment."
+    },
+    {
+      "id": "radar-motion",
+      "source": "docs/experiments/radar-motion.md",
+      "tool_ids": [
+        "blender"
+      ],
+      "index_note": "Two Blender camera paths match nine stills while disagreeing on eleven intervening frames."
+    },
+    {
+      "id": "radar-cost",
+      "source": "docs/experiments/radar-cost.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Matched cost displays for a retained tray scene and local versus cloud sensitivity check."
+    },
+    {
+      "id": "radar-480",
+      "source": "docs/experiments/radar-480.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Matched 480p enlargement and phone-size dot comparison on three ZERO II regions."
+    },
+    {
+      "id": "deslop-video",
+      "source": "docs/experiments/deslop-video.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Three matched recuts with identical source audio."
+    },
+    {
+      "id": "wait-for-it-lab",
+      "source": "docs/experiments/wait-for-it-lab.md",
+      "tool_ids": [
+        "spawn"
+      ],
+      "index_note": "Silent performance timed to an original 140 BPM score."
+    },
+    {
+      "id": "spawn-radar",
+      "source": "docs/experiments/spawn-radar.md",
+      "tool_ids": [
+        "spawn"
+      ],
+      "index_note": "Station rehearsal with two browser contexts."
+    },
+    {
+      "id": "openui-radar",
+      "source": "docs/experiments/openui-radar.md",
+      "tool_ids": [
+        "openui-lol"
+      ],
+      "index_note": "Action tag search and a two-speed frame control from two OpenUI references."
+    },
+    {
+      "id": "treg-radar",
+      "source": "docs/experiments/treg-radar.md",
+      "tool_ids": [
+        "treg"
+      ],
+      "index_note": "Free social discovery and public comment controls."
+    },
+    {
+      "id": "snapback-squad",
+      "source": "docs/experiments/snapback-squad.md",
+      "tool_ids": [
+        "minimax-h3-image-edit-toolkit"
+      ],
+      "index_note": "Source choice and moving difference masks."
+    },
+    {
+      "id": "claude-boundaries",
+      "source": "docs/experiments/claude-boundaries.md",
+      "tool_ids": [
+        "blender"
+      ],
+      "index_note": "Switch contrast and two local data demonstrations."
+    },
+    {
+      "id": "neon-standup",
+      "source": "docs/experiments/neon-standup.md",
+      "tool_ids": [
+        "ffmpeg",
+        "kokoro"
+      ],
+      "index_note": "Delayed paper movement and intercom processing."
+    },
+    {
+      "id": "gln-watch",
+      "source": "docs/experiments/gln-watch.md",
+      "tool_ids": [
+        "manim-community"
+      ],
+      "index_note": "Three-state report and local demonstrations."
+    },
+    {
+      "id": "repo-wars",
+      "source": "docs/experiments/repo-wars.md",
+      "tool_ids": [
+        "ffmpeg",
+        "kokoro"
+      ],
+      "index_note": "Source inserts and staggered reactions."
+    },
+    {
+      "id": "codex-iphone-preview",
+      "source": "docs/experiments/codex-iphone-preview.md",
+      "tool_ids": [
+        "blender"
+      ],
+      "index_note": "Visual brief and matched phone layer motion comparison."
+    },
+    {
       "id": "robot-on-a-ball",
       "source": "docs/experiments/robot-on-a-ball.md",
       "tool_ids": [
@@ -2730,6 +3306,14 @@
         "blender"
       ],
       "index_note": "Can a clean clipping check still hide the subject?"
+    },
+    {
+      "id": "pixel-battle-survival",
+      "source": "docs/experiments/pixel-battle-survival.md",
+      "tool_ids": [
+        "ffmpeg"
+      ],
+      "index_note": "Could a restored duck look untouched?"
     },
     {
       "id": "pixel-battle-credit",

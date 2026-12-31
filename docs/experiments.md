@@ -1,5 +1,11 @@
 # Grow the lab without growing unsupported claims
 
+[NotchNook Pro](productions/notchnook-pro.md) · [Codex permissions and utilities](experiments/notchnook-pro.md). Recheck session names after cards move. Longer memory samples remain open.
+
+[Shannon Atlast vs T3 Code](productions/shannon-atlast.md) · [One Codex task and 30 browser clicks](experiments/shannon-atlast.md). Patches matched. Concurrent editing remains untested.
+
+[Unsloth Creative Studio](productions/unsloth-film.md) · [Speech](experiments/unsloth-speech-01.md) · [Separation](experiments/unsloth-audio-02.md) · [Images](experiments/unsloth-image-03.md) · [Motion](experiments/unsloth-motion-04.md).
+
 [Robot on a Ball](productions/robot-on-a-ball.md) · [Moving annotation, visual comparison and voice](experiments/robot-on-a-ball.md). Published revision 02 on [YouTube Shorts](https://youtube.com/shorts/DfQbgBF444M) and [TikTok](https://www.tiktok.com/@lumierenoire.films/video/7724779735175204117).
 
 [msgboard](productions/msgboard.md) · [Thread routing and retries](experiments/msgboard.md) · [CutBay sequence](experiments/msgboard-cutbay.md).
@@ -23,6 +29,28 @@
 [Making The Squad](productions/squad-making-of.md) · [Two-subject framing](experiments/squad-reframing.md).
 
 [ZERO CENSUS V — The Squad](productions/zero-census-episode-05.md) · [Keeping track of two trays](experiments/squad-trays.md).
+
+[Singapore rack](productions/singapore-hive.md) · [Counts and votes](experiments/singapore-hive.md).
+
+[Iterx A1](productions/iterx-a1.md) · [Copper and registration tests](experiments/iterx-a1.md).
+
+[The Closing Bell](productions/closing-bell.md) · [Paper chart test](experiments/closing-bell.md).
+
+[Santa Brought a Server](productions/nice-list.md) · [Punchline timing](experiments/nice-list.md).
+
+[The Chatbot Got a Body](productions/killer-bot.md) · [Radio cue timing](experiments/killer-bot.md).
+
+[Arrakeen](productions/arrakeen.md) · [Crown pursuit](experiments/arrakeen.md).
+
+[Neon GameWall](productions/neon-gamewall.md) · [Three games and Midnight Drop](experiments/neon-gamewall.md).
+
+[Windline](productions/windline.md) · [Jetty and Black Narrows](experiments/windline.md).
+
+[Mapswoop](productions/mapswoop.md) · [Pacific routing and native export](experiments/mapswoop.md).
+
+[TORDAM](productions/tordam.md) · [Grapple, flight, impacts and vertical HUD framing](experiments/tordam.md).
+
+[Shadeland](productions/shadeland.md) · [Framing and save test](experiments/shadeland.md).
 
 [Tidenook](productions/tidenook.md) · [Framing and recognition](experiments/tidenook.md).
 

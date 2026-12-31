@@ -5,6 +5,10 @@ review ledger. It finds scoped tools, manual recipes, components and candidates;
 only compatible registry providers enter the existing block planner. It installs,
 executes and publishes nothing. Python standard library only.
 
+For coding workspaces, see the [Signal Lamp decision table](../../../docs/experiments/shannon-atlast.md#choosing-a-workspace). Search software with code input for `patch review` (T3 Code) or `agent queue` (Shannon Atlast, isolated trial). Both are manually operated tools.
+
+For [Codex CLI monitoring on Mac](../../../docs/experiments/notchnook-pro.md#choosing-a-mac-companion), search software for `notchnook`. Use the notch for short replies and one-time decisions. Return to the original workspace for diffs or sensitive approvals.
+
 ## Find and narrow
 
 ```sh
@@ -171,6 +175,8 @@ A review-only candidate may still be found without an input filter using
 
 ## Retained applications, style and quality
 
+For [Unsloth Creative Studio](../../../docs/research/unsloth-creative-studio-2026-12-30.md#production-choices), search stem separation under audio. Video remains a failed diagnostic on the tested Mac.
+
 The same `arsenal-facets.json` now links task → style → technique → tool/version →
 retained case. `review-ledger.json` remains the review history; `tools.json` remains
 structured planner capability coverage. An application is a discovery annotation,
@@ -244,3 +250,21 @@ not inferred from their exported PNG/MP4 files.
 [26-family assessment and sources](../../../docs/research/tool-intake-2026-11-18.md) deduplicates existing routes and maps new rendering,effects,avatar and design-reference candidates to the existing queue. Keywords:ThreeRT,Canvas UI,AVA,Duo,LoreMax,Kling Image4,21st,Originkit,Transitions,DESIGN.md,Mobbin,Recent/Godly,Designeer. These are documentary discoveries,not executable providers or tested applications returned by search.py. Read exact access/licence/hardware/quality boundaries in the intake;refer to existing application records for Manim/MotionCanvas/HyperFrames/GiveMotion and GenMotion. Do not reset historical tests or infer qualification from a link.
 
 Course preparation discovery: [15-family Udemy tool assessment](../../../docs/research/udemy-course-tools-2026-11-18.md) links retained Claudemy/Kdenlive/Whisper scope to conditional NotebookLM,Coursebox,Mindsmith,SubtitleEdit and Descript comparisons,with other supplied tools kept as references. This is documentary intake,not new tested providers or automatic planner qualification.
+
+## Media interface references
+
+Use the [three-task comparison](../../../docs/experiments/openui-mcp.md) for editor and player references. These ranks express editorial fit in that test. Speed, cost and repeatability remain unmeasured.
+
+| Question | First search | When to switch |
+| --- | --- | --- |
+| Where should the controls sit? | Lazyweb screens. Inspect up to three previews for the actual controls together, including the third result. | For a missing control, try a short noun in OpenUI screens. Check that the action matches the product. |
+| What changes after a tap? | OpenUI library in automatic mode. Retrieve the interaction guide and identify the trigger and resulting state. | If the guide is missing, try Lazyweb flows for the sequence. A still alone cannot establish behavior. |
+
+For a combined brief, start with the visible layout, then research only unresolved behavior. Stop when the design question is answered. For Velvet Static, retain the seek bar for broad jumps and test a time-labelled list plus next and previous for short chapters. Verify with a local prototype, including keyboard activation. Record the query, mode, evidence and decision. Keep private assets local and review rights separately before showing reference media.
+
+Run after confirming both connections. Omit the corresponding confirmation for an unavailable service.
+
+```sh
+python3 skills/video-production-router/scripts/search.py --rank-profile ui-layout --confirmed lazyweb --confirmed openui-lol --format markdown
+python3 skills/video-production-router/scripts/search.py --rank-profile ui-interaction --confirmed lazyweb --confirmed openui-lol --format markdown
+```

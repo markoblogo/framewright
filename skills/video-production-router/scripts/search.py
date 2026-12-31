@@ -133,6 +133,10 @@ def search(query,registry,ledger,facets):
             evidence=max((f.get('status','unknown') for f in facts),key=lambda x:LEVEL.get(x,0),default='unknown')
         else:
             evidence='tested' if review['disposition'] in {'supported_scoped','component_used','tested_scoped','owner_accepted_scoped_voice'} else 'unknown'
+            # A successful manual trial in another medium cannot qualify a failed task.
+            scoped=[a['evidence'] for a in tag.get('applications',[]) if task in a['tasks']]
+            if scoped and all(level=='failed' for level in scoped):
+                evidence='failed'
         if LEVEL.get(evidence,0)<threshold:reasons.append('task evidence below requested level')
         coverage=[]
         if query['language']:

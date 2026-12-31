@@ -22,6 +22,12 @@ see the [one-frame test](productions/radar-redaction.md).
 
 ## Start a film
 
+For ZERO, begin with [episode shelves and complete sequences](visual-brief.md#zero). Let the material suggest the scene before choosing a tool.
+
+Before the first handoff, [check the encoded beat](visual-brief.md#before-first-review) and log the actual cut, including returned edits.
+
+At intake, before choosing a renderer or stock, run the [visual shortlist and rotation check](visual-brief.md) for a specific shot in the request. Put the choice in the existing brief. Recheck the actual stock proposal before rendering and log each rendered revision, including returned cuts.
+
 For [0.20.0](plan-0.20.md#during-an-edit), select a previous correction and a relevant experiment in the existing brief. Compare recent footage and graphics before choosing shots. Keep a note of the decision and check the encoded result before review.
 
 Tell the agent the intended viewer/result, source material, language, aspect ratio,

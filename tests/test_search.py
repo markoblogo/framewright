@@ -14,6 +14,13 @@ class ArsenalSearchTest(unittest.TestCase):
         self.assertEqual(p.returncode==0,ok,p.stderr)
         return json.loads(p.stdout) if ok else p
 
+    def test_manual_trial_failure_is_scoped_to_its_task(self):
+        args=('--tool','unsloth-creative-studio','--task')
+        self.assertEqual(self.search(*args,'video','--evidence','tested')['results'],[])
+        self.assertEqual(self.search(*args,'video','--evidence','any')['results'][0]['evidence'],'failed')
+        for task in ('audio','image','narration','transcription'):
+            self.assertTrue(self.search(*args,task,'--evidence','tested')['results'])
+
     def test_ranked_profile_falls_back_when_primary_is_unavailable(self):
         result=self.search('--rank-profile','editorial-graphics','--unavailable','GiveMotion')
         self.assertEqual((result['primary'],result['fallback'],result['next_test']),
@@ -338,7 +345,7 @@ class ArsenalSearchTest(unittest.TestCase):
         r=self.search('--task','editing','--input','book-art','--evidence','tested')
         self.assertNotIn('moviepy',[x['id'] for x in r['results']])
         r=self.search('--task','transcription','--evidence','tested')
-        self.assertEqual([x['id'] for x in r['results']], ['macwhisper', 'mlx-whisper', 'parakeet-mlx', 'tinyasr'])
+        self.assertEqual([x['id'] for x in r['results']], ['macwhisper', 'mlx-whisper', 'parakeet-mlx', 'tinyasr', 'unsloth-creative-studio'])
         tiny = next(row for row in r['results'] if row['id'] == 'tinyasr')
         self.assertIn('tinyasr--tinyasr-whisper', [a['id'] for a in tiny['applications']])
         self.assertTrue(all(not row['eligible_for_feature_planning'] for row in r['results']))
@@ -357,7 +364,7 @@ class ArsenalSearchTest(unittest.TestCase):
         self.assertEqual(self.search('--task', 'transcription', '--language', 'uk',
                                      '--evidence', 'tested')['results'], [])
         candidates=self.search('--task','transcription','--evidence','any')
-        self.assertEqual({x['id'] for x in candidates['results']},{'macwhisper','mlx-whisper','parakeet-mlx','tinyasr','whisperx','whisper','voicestudio','yogurt'})
+        self.assertEqual({x['id'] for x in candidates['results']},{'macwhisper','mlx-whisper','parakeet-mlx','tinyasr','unsloth-creative-studio','whisperx','whisper','voicestudio','yogurt'})
         self.assertTrue(all(not x['eligible_for_feature_planning'] for x in candidates['results']))
 
     def test_retained_trial_input_filters_find_scoped_applications_without_provider_promotion(self):

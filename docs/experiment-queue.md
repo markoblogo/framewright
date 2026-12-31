@@ -1,5 +1,21 @@
 # Experiment queue — reviewed 26 December 2026
 
+[NotchNook Pro](productions/notchnook-pro.md) · [Codex permissions and utilities](experiments/notchnook-pro.md). Recheck session names after cards move. Longer memory samples remain open.
+
+[Shannon Atlast vs T3 Code](productions/shannon-atlast.md) · [Original paired trial](experiments/shannon-atlast.md) · **Waiting for a substantial update after 0.2.46.** [Retest concurrent Codex and Claude Code sessions with two separate Chrome profiles](experiments/shannon-atlast.md#queued-retest-after-a-substantial-update). Check identity, approval routing, focus, previews and diffs.
+
+[Poop Bench](experiments/poop-bench.md) · [Both edits](productions/poop-bench.md) accepted. Track the action through portrait crops and separate device cues from narration.
+
+[Fungeyes](experiments/fungeyes.md) · Completed the [Radar film](productions/fungeyes.md) and three photo checks. Reuse a neutral control and a second background. Field performance remains untested.
+
+[Bloodsynth](experiments/last-train.md) · Completed airlock timing, blind replay and [Last Train](productions/last-train.md) stem reconstruction. Revisit for automatic event transfer only when a shot needs it.
+
+[Drip and PPK Play](experiments/pocket-weather.md) · Echo tail, two-bar replay and four-part [Music Lab session](productions/pocket-weather.md) completed.
+
+[PREVIS-01 and PARAM-SHOT-01](experiments/radar-motion.md) · Nine-view timing test completed locally. Provider comparison open.
+
+[Deslop Video](experiments/deslop-video.md) · Three matched recuts and a [focus-first Radar comparison](experiments/radar-480.md) recorded. Ask an independent viewer what they noticed before disclosing the intended gain.
+
 [Beyond the Render V](productions/btr-05.md) · [Matched takes and stem subtraction](experiments/btr-05-null.md). Keep the countdown during intentional silence and use full-frame source footage for the story.
 
 [USTM-1 film](productions/casio-ustm.md) · [Six prompt variants, screencast events and paired speech recognition](experiments/casio-ustm.md). Retain event logs and script-based names.
@@ -36,7 +52,7 @@
 
 ## Character Continuity Manager · 26 December
 
-[CCM-01](experiments/character-continuity-manager.md) complete. Keep optional. Motion follow-up revised the same-take rule. Live retry savings untested.
+[CCM-01](experiments/character-continuity-manager.md) complete. Keep optional. Motion follow-up revised the same-take rule. Live retry savings untested. [Ten-portrait drill](experiments/radar-ten.md) separates roster and receiver checks.
 
 ## Independent AI Product Review · 26 December
 
@@ -288,7 +304,7 @@ Selected Zero Census preparation maps PREVIS-01 to rooftop staging and R06-MASK-
 | CAPSULE-01 | reserve | partial | Tone.js/stock-prop probes executed; listening judgement not inferred. Not Capsule Cinema recipe trial. | [archive L352](history/experiment-queue-through-2026-11-26.md) |
 | COGSTUDIO-REF-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L229](history/experiment-queue-through-2026-11-26.md) |
 | COMFY-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L426](history/experiment-queue-through-2026-11-26.md) |
-| COST-01 | reserve | partial | Synthetic/local reservations and cost records executed; not paid dispatcher or reconciled live charges. | [archive L289](history/experiment-queue-through-2026-11-26.md) |
+| COST-01 | reserve | partial | [Retained frames and hardware sensitivity](experiments/radar-cost.md) tested against illustrative rates. Synthetic/local reservations and cost records executed; not paid dispatcher or reconciled live charges. | [archive L289](history/experiment-queue-through-2026-11-26.md) |
 | Claudemy facial naturalness | reserve | partial | Accepted spoken micro-lesson; artificial facial motion remains a separate short follow-up. | [case](experiments/framewright-micro-lesson.md) |
 | DESIGN-SKILLS-01 | reserve | not_recorded | Source retains conditions and bounded pass criteria; not selected for this cycle. Prior execution is not inferred from tool presence. | [archive L65](history/experiment-queue-through-2026-11-26.md) |
 | EVAL-01 | reserve | partial | Six offline contracts plus [bounded production follow-up](experiments/eval-parity-production-2026-12-05.md):pinned outputs,actual voice-preserving export,negative controls. No Promptfoo/model evaluation;owner accepted pilot reuse with lower-label correction;repeat benefit remains open. | [archive L407](history/experiment-queue-through-2026-11-26.md) |
@@ -747,3 +763,5 @@ Completed [offline expedition](experiments/thaw-run.md), [camera comparison](exp
 ### Air Keys and production checks
 
 [Air Keys](experiments/air-keys.md) separated cue timing from preference. [Four internal checks](experiments/skills-four.md) passed their fixtures. Prospective validation remains open.
+
+[PREVIS-01 · phone layers](experiments/codex-iphone-preview.md) — matched samples favour staggered motion for order. Keep the broader question open.

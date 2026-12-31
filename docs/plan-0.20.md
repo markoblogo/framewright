@@ -48,6 +48,33 @@ Keep these checks within the current landing and delivery work. Leave commercial
 - Effort audit. Start with the last 20 completed productions before the audit, extend to at most 30 for comparable formats and record the cutoff. Count each story once. Separate creation, revisions, checks, packaging and documentation. Record active operator time separately from unattended work. Report coverage and unknowns for missing timings, never infer labour from gaps between files.
 - Trace each repeated check to an actual catch or recovery. Identify reused assets and methods, compare like formats and nominate checks to keep, automate or retire. Test any proposed simplification against an ordinary production before changing safeguards. Keep raw time, cost and customer data private.
 
+### Audit checkpoint · 29 December 2026
+
+The retrospective covered 25 completed stories. The detailed worksheet stays in private studio records. Delivery receipts support file comparisons and package timings. The records do not separate active production, review, packaging and documentation time well enough to claim labour savings.
+
+1. Compare accepted and final hashes by platform and asset role. Test reuse of a trusted prior decode in shadow mode, retaining the current checks. Include changed video, subtitle-only edits, a missing proof and an altered file as controls. A different decoder, policy or failed proof requires the full path.
+2. Keep package verification separate from browser qualification. Compare identical build, player, media and template keys only. A matching key alone never authorises reuse. Keep a user-visible playback and save recovery path after reported issues.
+3. Derive a proposed closing status from revision-bound acceptance, linked delivery and owner-reported URLs. A missing link stays unknown. Test against a revised single platform before replacing manual summaries.
+4. In the next ordinary edits, time active work by phase and unattended checks separately. Record the correction caught and the decision it changed. Compare within format before removing a step.
+
+### Visual rotation pilot
+
+[Shot choice and stock check](visual-brief.md) now connects retained cases, an active question and recent edits. A retrospective replay caught a repeated desk, keyboard and people. Run the next choice before editing. Compare one short alternative against the default on the same line. Record clarity, effort, selected method and the owner’s response. A caught repeat alone does not demonstrate a better film.
+
+ZERO pilot · Before outlining one new scene, inspect an existing sequence across episode shelves, compare two possible story orders and check actual prior use. Record which story beat changed, any missing connector and the verified intake and retirement receipts. Measure screen time from stock and new work separately. The inventory pass alone does not close the pilot.
+
+## Readiness checkpoint · 30 December 2026
+
+| Work | Evidence and remaining decision |
+| --- | --- |
+| 01 · Delivery | The [accepted recut film](productions/deslop-video-film.md) retained its reviewed video digest through packaging. A full browser check covered playback, copy and saved files. Compare a qualified full run and a valid reuse with separate operator and machine times. Keep the existing recovery path. |
+| 02 · Before review | In [WAIT FOR IT](experiments/wait-for-it-lab.md) a labelled hold fixed a changed verdict before handoff. The [matched edits](experiments/deslop-video.md) now feed the [pre-review check](visual-brief.md#before-first-review). [Radar 480](productions/radar-480.md) retained the enlarged dot detail after a matched phone-width comparison. The owner accepted v1 at first review. Time saved is unknown. |
+| 03 · Four skills | Retain the historical controls above. Document same-input prospective decisions and effort for each, or explicitly defer missing comparisons. A completed film alone cannot establish that an aid changed a decision. |
+| 04 · Rotation | [Codex Cloud](experiments/codex-iphone-preview.md) tested the selection step. A later retrospective found six retired cutaways across two films. The shortlist now lists exclusions. [Radar 480](productions/radar-480.md) checked three cutaways against recent and retired footage. No recorded collision in that scope. Keep the ZERO pilot separate. |
+| 05 · Audio | [Retake](experiments/retake-trio.md) compared stems and WAIT FOR IT used a studio track. Neither establishes a second browser capture through encoding and mono listening. Keep this transfer test open. |
+
+Use the same ordinary review for 01, 02, 04 and compatible skill decisions. Preserve the audit controls above. Check the release diff, migration notes, distribution and landing against the eventual candidate. No release decision yet.
+
 ## Release review
 
 Review all five workstreams with links to evidence, outstanding gaps and explicit deferrals. Show an accepted ordinary production where a prior issue was caught early or a comparable recurrence was avoided, plus a reusable change. Demonstrate delivery integrity, independent coverage, recovery and comparable effort measurements. Run the repository, compatibility and distribution checks. Report only measured benefits.

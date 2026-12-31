@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "policy": {
     "before_trial": "Look up canonical tool and prior findings before installing, downloading or testing; absence from router profiles is not absence of a prior review.",
     "retest": "Do not repeat unchanged failed, rights-blocked or completed tests. Record a changed revision, permission/terms, requirement or unresolved specific capability that justifies a bounded follow-up.",
@@ -13,6 +13,62 @@
     }
   },
   "tools": [
+    {
+      "id": "notchnook-pro",
+      "name": "NotchNook Pro",
+      "url": "https://getnotchnook.com/",
+      "source_urls": [
+        "https://getnotchnook.com/"
+      ],
+      "reviewed": "2026-12-31",
+      "review_basis": "Codex CLI sessions and local macOS utility checks.",
+      "upstream_revision": "3.0.5",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Codex replies and one-time decisions matched terminal and folder checks. Session cards reordered.",
+      "licence_note": "Developer-supplied Pro license. Local evaluation only. Check terms before redistribution.",
+      "next_trial_or_retest_condition": "Measure longer sessions and test desktop reply routing separately.",
+      "evidence": [
+        "docs/experiments/notchnook-pro.md"
+      ]
+    },
+    {
+      "id": "shannon-atlast",
+      "name": "Shannon Atlast",
+      "url": "https://github.com/royjulien/shannon-atlast",
+      "source_urls": [
+        "https://github.com/royjulien/shannon-atlast",
+        "https://github.com/royjulien/shannon-atlast/releases/tag/v0.2.46"
+      ],
+      "reviewed": "2026-12-31",
+      "review_basis": "Isolated Signal Lamp task and Chromium replay.",
+      "upstream_revision": "v0.2.46",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Use for isolated session triage when several agents need a human decision. The sidebar showed Codex sign-in and Gemini trust requests together. Codex passed the toggle test. Use a disposable project. Check focus handling before recording. Concurrent editing and browser profile isolation remain unverified.",
+      "licence_note": "Local evaluation only. Check upstream terms before redistribution.",
+      "next_trial_or_retest_condition": "After a substantial update beyond 0.2.46, test Codex and Claude Code with separate disposable Chrome profiles. Verify identity, approvals, focus, notification previews and side-by-side diffs.",
+      "evidence": [
+        "docs/experiments/shannon-atlast.md"
+      ]
+    },
+    {
+      "id": "t3-code",
+      "name": "T3 Code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "source_urls": [
+        "https://github.com/pingdotgg/t3code",
+        "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18"
+      ],
+      "reviewed": "2026-12-31",
+      "review_basis": "Isolated Signal Lamp task and Chromium replay.",
+      "upstream_revision": "v0.1.18",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Default for a small Codex fix and patch review. The answer and diff were visible side by side. Codex passed the toggle test. One small JavaScript fix. Different approval modes rule out a speed comparison. No large repository benchmark.",
+      "licence_note": "Local evaluation only. Check upstream terms before redistribution.",
+      "next_trial_or_retest_condition": "Match approval settings before comparing time.",
+      "evidence": [
+        "docs/experiments/shannon-atlast.md"
+      ]
+    },
     {
       "id": "msgboard",
       "name": "Hugging Face msgboard",
@@ -197,6 +253,66 @@
       }
     },
     {
+      "id": "bloodsynth",
+      "name": "Bloodsynth",
+      "url": "https://github.com/LordEmonad/bloodsynth",
+      "source_urls": [
+        "https://github.com/LordEmonad/bloodsynth"
+      ],
+      "licence_note": "MIT for original code. Check Blood and Bloodshot notices before redistribution.",
+      "evidence": [
+        "docs/experiments/last-train.md",
+        "docs/productions/last-train.md"
+      ],
+      "reviewed": "2026-12-31",
+      "review_basis": "Native Bloom capture, offline Director, fixed-seed command-line renders and stem null test.",
+      "upstream_revision": "Core 0.21.0 build 43, 6c83175",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Offline layered foley and repeatable cue shifts. Seven dry tracks and hall reconstructed the mix exactly.",
+      "next_trial_or_retest_condition": "Automatic Bloodshot import, external models, DAW and hardware MIDI remain untested.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Offline layered foley and repeatable cue shifts. Seven dry tracks and hall reconstructed the mix exactly.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Automatic Bloodshot import, external models, DAW and hardware MIDI remain untested.",
+        "recheck_trigger": "Check offsets and stem sum after engine changes."
+      }
+    },
+    {
+      "id": "dripsynth",
+      "name": "Drip",
+      "url": "https://github.com/jondot/dripsynth",
+      "source_urls": [
+        "https://github.com/jondot/dripsynth",
+        "https://jondot.github.io/dripsynth/"
+      ],
+      "licence_note": "MIT project with separate third-party notices. Check patch and component terms before redistribution.",
+      "evidence": [
+        "docs/experiments/last-train.md",
+        "docs/experiments/pocket-weather.md",
+        "docs/productions/pocket-weather.md"
+      ],
+      "reviewed": "2026-12-30",
+      "review_basis": "Browser MIDI handler playback, stereo tap and sequencer capture.",
+      "upstream_revision": "04e031d source, independently saved browser page",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Drip browser synth for grid sketches, echo tests and multitrack overdubs. Retain PPK for direct lead shaping. Four Drip passes mixed externally.",
+      "next_trial_or_retest_condition": "Hardware MIDI, plug-in hosting and live multitrack operation untested.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Drip browser synth for grid sketches, echo tests and multitrack overdubs. Retain PPK for direct lead shaping. Four Drip passes mixed externally.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Hardware MIDI, plug-in hosting and live multitrack operation untested.",
+        "recheck_trigger": "Check timing after browser or engine changes."
+      }
+    },
+    {
       "id": "ppk-play",
       "name": "PPK Play",
       "url": "https://ppk.ru/play/",
@@ -205,6 +321,8 @@
       ],
       "licence_note": "Browser capture only. Check terms before reuse. No code or plug-in redistribution.",
       "evidence": [
+        "docs/experiments/last-train.md",
+        "docs/experiments/pocket-weather.md",
         "docs/experiments/low-orbit.md"
       ],
       "reviewed": "2026-12-28",
@@ -1040,6 +1158,7 @@
       "licence_note": "build-dependent LGPL/GPL",
       "next_trial_or_retest_condition": "Test only a new codec/filter/handoff requirement.",
       "evidence": [
+        "docs/experiments/natupy-jun.md",
         "docs/experiments/vaibolet-motion.md",
         "docs/experiments/vaibolet-camera.md",
         "docs/experiments/ypp-marker.md",
@@ -1058,6 +1177,7 @@
         "docs/experiments/agentic-focus-patch.md",
         "docs/experiments/blind-skate-angle.md",
         "docs/experiments/blind-skate-crop.md",
+        "docs/experiments/pixel-battle-survival.md",
         "docs/experiments/pixel-battle-credit.md",
         "docs/experiments/downhill-hud.md",
         "docs/experiments/astra-cuts.md",
@@ -1176,7 +1296,21 @@
         "docs/experiments/tidenook.md",
         "docs/experiments/casio-ustm.md",
         "docs/experiments/btr-05-null.md",
-        "docs/experiments/oldmaps-timemap.md"
+        "docs/experiments/deslop-video.md",
+        "docs/experiments/radar-480.md",
+        "docs/experiments/radar-cost.md",
+        "docs/experiments/radar-ten.md",
+        "docs/experiments/oldmaps-timemap.md",
+        "docs/experiments/repo-wars.md",
+        "docs/experiments/neon-standup.md",
+        "docs/experiments/shadeland.md",
+        "docs/experiments/tordam.md",
+        "docs/experiments/notchnook-pro.md",
+        "docs/experiments/shannon-atlast.md",
+        "docs/experiments/fungeyes.md",
+        "docs/experiments/poop-bench.md",
+        "docs/experiments/iterx-a1.md",
+        "docs/experiments/singapore-hive.md"
       ],
       "followup_reviews": [
         {
@@ -1519,6 +1653,13 @@
           "evidence": "docs/experiments/music-lab-ai-logic.md",
           "outcome": "Whole-track playback at 80% lengthened the excerpt. A vocal at 75% sample rate with compensating tempo and echo retained backing timing.",
           "next_trial_or_retest_condition": "Keep the dry backing for picture sync."
+        },
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-audio-02.md",
+          "outcome": "Adaptive FFT denoising reached 12.0 dB after latency correction. A 35 Hz speech high-pass reduced output bias in the separation trial.",
+          "next_trial_or_retest_condition": "Check field noise or a different arrangement before generalizing."
         }
       ],
       "followups": [
@@ -2154,7 +2295,9 @@
         "docs/productions/parity-capture.md",
         "docs/experiments/folies-douces-french-voice-2026-12-06.md",
         "docs/productions/folies-douces.md",
-        "docs/experiments/velvet-voice.md"
+        "docs/experiments/velvet-voice.md",
+        "docs/experiments/repo-wars.md",
+        "docs/experiments/neon-standup.md"
       ],
       "followup_reviews": [
         {
@@ -2845,8 +2988,10 @@
       "licence_note": "GPLv3 application with file-specific notices; models, fonts and media separately cleared.",
       "next_trial_or_retest_condition": "Review retained A/B evidence, then test one owner-approved recurring asset and bounded production correction with adjacent context. No arbitrary rig/physics/face/GPU/cross-build qualification; no automatic unchanged rerun.",
       "evidence": [
+        "docs/experiments/natupy-jun.md",
         "docs/experiments/bloodshot-doors.md",
         "docs/experiments/bloodshot-breakfast.md",
+        "docs/experiments/radar-motion.md",
         "docs/experiments/open-maker.md",
         "docs/experiments/friend-rim.md",
         "docs/research-review-2026-10-21.md",
@@ -2886,7 +3031,10 @@
         "docs/experiments/physika-wall.md",
         "docs/research/3d-and-motion-2026-12-23.md",
         "docs/experiments/jun-gnm.md",
-        "docs/experiments/zero-hatch-warp.md"
+        "docs/experiments/zero-hatch-warp.md",
+        "docs/experiments/codex-iphone-preview.md",
+        "docs/experiments/claude-boundaries.md",
+        "docs/experiments/line-training-room.md"
       ],
       "followup_reviews": [
         {
@@ -3261,6 +3409,13 @@
           "kind": "accepted_pilot_full_film_reuse",
           "evidence": "docs/productions/transcript-checks.md",
           "outcome": "Exactpilot accepted forreuse;fullEnglishreviewwithrealfootage,score,canonicalendingexportedandchecked. Full-filmcreative/listeningpending;noaccuracy/default/rankingpromotion."
+        },
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-audio-02.md",
+          "outcome": "Standalone offline CPU isolation reached 21.3 dB on the controlled noise fixture.",
+          "next_trial_or_retest_condition": "Check field noise or a different arrangement before generalizing."
         }
       ]
     },
@@ -5970,7 +6125,8 @@
         "docs/experiments/cyberfirm-chart.md",
         "docs/experiments/manim-community-ascii-2026-11-17.md",
         "docs/experiments/jobs32-chart.md",
-        "docs/experiments/ibmvote-chart.md"
+        "docs/experiments/ibmvote-chart.md",
+        "docs/experiments/gln-watch.md"
       ],
       "followup_reviews": []
     },
@@ -7174,6 +7330,56 @@
       "next_trial_or_retest_condition": "Условная альтернатива R06-VOICE-01/V2V-PRESERVE-01:после выбора доступа/бюджета один собственный вымышленный персонаж/8–10s,проверка sync/действия/сохранности/экспорта.",
       "evidence": [
         "docs/research/tool-intake-2026-12-02-b.md"
+      ]
+    },
+    {
+      "id": "unsloth-creative-studio",
+      "name": "Unsloth Creative Studio",
+      "url": "https://unsloth.ai/creative",
+      "reviewed": "2026-12-30",
+      "review_basis": "Desktop 0.1.944 beta on M4 with 16 GB unified memory. Four local trials and one published review.",
+      "upstream_revision": "286bf614d873407cbeff6c5cd54a4abe1c7eedd6",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Use for voice auditions, checked short pickups, clean transcript drafts, Inworld isolation previews, rough stem listening and sign concepts. Keep Kokoro ONNX, timed Whisper captions, standalone Inworld, MDX-Net or original stems and Blender for finals. No usable Studio video export on this configuration.",
+      "licence_note": "Apache-2.0 core, AGPL-3.0 Desktop and Studio UI. Check each model, voice and input separately.",
+      "next_trial_or_retest_condition": "Blind-check both joins and picture sync before using a pickup. Revisit video only after memory or decoder changes and verify a complete export.",
+      "evidence": [
+        "docs/research/unsloth-creative-studio-2026-12-30.md",
+        "docs/experiments/unsloth-speech-01.md",
+        "docs/experiments/unsloth-audio-02.md",
+        "docs/experiments/unsloth-image-03.md",
+        "docs/experiments/unsloth-motion-04.md",
+        "docs/productions/unsloth-film.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-speech-01.md",
+          "outcome": "Local speech on one 32-word synthetic narration excerpt. Tested a UI take, API replay, transcription and one word edit.",
+          "next_trial_or_retest_condition": "Listen blind for continuity before replacing a production line."
+        },
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-audio-02.md",
+          "outcome": "Voice cleanup matched standalone Inworld closely. A five-stem sum recovered the music less accurately than subtracting the voice.",
+          "next_trial_or_retest_condition": "Check field noise or a different arrangement before generalizing."
+        },
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-image-03.md",
+          "outcome": "Both signs read MASS LINE 07. The edit moved both runners and altered railings.",
+          "next_trial_or_retest_condition": "Retest with a different viewing angle before generalizing."
+        },
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-motion-04.md",
+          "outcome": "Wan 2.2 TI2V 5B completed denoising but full decode hit memory errors and was cancelled. Restyle unavailable.",
+          "next_trial_or_retest_condition": "Revisit on a larger memory system with the full video stack."
+        }
       ]
     },
     {
@@ -12641,6 +12847,34 @@
       }
     },
     {
+      "id": "natupy",
+      "name": "NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "source_urls": [
+        "https://github.com/mino-minomushi/NatuPy"
+      ],
+      "reviewed": "2026-12-31",
+      "review_basis": "Local Python trial with Blender 5.3",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Jun03 blocking only. Use paired adult body and garment meshes, supported preset, fixed solver rate and baked keys. No direct video processing.",
+      "licence_note": "MIT. Avatar rights separate.",
+      "next_trial_or_retest_condition": "Compare a new stop or load transfer against the same action without secondary motion. Check shoulder, seams, straps and sleeves at playback speed.",
+      "evidence": [
+        "docs/experiments/natupy-jun.md"
+      ],
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Jun03 blocking only. Use paired adult body and garment meshes, supported preset, fixed solver rate and baked keys. No direct video processing.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Python runtime and custom mesh binding required. No real garment validation.",
+        "recheck_trigger": "Compare a new stop or load transfer against the same action without secondary motion. Check shoulder, seams, straps and sleeves at playback speed."
+      },
+      "upstream_revision": "1a670c3"
+    },
+    {
       "id": "blender-anything",
       "name": "Blender Anything",
       "url": "https://github.com/TiElixir/blender-anything",
@@ -12648,24 +12882,42 @@
         "https://github.com/TiElixir/blender-anything"
       ],
       "reviewed": "2026-12-18",
-      "review_basis": "Published documentation and reference review",
-      "disposition": "candidate",
-      "scope_and_findings": "Reconstructs a filmed location in Blender. A known dimension anchors scale.",
+      "review_basis": "Local solve and Cycles render",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Vertical facade camera solve and editable sign. Comparable to planar tracking on one short shot.",
       "licence_note": "MIT code. Check dependency terms and location permissions.",
       "next_trial_or_retest_condition": "Use one measured doorway for scale and a second independent measurement for error. Check camera drift.",
       "evidence": [
-        "docs/research/tool-intake-2026-12-18-b.md"
+        "docs/research/tool-intake-2026-12-18-b.md",
+        "docs/experiments/line-blender-anything.md"
       ],
       "stack_admission": {
-        "basis": "documentation_only",
+        "basis": "scoped_runtime_check",
         "current_host": "macOS arm64",
-        "current_status": "Research only. Reconstructs a filmed location in Blender. A known dimension anchors scale.",
+        "current_status": "Vertical facade camera solve and editable sign. Comparable to planar tracking on one short shot.",
         "alternative_targets": [
           "Separate host assessment required."
         ],
         "requirements_and_unknowns": "Runtime unverified. MIT code. Check dependency terms and location permissions.",
         "recheck_trigger": "Use one measured doorway for scale and a second independent measurement for error. Check camera drift."
-      }
+      },
+      "upstream_revision": "04adc9f",
+      "followup_reviews": [
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-image-03.md",
+          "outcome": "Reused the tracked gate to project two alternate sign textures across 37 frames.",
+          "next_trial_or_retest_condition": "Retest with a different viewing angle before generalizing."
+        },
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-motion-04.md",
+          "outcome": "Reused the existing camera solve and matte for a two-pulse light pass on 37 frames.",
+          "next_trial_or_retest_condition": "Revisit on a larger memory system with the full video stack."
+        }
+      ]
     },
     {
       "id": "tempu",
@@ -13668,7 +13920,228 @@
       "evidence": [
         "docs/experiments/velvet-bed.md",
         "docs/experiments/radio-bed-edges.md"
+      ],
+      "followup_reviews": [
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-audio-02.md",
+          "outcome": "The music bed reached 17.8 dB on both voice mixtures.",
+          "next_trial_or_retest_condition": "Check field noise or a different arrangement before generalizing."
+        }
       ]
+    },
+    {
+      "id": "minimax-h3-image-edit-toolkit",
+      "name": "MiniMax H3 Image Edit Toolkit",
+      "url": "https://github.com/EfimPetelin/MiniMax-H3-Image-Edit-Toolkit",
+      "source_urls": [
+        "https://github.com/EfimPetelin/MiniMax-H3-Image-Edit-Toolkit"
+      ],
+      "licence_note": "No overall licence identified in the snapshot. Internal evaluation only. Do not redistribute upstream code.",
+      "evidence": [
+        "docs/experiments/snapback-squad.md"
+      ],
+      "reviewed": "2026-12-30",
+      "review_basis": "Bounded local node trial.",
+      "upstream_revision": "a2db0d08da",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Offline AdaptiveSnapback without SAM or ComfyUI runtime. Three 720p Zopia shots and two plate choices. No model generation.",
+      "next_trial_or_retest_condition": "Test temporal stability on another locked camera before adopting. No SAM or host integration tested.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Offline AdaptiveSnapback without SAM or ComfyUI runtime. Three 720p Zopia shots and two plate choices. No model generation.",
+        "alternative_targets": [
+          "Separate host assessment required."
+        ],
+        "requirements_and_unknowns": "Test temporal stability on another locked camera before adopting. No SAM or host integration tested.",
+        "recheck_trigger": "Test temporal stability on another locked camera before adopting. No SAM or host integration tested."
+      },
+      "followup_reviews": [
+        {
+          "date": "2026-12-30",
+          "kind": "production_trial",
+          "evidence": "docs/experiments/unsloth-image-03.md",
+          "outcome": "Adaptive Snapback reduced background changes but retained displaced figures.",
+          "next_trial_or_retest_condition": "Retest with a different viewing angle before generalizing."
+        }
+      ]
+    },
+    {
+      "id": "robust-video-matting",
+      "name": "Robust Video Matting",
+      "url": "https://github.com/PeterL1n/RobustVideoMatting",
+      "source_urls": [
+        "https://github.com/PeterL1n/RobustVideoMatting"
+      ],
+      "licence_note": "GPL-3.0 repository. Check weights and redistribution scope before packaging.",
+      "evidence": [
+        "docs/experiments/line-rvm-david.md",
+        "docs/experiments/line-training-room.md"
+      ],
+      "reviewed": "2026-12-30",
+      "review_basis": "Local CPU inference and visual comparison.",
+      "upstream_revision": "v1.0.0 MobileNetV3 fp32 ONNX",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Recurrent human matting on four clips. Inspect secondary faces and props before replacing backgrounds.",
+      "next_trial_or_retest_condition": "Check edges, temporal drift and occlusions on each shot. No camera solve or scene reconstruction.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Recurrent human matting on four clips. Inspect secondary faces and props before replacing backgrounds.",
+        "alternative_targets": [
+          "Manual compositing"
+        ],
+        "requirements_and_unknowns": "Check edges, temporal drift and occlusions on each shot. No camera solve or scene reconstruction.",
+        "recheck_trigger": "Check edges, temporal drift and occlusions on each shot. No camera solve or scene reconstruction."
+      }
+    },
+    {
+      "id": "microsoft-david",
+      "name": "Microsoft DAViD",
+      "url": "https://github.com/microsoft/DAViD",
+      "source_urls": [
+        "https://github.com/microsoft/DAViD"
+      ],
+      "licence_note": "MIT runtime and models per Microsoft. Dataset has separate terms.",
+      "evidence": [
+        "docs/experiments/line-rvm-david.md",
+        "docs/experiments/line-training-room.md"
+      ],
+      "reviewed": "2026-12-30",
+      "review_basis": "Local CPU inference and visual comparison.",
+      "upstream_revision": "Multi-task ViT-L ONNX, 512 input",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Relative human depth, normals and soft segmentation on four clips. Selective fill with original plate.",
+      "next_trial_or_retest_condition": "Check edges, temporal drift and occlusions on each shot. No camera solve or scene reconstruction.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Relative human depth, normals and soft segmentation on four clips. Selective fill with original plate.",
+        "alternative_targets": [
+          "Manual compositing"
+        ],
+        "requirements_and_unknowns": "Check edges, temporal drift and occlusions on each shot. No camera solve or scene reconstruction.",
+        "recheck_trigger": "Check edges, temporal drift and occlusions on each shot. No camera solve or scene reconstruction."
+      }
+    },
+    {
+      "id": "lazyweb",
+      "name": "Lazyweb",
+      "url": "https://www.lazyweb.com/",
+      "source_urls": [
+        "https://www.lazyweb.com/"
+      ],
+      "licence_note": "Hosted reference service. Check individual source rights before reuse.",
+      "evidence": [
+        "docs/experiments/openui-mcp.md"
+      ],
+      "reviewed": "2026-12-30",
+      "review_basis": "Reference retrieval trial.",
+      "upstream_revision": "Hosted version unknown",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Three screen requests, shorter refinements and flow lookup. Editing and export examples.",
+      "next_trial_or_retest_condition": "Retest on a fresh brief before generalizing rankings.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Three screen requests, shorter refinements and flow lookup. Editing and export examples.",
+        "alternative_targets": [
+          "OpenUI"
+        ],
+        "requirements_and_unknowns": "Retest on a fresh brief before generalizing rankings.",
+        "recheck_trigger": "Retest on a fresh brief before generalizing rankings."
+      }
+    },
+    {
+      "id": "openui-lol",
+      "name": "OpenUI",
+      "url": "https://openui.lol/",
+      "source_urls": [
+        "https://openui.lol/",
+        "https://github.com/21ar/open-ui"
+      ],
+      "licence_note": "Reference use only. Check original app and recording rights before reuse.",
+      "evidence": [
+        "docs/experiments/openui-radar.md",
+        "docs/experiments/openui-mcp.md"
+      ],
+      "reviewed": "2026-12-30",
+      "review_basis": "Reference retrieval trial.",
+      "upstream_revision": "Hosted version unknown",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Public inventory and authenticated MCP queries. Useful motion guides. Long screen queries missed.",
+      "next_trial_or_retest_condition": "Retest on a fresh brief before generalizing rankings.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Public inventory and authenticated MCP queries. Useful motion guides. Long screen queries missed.",
+        "alternative_targets": [
+          "Lazyweb"
+        ],
+        "requirements_and_unknowns": "Retest on a fresh brief before generalizing rankings.",
+        "recheck_trigger": "Retest on a fresh brief before generalizing rankings."
+      }
+    },
+    {
+      "id": "treg",
+      "name": "Treg",
+      "url": "https://treg.to/free",
+      "source_urls": [
+        "https://treg.to/free",
+        "https://github.com/superdesigndev/treg"
+      ],
+      "licence_note": "Hosted API terms apply. Repository has additional terms. No rights to reuse third-party posts inferred.",
+      "evidence": [
+        "docs/experiments/treg-radar.md"
+      ],
+      "reviewed": "2026-12-30",
+      "review_basis": "Hosted API trial.",
+      "upstream_revision": "Hosted version unknown",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Hosted free routes for Reddit, TikTok and YouTube. Limited recent coverage.",
+      "next_trial_or_retest_condition": "Recheck against populated public comment threads before adoption.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Hosted free routes for Reddit, TikTok and YouTube. Limited recent coverage.",
+        "alternative_targets": [
+          "Web search and vidIQ"
+        ],
+        "requirements_and_unknowns": "Recheck against populated public comment threads before adoption.",
+        "recheck_trigger": "Recheck against populated public comment threads before adoption."
+      }
+    },
+    {
+      "id": "spawn",
+      "name": "Spawn",
+      "url": "https://www.spawn.co/",
+      "source_urls": [
+        "https://www.spawn.co/",
+        "https://www.spawn.co/docs/spawn-7"
+      ],
+      "licence_note": "Hosted Spawn terms apply. Original geometry only.",
+      "evidence": [
+        "docs/experiments/spawn-radar.md",
+        "docs/experiments/wait-for-it-lab.md"
+      ],
+      "reviewed": "2026-12-30",
+      "review_basis": "Build-room rehearsal.",
+      "upstream_revision": "Spawn 7",
+      "disposition": "tested_scoped",
+      "scope_and_findings": "Live route change reached two browser contexts in a Spawn 7 build room.",
+      "next_trial_or_retest_condition": "Recheck the sign and test on two independent machines before remote rehearsal.",
+      "stack_admission": {
+        "basis": "scoped_runtime_check",
+        "current_host": "macOS arm64",
+        "current_status": "Live route change reached two browser contexts in a Spawn 7 build room.",
+        "alternative_targets": [
+          "Local Three.js"
+        ],
+        "requirements_and_unknowns": "Recheck the sign and test on two independent machines before remote rehearsal.",
+        "recheck_trigger": "Recheck the sign and test on two independent machines before remote rehearsal."
+      }
     }
   ]
 }
